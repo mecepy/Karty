@@ -1,0 +1,20 @@
+P | Jaki jest Twój największy sekret, o którym nie wiedzą Twoi rodzice?
+P | Z kim z tego pokoju najbardziej nie chciałbyś utknąć w windzie na 12 godzin i dlaczego?
+P | Jaka była najbardziej ryzykowna lub głupia rzecz, jaką kiedykolwiek zrobiłeś i cudem uszła Ci na sucho?
+P | Kogo ze swoich znajomych uważasz za najbardziej dwulicowego?
+P | Czy kiedykolwiek zrobiłeś coś, za co naprawdę było Ci wstyd jeszcze kilka tygodni później?
+P | Gdybyś musiał usunąć z pamięci jedną osobę, którą poznałeś w życiu, kto by to był?
+P | Jaka jest najbardziej wstydliwa rzecz, jaką masz w historii wyszukiwania albo w notatkach w telefonie?
+P | Która osoba w tym pokoju ma według Ciebie największe ego?
+P | Czy zdarzyło Ci się kiedyś celowo okłamać kogoś obecnego tutaj? O co chodziło?
+P | Jaką najbardziej szaloną rzecz zrobiłbyś za 100 tysięcy złotych na rękę?
+W | {gracz}, pokaż grupie ostatnie 5 wyszukiwań z YouTube albo Google — bez kasowania czegokolwiek.
+W | {gracz}, oddaj odblokowany telefon osobie {cel} na 15 sekund — może ustawić Ci dowolną nową tapetę z internetu (bez NSFW).
+W | {gracz}, napisz w notatkach szczery ranking 3 osób z tego pokoju w kategorii wybranej przez {cel} i przeczytaj go na głos.
+W | [30s] {gracz}, zrób „roast” osoby {cel} — 3 celne, śmieszne docinki bez hamulców.
+W | {gracz}, pozwól osobie {cel} wybrać jedną piosenkę z Twojego telefonu — musisz zaśpiewać refren na pełny głos.
+W | {gracz}, wyślij losową pojedynczą kropkę „.” do 5. osoby na liście ostatnich czatów i przeczytaj na głos, jak odpisze.
+W | {gracz}, przez kolejne 3 rundy wykonujesz wszystkie wyzwania bez możliwości użycia przycisku „Odrzucam”.
+W | [20s] {gracz}, wymień 3 swoje największe wady bez żadnego tłumaczenia się i łagodzenia.
+W | {gracz}, zamień się telefonami (zablokowanymi na stole) z {cel} i za każdym razem, gdy przyjdzie Ci powiadomienie przez 10 minut, czytasz je na głos.
+W | {gracz}, daj osobie {cel} prawo wymyślenia Ci dowolnego wyzwania na teraz — jeśli odmówisz, tracisz 2 punkty.
