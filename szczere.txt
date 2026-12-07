@@ -10,6 +10,163 @@ P | Czy uważasz, że dobrze siebie znasz, czy wciąż regularnie zaskakujesz sa
 P | W jakich sytuacjach najczęściej zakładasz maskę i udajesz, że wszystko jest w porządku?
 P | Czego boisz się najbardziej, kiedy myślisz o najbliższych pięciu latach swojego życia?
 P | Jaka myśl albo obawa najczęściej wraca do Ciebie późno w nocy?
+W | {gracz}, powiedz każdej osobie siedzącej przy stole jedną konkretną zaletę, której nie da się nazwać oklepanym słowem „miły” albo „fajny”.
+W | {gracz}, podziękuj na głos osobie {cel} za jedną konkretną sytuację lub cechę, która ma dla Ciebie realne znaczenie.
+W | {gracz}, wskaż osobę w pokoju, której rzadko mówisz dobre rzeczy wprost, i powiedz jej teraz jeden poważny komplement.
+W | {gracz}, opowiedz w trzech zdaniach o jednym momencie, w którym {cel} zaimponował Ci swoim zachowaniem lub podejściem.
+W | {gracz}, powiedz na głos, za co szanujesz osobę siedzącą po Twojej prawej — bez żartów i bez ironii.
+W | {gracz}, wymień dwie cechy, które bez wahania zabrałbyś od osób z tego pokoju, żeby stworzyć jeszcze lepszą wersję siebie.
+W | {gracz}, powiedz osobie po Twojej lewej jedną rzecz, o której myślisz, że powinna w siebie bardziej uwierzyć.
+W | {gracz}, powiedz na głos, w czym według Ciebie {cel} jest absolutnie świetny, nawet jeśli sam tego po sobie nie widzi.
+W | {gracz}, wybierz jedną osobę przy stole i powiedz jej, jak według Ciebie wpłynęła pozytywnie na Twoje życie lub nastrój w ostatnim czasie.
+W | [30s] {gracz}, opisz siebie w trzech szczerych zdaniach tak, jak opisałby Cię ktoś, kto bardzo za Tobą nie przepada.
+W | {gracz}, przyznaj się głośno do jednej swojej wady, nad którą wiesz, że naprawdę powinieneś popracować — bez szukania wymówek.
+W | {gracz}, powiedz na głos trzy rzeczy, w których absolutnie nie jesteś dobry, i przyjmij to z pełnym spokojem.
+W | [30s] {gracz}, wymień jedną wymówkę, której sam przed sobą używasz zdecydowanie za często, i wyjaśnij, przed czym tak naprawdę uciekasz.
+W | {gracz}, powiedz szczerze, kiedy w tym roku byłeś dla kogoś niesprawiedliwy albo przesadziłeś z reakcją.
+W | {gracz}, nazwij głośno jeden swój nawyk, który realnie ciągnie Cię w dół, i powiedz, dlaczego wciąż z nim nie zerwałeś.
+W | {gracz}, przyjmij bez przerywania i bez tłumaczenia się jedną szczerą, życzliwą uwagę na swój temat od {cel}.
+W | {gracz}, powiedz na głos, jaka Twoja cecha potrafi być najbardziej męcząca dla ludzi, którzy z Tobą mieszkają lub spędzają dużo czasu.
+W | [30s] {gracz}, oceń szczerze swój obecny rok w skali 1–10 i podaj jeden powód, za który dajesz plus, oraz jeden, za który odejmujesz punkty.
+W | {gracz}, przyznaj się do jednej sytuacji, w której udałeś, że coś Cię nie obchodzi, choć w środku bardzo Cię to dotknęło.
+W | {gracz}, powiedz {cel} szczerze, jakie było Twoje pierwsze skojarzenie na jego temat i czy dzisiaj myślisz zupełnie inaczej.
+W | {gracz}, daj {cel} jedną brutalnie szczerą, ale życzliwą radę, o którą ta osoba nigdy Cię nie poprosiła.
+W | {gracz}, spróbuj w trzech zdaniach opisać, jaki według Ciebie {cel} jest wtedy, kiedy nikogo nie ma wokół i zdejmuje codzienną maskę.
+W | {gracz}, zapytaj {cel} o jedną rzecz z jego życia lub przeszłości, która naprawdę Cię ciekawi — {cel} musi odpowiedzieć szczerze.
+W | {gracz}, powiedz {cel} jedną rzecz, której według Ciebie ta osoba za rzadko sobie odpuszcza albo za mocno się nią przejmuje.
+W | {gracz}, zgadnij największą życiową ambicję albo ukryte pragnienie {cel} — a potem sprawdź, jak blisko byłeś prawdy.
+W | {gracz}, powiedz {cel}, w jakim momencie lub jakiej sprawie bez wahania powierzyłbyś mu pełne zaufanie.
+W | {gracz}, opisz relację swoją i {cel} używając wyłącznie trzech konkretnych słów — i krótko uzasadnij każde z nich.
+W | {gracz}, wskaż jedną rzecz, w której Ty i {cel} jesteście zaskakująco podobni, choć na pierwszy rzut oka tego nie widać.
+W | {gracz}, powiedz {cel}, jak według Ciebie ta osoba zmieniła się na przestrzeni ostatnich miesięcy lub lat.
+W | {gracz}, napisz teraz krótką, szczerą wiadomość z podziękowaniem albo ciepłym słowem do kogoś bliskiego spoza pokoju, komu dawno tego nie mówiłeś.
+W | {gracz}, pokaż grupie jedną notatkę, cytat albo zapisany zrzut ekranu z telefonu, który naprawdę coś dla Ciebie znaczy.
+W | {gracz}, odszukaj w swojej galerii zdjęcie z ostatniego roku, z którym wiąże się ważne wspomnienie, pokaż je grupie i opowiedz jego prawdziwą historię.
+W | {gracz}, otwórz swoją playlistę i włącz na 20 sekund utwór, który najmocniej kojarzy Ci się z ważnym momentem w Twoim życiu — opowiedz dlaczego.
+W | {gracz}, napisz do znajomego, z którym kontakt ostatnio trochę się urwał, proste i szczere „Hej, co u Ciebie? Ostatnio o Tobie pomyślałem”.
+W | {gracz}, sprawdź w telefonie swoje 3 ostatnie zapisane posty lub filmiki i wyjaśnij szczerze, co w nich przyciągnęło Twoją uwagę.
+W | {gracz}, zapisz właśnie teraz w notatkach jedną ważną obietnicę dla samego siebie na najbliższe 30 dni i przeczytaj ją grupie na głos.
+W | {gracz}, znajdź w wiadomościach jedną miłą wiadomość z przeszłości, którą kiedyś od kogoś dostałeś i sprawiła Ci radość — opowiedz o niej.
+W | {gracz}, wyślij krótką wiadomość do rodzica, dziadka, babci albo rodzeństwa z prostym „Dzięki za wszystko” lub pytaniem, jak im minął dzień.
+W | {gracz}, usuń teraz z telefonu jedną aplikację, profil albo czat, który od dawna tylko psuje Ci humor lub marnuje Twój czas.
+W | {gracz}, zdradź grupie jedną prawdziwą opinię na ważny temat, o której wiesz, że większość stołu może się z nią nie zgodzić.
+W | {gracz}, opowiedz o jednej sytuacji, w której naprawdę się bałeś, ale mimo strachu zrobiłeś to, co trzeba było zrobić.
+W | {gracz}, przyznaj się głośno do jednej rzeczy, której kiedyś bardzo się wstydziłeś, a dzisiaj potrafisz mówić o niej spokojnie.
+W | {gracz}, opowiedz krótko o jednym momencie w swoim życiu, kiedy kompletnie pomyliłeś się co do drugiego człowieka.
+W | {gracz}, powiedz na głos jedną rzecz, którą chciałbyś, żeby ludzie przy tym stole wiedzieli o Tobie, zanim zaczną Cię oceniać.
+W | {gracz}, opowiedz o jednej niespełnionej ambicji albo porażce, która po czasie okazała się dla Ciebie cenną lekcją.
+W | {gracz}, zdradź jedną rzecz, która ostatnio siedzi Ci z tyłu głowy i trochę odbiera spokój.
+W | {gracz}, powiedz głośno o jednej osobie z przeszłości, której w głębi duszy nadal jesteś wdzięczny, choć nie macie już kontaktu.
+W | {gracz}, przyznaj się do jednego przekonania, które przejąłeś z domu lub szkoły, a dopiero niedawno zacząłeś je kwestionować.
+W | {gracz}, powiedz szczerze, kiedy ostatnio udawałeś przed kimś, że wszystko gra, choć w środku miałeś dość.
+W | [30s] {gracz}, postaw się w roli {cel} i spróbuj w pierwszej osobie opowiedzieć, co Twoim zdaniem najbardziej go dzisiaj motywuje — potem {cel} ocenia, czy trafiłeś.
+W | {gracz}, pomyśl o kimś, z kim miałeś kiedyś poważny konflikt, i spróbuj przez 20 sekund szczerze obronić jego punkt widzenia.
+W | {gracz}, spróbuj odgadnąć, z jakim jednym codziennym wyzwaniem lub zmartwieniem mierzy się obecnie osoba po Twojej lewej.
+W | [30s] {gracz}, opisz siebie oczami swojego najlepszego przyjaciela — bez sztucznej skromności i bez umniejszania sobie.
+W | {gracz}, wciel się na chwilę w siebie sprzed pięciu lat i powiedz, co ta młodsza wersja pomyślałaby o Twoim dzisiejszym życiu.
+W | {gracz}, spróbuj przewidzieć, jak będzie wyglądać życie {cel} za 10 lat, jeśli w pełni wykorzysta swój obecny potencjał.
+W | {gracz}, wyobraź sobie, że jesteś terapeutą dla samego siebie — jaką jedną konkretną diagnozę lub wskazówkę byś sobie wystawił?
+W | {gracz}, spójrz na swoją ostatnią większą kłótnię z kimś bliskim i powiedz na głos, jaka część winy leżała obiektywnie po Twojej stronie.
+W | {gracz}, opisz w dwóch zdaniach, czego według Ciebie najbardziej potrzebuje teraz osoba po Twojej prawej, żeby mieć spokojniejszą głowę.
+W | {gracz}, spróbuj spojrzeć na swój największy aktualny problem z perspektywy za 5 lat i powiedz głośno, czy wtedy nadal będzie miał znaczenie.
+W | {gracz}, wybierz spośród obecnych osób jedną, z którą najlepiej dogadałbyś się w trudnej pracy zespołowej, i szczerze uzasadnij wybór.
+W | {gracz}, ułóż w kolejności od 1 do 4 swoje obecne życiowe priorytety: spokój, pieniądze, relacje, rozwój — i wyjaśnij numer jeden.
+W | {gracz}, wskaż osobę przy stole, która Twoim zdaniem najlepiej radzi sobie ze stresem, oraz tę, która najbardziej wszystko analizuje.
+W | {gracz}, podaj swoje 3 najważniejsze „zielone flagi” u ludzi, po których od razu wiesz, że warto trzymać się blisko tej osoby.
+W | {gracz}, podaj swoje 3 absolutne „czerwone flagi” w relacjach (przyjacielskich lub miłosnych), których już nigdy nie zignorujesz.
+W | {gracz}, wybierz jedną osobę z pokoju, której powierzyłbyś opiekę nad najważniejszym sekretem, i powiedz głośno dlaczego.
+W | {gracz}, wymień 3 wartości życiowe, z których nigdy nie zrezygnujesz, i powiedz, która z nich jest dziś najtrudniejsza do utrzymania.
+W | {gracz}, wskaż osobę w tym pokoju, która według Ciebie ma największy niewykorzystany potencjał — i powiedz jej w jakiej dziedzinie.
+W | {gracz}, oceń w skali 1–10 swoją obecną satysfakcję z trzech obszarów: sen/zdrowie, relacje, realizacja planów — szczerze na głos.
+W | {gracz}, wybierz spośród obecnych jedną osobę, z którą mógłbyś przegadać całą noc o życiu bez nudy, i powiedz dlaczego.
+W | [30s] {gracz}, patrz w oczy {cel} w kompletnej ciszy do końca odliczania — bez śmiechu i uciekania wzrokiem, a potem powiedz, co czułeś.
+W | {gracz}, zamknij oczy na 15 sekund, weź trzy głębokie oddechy i nazwij dokładnie jedną emocję, która jest w Tobie dzisiaj najsilniejsza.
+W | {gracz}, słuchaj przez pełną minutę tego, co {cel} opowiada o swoim ostatnim tygodniu, nie przerywając ani razu, a potem streść najważniejsze zdanie.
+W | {gracz}, odłóż telefon ekranem w dół poza zasięg ręki na następne 5 rund — pełna obecność wyłącznie przy stole.
+W | [20s] {gracz}, rozejrzyj się spokojnie po osobach w pokoju i powiedz na głos jedną rzecz, za którą jesteś wdzięczny właśnie w tym momencie.
+W | {gracz}, zadaj grupie jedno głębokie pytanie i wysłuchaj wszystkich odpowiedzi do końca bez dodawania własnego komentarza.
+W | {gracz}, usiądź wygodnie, zamknij na chwilę oczy i przypomnij sobie najspokojniejszy dzień tego roku — opisz go grupie w 3 zdaniach.
+W | [20s] {gracz}, utrzymaj spokojny kontakt wzrokowy z osobą po Twojej prawej i powiedz jej szczerze, co sprawia, że dobrze czujesz się w jej towarzystwie.
+W | {gracz}, przez kolejne 2 rundy przed każdą swoją odpowiedzią zrób świadomą 3-sekundową pauzę, żeby odpowiedzieć naprawdę szczerze, nie automatycznie.
+W | {gracz}, podaj dłoń albo przytul {cel} (za zgodą!) i powiedz mu szczerze „Dobrze, że tu jesteś”.
+W | [30s] {gracz}, wygłoś jedną swoją szczerą, niepopularną opinię o dzisiejszych związkach lub przyjaźniach i obroń ją przed grupą.
+W | [30s] {gracz}, powiedz bez owijania w bawełnę, jaka rzecz w szkole, pracy albo systemie najbardziej marnuje potencjał młodych ludzi.
+W | [30s] {gracz}, obal na głos jeden popularny mit o „sukcesie” albo „rozwoju osobistym”, który Twoim zdaniem tylko szkodzi ludziom.
+W | {gracz}, powiedz szczerze jedną rzecz o mediach społecznościowych, która Twoim zdaniem po cichu psuje relacje między znajomymi.
+W | [30s] {gracz}, wytłumacz grupie, dlaczego w jakiejś ważnej życiowej kwestii wolisz iść pod prąd niż robić to, co większość.
+W | {gracz}, nazwij jedno zachowanie społeczne, które większość ludzi akceptuje z grzeczności, a Ty uważasz je za toksyczne lub fałszywe.
+W | [30s] {gracz}, obroń przez pół minuty stanowisko, że lepiej mieć wąskie grono dwóch szczerych ludzi niż tłum powierzchownych znajomych (albo broń odwrotnej tezy).
+W | {gracz}, powiedz szczerze, w jakiej sprawie zmieniłeś kiedyś pogląd o 180 stopni, mimo że wcześniej byłeś pewny swojej racji.
+W | [30s] {gracz}, wygłoś szczerą opinię o tym, czy „szczerość do bólu” to odwaga, czy czasem po prostu wymówka dla braku empatii.
+W | {gracz}, powiedz bez filtra, co Twoim zdaniem sprawia, że dwie osoby naprawdę do siebie pasują na dłużej, a nie tylko na miesiąc.
+W | {gracz}, powiedz na głos jedną rzecz z przeszłości, którą w końcu postanawiasz zostawić za sobą i przestać nią żyć.
+W | {gracz}, wymień jedną decyzję z ostatniego roku, z której jesteś szczerze zadowolony, choć na początku była trudna.
+W | {gracz}, przyznaj się głośno do jednej rzeczy, którą odkładasz już od miesięcy — i wyznacz realny termin, kiedy ją ruszysz.
+W | {gracz}, powiedz na głos, za co dzisiaj wybaczasz samemu sobie z poprzednich lat.
+W | {gracz}, opowiedz o jednej osobie albo sytuacji, która nauczyła Cię stawiać granice, nawet jeśli wtedy było to bolesne.
+W | {gracz}, nazwij jedną niepotrzebną rzecz, którą wciąż się przejmujesz, choć wiesz, że nie masz na nią żadnego wpływu.
+W | {gracz}, powiedz grupie, jaką jedną starą obawę udało Ci się pokonać i jak zmieniło to Twoje codzienne życie.
+W | {gracz}, wymień jeden nawyk, który wprowadziłeś w ostatnim roku i realnie poprawił Twój nastrój lub energię.
+W | {gracz}, powiedz na głos, z jakim swoim dawnym kompleksem albo lękiem już się pogodziłeś.
+W | {gracz}, opowiedz krótko o jednym momencie, kiedy zawiodłeś sam siebie — i co od tamtej pory robisz inaczej.
+W | {gracz} i {cel}, powiedzcie sobie nawzajem po jednej szczerej rzeczy, której nigdy wcześniej sobie nie powiedzieliście.
+W | {gracz} i {cel}, wymieńcie się po jednym pytaniu bez filtra — żadna ze stron nie może odpowiedzieć „nie wiem” ani „wszystko jedno”.
+W | {gracz} i {cel}, sprawdźcie głośno, czy macie podobne zdanie w jednej ważnej sprawie wybranej przez resztę stołu.
+W | {gracz} i {cel}, opiszcie nawzajem swoją największą siłę w jednym zdaniu — bez śmieszkowania.
+W | {gracz} i {cel}, przypomnijcie sobie i opowiedzcie grupie jedną wspólną sytuację, która dobrze pokazuje, dlaczego trzymacie się razem.
+W | {gracz} i {cel}, powiedzcie sobie po jednej rzeczy, w której druga strona może zawsze na Was liczyć.
+W | {gracz} i {cel}, zgadnijcie nawzajem, co każdego z Was najbardziej stresuje w tym miesiącu — i sprawdźcie, czy dobrze się znacie.
+W | {gracz} i {cel}, ułóżcie razem jedną krótką, mądrą zasadę życiową, pod którą obaj możecie się podpisać obiema rękami.
+W | {gracz} i {cel}, powiedzcie sobie po jednej szczerej rzeczy, za którą warto siebie nawzajem pochwalić za ostatni rok.
+W | {gracz} i {cel}, zapytajcie siebie nawzajem: „Co mógłbym robić lepiej jako znajomy/przyjaciel?” i przyjmijcie odpowiedź z pełnym spokojem.
+W | [60s] {gracz}, siadasz na „gorącym krześle” — przez minutę grupa zadaje Ci krótkie, szczere pytania, a Ty odpowiadasz błyskawicznie pierwszym skojarzeniem.
+W | {gracz}, pozwól osobie {cel} zadać Ci jedno absolutnie dowolne pytanie z kategorii Bez Filtra — musisz odpowiedzieć w pełni szczerze.
+W | {gracz}, każdy przy stole może zadać Ci jedno pytanie „Tak” lub „Nie” o Twoje życie lub poglądy — odpowiadasz bez uników.
+W | [30s] {gracz}, odpowiedz na 3 szybkie pytania od {cel} zaczynające się od „Czy kiedykolwiek szczerze...”.
+W | {gracz}, wybierz osobę ze stołu, która zada Ci pytanie, o którym wiesz, że będzie najtrudniejsze — i zmierz się z nim bez uciekania.
+W | {gracz}, zdradź grupie jedno pytanie, na które najbardziej bałeś się trafić podczas dzisiejszej gry — i od razu na nie odpowiedz.
+W | {gracz}, pozwól osobie po Twojej lewej dokończyć za Ciebie zdanie „Nigdy nikomu nie mówiłem, ale czasem...” — a Ty potwierdzasz lub poprawiasz ją szczerze.
+W | [30s] {gracz}, grupa podaje Ci 5 haseł (np. przyszłość, zaufanie, strach, rodzina, sukces), a Ty na każde odpowiadasz pierwszym szczerym zdaniem.
+W | {gracz}, wybierz dwie osoby przy stole — każda z nich zadaje Ci jedno poważne pytanie, na które odpowiadasz bez żartu.
+W | {gracz}, zamień się na jedną turę rolami z pytającym: sam wymyśl najciekawsze głębokie pytanie i skieruj je do {cel}, a potem sam też na nie odpowiedz.
+W | [30s] {gracz}, opowiedz głośno, gdzie i z jakimi ludźmi chciałbyś się widzieć dokładnie za 5 lat o tej porze.
+W | {gracz}, zrób jedną konkretną, małą deklarację na ten tydzień, którą grupa ma prawo rozliczyć przy następnym spotkaniu.
+W | {gracz}, dokończ na głos z pełną szczerością zdanie: „Za rok będę sobie najbardziej wdzięczny, jeśli już dzisiaj zacznę...”.
+W | [30s] {gracz}, wygłoś krótką, 3-zdaniową wiadomość do samego siebie z roku 2031 — o czym nie wolno Ci zapomnieć?
+W | {gracz}, wymień jedno marzenie, które wydaje się teraz trochę odległe, i podaj pierwszy realny krok, jaki możesz zrobić w tym miesiącu.
+W | {gracz}, powiedz głośno, jaką jedną rzecz chcesz mieć w życiu poukładaną, zanim skończysz 25 (lub 30) lat.
+W | {gracz}, wskaż jedną umiejętność, której opanowanie najbardziej zmieniłoby Twoją pewność siebie — i powiedz, kiedy ją ruszysz.
+W | {gracz}, dokończ szczerze zdanie: „Przestanę odkładać na później jedną konkretną rzecz, czyli...”.
+W | {gracz}, powiedz grupie, jakiego rodzaju człowiekiem chcesz być dla swoich przyszłych bliskich i przyjaciół.
+W | {gracz}, nagraj albo zapisz w telefonie jedno szczere zdanie o tym, jak się dzisiaj czujesz — wrócisz do niego za rok.
+W | {gracz}, dokończ szczerze zdanie: „W relacjach z ludźmi absolutnie nie zgadzam się już na...”.
+W | {gracz}, powiedz głośno o jednej swojej osobistej granicy, której ludzie powinni u Ciebie przestrzegać, żeby dobrze się z Tobą dogadywać.
+W | {gracz}, podaj jedną rzecz, na którą przestałeś marnować energię w tym roku — i jak poprawiło to Twój spokój.
+W | {gracz}, wymień trzy rzeczy, które zawsze dodają Ci energii, oraz trzy, które wyssą z Ciebie siły w godzinę.
+W | {gracz}, powiedz szczerze, komu albo czemu poświęcasz obecnie za dużo czasu, a komu zdecydowanie za mało.
+W | {gracz}, dokończ na głos zdanie: „Najbardziej czuję, że ktoś mnie szanuje, kiedy...”.
+W | {gracz}, powiedz bez owijania w bawełnę, jak najlepiej z Tobą rozmawiać, kiedy jesteś wkurzony albo przybity.
+W | {gracz}, wskaż jedną rzecz, w której musisz wreszcie zacząć stawiać siebie na pierwszym miejscu bez poczucia winy.
+W | {gracz}, opowiedz krótko, po czym sam u siebie poznajesz, że przekroczyłeś limit zmęczenia i potrzebujesz przerwy.
+W | {gracz}, powiedz grupie, jaką jedną niepisaną zasadę chciałbyś wprowadzić w kontaktach z bliskimi, żeby było mniej niedopowiedzeń.
+W | {gracz}, powiedz na głos imię jednej osoby spoza tego pokoju, która miała na Ciebie świetny wpływ, i opowiedz dlaczego.
+W | {gracz}, przyznaj się, czy jest ktoś, kogo nadal powinieneś przeprosić za dawną sytuację — i rozważ szczerze, czy nie zrobić tego w tym tygodniu.
+W | {gracz}, opowiedz krótko o najcenniejszej radzie, jaką kiedykolwiek dostałeś od kogoś starszego od siebie.
+W | {gracz}, przypomnij sobie jeden miły gest od obcej osoby, który pamiętasz do dzisiaj, i opowiedz o nim przy stole.
+W | {gracz}, nazwij jedną osobę ze swojej rodziny, z którą chciałbyś mieć jeszcze lepszy kontakt, i wymyśl jeden prosty sposób, jak to zacząć.
+W | {gracz}, opowiedz o kimś, kto kiedyś w Ciebie uwierzył w momencie, gdy Ty sam w siebie wątpiłeś.
+W | {gracz}, napisz w myślach albo na kartce krótkie podziękowanie osobie, której już nie ma w Twoim codziennym życiu, i powiedz grupie, czego Cię nauczyła.
+W | {gracz}, powiedz na głos, jaką najfajniejszą rzecz zrobiłeś dla kogoś w ostatnim miesiącu, nie oczekując niczego w zamian.
+W | {gracz}, pomyśl o kimś, komu teraz w życiu jest ciężej, i powiedz, jak mógłbyś go realnie wesprzeć w najbliższych dniach.
+W | {gracz}, wyślij szczerą, krótką głosówkę lub wiadomość komuś z rodziny z jedną miłą rzeczą, którą w tej osobie cenisz.
+W | [30s] {gracz}, wymień 5 rzeczy, za które jesteś dzisiaj wdzięczny — ale ani jedna nie może dotyczyć pieniędzy ani przedmiotów.
+W | {gracz}, dokończ bez dłuższego zastanowienia cztery zdania: „Boję się...”, „Pragnę...”, „Cenię...”, „Żałuję...”.
+W | {gracz}, powiedz na głos jedną dobrą rzecz o sobie, którą najtrudniej jest Ci przyjąć bez zawstydzenia.
+W | [30s] {gracz}, opisz swój aktualny stan umysłu jak prognozę pogody — dokładnie, bez upiększania.
+W | {gracz}, przyznaj się, jaką jedną rzecz robisz często tylko po to, żeby zdobyć akceptację innych ludzi, zamiast słuchać siebie.
+W | {gracz}, opowiedz o jednym momencie, w którym intuicja podpowiadała Ci dobrze, a Ty jej nie posłuchałeś — albo odwrotnie.
+W | {gracz}, powiedz szczerze, czy częściej martwisz się o to, co już się stało, czy o to, co dopiero może pójść nie tak.
+W | {gracz}, nazwij jedną myśl, która ostatnio tylko podcina Ci skr
 P | Czego w życiu najbardziej boisz się stracić — i czy doceniasz to wystarczająco dzisiaj?
 P | Czy boisz się bardziej porażki, czy tego, co pomyślą o Tobie inni, jeśli Ci nie wyjdzie?
 P | Kiedy ostatni raz czułeś się przytłoczony oczekiwaniami innych wobec Ciebie?
