@@ -2,7 +2,7 @@
 
 Darmowa, przeglądarkowa gra imprezowa „Prawda czy Wyzwanie” dla znajomych — stworzona z myślą o telefonach, z animacją kart 3D, stoperem, punktacją i prostą edycją kart w plikach `.txt`.
 
-👉 **Zagraj tutaj:** `https://mecepy.github.io/karty/`
+👉 **Zagraj tutaj:** `https://mecepy.github.io/Karty/`
 
 ---
 
