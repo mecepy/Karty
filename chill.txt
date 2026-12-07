@@ -1,20 +1,400 @@
-P | Jaki był najbardziej absurdalny zakup w Twoim życiu, którego wcale nie żałujesz?
-P | Gdybyś mógł na jeden dzień zamienić się życiem z kimś z tej ekipy, kogo byś wybrał?
-P | Jaka piosenka zawsze poprawia Ci humor, nawet jeśli wstydzisz się jej słuchać przy innych?
-P | Jaką najdziwniejszą wymówkę wymyśliłeś, żeby nie wyjść z domu?
-P | Co jest Twoim największym „guilty pleasure”, o którym mało kto wie?
-P | Gdybyś miał jutro wygrać milion złotych, jaka byłaby pierwsza rzecz, którą kupisz?
-P | Który film albo serial mógłbyś oglądać w kółko bez znudzenia?
-P | Jaką najbardziej bezużyteczną umiejętność posiadasz?
-P | O czym myślisz najczęściej przed samym zaśnięciem?
-P | Jaka była Twoja największa wpadka w szkole lub w pracy?
+P | Czy należysz do osób, które wstają przy pierwszym budziku, czy ustawiasz ich przynajmniej pięć?
+P | Jaki był najbardziej absurdalny sen, jaki kiedykolwiek udało Ci się zapamiętać?
+P | Bez jakiej jednej drobnej czynności nie potrafisz normalnie zacząć poranka?
+P | Ile najdłużej udało Ci się spać bez przerwy i co działo się dzień wcześniej?
+P | Wolisz wczesne, spokojne poranki czy późne noce, kiedy cały świat już śpi?
+P | O czym najczęściej myślisz w łóżku tuż przed samym zaśnięciem?
+P | Gdybyś mógł wyłączyć potrzebę spania bez skutków ubocznych, na co przeznaczyłbyś dodatkowe 8 godzin dziennie?
+P | Jaki dźwięk potrafi Cię obudzić w ułamku sekundy skuteczniej niż jakikolwiek budzik?
+P | Jak wygląda Twój absolutnie idealny, leniwy niedzielny poranek?
+P | Zdarza Ci się rozmawiać z samym sobą w domu, kiedy nikogo nie ma w pobliżu?
+P | Jaki dziwny nawyk domowy masz od lat i wiesz, że dla innych może wyglądać komicznie?
+P | Co zawsze musisz sprawdzić dwa razy przed wyjściem z domu, żeby mieć spokój?
+P | Czy składasz ubrania idealnie w kostkę, czy masz w pokoju słynne „krzesło na ciuchy”?
+P | Jaka mała rzecz w codziennym życiu potrafi Cię błyskawicznie zirytować, choć obiektywnie nie ma znaczenia?
+P | Gdyby ktoś wszedł teraz bez zapowiedzi do Twojego pokoju, co jako pierwsze rzuciłoby mu się w oczy?
+P | Jaką jedną codzienną czynność domową oddałbyś robotowi nawet jutro, gdybyś mógł?
+P | Czy lubisz porządek w każdej szufladzie, czy działasz w trybie „artystycznego nieładu, w którym wszystko znajdę”?
+P | Jaki zapach z codziennego życia lubisz najbardziej, mimo że nie są to żadne perfumy?
+P | Co jest Twoim największym „guilty pleasure”, z którego nie zamierzasz rezygnować?
+P | Jaki rytuał poprawia Ci humor w dosłownie pięć minut, kiedy masz gorszy dzień?
+P | Gdybyś do końca życia mógł jeść tylko jedną kuchnię świata, na którą byś postawił?
+P | Jaka jest Twoja najbardziej kontrowersyjna opinia na temat jedzenia?
+P | Ananas na pizzy — genialny pomysł, zbrodnia kulinarna czy jest Ci to kompletnie obojętne?
+P | Jaki był najdziwniejszy miks smaków, który spróbowałeś i ku zdziwieniu okazał się dobry?
+P | Jakiej potrawy z dzieciństwa nie znosiłeś kiedyś, a dzisiaj chętnie ją zjadasz?
+P | Którego składnika w jedzeniu nie przełkniesz nawet wtedy, gdyby ktoś Ci za to zapłacił?
+P | Jakie danie mógłbyś zamówić o trzeciej w nocy i zjeść z ogromnym uśmiechem?
+P | Jaki jest Twój absolutny numer jeden wśród fast foodów?
+P | Gdybyś miał otworzyć własną restaurację, co byłoby jej popisowym daniem?
+P | Słodkie śniadanie czy wytrawne — po której stronie barykady stoisz?
+P | Jaki jest Twój ulubiony smak chipsów albo chrupek, który nigdy Ci się nie nudzi?
+P | Kawa, herbata, yerba, woda czy coś gazowanego — co wygrywa u Ciebie na co dzień?
+P | Jaka była Twoja największa kulinarna katastrofa w kuchni?
+P | Co najlepiej potrafisz ugotować z pamięci bez zerkania w przepis?
+P | Czy zdarza Ci się jeść płatki śniadaniowe na kolację albo pizzę na zimno na śniadanie?
+P | Gdybyś mógł stworzyć nowy smak lodów, który jeszcze nie istnieje, jaki by był?
+P | Jaka przekąska zniknęła kiedyś ze sklepów i do dziś za nią tęsknisz?
+P | Wolisz gotować dla innych czy kiedy ktoś podaje Ci gotowy obiad pod nos?
+P | Jaka jest Twoja pierwsza reakcja, kiedy kelner mówi „smacznego”, a Ty odpowiadasz „nawzajem”?
+P | Jakie lody wygrywają zawsze — owocowe sorbety czy ciężkie czekoladowo-karmelowe?
+P | Jaki film albo serial mógłbyś obejrzeć dziesięć razy i wciąż dobrze się na nim bawić?
+P | Który filmowy albo serialowy bohater najbardziej przypomina Ciebie z charakteru?
+P | Jaka scena z filmu lub bajki rozśmiesza Cię za każdym razem, kiedy o niej pomyślisz?
+P | Który film wszyscy wokół zachwalali, a Ciebie zupełnie nie porwał?
+P | W świecie jakiego filmu lub serialu chciałbyś zamieszkać na tydzień jako zwykły mieszkaniec?
+P | Który filmowy czarny charakter był według Ciebie fajniejszy od głównego bohatera?
+P | Jaki serial wciągnął Cię kiedyś tak mocno, że zarwałeś przez niego całą noc?
+P | Z jakim aktorem albo aktorką chętnie poszedłbyś na zwykłą pizzę i pogadał o życiu?
+P | Wolisz oglądać filmy z napisami, lektorem czy pełnym dubbingiem?
+P | Jaki był pierwszy film w kinie, który naprawdę zrobił na Tobie ogromne wrażenie?
+P | Jaka piosenka zawsze poprawia Ci humor, nawet jeśli trochę wstydzisz się jej słuchać przy innych?
+P | Gdybyś wchodził na ring albo na wielką scenę, jaki utwór musiałby grać w tle?
+P | Jaki zespół albo artystę widziałbyś na żywo na koncercie bez wahania, niezależnie od ceny biletu?
+P | Czy śpiewasz głośno pod prysznicem lub w samochodzie, kiedy nikt nie słyszy?
+P | Jaki gatunek muzyczny królował u Ciebie trzy lata temu, a czego słuchasz teraz?
+P | Który hit radiowy potrafi utknąć Ci w głowie na trzy dni i doprowadzić do szału?
+P | Gdybyś mógł perfekcyjnie opanować grę na jednym instrumencie w jedną noc, co byś wybrał?
+P | Jaka piosenka z bajki z dzieciństwa ma według Ciebie lepszy tekst niż dzisiejsze hity?
+P | Wolisz słuchać muzyki na głośnikach czy całkowicie odciąć się w słuchawkach?
+P | Jaki album muzyczny uważasz za najlepszy od pierwszego do ostatniego utworu?
+P | W jakiej grze komputerowej albo konsolowej spędziłeś w życiu najwięcej godzin?
+P | Która gra planszowa albo karciana potrafi najbardziej rozgrzać emocje wśród znajomych?
+P | Jaki fikcyjny świat z gry wideo chciałbyś zwiedzić w prawdziwej rzeczywistości?
+P | Wolisz w grach współpracować w drużynie czy rywalizować każdy na każdego?
+P | Jaka była pierwsza gra wideo, którą pamiętasz ze swojego dzieciństwa?
+P | Gdybyś miał stworzyć własną grę komputerową, o czym by była?
+P | Który z klasycznych sportów chętnie oglądasz, a którego zasad do dzisiaj nie ogarniasz?
+P | Gdybyś mógł zamienić dowolną codzienną czynność w dyscyplinę olimpijską, w czym zdobyłbyś złoto?
+P | Jaka jest najlepsza forma spędzania piątkowego wieczoru według Twojego idealnego scenariusza?
+P | Co bardziej Cię relaksuje — aktywny wypad w teren czy totalny reset pod kocem?
+P | Gdybyś mógł wybrać jedną lekką, codzienną supermoc (bez ratowania świata), co by to było?
+P | Wolisz umieć latać z prędkością roweru czy być niewidzialny przez maksymalnie 10 minut dziennie?
+P | Gdybyś mógł przez jeden dzień rozumieć mowę wszystkich zwierząt, z jakim zwierzakiem pogadałbyś najpierw?
+P | Jaką kompletnie bezużyteczną, ale śmieszną supermoc wymyśliłbyś dla siebie?
+P | Gdybyś mógł teleportować się w dowolne miejsce na świecie tylko raz w miesiącu, gdzie poleciałbyś najpierw?
+P | Czy chciałbyś potrafić czytać ludziom w myślach, gdyby nie dało się tej mocy wyłączyć?
+P | Gdybyś miał przycisk „pauza” na cały świat na jedną godzinę dziennie, jak byś ją wykorzystywał?
+P | Gdybyś mógł jednym pstryknięciem nauczyć się dowolnego języka obcego, który byś wybrał?
+P | Jaki przedmiot z filmów fantasy lub sci-fi najbardziej przydałby Ci się w zwykłym życiu?
+P | Gdybyś dostał magiczną lampę z jednym jedynym życzeniem (bez kombinowania z kolejnymi), o co byś poprosił?
+P | Gdybyś mógł cofnąć się w czasie na jeden dzień bez zmieniania historii, jaką epokę chciałbyś zobaczyć na żywo?
+P | Co najbardziej chciałbyś zobaczyć, gdybyś mógł zajrzeć w przyszłość dokładnie za 100 lat?
+P | Jak sądzisz — w jakim zawodzie z dawnych wieków poradziłbyś sobie najlepiej?
+P | Gdybyś miał obudzić się jutro w innym kraju z nową tożsamością, gdzie chciałbyś się znaleźć?
+P | Czy wierzysz, że gdzieś w kosmosie istnieje inne inteligentne życie, czy jesteśmy sami?
+P | Gdyby kosmici wylądowali przed Twoim domem i kazali pokazać jedną rzecz reprezentującą ludzkość, co byś im dał?
+P | Jaki wynalazek z przyszłości chciałbyś, żeby powstał jeszcze za Twojego życia?
+P | Gdybyś mógł zamienić się życiem na 24 godziny z dowolną żyjącą osobą na Ziemi, kto by to był?
+P | Gdyby cały świat stał się na jeden dzień musicalem, kto z naszej ekipy zaśpiewałby pierwszą solówkę?
+P | Jak myślisz — co za 50 lat ludzie będą uważać za najbardziej dziwaczne w naszych obecnych czasach?
+P | Jaka była Twoja ulubiona zabawka z dzieciństwa, którą pamiętasz do dzisiaj?
+P | Kim chciałeś zostać jako pięciolatek, zanim poznałeś realia dorosłego świata?
+P | W jaką najbardziej absurdalną rzecz wierzyłeś jako dziecko i kto Ci ją wmówił?
+P | Jaka kreskówka z dzieciństwa była Twoim absolutnym numerem jeden?
+P | Czy miałeś w dzieciństwie jakąś ksywkę, z której dzisiaj się śmiejesz?
+P | Jaka zabawa podwórkowa z dawnych lat najbardziej zapadła Ci w pamięć?
+P | Czego najbardziej bałeś się jako dziecko, a dzisiaj wywołuje to u Ciebie tylko uśmiech?
+P | Jaką rzecz robiłeś jako dziecko, z której rodzice śmieją się przy każdym rodzinnym obiedzie?
+P | Czy zbierałeś kiedyś jakieś karty, naklejki, kapsle albo inne kolekcjonerskie skarby?
+P | Jaki smak z dzieciństwa kojarzy Ci się od razu z wakacjami?
+P | Który przedmiot w szkole był dla Ciebie najfajniejszy, a na którym czas płynął najwolniej?
+P | Jaka była najbardziej kreatywna wymówka na brak pracy domowej albo spóźnienie, jaką słyszałeś lub wymyśliłeś?
+P | Którego nauczyciela zapamiętałeś najlepiej i za jakie jego powiedzonko?
+P | Jaka była najśmieszniejsza akcja, jaka wydarzyła się kiedyś na przerwie albo na wycieczce szkolnej?
+P | Jaką jedną praktyczną umiejętność dodałbyś jako obowiązkowy przedmiot w każdej szkole?
+P | Czy byłeś w szkole raczej w pierwszej ławce, czy na samym końcu przy oknie?
+P | Jaka była najbardziej bezużyteczna wiedza ze szkoły, którą z jakiegoś powodu pamiętasz do dzisiaj?
+P | Który dzień z czasów szkolnych wspominasz z największym luzem i uśmiechem?
+P | Jaką najdziwniejszą rzecz zgubiłeś kiedyś w szkole lub w drodze do domu?
+P | Gdybyś miał wrócić na jeden dzień do podstawówki z obecną wiedzą, co zrobiłbyś jako pierwsze?
+P | Góry, morze, mazurskie jeziora czy zwiedzanie wielkiego miasta — co wygrywa na urlopie?
+P | Jakie jedno miejsce na świecie znajduje się na samym szczycie Twojej listy „muszę tam pojechać”?
+P | Jaki był najlepszy wyjazd albo wakacje, jakie do tej pory przeżyłeś?
+P | Wolisz podróżować z dokładnym planem co do godziny czy całkowicie na spontanie?
+P | Który środek transportu lubisz najbardziej na długiej trasie — pociąg, auto czy samolot?
+P | Gdybyś mógł zamieszkać na rok w dowolnym klimacie, wybrałbyś wieczne lato czy cztery pory roku?
+P | Jaka była najdziwniejsza albo najzabawniejsza rzecz, jaka przytrafiła Ci się w podróży?
+P | Czy potrafiłbyś spędzić tydzień w domku w lesie całkowicie bez internetu i zasięgu?
+P | Co zawsze zapominasz spakować przed wyjazdem, nawet jeśli robisz listę?
+P | Gdybyś miał jutro darmowy bilet w dowolne miejsce na weekend, gdzie byś poleciał?
+P | Jaki był najbardziej absurdalny zakup w Twoim życiu, którego mimo wszystko nie żałujesz?
+P | Gdybyś wygrał jutro milion złotych, jaka byłaby pierwsza mała rzecz, którą kupiłbyś tego samego dnia?
+P | Na jaką jedną rzecz nigdy nie żałujesz wydawać pieniędzy, bo wiesz, że zawsze warto?
+P | Jaki był najlepszy prezent, jaki kiedykolwiek dostałeś od kogoś bliskiego?
+P | Jaki najdziwniejszy albo najbardziej nietrafiony prezent kiedyś otrzymałeś?
+P | Gdybyś dostał 500 zł i musiał je wydać w ciągu jednej godziny na czystą frajdę, co byś kupił?
+P | Czy lubisz zakupy w sklepach stacjonarnych, czy 90 procent rzeczy zamawiasz przez internet?
+P | Jaki przedmiot w Twoim pokoju ma dla Ciebie największą wartość sentymentalną?
+P | Gdybyś musiał pozbyć się wszystkiego oprócz trzech rzeczy ze swojego pokoju, co byś zostawił?
+P | Na co wydałbyś ostatnią stówę pod koniec miesiąca, gdyby nie trzeba było kupować jedzenia?
+P | Jaka aplikacja w Twoim telefonie zjada Ci najwięcej czasu każdego dnia?
+P | Którego emoji używasz tak często, że zawsze siedzi na pierwszym miejscu w ostatnio używanych?
+P | Czy potrafisz wytrzymać cały weekend bez sprawdzania mediów społecznościowych?
+P | Jaki stary mem albo filmik z internetu nadal bawi Cię dokładnie tak samo jak za pierwszym razem?
+P | Jakie jest Twoje najdziwniejsze ostatnie wyszukiwanie w internecie, do którego możesz się przyznać?
+P | Wolisz pisać długie wiadomości tekstowe, wysyłać głosówki czy po prostu zadzwonić?
+P | Czy masz w telefonie setki zrzutów ekranu, do których nigdy więcej nie zajrzałeś?
+P | Ile nieodczytanych powiadomień albo otwartych kart w przeglądarce masz zazwyczaj na raz?
+P | Jaki trend z internetu wydawał Ci się od początku kompletnie bez sensu?
+P | Gdybyś musiał zrezygnować na miesiąc z YouTube'a albo ze Spotify, co bolałoby bardziej?
+P | Psy, koty czy jakieś zupełnie inne zwierzę — kto ma u Ciebie największe chody?
+P | Gdybyś mógł mieć w domu dowolne dzikie zwierzę w rozmiarze małego psa i z łagodnym charakterem, co by to było?
+P | Do jakiego zwierzęcia najbardziej pasuje Twój charakter, kiedy jesteś głodny albo niewyspany?
+P | Jaką najdziwniejszą przygodę ze zwierzęciem miałeś kiedykolwiek w życiu?
+P | Wiosna, lato, jesień czy zima — która pora roku ma u Ciebie pierwsze miejsce i dlaczego?
+P | Czy lubisz oglądać letnie burze z okna, czy wolisz bezchmurne niebo?
+P | Jaki dźwięk natury działa na Ciebie najbardziej uspokajająco?
+P | Czy masz rękę do roślin doniczkowych, czy nawet kaktus miałby u Ciebie ciężko?
+P | Co bardziej robi na Tobie wrażenie — nocne niebo pełne gwiazd czy wschód słońca w górach?
+P | Jakiego owada nie znosisz najbardziej w ciepłe wieczory?
+P | Gdybyś mógł na jeden dzień zamienić się życiem z {cel}, co zrobiłbyś jako pierwsze?
+P | W jakim programie telewizyjnym albo teleturnieju {cel} miałby największą szansę na wygraną?
+P | Gdybyśmy razem z ekipą założyli zespół muzyczny, na czym grałby {cel}, a co robiłbyś Ty?
+P | Kto przy tym stole ma według Ciebie najlepszy gust muzyczny albo filmowy?
+P | Jaki tytuł dałbyś filmowi komediowemu opowiadającemu o przygodach naszej ekipy?
+P | Kogo z obecnych tutaj osób zabrałbyś ze sobą na bezludną wyspę jako głównego stratega przetrwania?
+P | Jaka była Twoja pierwsza myśl albo skojarzenie, kiedy po raz pierwszy poznałeś {cel}?
+P | Kto w tym pokoju najprawdopodobniej spóźniłby się nawet na własny lot w kosmos?
+P | Kto z naszej paczki najszybciej zaprzyjaźniłby się z nieznajomymi w obcym kraju?
+P | Jaką jedną pozytywną cechę najbardziej lubisz u {cel}?
+P | Jaka była najśmieszniejsza wpadka językowa albo przejęzyczenie, jakie Ci się kiedyś przytrafiło?
+P | Czy pomachałeś kiedyś energicznie obcej osobie na ulicy, myśląc, że macha do Ciebie?
+P | Jaka była najbardziej komiczna sytuacja, kiedy popchnąłeś drzwi z napisem „ciągnąć” albo na odwrót?
+P | Czy zdarzyło Ci się kiedyś założyć ubranie na lewą stronę i zorientować się dopiero po kilku godzinach?
+P | Jaką najdziwniejszą wymówkę wymyśliłeś kiedyś, żeby zostać w domu i nigdzie nie wychodzić?
+P | Czy wybuchłeś kiedyś niekontrolowanym śmiechem w absolutnie cichym i poważnym miejscu?
+P | Jaka była najzabawniejsza rzecz, którą zrobiłeś przez czyste zamyślenie lub zmęczenie?
+P | Czy zdarzyło Ci się kiedyś wejść do złego pokoju, sklepu albo pomylić osobę od tyłu?
+P | Jaką najgłupszą rzecz zgubiłeś, a potem znalazłeś w swojej własnej ręce albo kieszeni?
+P | Która historia z Twojego życia zawsze rozbawia znajomych, kiedy ją opowiadasz?
+P | Jaką najbardziej bezużyteczną, ale fajną umiejętność posiadasz?
+P | Jakiego nowego hobby chciałbyś spróbować w tym roku, gdybyś miał wolny czas i sprzęt?
+P | W czym czujesz się naprawdę dobry, nawet jeśli nie chwalisz się tym na co dzień?
+P | Gdybyś mógł jutro dostać darmowy kurs dowolnej dziedziny na świecie, na co byś się zapisał?
+P | Co potrafisz robić przez kilka godzin pod rząd i zupełnie stracić przy tym poczucie czasu?
+P | Jaki sport ekstremalny (jak skok ze spadochronem czy nurkowanie) odważyłbyś się kiedyś zaliczyć?
+P | Wolisz tworzyć coś własnymi rękami, majsterkować czy raczej działać przed ekranem?
+P | Jaką książkę, komiks albo serię poleciłbyś komuś, kto rzadko czyta?
+P | Czy masz w głowie jakiś kreatywny projekt albo pomysł, który czeka na „kiedyś”?
+P | Jaka umiejętność innych ludzi zawsze robi na Tobie największe wrażenie?
+P | Wolisz mieć zawsze idealną pogodę wokół siebie czy nigdy więcej nie stać w żadnej kolejce?
+P | Wolisz nigdy więcej nie móc jeść sera czy nigdy więcej nie móc jeść czekolady?
+P | Wolisz przez rok słuchać tylko jednej ulubionej piosenki czy nie słuchać muzyki wcale?
+P | Wolisz mieć darmowe loty samolotem do końca życia czy darmowe jedzenie w każdej restauracji?
+P | Wolisz zawsze znać dokładną godzinę bez zegarka czy zawsze bezbłędnie rozpoznawać kierunki świata?
+P | Wolisz mieszkać w nowoczesnym apartamencie w centrum metropolii czy w drewnianym domu w górach?
+P | Wolisz, żeby Twoje życie miało narratora z filmów przyrodniczych czy muzykę w tle dopasowaną do nastroju?
+P | Wolisz nigdy nie musieć ładować telefonu czy mieć internet 10 Gb/s nawet w środku lasu?
+P | Wolisz rozmawiać płynnie w dziesięciu językach czy grać zawodowo na pięciu instrumentach?
+P | Wolisz mieć możliwość przewijania życia o 10 sekund do tyłu czy widzieć 10 sekund w przyszłość?
+P | Gdyby Twój kot albo pies (lub zwierzak znajomego) potrafił napisać o Tobie recenzję w sieci, ile gwiazdek by Ci dał?
+P | Jaka dziwna teoria albo luźna rozkmina przyszła Ci kiedyś do głowy pod prysznicem?
+P | Gdybyś mógł wprowadzić jedno zabawne, nieszkodliwe prawo obowiązujące w całym kraju, jak by brzmiało?
+P | Jakie pytanie zadałbyś samemu sobie sprzed pięciu lat, gdybyście spotkali się na ławce w parku?
+P | Gdyby Twoje życie było grą RPG, jaka byłaby Twoja najwyżej rozwinięta statystyka?
+P | Jaka drobna rzecz z dzisiaj albo z tego tygodnia sprawiła Ci szczerą frajdę?
+P | Gdybyś mógł wysłać krótką wiadomość do wszystkich ludzi na świecie jednocześnie, co byś napisał?
+P | Co jest według Ciebie najbardziej niedocenianą rzeczą w codziennym życiu?
+P | Jaką jedną rzecz w sobie najbardziej lubisz i nie chciałbyś jej nigdy zmieniać?
+P | Gdybyś mógł na jeden dzień zamienić się w dowolny przedmiot w tym pokoju, czym byś był?
 W | [30s] {gracz}, wymień 10 rzeczy, których absolutnie nie wolno powiedzieć na pierwszej randce.
-W | {gracz}, mów z przesadzonym akcentem wybranym przez {cel} aż do swojej następnej tury.
-W | [20s] {gracz}, wymyśl i wyrecytuj krótki slogan reklamowy dla przedmiotu, który trzyma albo ma najbliżej {cel}.
-W | {gracz}, zrób najdziwniejszą minę, jaką potrafisz, i wytrzymaj tak 10 sekund, podczas gdy wszyscy się na Ciebie patrzą.
-W | [30s] {gracz}, opisz film bez używania tytułu i nazwisk aktorów — reszta musi zgadnąć, co to za tytuł.
-W | {gracz}, powiedz szczerze po jednym miłym komplemencie osobie po Twojej lewej i po Twojej prawej.
-W | [15s] {gracz}, wymień 5 rzeczy, które zniknęłyby ze świata, gdybyś został prezydentem na jeden dzień.
-W | {gracz}, pokaż ostatnie zdjęcie zrobione aparatem w Twoim telefonie (nie mema!) i wyjaśnij jego historię.
+W | [20s] {gracz}, wymień 8 rzeczy, które bez wahania zabrałbyś na bezludną wyspę.
+W | [15s] {gracz}, wymień 6 marek samochodów zaczynających się na różne litery alfabetu.
+W | [20s] {gracz}, wymień 7 rzeczy, które można znaleźć w losowym plecaku lub torebce.
+W | [30s] {gracz}, wymień 10 składników, które absolutnie nie powinny trafić na pizzę.
+W | [15s] {gracz}, wymień 5 filmów albo seriali, w których akcja dzieje się w kosmosie lub przyszłości.
+W | [20s] {gracz}, wymień 8 zwierząt, które zmieściłyby się w zwykłym wózku sklepowym.
+W | [30s] {gracz}, wymień 10 wymówek, dlaczego spóźniłeś się na ważne spotkanie.
+W | [20s] {gracz}, wymień 7 zawodów, w których absolutnie nie chciałbyś pracować.
+W | [15s] {gracz}, wymień 5 miast na świecie, których nazwy kończą się na literę „a”.
+W | [20s] {gracz}, powiedz jak najwięcej słów zaczynających się na pierwszą literę imienia {cel} (cel: minimum 10).
+W | [30s] {gracz}, policz od 30 do 1 wspak, klaszcząc po każdej parzystej liczbie.
+W | [20s] {gracz}, wymyśl 5 oryginalnych imion dla bardzo grubego, leniwego kota.
+W | [30s] {gracz}, opisz swój dzisiejszy dzień od rana do teraz, używając wyłącznie dokładnie pięciu słów.
+W | [15s] {gracz}, wymień 6 rzeczy, które są jednocześnie żółte i denerwujące lub zabawne.
+W | [20s] {gracz}, podaj 5 alternatywnych, absurdalnych nazw dla zwykłej szczoteczki do zębów.
+W | [30s] {gracz}, wymień 8 rzeczy, które zniknęłyby ze świata, gdybyś został prezydentem na jeden dzień.
+W | [20s] {gracz}, wymyśl w locie 4 tytuły tanich filmów akcji klasy B, w których główną rolę gra {cel}.
+W | [15s] {gracz}, powiedz 5 słów, które brzmią śmiesznie, kiedy powtarza się je bardzo wolno.
+W | [20s] {gracz}, literuj swoje imię i nazwisko od tyłu bez zapisywania na kartce.
+W | {gracz}, mów głosem zwiastuna filmowego („W świecie pełnym chaosu...”) aż do swojej następnej tury.
+W | {gracz}, przez jedną pełną rundę mów jak przesadnie uprzejmy lokaj z angielskiego zamku.
+W | [20s] {gracz}, przeczytaj na głos losowe zdanie z dowolnej etykiety lub strony w telefonie głosem groźnego pirata.
+W | {gracz}, mów z akcentem wybranym przez {cel} przez dwie kolejne minuty.
+W | [20s] {gracz}, opowiedz krótko, co jadłeś dzisiaj na obiad, mówiąc jakby to była największa tajemnica państwowa.
+W | {gracz}, powiedz dwa zdania o dzisiejszej pogodzie głosem robota z kończącą się baterią.
+W | [15s] {gracz}, udawaj spikera z dworca kolejowego zapowiadającego opóźniony pociąg do miasta wybranego przez {cel}.
+W | {gracz}, przez następną minutę kończ każde swoje zdanie słowem „szefie” z absolutną powagą.
+W | [20s] {gracz}, wygłoś dramatyczny monolog o tym, że w sklepie zabrakło Twoich ulubionych chipsów.
+W | {gracz}, mów tak cicho, jak komentator golfa podczas decydującego uderzenia, aż do kolejnej tury.
+W | [30s] {gracz}, pokaż bez słów dowolny znany film — reszta ekipy musi zgadnąć tytuł przed końcem czasu.
+W | [20s] {gracz}, odegraj bez użycia słów i dźwięków osobę, która próbuje rozplątać bardzo poplątane słuchawki.
+W | [30s] {gracz}, pokaż bez słów zwierzę wybrane po cichu przez {cel} — pozostali mają zgadnąć, co to za zwierzak.
+W | [20s] {gracz}, pokaż samą mimiką i rękami, że robisz naleśniki, ale patelnia zaczyna żyć własnym życiem.
+W | [30s] {gracz}, odegraj w zwolnionym tempie scenę, w której biegniesz na uciekający autobus.
+W | [20s] {gracz}, pokaż bez słów, jak próbujesz cicho otworzyć paczkę chipsów w środku nocy, żeby nikogo nie obudzić.
+W | [20s] {gracz}, odegraj bez dźwięku osobę idącą pod ekstremalnie silny wiatr z wywróconą parasolką.
+W | [30s] {gracz}, pokaż bez słów znany sport wybrany przez siebie, a grupa musi go odgadnąć.
+W | [20s] {gracz}, udawaj bez słów kota, który za wszelką cenę chce zrzucić kubek ze stołu.
+W | [30s] {gracz}, odegraj scenkę, w której próbujesz złożyć mebel bez instrukcji i zostają Ci trzy dziwne śrubki.
+W | [30s] {gracz}, odegraj krótką rozmowę telefoniczną, w której próbujesz wyjaśnić szefowi, że utknąłeś na drzewie.
+W | [30s] {gracz}, wciel się w kucharza z programu kulinarnego, który właśnie prezentuje kromkę chleba z masłem jako dzieło sztuki.
+W | [20s] {gracz}, udawaj, że jesteś w reklamie perfum i wypowiedz poważnym głosem losowe słowo podane przez {cel}.
+W | [30s] {gracz}, odegraj entuzjastycznego influencera robiącego „unboxing” pierwszego przedmiotu, który leży najbliżej Ciebie.
+W | [30s] {gracz}, wciel się w detektywa, który na podstawie wyglądu butów lub skarpetek {cel} dedukuje, co ta osoba robiła rano.
+W | [20s] {gracz}, odegraj zwycięzcę Oscara, który ze łzami wzruszenia dziękuje swojemu krzesłu i ładowarce do telefonu.
+W | [30s] {gracz}, zagraj sprzedawcę na bazarze, który próbuje przekonać grupę, że zwykły długopis jest wart 500 złotych.
+W | [20s] {gracz}, udawaj prezentera pogody, który zapowiada na jutro opady makaronu i porywisty wiatr z południa.
+W | [30s] {gracz}, odegraj pasażera taksówki, który bardzo nie chce przyznać, że zapomniał, dokąd właściwie jedzie.
+W | [20s] {gracz}, powitaj wszystkich w pokoju dokładnie tak, jakbyś był pilotem samolotu przed startem na Marsa.
+W | [30s] {gracz}, wymyśl i wygłoś chwytliwy spot reklamowy dla przedmiotu, który trzyma lub ma najbliżej {cel}.
+W | [30s] {gracz}, przekonaj wszystkich przy stole, że skarpetki w sandałach to szczyt światowej mody.
+W | [30s] {gracz}, wygłoś krótkie przemówienie wyborcze jako kandydat na burmistrza tego pokoju i podaj dwie obietnice.
+W | [20s] {gracz}, zareklamuj zwykłą szklankę wody tak, jakby to był najnowocześniejszy gadżet technologiczny roku.
+W | [30s] {gracz}, wymyśl pięć powodów, dla których {cel} idealnie nadawałby się na kapitana statku kosmicznego.
+W | [20s] {gracz}, stwórz na poczekaniu slogan reklamowy dla własnego imienia, gdyby było marką napoju energetycznego.
+W | [30s] {gracz}, spróbuj sprzedać osobie {cel} używaną wykałaczkę albo kawałek papieru jako bezcenny antyk.
+W | [30s] {gracz}, wygłoś płomienną mowę motywacyjną dla drużyny sportowej, która właśnie przegrywa 0 do 14.
+W | [20s] {gracz}, przedstaw swój telefon tak, jakbyś był na konferencji technologicznej i prezentował przełomowy wynalazek.
+W | [30s] {gracz}, uzasadnij z pełną powagą, dlaczego piątek powinien zaczynać się już w środę po południu.
+W | [30s] {gracz}, opowiedz zmyśloną, ale spójną historię o tym, jak wczoraj przypadkiem uratowałeś miasto przed gołębiami.
+W | [30s] {gracz}, zacznij opowiadać bajkę na dobranoc, w której muszą pojawić się trzy słowa podane przez {cel}.
+W | [20s] {gracz}, wymyśl najbardziej epicką legendę o pochodzeniu blizny, rysy albo wzoru na najbliższym przedmiocie.
+W | [30s] {gracz}, opisz film bez używania tytułu i nazwisk aktorów — reszta musi zgadnąć, co to za produkcja.
+W | [30s] {gracz}, wymyśl trzyczęściową, całkowicie zmyśloną historię o tym, jak poznałeś osobę siedzącą po Twojej prawej.
+W | [20s] {gracz}, podaj dwie prawdy i jedno lekkie kłamstwo o sobie — reszta ekipy zgaduje, co zmyśliłeś.
+W | [30s] {gracz}, opowiedz krótki żart lub śmieszną historię; jeśli choć jedna osoba się uśmiechnie, wygrywasz rundę.
+W | [20s] {gracz}, streść znaną bajkę (np. Czerwonego Kapturka lub Shreka) w maksymalnie trzech zdaniach jak wiadomość z dziennika.
+W | [30s] {gracz}, wymyśl oficjalną instrukcję obsługi siebie samego w trzech krótkich punktach.
+W | [20s] {gracz}, wymyśl nazwę i fabułę serialu Netflixa, którego akcja dzieje się dokładnie w tym pokoju.
+W | {gracz}, powiedz po jednym szczerym, oryginalnym komplemencie osobie po Twojej lewej i po Twojej prawej.
 W | {gracz}, przybij piątkę z {cel} w najbardziej przesadny, filmowy sposób w zwolnionym tempie.
-W | [30s] {gracz}, zanuć znaną piosenkę wybraną przez siebie — jeśli nikt nie zgadnie, w następnej rundzie bierzesz wyzwanie.
+W | {gracz}, wymyśl dla {cel} bohaterski pseudonim i krótkie hasło, z jakim wchodziłby do akcji.
+W | {gracz}, zgadnij ulubiony kolor albo ulubione jedzenie {cel} — masz trzy próby!
+W | {gracz}, zrób z {cel} szybkie tajne przywitanie rękami składające się z trzech ruchów i powtórzcie je równo.
+W | {gracz}, opisz {cel} używając dokładnie trzech pozytywnych przymiotników, które nie mogą być oklepane („fajny”, „miły” odpadają).
+W | {gracz}, oddaj pokłon osobie {cel} jak średniowieczny rycerz i wygłoś krótką pochwałę jej wielkości.
+W | {gracz}, spróbuj odgadnąć na oko, ile procent baterii ma teraz w telefonie {cel} (jeśli trafisz z błędem do 10%, brawo!).
+W | {gracz}, zapytaj każdą osobę przy stole o jedno ulubione danie i powtórz całą listę bez pomyłki na głos.
+W | {gracz}, wymyśl, jaki tytuł szlachecki pasowałby najlepiej do {cel} (np. Książę Wiecznych Drzemek).
+W | [30s] {gracz}, pomyśl o znanym przedmiocie, a grupa ma 5 pytań „tak/nie”, żeby zgadnąć, o czym myślisz.
+W | {gracz}, zamknij oczy na 10 sekund, a ktoś ze stołu zmieni jeden mały detal na stole — spróbuj zgadnąć co się zmieniło.
+W | [20s] {gracz}, zagraj z {cel} szybką partię w „kamień, papier, nożyce” do dwóch wygranych.
+W | {gracz}, wskaż osobę w pokoju, która według Ciebie najlepiej poradziłaby sobie w teleturnieju „Jeden z dziesięciu”, i wyjaśnij dlaczego.
+W | [20s] {gracz}, spróbuj rozśmieszyć {cel} bez dotykania tej osoby — masz tylko słowa i miny.
+W | {gracz}, wymyśl jedną krótką zagadkę dla grupy albo poproś ich o zgadnięcie liczby od 1 do 20.
+W | [30s] {gracz}, wybierz literę alfabetu — każda osoba po kolei mówi jedno słowo na tę literę bez powtórek, a Ty pilnujesz tempa.
+W | {gracz}, zgadnij, która osoba przy stole wstała dzisiaj najwcześniej, a która najpóźniej.
+W | {gracz}, powiedz jedną rzecz, którą jak sądzisz masz wspólną z każdą osobą w tym pokoju — sprawdźcie, czy trafiłeś.
+W | [20s] {gracz}, wymyśl szybkie głosowanie „A czy B” (np. koty vs psy) dla całego stołu i ogłoś oficjalny werdykt.
+W | [15s] {gracz}, stań na jednej nodze z zamkniętymi oczami i wytrzymaj do końca odliczania bez podpierania się.
+W | {gracz}, spróbuj jednocześnie klepać się ręką po głowie i robić kółka drugą ręką po brzuchu przez 10 sekund.
+W | [15s] {gracz}, zrób 10 szybkich przysiadów albo pajacyków, licząc je głośno po angielsku lub wspak.
+W | {gracz}, spróbuj dotknąć nosem swojego łokcia (albo chociaż uczciwie udowodnij wszystkim, że się nie da).
+W | {gracz}, przejdź z jednego końca pokoju na drugi krokiem bardzo dumnego pingwina.
+W | [15s] {gracz}, utrzymaj na głowie książkę, poduszkę lub inny lekki płaski przedmiot, robiąc trzy kroki do przodu.
+W | {gracz}, zrób efektowną pozę superbohatera po lądowaniu na ziemi i wytrzymaj w niej nieruchomo przez 5 sekund.
+W | {gracz}, spróbuj podbić chusteczkę higieniczną w powietrzu samym dmuchaniem przynajmniej trzy razy z rzędu.
+W | {gracz}, usiądź na podłodze ze skrzyżowanymi nogami i spróbuj wstać bez podpierania się rękami.
+W | [15s] {gracz}, kręć prawą ręką kółka do przodu, a lewą w tym samym czasie do tyłu.
+W | [15s] {gracz}, zrób najdziwniejszą minę, jaką potrafisz, i wytrzymaj tak nieruchomo, gdy wszyscy na Ciebie patrzą.
+W | [20s] {gracz}, zagraj z {cel} w konkurs patrzenia sobie w oczy bez mrugania i bez śmiechu.
+W | {gracz}, spróbuj powiedzieć zdanie „Jestem śmiertelnie poważnym człowiekiem” bez najmniejszego drgnienia ust.
+W | {gracz}, zrób po kolei cztery skrajne miny wybrane przez {cel} (np. zdziwienie, podejrzliwość, zachwyt, szok).
+W | [15s] {gracz}, uśmiechaj się najszerzej jak potrafisz, mówiąc jednocześnie coś kompletnie nudnego (np. listę zakupów).
+W | {gracz}, spróbuj unieść jedną brew osobno jak w kreskówce — jeśli nie umiesz, pomóż sobie teatralnie palcem.
+W | [20s] {gracz}, utrzymaj absolutnie kamienną twarz, podczas gdy {cel} próbuje Cię rozśmieszyć jednym zdaniem.
+W | {gracz}, mrugaj bardzo wolno jak sowa podczas całej następnej tury innego gracza.
+W | {gracz}, zrób najbardziej przekonującą minę człowieka, który właśnie przypomniał sobie, że nie wyłączył żelazka.
+W | {gracz}, zapozuj dokładnie tak, jakbyś był na okładce bardzo poważnego magazynu modowego.
+W | [30s] {gracz}, zanuć znaną piosenkę bez używania słów — reszta musi zgadnąć, co to za utwór.
+W | [15s] {gracz}, zrób krótki beatbox na miarę swoich możliwości (im bardziej komiczny, tym lepiej).
+W | [20s] {gracz}, zaśpiewaj w stylu operowym zwykłe zdanie „Proszę podać mi sól i pieprz”.
+W | {gracz}, odtwórz głosem dźwięk uruchamiającego się starego samochodu w mroźny poranek.
+W | [20s] {gracz}, wygraj rytm znanej piosenki, stukając palcami o stół lub kolana — grupa próbuje zgadnąć tytuł.
+W | {gracz}, zanuć motyw z dowolnego znanego filmu lub serialu, a {cel} musi zgadnąć, z czego to jest.
+W | [15s] {gracz}, wydaj kolejno odgłosy trzech losowych zwierząt wybranych przez {cel}.
+W | {gracz}, zaśpiewaj „Sto lat” w przyspieszonym tempie na jednym wdechu.
+W | [15s] {gracz}, udawaj dźwięk miecza świetlnego i wykonaj w powietrzu dwa epickie cięcia.
+W | {gracz}, przeczytaj dowolny krótki tekst lub nazwę produktu ze stołu w rytmie piosenki disco polo lub rapu.
+W | [30s] {gracz}, wymyśl krótki czterowersowy wierszyk o osobie {cel} — rymy mogą być totalnie częstochowskie.
+W | [20s] {gracz}, ułóż dwuwersową rymowankę o pizzy albo kawie i wyrecytuj ją z wielkim uczuciem.
+W | [30s] {gracz}, rzuć szybki, czterolinijkowy freestyle rapowy o tym, co właśnie dzieje się w tym pokoju.
+W | [20s] {gracz}, wymyśl rymujące się hasło dla naszej ekipy, które mogłoby wisieć na fladze.
+W | [20s] {gracz}, weź ostatnie słowo, które powiedział {cel}, i znajdź do niego pięć różnych rymów.
+W | [30s] {gracz}, stwórz krótkie haiku (trzy krótkie zdania) opisujące dzisiejszy wieczór.
+W | [20s] {gracz}, wymyśl rymowaną prognozę pogody na jutro w dwóch zdaniach.
+W | [30s] {gracz}, ułóż krótką rymowankę ostrzegającą przed jedzeniem zimnej zupy.
+W | [20s] {gracz}, dokończ rymem zdanie: „Kiedy siadam dzisiaj w gronie przyjaciół...”.
+W | [30s] {gracz}, wyrecytuj przepis na herbatę tak, jakby był wierszem Adama Mickiewicza.
+W | {gracz}, pokaż grupie swoją aktualną tapetę na ekranie blokady telefonu i powiedz, skąd ją masz.
+W | {gracz}, pokaż najbardziej losowego, bezpiecznego mema, jakiego masz zapisanego w galerii.
+W | {gracz}, zdradź tytuł ostatniej piosenki, której słuchałeś na Spotify, YouTube albo w odtwarzaczu.
+W | {gracz}, pokaż grupie ostatnie zdjęcie jedzenia, widoku albo zwierzaka, jakie zrobiłeś aparatem.
+W | {gracz}, otwórz listę ostatnio używanych emoji w telefonie i przeczytaj na głos pierwsze 5, tworząc z nich historię.
+W | {gracz}, sprawdź w telefonie, ile średnio dziennie czasu przed ekranem miałeś w tym tygodniu, i przyznaj się grupie.
+W | {gracz}, puść na 10 sekund pierwszą piosenkę z Twojej ulubionej playlisty, żeby wszyscy poczuli klimat.
+W | {gracz}, wpisz w wyszukiwarce frazę „dlaczego koty” i przeczytaj na głos trzy pierwsze podpowiedzi.
+W | {gracz}, ustaw w telefonie na 5 minut nazwę budzika na zabawną sentencję wymyśloną przez {cel} (bez włączania go!).
+W | {gracz}, pokaż grupie pierwszy darmowy filmik albo obrazek, który wyświetla się po otwarciu Twojego YouTube'a lub Pinteresta.
+W | {gracz}, przez dwie pełne rundy nie możesz używać słów „tak” ani „nie” — jeśli się pomylisz, robisz śmieszną minę.
+W | {gracz}, aż do swojej następnej tury przed każdym wypowiedzianym zdaniem musisz krótko odchrząknąć jak ważny profesor.
+W | {gracz}, przez kolejne dwie rundy trzymaj ręce tak, jakbyś cały czas grał na niewidzialnym pianinie, gdy ktoś do Ciebie mówi.
+W | {gracz}, do swojej następnej kolejki mów o sobie w trzeciej osobie (np. „Gracz uważa, że...”).
+W | {gracz}, przez najbliższą rundę reaguj przesadnym „OOO!” na wszystko, co powie {cel}.
+W | {gracz}, przez dwie kolejki nie możesz skrzyżować ani rąk, ani nóg.
+W | {gracz}, do końca następnej rundy wskazuj palcem w sufit za każdym razem, gdy wypowiadasz czyjeś imię.
+W | {gracz}, przez jedną pełną rundę odpowiadaj wszystkim na pytania wyłącznie samymi pytaniami.
+W | {gracz}, do swojej następnej tury musisz mówić maksymalnie trzema słowami na raz.
+W | {gracz}, pozwól {cel} nadać Ci arystokratyczną ksywkę, której wszyscy muszą używać przez 3 kolejne rundy.
+W | [30s] {gracz}, skomentuj jak podekscytowany komentator sportowy to, jak {cel} bierze łyk napoju albo sięga po telefon.
+W | [30s] {gracz}, opisz zachowanie grupy w tym pokoju spokojnym głosem lektora z filmu przyrodniczego o dzikich zwierzętach.
+W | [20s] {gracz}, przeprowadź szybki, dwupytaniowy wywiad na żywo z {cel}, używając dowolnego przedmiotu jako mikrofonu.
+W | [30s] {gracz}, zdaj relację z dzisiejszego spotkania tak, jakbyś był korespondentem wiadomości w środku burzy.
+W | [20s] {gracz}, oceń styl ubioru {cel} tonem światowej klasy projektanta mody z Paryża (same komplementy!).
+W | [30s] {gracz}, skomentuj w stylu sędziego bokserskiego kolejne losowanie karty w grze.
+W | [20s] {gracz}, wciel się w przewodnika wycieczki i oprowadź wzrokiem grupę po jednym metrze kwadratowym tego pokoju.
+W | [30s] {gracz}, zrób szybką recenzję krzesła lub kanapy, na której siedzisz, wystawiając ocenę w skali 1–10.
+W | [20s] {gracz}, zapowiedz kolejnego gracza po Tobie tak, jakby właśnie wchodził na galę bokserską przy pełnym stadionie.
+W | [30s] {gracz}, odegraj eksperta w programie naukowym, który z pełną powagą tłumaczy, jak działa zwykły długopis albo łyżeczka.
+W | [30s] {gracz}, wygłoś absurdalną teorię spiskową o tym, gdzie naprawdę znikają pojedyncze skarpetki z pralki.
+W | [30s] {gracz}, broń przez pół minuty tezy, że ziemniaki są największym osiągnięciem w dziejach cywilizacji.
+W | [30s] {gracz}, przekonaj grupę, że gołębie w miastach tak naprawdę zarządzają sygnalizacją świetlną.
+W | [30s] {gracz}, weź udział w 30-sekundowej mini-debacie z {cel}: Ty bronisz zimy, a {cel} broni lata.
+W | [30s] {gracz}, udowodnij z kamienną twarzą, że zupa z płatków i mleka jest technicznie rzecz biorąc zupą.
+W | [30s] {gracz}, wyjaśnij grupie, dlaczego koty już dawno przejęły władzę nad światem, tylko ukrywają to przed ludźmi.
+W | [20s] {gracz}, wymyśl trzy naukowe powody, dla których drzemka po obiedzie powinna być zapisana w konstytucji.
+W | [30s] {gracz}, broń przed grupą tezy, że nocne jedzenie z lodówki ma zero kalorii, bo organizm też śpi.
+W | [20s] {gracz}, przekonaj wszystkich, że człowiek w skarpetkach biega szybciej po mieszkaniu niż w butach.
+W | [30s] {gracz}, stwórz teorię, dlaczego zawsze wtyczka USB nie wchodzi za pierwszym, ani za drugim razem.
+W | [20s] {gracz}, wybierz dowolny przedmiot w zasięgu ręki i wymyśl dla niego trzy zupełnie nowe, nietypowe zastosowania.
+W | {gracz}, ułóż z trzech drobnych przedmiotów leżących w pokoju małą „rzeźbę sztuki nowoczesnej” i nadaj jej mądry tytuł.
+W | [15s] {gracz}, wskaż w pokoju trzy rzeczy w kolorze wybranym przez {cel}, zanim skończy się czas.
+W | {gracz}, podnieś najbliższy lekki przedmiot z taką czcią i powagą, jakby to był starożytny artefakt ze złota.
+W | {gracz}, wybierz rzecz z pokoju, która mogłaby być Twoją bronią w razie apokalipsy zombie, i uzasadnij wybór.
+W | [20s] {gracz}, policz wzrokiem wszystkie okrągłe przedmioty widoczne w tym pomieszczeniu i podaj wynik.
+W | {gracz}, zamień dowolny przedmiot leżący na stole w magiczną różdżkę i rzuć zabawne zaklęcie na {cel}.
+W | [15s] {gracz}, znajdź wzrokiem w pokoju coś starszego od Ciebie (albo coś, co wygląda najstarzej) i wskaż to.
+W | {gracz}, narysuj palcem w powietrzu prosty kształt, a {cel} musi zgadnąć, co narysowałeś.
+W | {gracz}, wybierz najdziwniejszy obiekt widoczny wokół i nadaj mu ludzkie imię oraz zawód.
+W | [20s] {gracz} i {cel}, policzcie razem do 10 na zmianę — ale jeśli powiecie tę samą liczbę naraz, zaczynacie od nowa.
+W | [20s] {gracz} i {cel}, spróbujcie na trzy-cztery powiedzieć dokładnie to samo słowo z kategorii „jedzenie”.
+W | [30s] {gracz} i {cel}, stwórzcie razem krótką historię, dokładając na zmianę dokładnie po jednym słowie.
+W | {gracz}, razem z {cel} przybijcie żółwika, a potem zróbcie zsynchronizowany, efektowny „wybuch” dłońmi.
+W | [20s] {gracz} i {cel}, na trzy-cztery wybierzcie w myślach zwierzę i wydajcie jednocześnie jego odgłos.
+W | [30s] {gracz}, Ty gestykulujesz rękami, a {cel} tłumaczy reszcie na głos, co niby opowiadasz.
+W | {gracz} i {cel}, sprawdźcie na szybko, czy potraficie w tym samym momencie klasnąć w dłonie bez odliczania na głos.
+W | [20s] {gracz}, wymień na zmianę z {cel} jak najwięcej słodyczy — kto się zatnie dłużej niż na 3 sekundy, robi ukłon.
+W | {gracz} i {cel}, wymyślcie razem w 10 sekund nazwę duetu detektywistycznego, który moglibyście stworzyć.
+W | {gracz}, zrób z {cel} wspólne, szybkie pozowanie do wyimaginowanego zdjęcia na okładkę płyty rockowej.
+W | {gracz}, wznieś uroczysty toast (wodą, sokiem lub nawet pustym kubkiem) za najbardziej przypadkową rzecz na świecie.
+W | {gracz}, wymyśl jedno szybkie pytanie, na które musi odpowiedzieć teraz każda osoba przy stole (po jednym słowie).
+W | {gracz}, wybierz jedną osobę z pokoju, która w kolejnej rundzie dostaje od Ciebie tytuł „Honorowego Mistrza Gry”.
+W | {gracz}, podziękuj głośno wszystkim za dzisiejsze spotkanie takim tonem, jakbyście właśnie zdobyli Mount Everest.
+W | {gracz}, rzuć w powietrze losową monetę albo wyimaginowaną kostkę i przepowiedz na wesoło, co czeka {cel} jutro rano.
+W | {gracz}, powiedz najbardziej motywacyjny cytat, jaki potrafisz wymyślić na poczekaniu, patrząc mądrze w dal.
+W | {gracz}, zaproponuj grupie nową, zabawną nazwę dla Waszej wspólnej konwersacji na Messengerze lub Discordzie.
+W | {gracz}, wskaż palcem osobę, która jako następna zasługuje na brawa za cokolwiek z dzisiaj, i zacznij jej klaskać.
+W | {gracz}, zrób głęboki wdech, wyprostuj się jak mistrz zen i daj grupie jedną złotą radę życiową w pięciu słowach.
+W | {gracz}, wybierz dowolne wyzwanie ze swojej pamięci albo wymyśl jedno łagodne mini-zadanie do zrobienia wspólnie przez cały stół teraz!
