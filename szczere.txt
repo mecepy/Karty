@@ -1,4 +1,4 @@
-P | Jaką jedną rzecz w swoim charakterze najtrudniej Ci przed samym sobą zaakceptować?
+noP | Jaką jedną rzecz w swoim charakterze najtrudniej Ci przed samym sobą zaakceptować?
 P | Kiedy ostatnio poczułeś, że zachowałeś się zupełnie niezgodnie z tym, za jakiego człowieka chcesz się uważać?
 P | Jaka Twoja cecha jest jednocześnie Twoją największą siłą i największym przekleństwem?
 P | Czy lubisz spędzać czas wyłącznie ze sobą, czy w ciszy za bardzo zaczynają Cię męczyć własne myśli?
@@ -355,4 +355,45 @@ P | Kiedy ostatni raz zatrzymałeś się w zwykły dzień i pomyślałeś: „W 
 P | Jaką jedną rzecz chciałbyś, żeby ludzie pamiętali o Tobie za dwadzieścia lat?
 P | Gdybyś mógł dostać stuprocentowo szczerą odpowiedź na jedno pytanie o swoją przyszłość, o co byś zapytał?
 P | Co z dzisiejszej rozmowy albo ostatnich dni zostanie z Tobą na dłużej po wyjściu z tego pokoju?
-W | {gracz}, spójrz w oczy {cel} bez odwracania wzroku i powiedz jedną szcze
+W | {gracz}, dokończ szczerze zdanie: „W relacjach z ludźmi absolutnie nie zgadzam się już na...”.
+W | {gracz}, powiedz głośno o jednej swojej osobistej granicy, której ludzie powinni u Ciebie przestrzegać, żeby dobrze się z Tobą dogadywać.
+W | {gracz}, podaj jedną rzecz, na którą przestałeś marnować energię w tym roku — i jak poprawiło to Twój spokój.
+W | {gracz}, wymień trzy rzeczy, które zawsze dodają Ci energii, oraz trzy, które wyssą z Ciebie siły w godzinę.
+W | {gracz}, powiedz szczerze, komu albo czemu poświęcasz obecnie za dużo czasu, a komu zdecydowanie za mało.
+W | {gracz}, dokończ na głos zdanie: „Najbardziej czuję, że ktoś mnie szanuje, kiedy...”.
+W | {gracz}, powiedz bez owijania w bawełnę, jak najlepiej z Tobą rozmawiać, kiedy jesteś wkurzony albo przybity.
+W | {gracz}, wskaż jedną rzecz, w której musisz wreszcie zacząć stawiać siebie na pierwszym miejscu bez poczucia winy.
+W | {gracz}, opowiedz krótko, po czym sam u siebie poznajesz, że przekroczyłeś limit zmęczenia i potrzebujesz przerwy.
+W | {gracz}, powiedz grupie, jaką jedną niepisaną zasadę chciałbyś wprowadzić w kontaktach z bliskimi, żeby było mniej niedopowiedzeń.
+W | {gracz}, powiedz na głos imię jednej osoby spoza tego pokoju, która miała na Ciebie świetny wpływ, i opowiedz dlaczego.
+W | {gracz}, przyznaj się, czy jest ktoś, kogo nadal powinieneś przeprosić za dawną sytuację — i rozważ szczerze, czy nie zrobić tego w tym tygodniu.
+W | {gracz}, opowiedz krótko o najcenniejszej radzie, jaką kiedykolwiek dostałeś od kogoś starszego od siebie.
+W | {gracz}, przypomnij sobie jeden miły gest od obcej osoby, który pamiętasz do dzisiaj, i opowiedz o nim przy stole.
+W | {gracz}, nazwij jedną osobę ze swojej rodziny, z którą chciałbyś mieć jeszcze lepszy kontakt, i wymyśl jeden prosty sposób, jak to zacząć.
+W | {gracz}, opowiedz o kimś, kto kiedyś w Ciebie uwierzył w momencie, gdy Ty sam w siebie wątpiłeś.
+W | {gracz}, napisz w myślach albo na kartce krótkie podziękowanie osobie, której już nie ma w Twoim codziennym życiu, i powiedz grupie, czego Cię nauczyła.
+W | {gracz}, powiedz na głos, jaką najfajniejszą rzecz zrobiłeś dla kogoś w ostatnim miesiącu, nie oczekując niczego w zamian.
+W | {gracz}, pomyśl o kimś, komu teraz w życiu jest ciężej, i powiedz, jak mógłbyś go realnie wesprzeć w najbliższych dniach.
+W | {gracz}, wyślij szczerą, krótką głosówkę lub wiadomość komuś z rodziny z jedną miłą rzeczą, którą w tej osobie cenisz.
+W | [30s] {gracz}, wymień 5 rzeczy, za które jesteś dzisiaj wdzięczny — ale ani jedna nie może dotyczyć pieniędzy ani przedmiotów.
+W | {gracz}, dokończ bez dłuższego zastanowienia cztery zdania: „Boję się...”, „Pragnę...”, „Cenię...”, „Żałuję...”.
+W | {gracz}, powiedz na głos jedną dobrą rzecz o sobie, którą najtrudniej jest Ci przyjąć bez zawstydzenia.
+W | [30s] {gracz}, opisz swój aktualny stan umysłu jak prognozę pogody — dokładnie, bez upiększania.
+W | {gracz}, przyznaj się, jaką jedną rzecz robisz często tylko po to, żeby zdobyć akceptację innych ludzi, zamiast słuchać siebie.
+W | {gracz}, opowiedz o jednym momencie, w którym intuicja podpowiadała Ci dobrze, a Ty jej nie posłuchałeś — albo odwrotnie.
+W | {gracz}, powiedz szczerze, czy częściej martwisz się o to, co już się stało, czy o to, co dopiero może pójść nie tak.
+W | {gracz}, nazwij jedną myśl, która ostatnio tylko podcina Ci skrzydła, i powiedz na głos jej bardziej realistyczną wersję.
+W | {gracz}, powiedz grupie, co jest Twoim największym „bezpiecznym portem” — miejscem, czynnością lub osobą, przy której całkowicie puszczasz napięcie.
+W | {gracz}, dokończ szczerze zdanie: „Najbardziej czuję się sobą wtedy, kiedy...”.
+W | {gracz}, zadaj całemu stołowi jedno zdanie do dokończenia zaczynające się od „Prawda jest taka, że ostatnio...” — każdy odpowiada po kolei, zaczynasz Ty.
+W | {gracz}, poprowadź szybką rundę: każdy przy stole mówi jednym słowem, czego najbardziej potrzebuje w najbliższym miesiącu.
+W | {gracz}, rzuć tezę bez filtra (np. „W przyjaźni nie da się być szczerym w 100%”) — każdy podnosi rękę za lub przeciw, a Ty i {cel} podsumowujecie debatę.
+W | {gracz}, wybierz jedną osobę ze stołu i poproś, żeby powiedziała, co pierwszego pomyślała o Tobie na początku znajomości — potem Ty robisz to samo dla niej.
+W | {gracz}, poproś każdą osobę przy stole o rzucenie jednego słowa, które kojarzy jej się z Tobą — wysłuchaj wszystkich bez przerywania.
+W | {gracz}, rozpocznij rundkę „Jedna rzecz, z której jestem dumny w tym roku” — mówisz pierwszy, potem idziecie zgodnie ze wskazówkami zegara.
+W | {gracz}, zadaj grupie pytanie „Co byście zmienili w moim podejściu, gdybyście mogli dać mi jedną radę?” i wybierz jedną najcenniejszą odpowiedź.
+W | {gracz}, wskaż dwie osoby przy stole, które Twoim zdaniem mają ze sobą najwięcej wspólnego w sposobie myślenia, i wyjaśnij dlaczego.
+W | {gracz}, rzuć grupie jedno szczere „Nigdy przenigdy” na poważniejszy, życiowy temat (np. „Nigdy przenigdy nie udawałem przed wszystkimi, że wszystko jest OK”).
+W | {gracz}, podsumuj dzisiejszą atmosferę przy stole w dwóch szczerych zdaniach i podziękuj osobie, której odpowiedzi najbardziej Cię dziś zaciekawiły.
+W | {gracz}, powiedz szczerze, co najszybciej wyprowadza Cię z równowagi i jak zazwyczaj wtedy reagujesz — wybuchasz czy cichniesz?
+W | {gracz}, opowiedz o sytuacji, kiedy ktoś zranił Cię jednym nieprzemyślanym zdaniem, a sam pewnie nawet tego nie pamięta.
