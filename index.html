@@ -1,0 +1,1587 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#0b0d14" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <title>KARCIANKA — Pytania i Wyzwania</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #090b12;
+      --surface: #131724;
+      --surface-2: #1c2235;
+      --border: rgba(255, 255, 255, 0.09);
+      --text: #f3f5fc;
+      --muted: #949eb8;
+      --accent: #a855f7;
+      --accent-glow: rgba(168, 85, 247, 0.35);
+      --accent-soft: rgba(168, 85, 247, 0.14);
+      --danger: #ff3b5c;
+      --success: #10b981;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+
+    body {
+      font-family: 'Outfit', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      min-height: 100dvh;
+      overflow-x: hidden;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+
+    /* Dynamiczna poświata w tle */
+    .ambient-glow {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      background:
+        radial-gradient(circle at 50% 15%, var(--accent-glow), transparent 58%),
+        radial-gradient(circle at 85% 85%, rgba(59, 130, 246, 0.12), transparent 50%);
+      transition: background 0.6s ease;
+    }
+
+    .app {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 520px;
+      margin: 0 auto;
+      padding: 16px 16px 32px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Pasek górny */
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 900;
+      font-size: 1.15rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .brand-badge {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--accent), #3b82f6);
+      display: grid;
+      place-items: center;
+      font-size: 1.1rem;
+      box-shadow: 0 0 18px var(--accent-glow);
+    }
+
+    .icon-actions { display: flex; gap: 8px; }
+
+    .icon-btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      height: 40px;
+      min-width: 40px;
+      padding: 0 12px;
+      border-radius: 12px;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: transform 0.15s, background 0.2s, border-color 0.2s;
+    }
+    .icon-btn:active { transform: scale(0.95); }
+    .icon-btn:hover { background: var(--surface-2); border-color: rgba(255,255,255,0.2); }
+
+    /* Sekcje */
+    .screen { display: none; flex-direction: column; flex: 1; gap: 16px; }
+    .screen.active { display: flex; animation: fadeIn 0.3s ease; }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .panel-box {
+      background: rgba(19, 23, 36, 0.86);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 16px;
+    }
+
+    .section-title {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--muted);
+      font-weight: 700;
+      margin-bottom: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    /* Gracze */
+    .player-input-row { display: flex; gap: 8px; margin-bottom: 12px; }
+    .text-input {
+      flex: 1;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 11px 14px;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.95rem;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    .text-input:focus { border-color: var(--accent); }
+
+    .btn-small {
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      border-radius: 12px;
+      padding: 0 16px;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: transform 0.15s, filter 0.2s;
+    }
+    .btn-small:active { transform: scale(0.95); }
+
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .chip button {
+      background: none;
+      border: none;
+      color: var(--muted);
+      font-size: 1rem;
+      cursor: pointer;
+      line-height: 1;
+    }
+    .chip button:hover { color: var(--danger); }
+
+    /* Wybór poziomów */
+    .decks-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .deck-card {
+      position: relative;
+      background: var(--bg);
+      border: 2px solid var(--border);
+      border-radius: 16px;
+      padding: 14px 12px;
+      cursor: pointer;
+      transition: transform 0.15s, border-color 0.25s, box-shadow 0.25s, background 0.25s;
+      user-select: none;
+    }
+    .deck-card:active { transform: scale(0.97); }
+    .deck-card.selected {
+      border-color: var(--d-color);
+      background: linear-gradient(160deg, var(--d-soft), rgba(15, 18, 28, 0.95));
+      box-shadow: 0 0 22px -4px var(--d-glow);
+    }
+
+    .deck-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+    .deck-icon { font-size: 1.5rem; }
+    .deck-check {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: 2px solid var(--border);
+      display: grid;
+      place-items: center;
+      font-size: 0.75rem;
+      font-weight: 900;
+      transition: all 0.2s;
+    }
+    .deck-card.selected .deck-check {
+      background: var(--d-color);
+      border-color: var(--d-color);
+      color: #090b12;
+    }
+
+    .deck-name { font-weight: 800; font-size: 1rem; margin-bottom: 3px; }
+    .deck-desc { font-size: 0.76rem; color: var(--muted); line-height: 1.3; margin-bottom: 8px; }
+    .deck-count {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.06);
+      color: var(--d-color);
+    }
+
+    /* Ustawienia */
+    .setting-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .setting-row:last-child { border-bottom: none; padding-bottom: 0; }
+    .setting-row:first-of-type { padding-top: 0; }
+    .setting-label { font-size: 0.92rem; font-weight: 600; }
+    .setting-sub { font-size: 0.75rem; color: var(--muted); }
+
+    .seg-control {
+      display: flex;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 3px;
+      gap: 3px;
+    }
+    .seg-btn {
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      padding: 6px 10px;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .seg-btn.active { background: var(--surface-2); color: var(--text); }
+
+    /* Główny przycisk startu */
+    .btn-primary {
+      width: 100%;
+      padding: 16px;
+      border-radius: 16px;
+      border: none;
+      background: linear-gradient(135deg, #a855f7, #ec4899);
+      color: #fff;
+      font-family: inherit;
+      font-size: 1.1rem;
+      font-weight: 900;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      cursor: pointer;
+      box-shadow: 0 10px 30px -6px rgba(236, 72, 153, 0.5);
+      transition: transform 0.15s, filter 0.2s;
+    }
+    .btn-primary:active { transform: scale(0.98); }
+    .btn-primary:disabled { opacity: 0.45; cursor: not-allowed; }
+
+    /* --- EKRAN GRY --- */
+    .game-status {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(19, 23, 36, 0.8);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 12px 16px;
+    }
+    .turn-label { font-size: 0.74rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; }
+    .turn-player { font-size: 1.25rem; font-weight: 900; color: var(--text); }
+    .deck-progress {
+      text-align: right;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+
+    /* Wybór Pytanie / Wyzwanie */
+    .choice-panel {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 14px;
+      padding: 10px 0;
+    }
+    .choice-heading {
+      text-align: center;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    .choice-btn {
+      padding: 24px 20px;
+      border-radius: 22px;
+      border: 2px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-family: inherit;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: transform 0.15s, border-color 0.2s, box-shadow 0.2s;
+    }
+    .choice-btn:active { transform: scale(0.97); }
+    .choice-btn.q { border-color: rgba(59, 130, 246, 0.5); box-shadow: 0 10px 28px -10px rgba(59, 130, 246, 0.4); }
+    .choice-btn.w { border-color: rgba(244, 63, 94, 0.5); box-shadow: 0 10px 28px -10px rgba(244, 63, 94, 0.4); }
+    .choice-btn.r { border-color: rgba(168, 85, 247, 0.5); box-shadow: 0 10px 28px -10px rgba(168, 85, 247, 0.4); }
+    .choice-left { text-align: left; }
+    .choice-title { font-size: 1.35rem; font-weight: 900; letter-spacing: 0.03em; }
+    .choice-sub { font-size: 0.82rem; color: var(--muted); margin-top: 2px; }
+    .choice-emoji { font-size: 2.2rem; }
+
+    /* Karta 3D */
+    .card-stage {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 16px;
+      min-height: 410px;
+    }
+
+    .card-scene {
+      width: 100%;
+      max-width: 390px;
+      height: 420px;
+      perspective: 1200px;
+      cursor: pointer;
+    }
+
+    .card-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+      transform-style: preserve-3d;
+    }
+    .card-inner.flipped { transform: rotateY(180deg); }
+
+    .card-face {
+      position: absolute;
+      inset: 0;
+      -webkit-backface-visibility: hidden;
+      backface-visibility: hidden;
+      border-radius: 26px;
+      border: 2px solid var(--accent);
+      box-shadow: 0 20px 50px -12px rgba(0, 0, 0, 0.85), 0 0 32px -6px var(--accent-glow);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Rewers karty */
+    .card-back {
+      background:
+        repeating-linear-gradient(45deg, rgba(255,255,255,0.025) 0 10px, transparent 10px 20px),
+        radial-gradient(circle at 50% 45%, var(--accent-soft), #101320 75%);
+      align-items: center;
+      justify-content: center;
+      padding: 26px;
+      text-align: center;
+    }
+
+    .card-back-frame {
+      width: 100%;
+      height: 100%;
+      border: 1px dashed rgba(255,255,255,0.22);
+      border-radius: 18px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      padding: 20px;
+    }
+
+    .back-emblem {
+      width: 84px;
+      height: 84px;
+      border-radius: 24px;
+      background: var(--accent-soft);
+      border: 2px solid var(--accent);
+      display: grid;
+      place-items: center;
+      font-size: 2.6rem;
+      box-shadow: 0 0 28px var(--accent-glow);
+    }
+
+    .back-deck-name {
+      font-size: 1.45rem;
+      font-weight: 900;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .back-type-pill {
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.08);
+      font-size: 0.85rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .tap-hint {
+      margin-top: 10px;
+      font-size: 0.85rem;
+      color: var(--muted);
+      animation: pulse 1.8s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 0.45; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.04); }
+    }
+
+    /* Awers karty */
+    .card-front {
+      transform: rotateY(180deg);
+      background: linear-gradient(170deg, #161b2c 0%, #0d101b 100%);
+      padding: 22px;
+      justify-content: space-between;
+    }
+
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .pill {
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 800;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+    }
+    .pill-deck { background: var(--accent-soft); color: var(--accent); border: 1px solid var(--accent); }
+    .pill-type-P { background: rgba(59, 130, 246, 0.18); color: #60a5fa; border: 1px solid rgba(59, 130, 246, 0.4); }
+    .pill-type-W { background: rgba(244, 63, 94, 0.18); color: #fb7185; border: 1px solid rgba(244, 63, 94, 0.4); }
+
+    .card-body {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 16px 4px;
+      gap: 16px;
+    }
+
+    .card-text {
+      font-size: 1.38rem;
+      font-weight: 700;
+      line-height: 1.42;
+      color: #fff;
+    }
+
+    .hl-player {
+      display: inline-block;
+      padding: 1px 8px;
+      border-radius: 8px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 900;
+    }
+    .hl-target {
+      display: inline-block;
+      padding: 1px 8px;
+      border-radius: 8px;
+      background: rgba(251, 191, 36, 0.18);
+      color: #fbbf24;
+      font-weight: 900;
+    }
+
+    /* Stoper na karcie */
+    .timer-btn {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid var(--accent);
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 1.05rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: transform 0.15s, background 0.2s;
+    }
+    .timer-btn.running { background: var(--accent); color: #090b12; }
+    .timer-btn.done { background: var(--danger); border-color: var(--danger); color: #fff; }
+
+    .card-footer-note {
+      text-align: center;
+      font-size: 0.74rem;
+      color: var(--muted);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    /* Przyciski akcji po odkryciu */
+    .action-bar {
+      width: 100%;
+      max-width: 390px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(10px);
+      transition: all 0.3s ease;
+    }
+    .action-bar.visible { opacity: 1; pointer-events: auto; transform: translateY(0); }
+    .action-bar.single { grid-template-columns: 1fr; }
+
+    .act-btn {
+      padding: 15px 12px;
+      border-radius: 16px;
+      border: none;
+      font-family: inherit;
+      font-size: 0.98rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: transform 0.15s;
+    }
+    .act-btn:active { transform: scale(0.96); }
+    .act-done { background: linear-gradient(135deg, #10b981, #059669); color: #fff; }
+    .act-skip { background: var(--surface-2); color: #fda4af; border: 1px solid rgba(244, 63, 94, 0.35); }
+    .act-next { background: linear-gradient(135deg, var(--accent), #3b82f6); color: #fff; }
+
+    /* Modale (Tabela wyników & Panel Kart) */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(5, 7, 12, 0.82);
+      backdrop-filter: blur(8px);
+      z-index: 50;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .modal-backdrop.open { display: flex; animation: fadeIn 0.2s ease; }
+
+    .modal {
+      width: 100%;
+      max-width: 520px;
+      max-height: 90dvh;
+      overflow-y: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .modal-title { font-size: 1.2rem; font-weight: 900; }
+
+    .score-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: var(--bg);
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+    .score-pts { font-size: 1.1rem; font-weight: 900; color: var(--accent); }
+
+    /* Panel zarządzania kartami */
+    .tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+    .tab-btn {
+      flex: 1;
+      min-width: 90px;
+      padding: 9px 8px;
+      border-radius: 10px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+    .tab-btn.active { background: var(--surface-2); color: #fff; border-color: var(--accent); }
+
+    .quick-add-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .quick-row { display: flex; gap: 6px; flex-wrap: wrap; }
+    .select-input {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 700;
+    }
+    .tag-chip {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    textarea.code-area {
+      width: 100%;
+      min-height: 200px;
+      background: #07090f;
+      color: #dbe4ff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.82rem;
+      line-height: 1.5;
+      resize: vertical;
+      outline: none;
+    }
+
+    .btn-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .btn-outline {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 11px;
+      border-radius: 12px;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+    .btn-outline:hover { border-color: var(--accent); }
+
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%) translateY(80px);
+      background: #1f2937;
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.18);
+      padding: 11px 18px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      z-index: 99;
+      opacity: 0;
+      transition: all 0.3s ease;
+      white-space: nowrap;
+    }
+    .toast.show { transform: translateX(-50%) translateY(0); opacity: 1; }
+
+    .info-banner {
+      font-size: 0.78rem;
+      color: var(--muted);
+      background: rgba(255,255,255,0.04);
+      border-radius: 10px;
+      padding: 9px 12px;
+      line-height: 1.45;
+    }
+  </style>
+</head>
+<body>
+  <div class="ambient-glow"></div>
+
+  <div class="app">
+    <!-- GÓRNY PASEK -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-badge">🃏</div>
+        <span>KARCIANKA</span>
+      </div>
+      <div class="icon-actions">
+        <button class="icon-btn" id="btnSound" title="Dźwięk">🔊</button>
+        <button class="icon-btn" id="btnScore" style="display:none;" title="Wyniki">🏆</button>
+        <button class="icon-btn" id="btnPanel" title="Panel kart">⚙️ Karty</button>
+        <button class="icon-btn" id="btnExit" style="display:none;" title="Wróć do menu">✕</button>
+      </div>
+    </header>
+
+    <!-- EKRAN 1: LOBBY / USTAWIENIA -->
+    <main id="screenLobby" class="screen active">
+      <section class="panel-box">
+        <div class="section-title">
+          <span>Gracze</span>
+          <span id="playerCountLabel">0 osób</span>
+        </div>
+        <div class="player-input-row">
+          <input type="text" id="playerInput" class="text-input" placeholder="Wpisz imię gracza..." maxlength="20" />
+          <button class="btn-small" id="btnAddPlayer">Dodaj</button>
+        </div>
+        <div class="chips" id="playerChips"></div>
+        <div id="noPlayersHint" style="font-size:0.78rem; color:var(--muted);">
+          Możesz dodać imiona (gra sama będzie losować kolejność i wstawiać je w karty) albo grać od razu bez wpisywania.
+        </div>
+      </section>
+
+      <section class="panel-box">
+        <div class="section-title">
+          <span>Poziomy trudności</span>
+          <span id="totalSelectedCards">0 kart</span>
+        </div>
+        <div class="decks-grid" id="decksGrid"></div>
+      </section>
+
+      <section class="panel-box">
+        <div class="section-title"><span>Ustawienia gry</span></div>
+
+        <div class="setting-row">
+          <div>
+            <div class="setting-label">Wybór karty</div>
+            <div class="setting-sub">Czy gracz wybiera Pytanie/Wyzwanie</div>
+          </div>
+          <div class="seg-control" data-setting="cardMode">
+            <button class="seg-btn active" data-val="choose">Wybór</button>
+            <button class="seg-btn" data-val="random">Losowo</button>
+          </div>
+        </div>
+
+        <div class="setting-row">
+          <div>
+            <div class="setting-label">Kolejność graczy</div>
+            <div class="setting-sub">Po kolei czy losowa osoba</div>
+          </div>
+          <div class="seg-control" data-setting="turnMode">
+            <button class="seg-btn active" data-val="order">Po kolei</button>
+            <button class="seg-btn" data-val="random">Losowo</button>
+          </div>
+        </div>
+
+        <div class="setting-row">
+          <div>
+            <div class="setting-label">Punktacja</div>
+            <div class="setting-sub">+1 pkt za zrobienie karty</div>
+          </div>
+          <div class="seg-control" data-setting="scoring">
+            <button class="seg-btn active" data-val="on">Wł.</button>
+            <button class="seg-btn" data-val="off">Wył.</button>
+          </div>
+        </div>
+      </section>
+
+      <button class="btn-primary" id="btnStart">Rozpocznij grę</button>
+    </main>
+
+    <!-- EKRAN 2: ROZGRYWKA -->
+    <main id="screenGame" class="screen">
+      <div class="game-status">
+        <div>
+          <div class="turn-label">Tura gracza</div>
+          <div class="turn-player" id="activePlayerName">Gracz</div>
+        </div>
+        <div class="deck-progress">
+          <div id="cardsLeftLabel">Pozostało: 0</div>
+          <div id="roundLabel" style="font-weight:400; font-size:0.75rem;">Runda 1</div>
+        </div>
+      </div>
+
+      <!-- Panel wyboru PYTANIE / WYZWANIE -->
+      <div id="choicePanel" class="choice-panel" style="display:none;">
+        <div class="choice-heading">Co wybierasz?</div>
+        <button class="choice-btn q" id="btnPickP">
+          <div class="choice-left">
+            <div class="choice-title">PYTANIE</div>
+            <div class="choice-sub" id="countP">Dostępnych: 0</div>
+          </div>
+          <div class="choice-emoji">💬</div>
+        </button>
+        <button class="choice-btn w" id="btnPickW">
+          <div class="choice-left">
+            <div class="choice-title">WYZWANIE</div>
+            <div class="choice-sub" id="countW">Dostępnych: 0</div>
+          </div>
+          <div class="choice-emoji">🔥</div>
+        </button>
+        <button class="choice-btn r" id="btnPickAny">
+          <div class="choice-left">
+            <div class="choice-title">LOSUJ W CIEMNO</div>
+            <div class="choice-sub">Zaskocz mnie</div>
+          </div>
+          <div class="choice-emoji">🎲</div>
+        </button>
+      </div>
+
+      <!-- Scena z kartą 3D -->
+      <div id="cardStage" class="card-stage" style="display:none;">
+        <div class="card-scene" id="cardScene">
+          <div class="card-inner" id="cardInner">
+            <!-- REWERS -->
+            <div class="card-face card-back">
+              <div class="card-back-frame">
+                <div class="back-emblem" id="backEmblem">✨</div>
+                <div class="back-deck-name" id="backDeckName">IMPREZA</div>
+                <div class="back-type-pill" id="backTypePill">WYZWANIE</div>
+                <div class="tap-hint">Dotknij kartę, aby odkryć</div>
+              </div>
+            </div>
+            <!-- AWERS -->
+            <div class="card-face card-front">
+              <div class="card-header">
+                <span class="pill pill-deck" id="frontDeckPill">IMPREZA</span>
+                <span class="pill pill-type-P" id="frontTypePill">PYTANIE</span>
+              </div>
+              <div class="card-body">
+                <div class="card-text" id="frontCardText">Treść karty...</div>
+                <button class="timer-btn" id="cardTimerBtn" style="display:none;">⏱️ 30s — Start</button>
+              </div>
+              <div class="card-footer-note">Karcianka • Poziom <span id="frontLevelNum">1</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="action-bar" id="actionBar">
+          <button class="act-btn act-skip" id="btnSkip">Odrzucam ✕</button>
+          <button class="act-btn act-done" id="btnDone">Wykonane +1 ✓</button>
+        </div>
+      </div>
+
+      <!-- Koniec talii -->
+      <div id="emptyDeckPanel" class="panel-box" style="display:none; text-align:center; padding:32px 20px;">
+        <div style="font-size:2.6rem; margin-bottom:10px;">🎉</div>
+        <h2 style="margin-bottom:8px;">Wszystkie karty rozegrane!</h2>
+        <p style="color:var(--muted); font-size:0.9rem; margin-bottom:20px;">Przetasuj talię ponownie albo wróć do menu, żeby włączyć kolejne poziomy.</p>
+        <button class="btn-primary" id="btnReshuffle">Przetasuj talię od nowa</button>
+      </div>
+    </main>
+  </div>
+
+  <!-- MODAL: WYNIKI -->
+  <div class="modal-backdrop" id="modalScore">
+    <div class="modal">
+      <div class="modal-head">
+        <div class="modal-title">🏆 Tabela wyników</div>
+        <button class="icon-btn" onclick="closeModal('modalScore')">✕</button>
+      </div>
+      <div id="scoreList" style="display:flex; flex-direction:column; gap:8px;"></div>
+    </div>
+  </div>
+
+  <!-- MODAL: PANEL ZARZĄDZANIA KARTAMI -->
+  <div class="modal-backdrop" id="modalPanel">
+    <div class="modal">
+      <div class="modal-head">
+        <div class="modal-title">⚙️ Panel Kart (.txt)</div>
+        <button class="icon-btn" onclick="closeModal('modalPanel')">✕</button>
+      </div>
+
+      <div class="info-banner">
+        Jedna linijka = jedna karta. Zacznij od <b>P |</b> (Pytanie) lub <b>W |</b> (Wyzwanie).<br>
+        Możesz używać: <b>{gracz}</b> (aktualna osoba), <b>{cel}</b> (inna losowa osoba) i <b>[30s]</b> (stoper).
+      </div>
+
+      <div class="tabs" id="panelTabs"></div>
+
+      <div class="quick-add-box">
+        <div class="quick-row">
+          <select id="qaType" class="select-input">
+            <option value="P">P | Pytanie</option>
+            <option value="W">W | Wyzwanie</option>
+          </select>
+          <select id="qaTimer" class="select-input">
+            <option value="">Bez stopera</option>
+            <option value="[15s] ">Stoper 15s</option>
+            <option value="[30s] ">Stoper 30s</option>
+            <option value="[60s] ">Stoper 60s</option>
+          </select>
+          <button type="button" class="tag-chip" onclick="insertTag('{gracz}')">+ {gracz}</button>
+          <button type="button" class="tag-chip" onclick="insertTag('{cel}')">+ {cel}</button>
+        </div>
+        <div class="player-input-row" style="margin-bottom:0;">
+          <input type="text" id="qaText" class="text-input" placeholder="Wpisz treść nowej karty..." />
+          <button class="btn-small" id="btnQaAdd">Dodaj</button>
+        </div>
+      </div>
+
+      <textarea id="panelTextarea" class="code-area" spellcheck="false"></textarea>
+
+      <div class="btn-row">
+        <button class="btn-small" style="padding:12px;" id="btnSaveLocal">Zapisz u siebie</button>
+        <button class="btn-outline" id="btnCopyTxt">📋 Kopiuj na GitHuba</button>
+        <button class="btn-outline" id="btnDownloadTxt">⬇️ Pobierz .txt</button>
+        <button class="btn-outline" id="btnResetDeck">↺ Przywróć z serwera</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const DECKS = [
+      {
+        id: 'chill',
+        file: 'chill.txt',
+        level: 1,
+        name: 'Chill',
+        desc: 'Lekka rozgrzewka na start wieczoru',
+        icon: '🧊',
+        color: '#00f5d4',
+        glow: 'rgba(0, 245, 212, 0.35)',
+        soft: 'rgba(0, 245, 212, 0.14)',
+        fallback: `P | Jaki był najbardziej absurdalny zakup w Twoim życiu?\nW | [30s] {gracz}, wymień 8 rzeczy, które zabrałbyś na bezludną wyspę.`
+      },
+      {
+        id: 'impreza',
+        file: 'impreza.txt',
+        level: 2,
+        name: 'Impreza',
+        desc: 'Klasyczne akcje, śmiech i zamieszanie',
+        icon: '⚡',
+        color: '#a855f7',
+        glow: 'rgba(168, 85, 247, 0.4)',
+        soft: 'rgba(168, 85, 247, 0.15)',
+        fallback: `P | Kto przy tym stole najgorzej kłamie i dlaczego?\nW | {gracz}, zamień się miejscem z {cel} i udawaj tę osobę przez 2 rundy.`
+      },
+      {
+        id: 'szczere',
+        file: 'szczere.txt',
+        level: 3,
+        name: 'Bez Filtra',
+        desc: 'Głębsze pytania i trudne prawdy',
+        icon: '👁️',
+        color: '#3b82f6',
+        glow: 'rgba(59, 130, 246, 0.4)',
+        soft: 'rgba(59, 130, 246, 0.15)',
+        fallback: `P | Jaką jedną rzecz w sobie najbardziej chciałbyś zmienić?\nP | Czego najbardziej żałujesz, że nie powiedziałeś komuś na czas?`
+      },
+      {
+        id: 'hardcore',
+        file: 'hardcore.txt',
+        level: 4,
+        name: 'Hardcore',
+        desc: 'Ostre wyzwania i bezlitosne pytania',
+        icon: '🔥',
+        color: '#ff1e56',
+        glow: 'rgba(255, 30, 86, 0.42)',
+        soft: 'rgba(255, 30, 86, 0.16)',
+        fallback: `P | Jaki jest Twój największy sekret, o którym nie wiedzą rodzice?\nW | {gracz}, oddaj telefon osobie {cel} na 20 sekund — może wysłać dowolną emotkę do wybranej osoby.`
+      }
+    ];
+
+    const state = {
+      players: JSON.parse(localStorage.getItem('karcianka_players') || '[]'),
+      selectedDecks: new Set(['chill', 'impreza']),
+      settings: { cardMode: 'choose', turnMode: 'order', scoring: 'on' },
+      sound: true,
+      rawDecks: {},
+      parsedDecks: {},
+      pool: [],
+      scores: {},
+      currentPlayerIndex: 0,
+      round: 1,
+      currentCard: null,
+      isFlipped: false,
+      activePanelDeck: 'chill',
+      timerInterval: null
+    };
+
+    // --- DŹWIĘKI (bez plików zewnętrznych) ---
+    let audioCtx = null;
+    function playTone(freq, duration, type = 'sine', vol = 0.08) {
+      if (!state.sound) return;
+      try {
+        if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = type;
+        osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+        gain.gain.setValueAtTime(vol, audioCtx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + duration);
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start();
+        osc.stop(audioCtx.currentTime + duration);
+      } catch (e) {}
+    }
+
+    function sfxFlip() { playTone(320, 0.08, 'triangle', 0.09); setTimeout(() => playTone(520, 0.1, 'sine', 0.07), 55); }
+    function sfxClick() { playTone(440, 0.05, 'sine', 0.06); }
+    function sfxSuccess() { playTone(523, 0.09, 'sine', 0.08); setTimeout(() => playTone(659, 0.14, 'sine', 0.08), 80); }
+    function sfxAlarm() { playTone(880, 0.15, 'square', 0.07); setTimeout(() => playTone(660, 0.25, 'square', 0.07), 180); }
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(el._t);
+      el._t = setTimeout(() => el.classList.remove('show'), 2600);
+    }
+
+    function escapeHtml(str) {
+      return str.replace(/[&<>"']/g, m => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));
+    }
+
+    // --- WCZYTYWANIE PLIKÓW .TXT ---
+    function parseDeckText(text, deckId) {
+      const lines = text.split(/\r?\n/);
+      const cards = [];
+      for (let line of lines) {
+        line = line.trim();
+        if (!line || line.startsWith('#')) continue;
+        let type = 'P';
+        let content = line;
+        const match = line.match(/^([PWpw])\s*\|\s*(.+)$/);
+        if (match) {
+          type = match[1].toUpperCase();
+          content = match[2].trim();
+        }
+        let timer = 0;
+        const tMatch = content.match(/\[(\d+)s\]/i);
+        if (tMatch) {
+          timer = parseInt(tMatch[1], 10);
+          content = content.replace(tMatch[0], '').trim();
+        }
+        if (content) cards.push({ deckId, type, text: content, timer });
+      }
+      return cards;
+    }
+
+    async function loadAllDecks(ignoreLocal = false) {
+      await Promise.all(DECKS.map(async (deck) => {
+        const localKey = 'karcianka_deck_' + deck.id;
+        const localSaved = !ignoreLocal ? localStorage.getItem(localKey) : null;
+        if (localSaved !== null) {
+          state.rawDecks[deck.id] = localSaved;
+        } else {
+          try {
+            const res = await fetch(deck.file + '?v=' + Date.now());
+            if (!res.ok) throw new Error('Brak pliku');
+            state.rawDecks[deck.id] = await res.text();
+          } catch (e) {
+            state.rawDecks[deck.id] = deck.fallback;
+          }
+        }
+        state.parsedDecks[deck.id] = parseDeckText(state.rawDecks[deck.id], deck.id);
+      }));
+      renderDecksGrid();
+    }
+
+    // --- RENDEROWANIE LOBBY ---
+    function renderPlayers() {
+      const chips = document.getElementById('playerChips');
+      const hint = document.getElementById('noPlayersHint');
+      const label = document.getElementById('playerCountLabel');
+      chips.innerHTML = '';
+      label.textContent = state.players.length + (state.players.length === 1 ? ' osoba' : ' osób');
+      hint.style.display = state.players.length ? 'none' : 'block';
+
+      state.players.forEach((name, idx) => {
+        const chip = document.createElement('div');
+        chip.className = 'chip';
+        chip.innerHTML = `<span>${escapeHtml(name)}</span><button aria-label="Usuń">×</button>`;
+        chip.querySelector('button').onclick = () => {
+          state.players.splice(idx, 1);
+          localStorage.setItem('karcianka_players', JSON.stringify(state.players));
+          renderPlayers();
+        };
+        chips.appendChild(chip);
+      });
+    }
+
+    function renderDecksGrid() {
+      const grid = document.getElementById('decksGrid');
+      grid.innerHTML = '';
+      let totalSelected = 0;
+
+      DECKS.forEach(deck => {
+        const count = (state.parsedDecks[deck.id] || []).length;
+        const selected = state.selectedDecks.has(deck.id);
+        if (selected) totalSelected += count;
+
+        const el = document.createElement('div');
+        el.className = 'deck-card' + (selected ? ' selected' : '');
+        el.style.setProperty('--d-color', deck.color);
+        el.style.setProperty('--d-glow', deck.glow);
+        el.style.setProperty('--d-soft', deck.soft);
+        el.innerHTML = `
+          <div class="deck-top">
+            <span class="deck-icon">${deck.icon}</span>
+            <span class="deck-check">${selected ? '✓' : ''}</span>
+          </div>
+          <div class="deck-name">${deck.name}</div>
+          <div class="deck-desc">${deck.desc}</div>
+          <span class="deck-count">${count} kart</span>
+        `;
+        el.onclick = () => {
+          sfxClick();
+          if (state.selectedDecks.has(deck.id)) state.selectedDecks.delete(deck.id);
+          else state.selectedDecks.add(deck.id);
+          renderDecksGrid();
+        };
+        grid.appendChild(el);
+      });
+
+      document.getElementById('totalSelectedCards').textContent = totalSelected + ' kart';
+      document.getElementById('btnStart').disabled = totalSelected === 0;
+    }
+
+    // --- LOGIKA GRY ---
+    function shuffle(arr) {
+      for (let i = arr.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [arr[i], arr[j]] = [arr[j], arr[i]];
+      }
+      return arr;
+    }
+
+    function setTheme(deck) {
+      const r = document.documentElement.style;
+      if (!deck) {
+        r.setProperty('--accent', '#a855f7');
+        r.setProperty('--accent-glow', 'rgba(168, 85, 247, 0.35)');
+        r.setProperty('--accent-soft', 'rgba(168, 85, 247, 0.14)');
+        return;
+      }
+      r.setProperty('--accent', deck.color);
+      r.setProperty('--accent-glow', deck.glow);
+      r.setProperty('--accent-soft', deck.soft);
+    }
+
+    function buildPool() {
+      const list = [];
+      state.selectedDecks.forEach(id => {
+        (state.parsedDecks[id] || []).forEach(c => list.push({ ...c }));
+      });
+      state.pool = shuffle(list);
+    }
+
+    function startGame() {
+      sfxSuccess();
+      buildPool();
+      state.scores = {};
+      state.players.forEach(p => state.scores[p] = 0);
+      state.currentPlayerIndex = 0;
+      state.round = 1;
+
+      document.getElementById('screenLobby').classList.remove('active');
+      document.getElementById('screenGame').classList.add('active');
+      document.getElementById('btnExit').style.display = 'inline-flex';
+      document.getElementById('btnScore').style.display = (state.settings.scoring === 'on' && state.players.length > 0) ? 'inline-flex' : 'none';
+
+      nextTurn(true);
+    }
+
+    function getActivePlayer() {
+      if (state.players.length === 0) return 'Gracz';
+      return state.players[state.currentPlayerIndex];
+    }
+
+    function getRandomTarget(activeName) {
+      const others = state.players.filter(p => p !== activeName);
+      if (others.length === 0) return 'osoba po Twojej lewej';
+      return others[Math.floor(Math.random() * others.length)];
+    }
+
+    function stopCardTimer() {
+      if (state.timerInterval) {
+        clearInterval(state.timerInterval);
+        state.timerInterval = null;
+      }
+    }
+
+    function nextTurn(isFirst = false) {
+      stopCardTimer();
+      state.isFlipped = false;
+
+      if (!isFirst && state.players.length > 0) {
+        if (state.settings.turnMode === 'random') {
+          let nextIdx = Math.floor(Math.random() * state.players.length);
+          if (state.players.length > 1 && nextIdx === state.currentPlayerIndex) {
+            nextIdx = (nextIdx + 1) % state.players.length;
+          }
+          state.currentPlayerIndex = nextIdx;
+        } else {
+          state.currentPlayerIndex = (state.currentPlayerIndex + 1) % state.players.length;
+        }
+        state.round++;
+      } else if (!isFirst) {
+        state.round++;
+      }
+
+      document.getElementById('activePlayerName').textContent = getActivePlayer();
+      document.getElementById('roundLabel').textContent = 'Runda ' + state.round;
+      document.getElementById('cardsLeftLabel').textContent = 'Pozostało: ' + state.pool.length;
+
+      if (state.pool.length === 0) {
+        document.getElementById('choicePanel').style.display = 'none';
+        document.getElementById('cardStage').style.display = 'none';
+        document.getElementById('emptyDeckPanel').style.display = 'block';
+        setTheme(null);
+        return;
+      }
+
+      document.getElementById('emptyDeckPanel').style.display = 'none';
+
+      if (state.settings.cardMode === 'choose') {
+        const pCount = state.pool.filter(c => c.type === 'P').length;
+        const wCount = state.pool.filter(c => c.type === 'W').length;
+        document.getElementById('countP').textContent = 'Dostępnych: ' + pCount;
+        document.getElementById('countW').textContent = 'Dostępnych: ' + wCount;
+        document.getElementById('btnPickP').disabled = pCount === 0;
+        document.getElementById('btnPickP').style.opacity = pCount === 0 ? 0.35 : 1;
+        document.getElementById('btnPickW').disabled = wCount === 0;
+        document.getElementById('btnPickW').style.opacity = wCount === 0 ? 0.35 : 1;
+
+        document.getElementById('choicePanel').style.display = 'flex';
+        document.getElementById('cardStage').style.display = 'none';
+        setTheme(null);
+      } else {
+        drawCard('ANY');
+      }
+    }
+
+    function drawCard(wantedType) {
+      let idx = -1;
+      if (wantedType === 'ANY') idx = 0;
+      else idx = state.pool.findIndex(c => c.type === wantedType);
+      if (idx === -1) return;
+
+      const card = state.pool.splice(idx, 1)[0];
+      state.currentCard = card;
+      const deck = DECKS.find(d => d.id === card.deckId) || DECKS[0];
+      setTheme(deck);
+
+      document.getElementById('cardsLeftLabel').textContent = 'Pozostało: ' + state.pool.length;
+      document.getElementById('choicePanel').style.display = 'none';
+      document.getElementById('cardStage').style.display = 'flex';
+
+      const cardInner = document.getElementById('cardInner');
+      cardInner.classList.remove('flipped');
+      document.getElementById('actionBar').classList.remove('visible');
+
+      // Rewers
+      document.getElementById('backEmblem').textContent = deck.icon;
+      document.getElementById('backDeckName').textContent = deck.name;
+      document.getElementById('backTypePill').textContent = card.type === 'P' ? 'PYTANIE' : 'WYZWANIE';
+
+      // Awers
+      document.getElementById('frontDeckPill').textContent = deck.icon + ' ' + deck.name;
+      const typePill = document.getElementById('frontTypePill');
+      typePill.textContent = card.type === 'P' ? 'PYTANIE' : 'WYZWANIE';
+      typePill.className = 'pill pill-type-' + card.type;
+      document.getElementById('frontLevelNum').textContent = deck.level;
+
+      const player = getActivePlayer();
+      const target = getRandomTarget(player);
+      const formatted = escapeHtml(card.text)
+        .replace(/\{gracz\}/gi, `<span class="hl-player">${escapeHtml(player)}</span>`)
+        .replace(/\{cel\}/gi, `<span class="hl-target">${escapeHtml(target)}</span>`);
+      document.getElementById('frontCardText').innerHTML = formatted;
+
+      // Stoper
+      const timerBtn = document.getElementById('cardTimerBtn');
+      timerBtn.className = 'timer-btn';
+      if (card.timer > 0) {
+        timerBtn.style.display = 'inline-flex';
+        timerBtn.textContent = `⏱️ ${card.timer}s — Start`;
+        timerBtn.dataset.sec = card.timer;
+        timerBtn.dataset.running = '0';
+      } else {
+        timerBtn.style.display = 'none';
+      }
+
+      // Przyciski na dole
+      const actionBar = document.getElementById('actionBar');
+      if (state.settings.scoring === 'on' && state.players.length > 0) {
+        actionBar.classList.remove('single');
+        document.getElementById('btnSkip').style.display = 'block';
+        document.getElementById('btnDone').textContent = 'Wykonane +1 ✓';
+        document.getElementById('btnDone').className = 'act-btn act-done';
+      } else {
+        actionBar.classList.add('single');
+        document.getElementById('btnSkip').style.display = 'none';
+        document.getElementById('btnDone').textContent = 'Następna karta →';
+        document.getElementById('btnDone').className = 'act-btn act-next';
+      }
+    }
+
+    // Obrót karty
+    document.getElementById('cardScene').addEventListener('click', () => {
+      if (state.isFlipped) return;
+      state.isFlipped = true;
+      sfxFlip();
+      if (navigator.vibrate) navigator.vibrate(25);
+      document.getElementById('cardInner').classList.add('flipped');
+      setTimeout(() => document.getElementById('actionBar').classList.add('visible'), 250);
+    });
+
+    // Obsługa stopera na karcie
+    document.getElementById('cardTimerBtn').addEventListener('click', (e) => {
+      e.stopPropagation();
+      const btn = e.currentTarget;
+      if (btn.dataset.running === '1') return;
+      let left = parseInt(btn.dataset.sec, 10);
+      btn.dataset.running = '1';
+      btn.classList.add('running');
+      btn.textContent = `⏱️ ${left}s`;
+      sfxClick();
+
+      state.timerInterval = setInterval(() => {
+        left--;
+        if (left > 0) {
+          btn.textContent = `⏱️ ${left}s`;
+          if (left <= 3) playTone(600, 0.05, 'sine', 0.05);
+        } else {
+          stopCardTimer();
+          btn.classList.remove('running');
+          btn.classList.add('done');
+          btn.textContent = '⏰ KONIEC CZASU!';
+          sfxAlarm();
+          if (navigator.vibrate) navigator.vibrate([120, 60, 120]);
+        }
+      }, 1000);
+    });
+
+    document.getElementById('btnDone').onclick = () => {
+      if (state.settings.scoring === 'on' && state.players.length > 0) {
+        const p = getActivePlayer();
+        state.scores[p] = (state.scores[p] || 0) + 1;
+        sfxSuccess();
+      } else {
+        sfxClick();
+      }
+      nextTurn();
+    };
+
+    document.getElementById('btnSkip').onclick = () => {
+      sfxClick();
+      nextTurn();
+    };
+
+    document.getElementById('btnPickP').onclick = () => { sfxClick(); drawCard('P'); };
+    document.getElementById('btnPickW').onclick = () => { sfxClick(); drawCard('W'); };
+    document.getElementById('btnPickAny').onclick = () => { sfxClick(); drawCard('ANY'); };
+
+    document.getElementById('btnReshuffle').onclick = () => {
+      sfxSuccess();
+      buildPool();
+      nextTurn(true);
+    };
+
+    document.getElementById('btnExit').onclick = () => {
+      stopCardTimer();
+      setTheme(null);
+      document.getElementById('screenGame').classList.remove('active');
+      document.getElementById('screenLobby').classList.add('active');
+      document.getElementById('btnExit').style.display = 'none';
+      document.getElementById('btnScore').style.display = 'none';
+    };
+
+    // --- WYNIKI ---
+    function openModal(id) { document.getElementById(id).classList.add('open'); }
+    function closeModal(id) { document.getElementById(id).classList.remove('open'); }
+
+    document.getElementById('btnScore').onclick = () => {
+      const list = document.getElementById('scoreList');
+      list.innerHTML = '';
+      const sorted = [...state.players].sort((a, b) => (state.scores[b] || 0) - (state.scores[a] || 0));
+      sorted.forEach((p, i) => {
+        const medal = i === 0 ? '🥇' : i === 1 ? '🥈' : i === 2 ? '🥉' : `${i + 1}.`;
+        const row = document.createElement('div');
+        row.className = 'score-row';
+        row.innerHTML = `<span>${medal} <b>${escapeHtml(p)}</b></span><span class="score-pts">${state.scores[p] || 0} pkt</span>`;
+        list.appendChild(row);
+      });
+      openModal('modalScore');
+    };
+
+    // --- PANEL ZARZĄDZANIA KARTAMI ---
+    function renderPanelTabs() {
+      const tabs = document.getElementById('panelTabs');
+      tabs.innerHTML = '';
+      DECKS.forEach(d => {
+        const btn = document.createElement('button');
+        btn.className = 'tab-btn' + (state.activePanelDeck === d.id ? ' active' : '');
+        btn.textContent = `${d.icon} ${d.name}`;
+        btn.onclick = () => {
+          state.activePanelDeck = d.id;
+          renderPanelTabs();
+          document.getElementById('panelTextarea').value = state.rawDecks[d.id] || '';
+        };
+        tabs.appendChild(btn);
+      });
+    }
+
+    function insertTag(tag) {
+      const inp = document.getElementById('qaText');
+      inp.value = (inp.value ? inp.value + ' ' : '') + tag + ' ';
+      inp.focus();
+    }
+
+    document.getElementById('btnPanel').onclick = () => {
+      renderPanelTabs();
+      document.getElementById('panelTextarea').value = state.rawDecks[state.activePanelDeck] || '';
+      openModal('modalPanel');
+    };
+
+    document.getElementById('btnQaAdd').onclick = () => {
+      const text = document.getElementById('qaText').value.trim();
+      if (!text) return;
+      const type = document.getElementById('qaType').value;
+      const timer = document.getElementById('qaTimer').value;
+      const line = `${type} | ${timer}${text}`;
+      const ta = document.getElementById('panelTextarea');
+      ta.value = (ta.value.trim() ? ta.value.trim() + '\n' : '') + line;
+      document.getElementById('qaText').value = '';
+      ta.scrollTop = ta.scrollHeight;
+      sfxClick();
+      showToast('Dodano na dół listy — kliknij „Zapisz u siebie”');
+    };
+
+    document.getElementById('btnSaveLocal').onclick = () => {
+      const id = state.activePanelDeck;
+      const content = document.getElementById('panelTextarea').value;
+      state.rawDecks[id] = content;
+      state.parsedDecks[id] = parseDeckText(content, id);
+      localStorage.setItem('karcianka_deck_' + id, content);
+      renderDecksGrid();
+      sfxSuccess();
+      showToast('Zapisano! Nowe karty działają od razu.');
+    };
+
+    document.getElementById('btnCopyTxt').onclick = async () => {
+      const content = document.getElementById('panelTextarea').value;
+      const deck = DECKS.find(d => d.id === state.activePanelDeck);
+      try {
+        await navigator.clipboard.writeText(content);
+        showToast(`Skopiowano! Wklej do pliku ${deck.file} na GitHubie.`);
+      } catch (e) {
+        document.getElementById('panelTextarea').select();
+        document.execCommand('copy');
+        showToast(`Skopiowano zawartość pliku ${deck.file}!`);
+      }
+    };
+
+    document.getElementById('btnDownloadTxt').onclick = () => {
+      const deck = DECKS.find(d => d.id === state.activePanelDeck);
+      const blob = new Blob([document.getElementById('panelTextarea').value], { type: 'text/plain;charset=utf-8' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = deck.file;
+      a.click();
+      URL.revokeObjectURL(a.href);
+    };
+
+    document.getElementById('btnResetDeck').onclick = async () => {
+      const id = state.activePanelDeck;
+      localStorage.removeItem('karcianka_deck_' + id);
+      await loadAllDecks(false);
+      document.getElementById('panelTextarea').value = state.rawDecks[id] || '';
+      showToast('Przywrócono oryginalny plik z serwera.');
+    };
+
+    // --- ZDARZENIA LOBBY ---
+    function addPlayerFromInput() {
+      const inp = document.getElementById('playerInput');
+      const name = inp.value.trim();
+      if (!name) return;
+      if (state.players.includes(name)) { showToast('Taki gracz już jest na liście!'); return; }
+      state.players.push(name);
+      localStorage.setItem('karcianka_players', JSON.stringify(state.players));
+      inp.value = '';
+      sfxClick();
+      renderPlayers();
+    }
+
+    document.getElementById('btnAddPlayer').onclick = addPlayerFromInput;
+    document.getElementById('playerInput').addEventListener('keydown', e => {
+      if (e.key === 'Enter') addPlayerFromInput();
+    });
+
+    document.querySelectorAll('.seg-control').forEach(ctrl => {
+      const key = ctrl.dataset.setting;
+      ctrl.querySelectorAll('.seg-btn').forEach(btn => {
+        btn.onclick = () => {
+          sfxClick();
+          ctrl.querySelectorAll('.seg-btn').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          state.settings[key] = btn.dataset.val;
+        };
+      });
+    });
+
+    document.getElementById('btnSound').onclick = (e) => {
+      state.sound = !state.sound;
+      e.currentTarget.textContent = state.sound ? '🔊' : '🔇';
+      if (state.sound) sfxClick();
+    };
+
+    document.getElementById('btnStart').onclick = startGame;
+
+    // Zamykanie modali kliknięciem w tło
+    document.querySelectorAll('.modal-backdrop').forEach(bg => {
+      bg.addEventListener('click', e => { if (e.target === bg) bg.classList.remove('open'); });
+    });
+
+    // Start
+    renderPlayers();
+    loadAllDecks();
+  </script>
+</body>
+</html>
