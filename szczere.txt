@@ -1,0 +1,20 @@
+P | Jakie pierwsze wrażenie zrobił na Tobie {cel}, kiedy się poznaliście, i jak bardzo to się zmieniło?
+P | Jaką jedną rzecz w swoim charakterze najtrudniej Ci zaakceptować?
+P | Kiedy ostatnio poczułeś, że naprawdę jesteś z siebie dumny?
+P | Czy jest jakaś osoba z przeszłości, do której chciałbyś jeszcze kiedyś napisać, ale się wahasz?
+P | Czego boisz się najbardziej, jeśli chodzi o najbliższe 5 lat Twojego życia?
+P | Jaka cecha u innych ludzi potrafi natychmiast zepsuć Twoją sympatię do nich?
+P | Kiedy ostatni raz płakałeś albo byłeś bardzo blisko i co to wywołało?
+P | Czy kiedykolwiek zerwałeś z kimś kontakt bez wyjaśnienia? Żałujesz tego?
+P | Jaka była najtrudniejsza prawda o sobie, jaką usłyszałeś od kogoś bliskiego?
+P | Co cenisz najbardziej w przyjaźni z {cel}?
+P | Czy uważasz, że ludzie naprawdę mogą się zmienić, czy tylko lepiej się maskują?
+P | Jaki moment w Twoim życiu najbardziej Cię ukształtował jako człowieka?
+P | Czy ukrywasz czasem przed znajomymi, że masz gorszy okres, żeby nikomu nie przeszkadzać?
+P | Gdybyś mógł cofnąć się o 3 lata i dać sobie jedną krótką radę, jak by brzmiała?
+P | Czego najbardziej brakuje Ci teraz w codziennym życiu?
+W | {gracz}, powiedz na głos jedną rzecz, za którą dawno chciałeś komuś podziękować, ale nigdy tego nie zrobiłeś.
+W | {gracz}, spójrz w oczy {cel} przez 20 sekund bez śmiania się i powiedz jedną szczerą rzecz, którą w tej osobie podziwiasz.
+W | {gracz}, zdradź jedną opinię, o której wiesz, że większość ludzi przy stole się z nią nie zgodzi.
+W | [30s] {gracz}, opisz siebie w 3 zdaniach tak, jak opisałby Cię ktoś, kto bardzo Cię nie lubi.
+W | {gracz}, wymień dwie cechy, które zabrałbyś od osób z tego pokoju, żeby stworzyć idealnego siebie.
