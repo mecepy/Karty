@@ -1,20 +1,400 @@
-P | Kto z obecnych tutaj osób najgorzej kłamie i po czym to od razu widać?
-P | Kto z naszej paczki przetrwałby najdłużej podczas apokalipsy zombie, a kto odpadłby pierwszego dnia?
-P | Jaka jest najbardziej żenująca wiadomość, jaką kiedykolwiek wysłałeś do złej osoby?
-P | Gdyby ktoś z tego pokoju miał trafić za 5 lat na pierwszą stronę gazet, kto by to był i za co?
-P | Której decyzji z ostatniego roku najbardziej żałujesz, a z której śmiejesz się do dzisiaj?
-P | Jaki był Twój najgorszy pomysł na imprezie, który wydawał się genialny w tamtym momencie?
-P | Kogo z tego pokoju nigdy nie zostawiłbyś samego ze swoim odblokowanym telefonem?
+P | Jaki był Twój najgorszy pomysł na imprezie, który w tamtej chwili wydawał się absolutnie genialny?
+P | O której najpóźniej wróciłeś z wyjścia ze znajomymi i jaką wymówkę wtedy sprzedałeś w domu?
+P | Jaka była najbardziej chaotyczna domówka albo wyjście, na jakim kiedykolwiek byłeś?
+P | Czy zdarzyło Ci się kiedyś wyjść z imprezy po angielsku bez pożegnania z nikim i dlaczego?
+P | Co najbardziej potrafi zepsuć klimat na dobrej domówce w ciągu pięciu minut?
+P | Jaka była najdziwniejsza rzecz, jaką kiedykolwiek jadłeś albo piłeś w środku nocy po powrocie z miasta?
+P | Czy zasnąłeś kiedyś w kompletnie nieodpowiednim miejscu podczas spotkania ze znajomymi?
+P | Jaka była najbardziej epicka akcja ze znajomymi, której nigdy nie zapomnisz, choć nie wypada jej opowiadać rodzinie?
+P | Kto według Ciebie organizuje najlepsze spotkania, a kto zawsze tylko obiecuje, że „zaraz będzie”?
+P | Jaka piosenka musi polecieć na imprezie, żebyś natychmiast wstał z krzesła?
+P | Kto przy tym stole najgorzej kłamie i po czym od razu widać, że ściemnia?
+P | Kto z naszej ekipy przetrwałby najdłużej w apokalipsie zombie, a kto odpadłby w pierwszych 10 minutach?
+P | Gdyby ktoś z tego pokoju miał trafić za 5 lat na pierwszą stronę gazet, kto by to był i za jaką aferę?
+P | Kogo z tego pokoju nigdy w życiu nie zostawiłbyś samego ze swoim odblokowanym telefonem?
+P | Kto w tej grupie ma największy talent do pakowania siebie i innych w dziwne kłopoty?
+P | Kto z obecnych tutaj osób najszybciej straciłby milion złotych, gdyby wygrał go w piątek wieczorem?
+P | Kto przy tym stole najbardziej udaje spokojnego, a w rzeczywistości ma najbardziej szalone pomysły?
+P | Kogo z naszej paczki wybrałbyś na wspólnika do napadu na bank, a kogo na pewno byś nie wziął?
+P | Kto z obecnych osób najczęściej przekręca historie tak, żeby brzmiały dwa razy bardziej epicko?
+P | Kto przy tym stole jako pierwszy poddałby się w reality show na bezludnej wyspie?
+P | Jaka jest najbardziej żenująca wiadomość, jaką kiedykolwiek wysłałeś do złej osoby albo na złą grupę?
+P | Czy zdarzyło Ci się kiedyś napisać do kogoś w emocjach, a rano bać się otworzyć odpowiedź?
+P | Jaka jest najdziwniejsza rzecz, jaką kiedykolwiek wysłałeś komuś przypadkiem z kieszeni lub przez autokorektę?
+P | Czy kiedykolwiek wysłałeś screena rozmowy dokładnie tej osobie, z którą właśnie pisałeś?
+P | Ile najdłużej celowo ignorowałeś czyjąś wiadomość, udając potem, że „nie przyszło powiadomienie”?
+P | Czy zdarzyło Ci się kiedyś polubić komuś zdjęcie sprzed trzech lat podczas nocnego przeglądania profilu?
+P | Jaki najdziwniejszy kontakt albo ksywkę masz zapisaną obecnie w swoim telefonie?
+P | Gdyby ktoś przeczytał na głos Twoje trzy ostatnie wyszukiwania w Google, jak bardzo musiałbyś się tłumaczyć?
+P | Czy sprawdzałeś kiedyś profil byłej sympatii albo dawnego znajomego z fałszywego konta albo telefonu kolegi?
+P | Jaka była najbardziej niezręczna głosówka, jaką kiedykolwiek komuś wysłałeś?
 P | Jaką najgłupszą rzecz zrobiłeś, żeby zaimponować osobie, która Ci się podobała?
-P | Co najbardziej denerwuje Cię w zachowaniu ludzi na imprezach?
-P | Jakie kłamstwo z dzieciństwa utrzymałeś najdłużej?
-W | {gracz}, zamień się jednym elementem garderoby z {cel} na 3 kolejne rundy.
+P | Jaka była najbardziej niezręczna albo najśmieszniejsza randka, na jakiej kiedykolwiek byłeś?
+P | Jaki najgorszy tekst na podryw słyszałeś na żywo albo sam kiedyś rzuciłeś?
+P | Czy zdarzyło Ci się kiedyś udawać, że interesujesz się czyimś hobby, tylko żeby dłużej z tą osobą pogadać?
+P | Jaka była najdziwniejsza przyczyna, dla której ktoś przestał Ci się podobać w ułamku sekundy?
+P | Czy kiedykolwiek wpadłeś w oko komuś, kto kompletnie nie był w Twoim typie, i nie wiedziałeś, jak uciec?
+P | Wolisz robić pierwszy krok czy czekać w nieskończoność, aż druga osoba domyśli się z telepatii?
+P | Czy zdarzyło Ci się kiedyś zapomnieć imienia osoby, z którą już chwilę rozmawiałeś lub się spotykałeś?
+P | Jaką najbardziej ryzykowną wiadomość wysłałeś kiedykolwiek do swojej sympatii?
+P | Gdyby Twoje dotychczasowe życie uczuciowe miało tytuł filmu, jak brzmiałby ten tytuł?
+P | Jakie kłamstwo z dzieciństwa albo nastoletnich lat udało Ci się utrzymać najdłużej bez wpadki?
+P | Jaka była najbardziej bezczelna wymówka, żeby wykręcić się ze spotkania, i co tak naprawdę wtedy robiłeś?
+P | Czy zdarzyło Ci się kiedyś udawać chorego tylko po to, żeby cały dzień siedzieć w spokoju przed ekranem?
+P | Jaką rzecz zepsułeś kiedyś u kogoś albo w domu i do dzisiaj nikt nie wie, że to była Twoja sprawka?
+P | Czy skłamałeś kiedyś w żywe oczy, żeby wyjść z niezręcznej sytuacji, i potem musiałeś brnąć w to dalej?
+P | Jaka była najbardziej absurdalna historyjka, w którą udało Ci się wkręcić znajomego?
+P | Czy zdarzyło Ci się kiedyś udawać, że kogoś poznajesz na ulicy, choć nie miałeś pojęcia, kto to jest?
+P | Jaką drobną rzecz „pożyczyłeś” kiedyś od znajomego i nigdy już nie oddałeś?
+P | Czy udawałeś kiedyś, że rozumiesz, o czym ktoś mówi, i kiwałeś głową przez pięć minut bez sensu?
+P | Jaka była Twoja najbardziej spektakularna wpadka przy próbie zatuszowania drobnego kłamstwa?
+P | Gdyby {cel} miał wystąpić w programie typu „Trudne Sprawy”, jaki tytuł miałby ten odcinek?
+P | Jaką jedną rzecz w zachowaniu {cel} potrafiłbyś rozpoznać nawet z zamkniętymi oczami?
+P | Co według Ciebie {cel} zrobiłby jako pierwsze, gdyby jutro stał się niewidzialny na jedną godzinę?
+P | Gdybyś miał opisać {cel} policji w trzech słowach bez podawania wyglądu, jakie słowa byś wybrał?
+P | W jakiej najbardziej absurdalnej sytuacji wyobrażasz sobie {cel} za 10 lat?
+P | Gdybyś musiał zamienić się telefonami z {cel} na cały dzień, kto z Was bardziej by panikował?
+P | Jaką jedną tajemniczą supermoc na pewno ukrywa przed nami {cel}?
+P | Co mogłoby na 100 procent przekonać {cel} do zrobienia czegoś kompletnie szalonego?
+P | Gdybyś miał wybrać dla {cel} idealny zawód z przymrużeniem oka, czym ta osoba powinna się zajmować?
+P | Jaką najbardziej pamiętną albo śmieszną sytuację wspominasz właśnie z udziałem {cel}?
+P | Co w zachowaniu innych ludzi na imprezach potrafi Cię zirytować w trzy sekundy?
+P | Czy masz jakiś dziwny nawyk, który wychodzi z Ciebie dopiero wtedy, gdy jesteś bardzo zmęczony albo rozbawiony?
+P | Jaki jest Twój największy „mały grzeszek”, do którego przyznajesz się tylko w zaufanym gronie?
+P | Czy zdarza Ci się podjadać jedzenie domowników i potem patrzeć im prosto w oczy, udając niewiniątko?
+P | Której swojej złej maniery jesteś w pełni świadomy, ale w ogóle nie zamierzasz z niej rezygnować?
+P | Czy zdarzyło Ci się kiedyś podsłuchiwać cudzą dramę w autobusie albo kawiarni, udając, że patrzysz w telefon?
+P | Jak reagujesz, kiedy przegrywasz w grę planszową albo komputerową — totalny luz czy cichy wulkan?
+P | Czy potrafisz dochować absolutnej tajemnicy, czy po godzinie musisz powiedzieć chociaż jednej osobie?
+P | Jaka jest Twoja najbardziej wredna, ale śmieszna myśl, która często przychodzi Ci do głowy w tłumie ludzi?
+P | Czy zdarza Ci się oceniać ludzi po tym, jakiej muzyki słuchają albo co mają w koszyku w sklepie?
+P | Za jaką kwotę pieniędzy zgodziłbyś się ogolić głowę na zero jeszcze dzisiaj wieczorem?
+P | Czy za 10 tysięcy złotych pozwoliłbyś {cel} wybrać Ci cały ubiór na cały tydzień do szkoły lub pracy?
+P | Jaką najbardziej szaloną rzecz zrobiłbyś, gdybyś wiedział, że nikt na świecie nigdy się o tym nie dowie?
+P | Za jaką sumę oddałbyś swój telefon bez blokady w ręce tej grupy na równe 5 minut?
+P | Gdybyś dostał 50 tysięcy złotych za spędzenie 24 godzin w pokoju tylko z jedną osobą z tej listy, kogo byś wybrał?
+P | Czy za 5 tysięcy złotych przestałbyś używać internetu i telefonu przez okrągły miesiąc?
+P | Gdybyś mógł bez konsekwencji cofnąć jedną jedyną sytuację z ostatniego roku, co by to było?
+P | Gdyby jutro na 24 godziny zniknęły wszystkie konsekwencje towarzyskie i wstyd, co zrobiłbyś jako pierwsze?
+P | Za ile pieniędzy zgodziłbyś się zaśpiewać solo na pełnym rynku swojego miasta?
+P | Gdybyś mógł przez jeden dzień być dyrektorem szkoły albo szefem w pracy, jaki chaos wprowadziłbyś od rana?
+P | Jaki był najbardziej bezczelny numer, jaki kiedykolwiek wywinąłeś w szkole albo na lekcji?
+P | Czy kiedykolwiek zostałeś wyproszony z jakiegoś miejsca albo dostałeś solidny ochrzan od ochrony?
+P | Jaka była najgłupsza rzecz, jaką zrobiłeś w miejscu publicznym z czystej nudy albo na zakład?
+P | Czy uciekałeś kiedyś przed kimś albo czymś z pełnym sprintem, a dzisiaj śmiejesz się z tego do łez?
+P | Jaka była Twoja najbardziej kreatywna metoda na ściąganie albo prześlizgnięcie się przez test bez nauki?
+P | Czy zepsułeś kiedyś coś drogiego w sklepie, szkole albo u znajomych i szybko się ewakuowałeś?
+P | Jaka była najbardziej komiczna rozmowa, jaką miałeś kiedykolwiek z nauczycielem, szefem lub policjantem?
+P | Czy złamałeś kiedyś zakaz „nie dotykać” albo „nie wchodzić” i natychmiast tego pożałowałeś?
+P | Jaki był najdziwniejszy zakład, jaki przegrałeś ze znajomymi, i co musiałeś wtedy zrobić?
+P | Czy zdarzyło Ci się kiedyś wkręcić przypadkowego nieznajomego w coś kompletnie absurdalnego?
+P | W skali od 1 do 10, jak bardzo uważasz się za duszę towarzystwa, a jak bardzo za cichego obserwatora?
+P | Jaka jest Twoja najbardziej przerośnięta pewność siebie w sprawie, w której obiektywnie nie jesteś najlepszy?
+P | Co według Ciebie ludzie myślą o Tobie na pierwszy rzut oka, zanim Cię dobrze poznają?
+P | Czy zdarzyło Ci się kiedyś obrazić na kogoś o kompletną bzdurę i potem było Ci głupio przeprosić?
+P | Jaki komplement sprawia, że Twoje ego rośnie natychmiast o trzy poziomy?
+P | Którą swoją wadę potrafisz przekuć w wymówkę w praktycznie każdej rozmowie?
+P | Czy przeglądasz się w każdej napotkanej witrynie sklepowej, kiedy idziesz sam ulicą?
+P | Czy uważasz, że w kłótniach z ludźmi zazwyczaj masz rację, czy czasem kłócisz się już dla samego sportu?
+P | Jaką jedną rzecz w swoim życiu wyolbrzymiasz za każdym razem, kiedy opowiadasz ją nowym osobom?
+P | Kto w tym pokoju ma według Ciebie największą charyzmę, a kto najlepiej robi zamieszanie z niczego?
+P | Jakiego starego zdjęcia albo posta w internecie wstydzisz się najbardziej, gdyby ktoś go dzisiaj wykopał?
+P | Czy nagrałeś kiedyś filmik, który miał być hitem, a po obejrzeniu natychmiast go skasowałeś?
+P | Kogo obserwujesz w mediach społecznościowych głównie po to, żeby pośmiać się z jego dram lub postów?
+P | Czy zdarzyło Ci się kiedyś skasować zdjęcie albo relację tylko dlatego, że dostało za mało reakcji?
+P | Jaka była najdziwniejsza internetowa kłótnia w komentarzach, w jaką kiedykolwiek się wdałeś?
+P | Ile najwięcej czasu straciłeś na bezmyślne scrollowanie TikToka lub Reelsów za jednym podejściem?
+P | Czy wstawiłeś kiedyś coś na relację głównie po to, żeby jedna konkretna osoba to zobaczyła?
+P | Jaki najgorszy trend z internetu kiedyś wypróbowałeś i potem udawałeś, że to się nigdy nie wydarzyło?
+P | Czy masz w galerii folder albo zdjęcia, których absolutnie nikt z rodziny nie może zobaczyć?
+P | Jaką najbardziej żenującą nazwę konta albo maila miałeś kilka lat temu?
+P | Gdybyśmy teraz utknęli wszyscy razem w zepsutej windzie na 8 godzin, kto jako pierwszy straciłby nerwy?
+P | Którą osobę z tego pokoju wysłałbyś na negocjacje z wkurzonym sąsiadem o 2 w nocy?
+P | Gdyby nasza ekipa miała założyć wspólny biznes, po ilu dniach byśmy zbankrutowali i przez kogo?
+P | Kto przy tym stole najlepiej sprawdziłby się jako tajny agent, a kto zdradziłby wszystko w 5 minut?
+P | Gdybyś musiał z jedną osobą z pokoju uciekać przed zombie na rowerze tandemie, kogo byś posadził z tyłu?
+P | Kto z nas najprawdopodobniej zgubiłby paszport jeszcze przed wejściem na lotnisko?
+P | Gdyby ktoś nakręcił z ukrytej kamery nasz ostatni miesiąc spotkań, jaką kategorię wiekową dostałby ten film?
+P | Kogo z tego pokoju poprosiłbyś o pomoc w ukryciu wielkiego problemu o 3 nad ranem bez zadawania pytań?
+P | Kto z naszej grupy jako pierwszy zasnąłby na ważnym spotkaniu albo na koncercie?
+P | Gdybyśmy wylądowali razem w teleturnieju drużynowym, w jakiej kategorii rozbilibyśmy bank, a w jakiej byłby wstyd?
+P | Czy zdarzyło Ci się kiedyś pomyśleć o kimś z tej grupy zupełnie źle na początku, a potem zmienić zdanie o 180 stopni?
+P | Jaki dziwny przesąd albo uprzedzenie do pewnego typu ludzi masz, mimo że wiesz, że to trochę bez sensu?
+P | Po jakim jednym szczególe w zachowaniu obcej osoby od razu wiesz, że się nie dogadacie?
+P | Czy zdarzyło Ci się kiedyś śmiać z cudzej wpadki tak mocno, że sam sekundę później zaliczyłeś glebę?
+P | Jaka była najbardziej komiczna plotka, jaką kiedykolwiek słyszałeś na swój własny temat?
+P | Czy powiedziałeś kiedyś coś o kimś za jego plecami, nie zauważając, że ta osoba stoi metr dalej?
+P | Jakie najbardziej nietypowe wrażenie potrafisz robić na rodzicach swoich znajomych?
+P | Czy potrafisz udawać absolutny zachwyt, kiedy ktoś pokazuje Ci coś, co w ogóle Cię nie interesuje?
+P | Jaka była najbardziej niezręczna cisza, w jakiej kiedykolwiek utknąłeś z drugą osobą?
+P | Kogo z tego pokoju najtrudniej jest rozczytać, kiedy ma kamienną twarz?
+P | Jaką najbardziej spontaniczną i nieprzemyślaną decyzję podjąłeś w ostatnim roku?
+P | Co zrobiłeś kiedyś „dla beki”, a potem wyszło z tego coś niespodziewanie poważnego?
+P | Jaka była Twoja najbardziej spektakularna wpadka w kuchni, na siłowni albo na imprezie?
+P | Czy zdarzyło Ci się kiedyś zgubić telefon, portfel albo klucze na imprezie i szukać ich w panice?
+P | Jaki dziwny talent imprezowy posiadasz, o którym większość osób tutaj nie ma pojęcia?
+P | Czy zrobiłeś kiedyś coś głupiego tylko dlatego, że ktoś powiedział „nie dasz rady”?
+P | Jaka była najdroższa głupota, na jaką wydałeś pieniądze pod wpływem chwili?
+P | Czy zdarzyło Ci się kiedyś wsiąść do złego autobusu lub pociągu i zorientować się dwa miasta dalej?
+P | Jaki był najbardziej absurdalny powód, dla którego pokłóciłeś się kiedyś ze znajomym?
+P | Co ze swoich dawnych decyzji dzisiaj wspominasz z hasłem „jakim cudem ja to przeżyłem”?
+P | Której rzeczy nigdy nie wybaczyłbyś bliskiemu znajomemu, nawet gdyby bardzo przepraszał?
+P | Czy kryłeś kiedyś kolegę lub koleżankę przed rodzicami albo drugą połówką? Jak poszło?
+P | Czy zdarzyło Ci się kiedyś wystawić kogoś na spotkanie w ostatniej chwili ze zwykłego lenistwa?
+P | Jaka była największa przysługa, jaką kiedykolwiek zrobiłeś dla przyjaciela w kryzysowej sytuacji?
+P | Czy powiedziałbyś szczerze {cel}, gdyby jego nowy pomysł albo fryzura wyglądały tragicznie?
+P | Czy kiedykolwiek przyjaźniłeś się z kimś głównie przez przypadek, a potem okazało się, że to świetna znajomość?
+P | Jak długo potrafisz się na kogoś boczyć, zanim sam się złamiesz i napiszesz?
+P | Czy zdarzyło Ci się kiedyś nie zaprosić kogoś na spotkanie, a potem wpaść na tę osobę na mieście tego samego dnia?
+P | Gdybyś musiał zdradzić jeden nieszkodliwy, zabawny fakt o osobie po Twojej lewej, co by to było?
+P | Jaka jest jedna niepisana zasada w naszej paczce, której absolutnie każdy powinien przestrzegać?
+P | Jaki jest Twój największy „red flag” u potencjalnej sympatii, który natychmiast skreśla znajomość?
+P | Jaki jest Twój własny mały „red flag”, przed którym uczciwie ostrzegłbyś nowe osoby?
+P | Co jest najbardziej przereklamowaną rzeczą, jaką ludzie robią na randkach?
+P | Jaka jedna mała rzecz u innej osoby potrafi błyskawicznie zrobić na Tobie świetne wrażenie?
+P | Czy uważasz, że przyjaźń z byłą sympatią naprawdę działa, czy zawsze kończy się dramą?
+P | Wolisz, żeby ktoś był do bólu szczery, czy żeby czasem delikatnie owinął prawdę w bawełnę?
+P | Jaki jest najdziwniejszy „ick” (rzecz, która natychmiast zniechęca), jaki kiedykolwiek poczułeś wobec kogoś?
+P | Czy sprawdzasz znajomym ich nowe sympatie w internecie niczym prywatny detektyw?
+P | Czy dałbyś drugą szansę osobie, która raz poważnie zawiodła Twoje zaufanie?
+P | Jakie pytanie zadałbyś komuś na pierwszej randce, żeby w minutę sprawdzić, czy nadajecie na tych samych falach?
+P | Jak oceniasz swoje umiejętności taneczne w skali od 1 do 10 i kiedy ostatnio to udowadniałeś?
+P | Jaki kawałek z Twojej playlisty musiałbyś natychmiast przełączyć, gdybyś podłączył telefon do głośnika na domówce?
+P | Wolisz głośną imprezę w klubie pełnym ludzi czy dobrą domówkę w sprawdzonym składzie?
+P | Jakim typem imprezowicza jesteś: DJ-em, głównym kucharzem, fotografem czy filozofem w kuchni o 2 w nocy?
+P | Czy zdarzyło Ci się kiedyś porwać mikrofon na karaoke i kompletnie nie znać tekstu zwrotki?
+P | Jaki gatunek muzyki potrafi Cię skutecznie wygonić z każdej imprezy?
+P | Gdybyś miał puścić jeden utwór, który ma rozkręcić umierającą domówkę w 30 sekund, co byś włączył?
+P | Czy zdarzyło Ci się kiedyś tańczyć solo w pokoju przed lustrem i zostać nakrytym przez kogoś z rodziny?
+P | Jaką najdziwniejszą rzecz widziałeś kiedyś na koncercie, festiwalu albo w klubie?
+P | O której godzinie zazwyczaj włącza Ci się tryb „dobra, ja się zawijam do domu”?
+P | Wolisz, żeby wszyscy znajomi znali Twoje hasło do telefonu czy całą Twoją historię wyszukiwania z ostatniego roku?
+P | Wolisz przez tydzień mówić głośno wszystko, co akurat pomyślisz, czy przez miesiąc nie móc wyjść z domu po 18:00?
+P | Wolisz przypadkiem wysłać żenującą wiadomość do szefa/nauczyciela czy na główną grupę rodzinną?
+P | Wolisz na każdej imprezie być odpowiedzialnym za muzykę pod groźbą krytyki czy zawsze sprzątać następnego dnia?
+P | Wolisz przez rok nosić ubrania wybierane wyłącznie przez {cel} czy dać mu pełną kontrolę nad swoją fryzurą raz na rok?
+P | Wolisz nigdy więcej nie móc kłamać nawet w błahych sprawach czy od razu słyszeć, kiedy kłamie każdy inny?
+P | Wolisz utknąć na 12 godzin w pociągu bez internetu z nielubianym znajomym czy przespać własne urodziny?
+P | Wolisz, żeby w internecie wypłynęło Twoje najgorsze zdjęcie z podstawówki czy nagranie jak śpiewasz w łazience?
+P | Wolisz mieć gwarancję wygranej w każdej kłótni czy zawsze wiedzieć, co ludzie mówią o Tobie, gdy wychodzisz?
+P | Wolisz stracić cały kontakt ze znajomymi na miesiąc czy przez tydzień wszędzie chodzić w kostiumie banana?
+P | Jaka Twoja niepopularna opinia wywołałaby natychmiastową kłótnię przy tym stole?
+P | Która bardzo popularna tradycja albo moda społeczna jest według Ciebie kompletnie bez sensu?
+P | Czy uważasz, że lepiej żałować, że się coś głupiego zrobiło, czy że się stchórzyło i nie spróbowało?
+P | Co według Ciebie jest dziś najbardziej sztuczne w tym, jak ludzie zachowują się na imprezach i w sieci?
+P | Który znany celebryta albo influencer działa Ci na nerwy samym pojawieniem się na ekranie?
+P | Jaką jedną rzecz w stylu życia naszego pokolenia uważasz za kompletnie przegiętą?
+P | Czy sądzisz, że pieniądze naprawdę nie dają szczęścia, czy to tylko tekst ludzi, którzy ich nie mają?
+P | Jaką jedną zasadę etykiety towarzyskiej najchętniej wyrzuciłbyś do kosza raz na zawsze?
+P | Czy według Ciebie lepiej mieć jedną bardzo szczerą kłótnię czy przemilczeć problem dla świętego spokoju?
+P | Co jest według Ciebie absolutnym szczytem obciachu, którego ludzie często sami nie widzą?
+P | Gdybyś mógł teraz zadać dowolne pytanie wybranej osobie z pokoju bez prawa do uników, kogo byś wybrał?
+P | Jaka była najbardziej losowa sytuacja w tym miesiącu, w której pomyślałeś „to jest jakiś symulator”?
+P | Gdyby dzisiejsza impreza miała dostać jedno hasło przewodnie, jak by brzmiało?
+P | Którą osobę przy tym stole najtrudniej byłoby przekonać do zrobienia wyzwania z poziomu Hardcore?
+P | Gdybyś musiał ocenić w skali 1–10 poziom swojego dzisiejszego nastawienia na chaos, ile dajesz?
+P | Czy jest coś, o czym myślałeś dzisiaj przed przyjściem tutaj, żeby absolutnie nikomu nie mówić?
+P | Jaka jedna cecha sprawia, że z tą ekipą zawsze dobrze spędzasz czas, nawet jeśli nic wielkiego się nie dzieje?
+P | Gdybyśmy za godzinę mieli nagle pojechać gdziekolwiek w Polskę bez pakowania, wsiadłbyś do auta?
+P | Jaką najbardziej absurdalną rzecz zapamiętasz z dzisiejszego spotkania, jeśli wszystko pójdzie po Twojej myśli?
+P | Kto przy tym stole zasługuje teraz na bonusowy szacunek za swoją ostatnią akcję lub odpowiedź?
+W | {gracz}, zamień się jednym elementem garderoby (np. bluzą, czapką, zegarkiem lub butem) z {cel} na 3 kolejne rundy.
+W | {gracz}, zamień się miejscem siedzenia z {cel} i przejmij jego sposób siedzenia przez kolejne 2 rundy.
+W | {gracz}, pozwól osobie {cel} wybrać Ci nową ksywkę — każdy przy stole musi się tak do Ciebie zwracać przez 4 rundy.
+W | {gracz}, przez 2 pełne rundy nie możesz używać słów „tak” ani „nie” — za każdą wpadkę robisz 5 przysiadów.
+W | {gracz}, aż do swojej następnej tury jesteś osobistym ochroniarzem {cel} i reagujesz poważnie na każdy gwałtowny ruch w pokoju.
+W | {gracz}, przez kolejne 2 rundy nie możesz dotknąć swojego telefonu — nawet jeśli przyjdzie powiadomienie.
+W | {gracz}, przez najbliższe 3 rundy musisz kończyć każdą swoją wypowiedź słowami „...i tego się trzymajmy, wariacie”.
+W | {gracz}, aż do swojej kolejnej tury musisz stać, za każdym razem gdy ktokolwiek w pokoju się zaśmieje.
+W | {gracz}, przez 2 pełne rundy mów o sobie wyłącznie w liczbie mnogiej jak król („My uważamy, że...”).
+W | {gracz}, zamień się z {cel} kubkiem albo miejscem przy stole i przez 2 rundy zgadzaj się absolutnie ze wszystkim, co ta osoba powie.
 W | {gracz}, przeczytaj na głos ostatnią wysłaną przez siebie wiadomość na Messengerze lub WhatsAppie (bez zdradzania odbiorcy).
-W | [30s] {gracz}, przekonaj wszystkich jak rasowy sprzedawca, dlaczego {cel} powinien zostać szefem NASA.
-W | {gracz}, pozwól osobie {cel} wybrać Ci nową ksywkę — każdy musi się tak do Ciebie zwracać przez kolejne 4 rundy.
+W | {gracz}, pokaż grupie 3. zdjęcie od końca w swojej galerii telefonu (jeśli jest prywatne, pokaż 5. albo weź karne 10 przysiadów).
+W | {gracz}, wyślij do znajomego spoza pokoju krótką wiadomość „Muszę Ci coś potem powiedzieć, ale nie panikuj” i po minucie napisz, że to gra.
+W | {gracz}, otwórz kalkulator w telefonie, wpisz losową dużą liczbę i przekonaj wszystkich w 15 sekund, że to stan Twojego konta.
+W | {gracz}, pokaż grupie pierwszą osobę, która wyskakuje w podpowiedziach, kiedy klikniesz „Udostępnij” na losowym filmiku.
+W | {gracz}, wyślij głosówkę do znajomego spoza pokoju z tekstem wymyślonym wspólnie przez grupę (bez obrażania nikogo!).
+W | {gracz}, przeczytaj na głos ostatnią notatkę zapisaną w aplikacji Notatki w telefonie.
+W | {gracz}, pozwól osobie {cel} wpisać jedno bezpieczne hasło w wyszukiwarce Twojego YouTube'a i sprawdźcie, co wyskoczy jako pierwsze.
+W | {gracz}, pokaż grupie swoje 3 najczęściej używane aplikacje z ostatniego tygodnia wraz z liczbą godzin.
+W | {gracz}, napisz na czacie grupowym ze znajomymi samo „Słuchajcie, mam genialny pomysł...” i nie odpisuj przez 3 minuty.
 W | [20s] {gracz}, wymień 7 wymówek, dlaczego spóźniłeś się 3 godziny na własny ślub.
-W | {gracz}, odegraj bez słów scenkę, w której próbujesz wyjaśnić policjantowi, dlaczego masz w bagażniku żywą lamę.
-W | {gracz}, od teraz przez 2 pełne rundy nie możesz używać słów „tak” i „nie” — za każdą wpadkę robisz 5 przysiadów.
-W | {gracz}, zadzwoń albo wyślij głosówkę do znajomego spoza pokoju z tekstem wymyślonym wspólnie przez grupę (bez obrażania!).
-W | [30s] {gracz}, zrób 15 przysiadów albo 10 pompek — wybiera {cel}.
-W | {gracz}, naśladuj sposób mówienia i gestykulację {cel} przez całą następną rundę.
+W | [30s] {gracz}, wymień 10 powodów, dlaczego policjant nie powinien wypisywać Ci mandatu za jazdę na wózku sklepowym.
+W | [15s] {gracz}, wymień 6 rzeczy, których nigdy nie powinieneś mówić podczas kolacji u rodziców swojej sympatii.
+W | [20s] {gracz}, wymień 8 rzeczy, które można kupić na stacji benzynowej o 3 nad ranem, żeby kasjer dziwnie na Ciebie patrzył.
+W | [20s] {gracz}, wymień 7 fatalnych prezentów na 18. urodziny.
+W | [15s] {gracz}, rzuć 5 najbardziej żenujących tekstów na podryw w pełnym skupieniu.
+W | [30s] {gracz}, wymień 10 rzeczy, które zepsują każdą imprezę w mniej niż minutę.
+W | [20s] {gracz}, wymień 6 zawodów, w których absolutnie nie chciałbyś, żeby pracował {cel}.
+W | [15s] {gracz}, wymień 5 rzeczy, które absolutnie nie nadają się jako zastępstwo dla papieru toaletowego.
+W | [20s] {gracz}, powiedz 8 słów kojarzących się z imprezą bez zająknięcia i bez używania litery „a”.
+W | {gracz}, naśladuj sposób mówienia, miny i gestykulację {cel} przez całą następną rundę.
+W | [20s] {gracz}, odegraj parodię tego, jak {cel} zachowuje się, kiedy rano zaspał i ma 3 minuty na wyjście z domu.
+W | [20s] {gracz}, zagraj osobę po Twojej prawej w momencie, gdy właśnie wygrała w totolotka.
+W | [30s] {gracz}, odegraj scenkę: jesteś spóźniony na imprezę, witasz się ze wszystkimi po kolei, ale każdemu mówisz złe imię.
+W | [20s] {gracz}, udawaj osobę po Twojej lewej podczas zamawiania kebaba o 2 w nocy.
+W | [30s] {gracz}, wciel się w {cel} odpowiadającego na trudne pytania na konferencji prasowej po wielkiej aferze.
+W | [20s] {gracz}, odegraj z przesadą, jak według Ciebie tańczy {cel}, kiedy nikt nie patrzy.
+W | [20s] {gracz}, powiedz trzy zdania tonem i z ulubionymi powiedzonkami osoby siedzącej naprzeciwko Ciebie.
+W | [30s] {gracz}, pokaż bez słów, jak każdy z obecnych przy stole (minimum 3 osoby) reaguje, kiedy widzi pająka.
+W | [20s] {gracz}, wciel się w przesadnego DJ-a weselnego i zapowiedz następną kartę dla {cel}.
+W | [20s] {gracz}, zatańcz 20 sekund bez żadnej muzyki — pełne zaangażowanie, jakby klub pękał w szwach.
+W | [20s] {gracz}, zaśpiewaj głośno refren dowolnej piosenki disco polo albo hitu z radia z pełną dramą i gestykulacją.
+W | [30s] {gracz}, {cel} wybiera znaną piosenkę i puszcza ją z telefonu — robisz do niej profesjonalny playback jak na teledysku.
+W | [20s] {gracz}, wykonaj najbardziej kiczowaty taniec rodem z lat 80. na środku pokoju.
+W | [15s] {gracz}, zaśpiewaj fragment „Sto lat” głosem wokalisty metalowego albo rapera.
+W | [20s] {gracz}, zatańcz „kaczuszki” albo „makarenę” z kompletnie kamienną, poważną twarzą.
+W | [30s] {gracz}, wymyśl i zarapuj 4 wersy o tym, jak świetna (albo szalona) jest dzisiejsza ekipa.
+W | [15s] {gracz}, udawaj, że grasz solówkę życia na niewidzialnej gitarze elektrycznej na kolanach.
+W | [20s] {gracz}, zrób dramatyczny taniec współczesny ilustrujący zdanie: „Zgubiłem ładowarkę przy 1% baterii”.
+W | [20s] {gracz}, zaśpiewaj w duecie z {cel} refren dowolnej znanej piosenki — kto pomyli tekst, robi 5 przysiadów.
+W | [30s] {gracz}, zrób 15 przysiadów albo 10 pompek — to, co wybierzesz, zatwierdza {cel}.
+W | [20s] {gracz}, utrzymaj pozycję „deski” (plank) do końca odliczania, opowiadając w tym czasie, co jadłeś na śniadanie.
+W | {gracz}, przejdź przez cały pokój jak model na pokazie mody w Mediolanie i zrób efektowny obrót na końcu.
+W | [15s] {gracz}, zrób 12 pajacyków, krzycząc przy każdym parzystym skoku imię innej osoby z pokoju.
+W | {gracz}, przejdź z jednego końca pokoju na drugi, robiąc wielkie kroki jak skradający się złodziej z kreskówki.
+W | {gracz}, stań pod ścianą w pozycji „krzesełka” (oparty plecami o ścianę) przez 20 sekund, trzymając ręce w górze.
+W | {gracz}, spróbuj obrócić się szybko 5 razy wokół własnej osi, a potem przejść prosto 3 metry jak po linii.
+W | [15s] {gracz}, zrób tyle szybkich przysiadów, ile zdołasz — każdy przysiad liczy na głos {cel}.
+W | {gracz}, zrób mostek, jaskółkę albo dowolną efektowną pozę akrobatyczną na miarę swoich możliwości i wytrzymaj 5 sekund.
+W | {gracz}, usiądź na podłodze, załóż ręce za głowę i wstań bez użycia dłoni.
+W | [20s] {gracz}, zrób lekki, żartobliwy „roast” osoby {cel} — dwa zabawne docinki, a na koniec szczery komplement.
+W | [30s] {gracz}, przekonaj wszystkich jak rasowy sprzedawca, dlaczego {cel} powinien zostać szefem NASA.
+W | [20s] {gracz}, wymień 3 zabawne powody, dla których nikomu nie opłaca się pożyczać pieniędzy osobie siedzącej po Twojej lewej.
+W | [20s] {gracz}, wygłoś przesadny, wzruszający toast na cześć {cel}, jakby ta osoba właśnie wracała z misji na Marsie.
+W | [30s] {gracz}, oceń styl ubioru każdego przy stole po jednym słowie niczym bezlitosny juror z programu o modzie.
+W | [20s] {gracz}, zrób szybki „roast” samego siebie — powiedz głośno 3 śmieszne rzeczy, z których sam się śmiejesz.
+W | [30s] {gracz}, wymyśl i wygłoś krótką laudację wręczając {cel} wyimaginowaną nagrodę „Złotego Ziemniaka” za dzisiejszy dzień.
+W | [20s] {gracz}, wyjaśnij grupie z powagą, dlaczego {cel} ma zadatki na głównego złoczyńcę w filmie o Bondzie.
+W | [20s] {gracz}, pochwal osobę po Twojej prawej tak przesadnie i teatralnie, aż sama zacznie się śmiać.
+W | [30s] {gracz}, przygotuj krótką reklamę matrymonialną dla {cel} — same zalety plus jeden zabawny haczyk drobnym druczkiem.
+W | [30s] {gracz}, odegraj bez słów scenkę, w której próbujesz wyjaśnić policjantowi, dlaczego masz w bagażniku żywą lamę.
+W | [30s] {gracz}, odegraj w locie dramatyczną scenę zerwania z… własnym telefonem, który za dużo razy się rozładował.
+W | [20s] {gracz}, zagraj człowieka, który wchodzi na elegancki bankiet i nagle orientuje się, że ma na sobie różne buty.
+W | [30s] {gracz}, odegraj rozmowę z infolinią, na której próbujesz złożyć reklamację na dzisiejszą pogodę.
+W | [20s] {gracz}, pokaż bez słów, jak wracasz po cichu do domu o 4 rano i nagle wdeptujesz w klocek Lego.
+W | [30s] {gracz}, odegraj dramatyczną scenę z telenoweli, w której oskarżasz {cel} o zjedzenie ostatniego kawałka pizzy.
+W | [20s] {gracz}, wciel się w bramkarza w ekskluzywnym klubie i wpuść (lub odrzuć) osobę {cel} z absurdalnego powodu.
+W | [30s] {gracz}, odegraj osobę, która przyszła na rozmowę o pracę w banku, ale pomyliła pomieszczenia z castingiem do cyrku.
+W | [20s] {gracz}, udawaj, że jesteś w filmie akcji i rozbrajasz bombę z zegarem, ale nie wiesz, który kabel przeciąć.
+W | [30s] {gracz}, odegraj paranoiczną scenę, w której przekazujesz {cel} zwykły długopis jak tajną walizkę szpiegowską.
+W | [20s] {gracz} i {cel}, stańcie naprzeciwko siebie i zróbcie pojedynek na najgorszy tekst na podryw — grupa głosuje, kto wygrał.
+W | [20s] {gracz} i {cel}, rozegrajcie szybki pojedynek w „kamień, papier, nożyce” do dwóch wygranych — przegrany robi 8 przysiadów.
+W | [30s] {gracz} i {cel}, macie pół minuty, żeby wymyślić i zatańczyć wspólny 5-sekundowy układ do wyimaginowanego TikToka.
+W | [20s] {gracz} i {cel}, patrzcie sobie prosto w oczy i mówcie na zmianę komplementy — kto pierwszy się zaśmieje, przegrywa.
+W | [30s] {gracz} i {cel}, odegrajcie krótką kłótnię starego małżeństwa o to, kto zostawił pusty karton po mleku w lodówce.
+W | {gracz} i {cel}, stańcie plecami do siebie i spróbujcie usiąść na podłodze, a potem razem wstać, zapierając się plecami.
+W | [20s] {gracz} i {cel}, wymieńcie się dowolnym drobnym przedmiotem i przez 10 sekund zachwycajcie się nim jak milionerzy na aukcji.
+W | [30s] {gracz}, stań za {cel} i poruszaj rękami jako „jego ręce”, podczas gdy {cel} tłumaczy grupie, jak zrobić idealną jajecznicę.
+W | {gracz} i {cel}, zróbcie razem najbardziej dramatyczne, filmowe zdjęcie (albo pozę) rodem z plakatu filmu akcji.
+W | [20s] {gracz} i {cel}, powiedzcie jednocześnie po trzy rzeczy, które lubicie — jeśli choć jedna się pokryje, przybijacie podwójną piątkę!
+W | {gracz}, rzuć hasło „Kto z nas najprędzej...” (wymyśl dowolny śmieszny finał) — na trzy-cztery wszyscy wskazują jedną osobę palcem.
+W | [30s] {gracz}, poprowadź błyskawiczną rundę „Nigdy przenigdy” — rzuć 3 hasła, a kto to robił, podnosi rękę.
+W | {gracz}, wymyśl kategorię (np. marki napojów, seriale) — idziecie po kolei wokół stołu, kto się zatnie, robi minę wybraną przez Ciebie.
+W | {gracz}, ogłoś zasadę „Podłoga to lawa!” za 3 sekundy — ostatnia osoba, która oderwie stopy od podłogi, klaszcze 10 razy.
+W | [20s] {gracz}, rzuć szybkie „Prawda czy fałsz” o sobie — kto ze stołu źle zgadnie, musi powiedzieć Ci komplement.
+W | {gracz}, wybierz dwie osoby ze stołu i zadaj im wspólne szybkie pytanie „Kto z Was częściej...?” — muszą odpowiedzieć naraz.
+W | [30s] {gracz}, zagraj z całym stołem w „Kuba mówi” (4 szybkie komendy) — kto się pomyli, przegrywa rundę.
+W | {gracz}, zarządzasz zmianę miejsc: na hasło „START” każdy oprócz Ciebie musi w 5 sekund usiąść na innym krześle lub miejscu.
+W | {gracz}, wyznacz jedną osobę jako sędziego, a potem wszyscy oprócz sędziego robią w 3 sekundy pozę posągu — wygrywa najlepsza rzeźba.
+W | {gracz}, wymyśl jedno słowo-klucz na najbliższą rundę — za każdym razem, gdy padnie, cały stół musi jednocześnie podnieść ręce w górę.
+W | {gracz}, przez całą kolejną minutę mów tak, jakbyś miał strasznie zatkany nos i próbował brzmieć bardzo profesjonalnie.
+W | {gracz}, do swojej następnej tury mów wyłącznie szeptem, jak w bibliotece, nawet jeśli coś jest bardzo śmieszne.
+W | [20s] {gracz}, opowiedz krótko swój wczorajszy dzień, nie używając ani razu litery „r”.
+W | {gracz}, przez dwie rundy zaczynaj każde swoje zdanie od dramatycznego „Słuchajcie uważnie, bo powiem to tylko raz...”.
+W | [20s] {gracz}, przeczytaj dowolny opis z etykiety na stole głosem zdenerwowanego trenera piłkarskiego w przerwie meczu.
+W | {gracz}, do kolejnej swojej kolejki mów z maksymalnym opóźnieniem — rób 2 sekundy przerwy między każdym słowem.
+W | [20s] {gracz}, powiedz 3 zdania o dzisiejszej imprezie, zastępując wszystkie czasowniki słowem „smerfować”.
+W | {gracz}, przez 2 pełne rundy mów jak podekscytowany sprzedawca z telezakupów Mango.
+W | [15s] {gracz}, wypowiedz płynnie zdanie „Król Karol kupił królowej Karolinie korale koloru koralowego” dwa razy pod rząd.
+W | {gracz}, przez najbliższą rundę każdą swoją wypowiedź musisz wyśpiewać zamiast normalnie powiedzieć.
+W | [30s] {gracz}, przeprowadź błyskawiczny proces sądowy przeciwko {cel} — oskarż go o kradzież dobrego humoru i wygłoś mowę końcową.
+W | [30s] {gracz}, obroń w sądzie osobę po Twojej lewej, którą rzekomo przyłapano na kradzieży 40 kg bananów z marketu.
+W | [30s] {gracz}, przekonaj stół w 30 sekund, dlaczego od jutra wszyscy powinniśmy poruszać się po mieście wyłącznie na hulajnogach.
+W | [30s] {gracz}, wygłoś spiskową teorię, że {cel} tak naprawdę przyleciał tutaj z roku 2099, i podaj 3 „dowody”.
+W | [20s] {gracz}, wytłumacz grupie z kamienną twarzą, dlaczego spanie do 14:00 to w rzeczywistości oznaka geniuszu.
+W | [30s] {gracz}, spróbuj wybronić się z absurdalnego zarzutu wymyślonego w 5 sekund przez {cel}.
+W | [20s] {gracz}, udowodnij wszystkim, że hot-dog to w rzeczywistości kanapka (albo broń przeciwnej tezy).
+W | [30s] {gracz}, wygłoś oficjalne oświadczenie prasowe z przeprosinami za to, że zawsze zjadasz najlepsze kawałki pizzy.
+W | [20s] {gracz}, uzasadnij w 3 punktach, dlaczego to właśnie Ty powinieneś zarządzać muzyką na każdej kolejnej imprezie.
+W | [30s] {gracz}, przekonaj grupę, że największym problemem współczesnego świata są zbyt krótkie kable do ładowarek.
+W | [20s] {gracz}, zrób najbardziej przekonującą minę człowieka, który właśnie zjadł całą cytrynę naraz, i wytrzymaj 10 sekund.
+W | [20s] {gracz}, reszta ekipy ma 20 sekund, żeby Cię rozśmieszyć bez dotykania — jeśli nie pękniesz, zgarniasz szacunek stołu.
+W | {gracz}, spróbuj wyrecytować tabliczkę mnożenia przez 7 z najbardziej przerażoną miną, jaką potrafisz zrobić.
+W | [15s] {gracz}, naśladuj minami po kolei 5 losowych emoji wybranych przez {cel}.
+W | {gracz}, uśmiechaj się ekstremalnie szeroko jak ze zdjęcia do reklamy pasty do zębów przez całą następną turę.
+W | [20s] {gracz}, spróbuj powstrzymać śmiech, kiedy {cel} opowiada Ci najbardziej suchy żart, jaki zna.
+W | {gracz}, spójrz podejrzliwie na każdą osobę przy stole po kolei, mrużąc oczy, jakbyś wiedział o czymś strasznym.
+W | [15s] {gracz}, zrób najbardziej dramatyczną „minę zdrady” z filmu akcji, patrząc prosto na {cel}.
+W | {gracz}, spróbuj puścić zalotne oczko obiema powiekami na zmianę tak szybko, jak potrafisz.
+W | [15s] {gracz}, trzymaj pełną powagę, podczas gdy mówisz na głos najbardziej absurdalny komplement dla własnych butów.
+W | [30s] {gracz}, wymyśl na poczekaniu nową, absurdalną grę imprezową z użyciem kubka i wytłumacz jej zasady.
+W | [30s] {gracz}, opowiedz w 30 sekund najbardziej szaloną zmyśloną historię o tym, dlaczego spóźniłeś się dzisiaj na spotkanie.
+W | [20s] {gracz}, wymyśl trzy nowe tytuły polskich komedii romantycznych, w których główną parę grają dwie losowe rzeczy ze stołu.
+W | [30s] {gracz}, zrób krótką relację reporterską na żywo z miejsca zdarzenia pod tytułem „Ktoś rozlał napój na dywan”.
+W | [20s] {gracz}, wymyśl dla każdego gracza w tym pokoju jednoosobową ksywkę gangsterską.
+W | [30s] {gracz}, stwórz na żywo zwiastun filmu grozy dziejącego się w lokalnym sklepie spożywczym tuż przed zamknięciem.
+W | [20s] {gracz}, wymyśl najgorsze możliwe hasło reklamowe dla biura podróży i wypowiedz je jak profesjonalny lektor.
+W | [30s] {gracz}, przepowiedz przyszłość {cel} na najbliższy weekend, wróżąc mu z kształtu dowolnego przedmiotu ze stołu.
+W | [20s] {gracz}, wymyśl 3 nowe, kompletnie szalone zasady, które mogłyby obowiązywać na szkolnych albo firmowych imprezach.
+W | [30s] {gracz}, opisz osobę po Twojej prawej tak, jakby była legendarnym bossem z gry wideo (z podaniem jej słabego punktu).
+W | {gracz}, załóż na głowę dowolny bezpieczny przedmiot z pokoju (np. czapkę, kaptur tył na przód lub chusteczkę) jako koronę na 2 rundy.
+W | {gracz}, weź najbliższy przedmiot ze stołu i zaprezentuj go grupie niczym hostessa w teleturnieju pokazująca główną nagrodę.
+W | [20s] {gracz}, zbuduj najwyższą możliwą wieżę z 4 bezpiecznych przedmiotów w zasięgu ręki bez jej przewrócenia.
+W | {gracz}, zrób rundkę wokół stołu, zbijając z każdym inny, wymyślony na bieżąco rodzaj przywitania.
+W | {gracz}, wybierz dowolny przedmiot z pokoju i przez 15 sekund rozmawiaj z nim jak ze swoim najlepszym kumplem po latach.
+W | [15s] {gracz}, znajdź i dotknij w pokoju 4 różnych przedmiotów z czterech różnych materiałów (np. drewno, metal, szkło, tkanina).
+W | {gracz}, połóż telefon na środku stołu i wykonaj wokół niego krótki, uroczysty taniec deszczu.
+W | {gracz}, użyj dowolnego przedmiotu jako gitary albo mikrofonu i daj 10-sekundowy koncert na środku pokoju.
+W | {gracz}, usiądź na podłodze po turecku i przez jedną rundę obserwuj wszystkich z dołu jak tajemniczy mistrz sztuk walki.
+W | {gracz}, zamień dowolną poduszkę albo bluzę w pelerynę superbohatera i wygłoś krótkie hasło ratowania imprezy.
+W | {gracz}, zgadnij, ile dokładnie aplikacji ma obecnie zainstalowanych na ekranie głównym {cel} (błąd do 3 = wygrywasz!).
+W | {gracz}, odwróć się plecami do reszty — jedna osoba powie krótkie „Halo” zmienionym głosem, a Ty musisz zgadnąć, kto to był.
+W | {gracz}, spróbuj z zamkniętymi oczami odgadnąć przedmiot, który {cel} poda Ci do ręki (coś bezpiecznego ze stołu!).
+W | {gracz}, zgadnij ulubioną piosenkę albo ulubionego wykonawcę osoby po Twojej lewej (masz 3 strzały).
+W | {gracz}, wytypuj, ile dokładnie nieprzeczytanych wiadomości lub maili ma teraz w telefonie {cel} — sprawdźcie, jak blisko byłeś!
+W | {gracz}, zamknij oczy i podaj z pamięci dokładny kolor koszulki lub bluzy każdej osoby siedzącej przy stole.
+W | {gracz}, załóż się z {cel} o to, kto ma mniej procent baterii w telefonie — przegrany robi 5 przysiadów.
+W | {gracz}, zgadnij, która osoba w pokoju ma najdłuższy czas przed ekranem z wczoraj — sprawdźcie wyniki!
+W | [15s] {gracz}, spróbuj oszacować dokładnie 15 sekund w myślach z zamkniętymi oczami (ktoś mierzy czas — błąd do 2 sekund to wygrana!).
+W | {gracz}, wskaż osobę, która Twoim zdaniem jako ostatnia miała dziś w ręku coś słodkiego, i sprawdź, czy trafiłeś.
+W | {gracz}, zadzwoń do znajomego spoza pokoju i zapytaj śmiertelnie poważnie „Czy pamiętasz, gdzie zaparkowaliśmy czołg?”, potem od razu wyjaśnij, że to gra.
+W | {gracz}, nagraj na swój telefon (tylko do odsłuchania przy stole!) 10-sekundowe ogłoszenie parafialne o dzisiejszej imprezie i puść je na głośnik.
+W | {gracz}, wyjdź na 5 sekund za drzwi pokoju i wejdź z powrotem jak gwiazda rocka witająca stutysięczny stadion.
+W | {gracz}, wyślij losową samą emotkę 🦆 do trzeciej osoby z ostatnich czatów i przeczytaj na głos, jak odpisze.
+W | {gracz}, stań na środku i przedstaw każdą osobę z pokoju tak, jakbyście właśnie zaczynali transmisję na żywo dla miliona widzów.
+W | {gracz}, otwórz dowolny profil znajomego lub publiczny post i przeczytaj pierwszy lepszy komentarz z maksymalnym dramatyzmem.
+W | {gracz}, napisz w swoich notatkach krótką 3-zdaniową recenzję tej imprezy z oceną w gwiazdkach i przeczytaj ją głośno.
+W | {gracz}, poproś {cel} o podyktowanie 3 losowych słów i wpleć je naturalnie w krótką głosówkę do siebie samego, a potem puść grupie.
+W | {gracz}, wyślij na główny czat tej ekipy (albo powiedz do kamery) oficjalne oświadczenie, że od dzisiaj przejmujesz rolę króla parkietu.
+W | {gracz}, poproś osobę po Twojej prawej o ustawienie Ci dowolnego bezpiecznego zdjęcia z internetu jako podglądu na ekranie na 1 minutę i zrób mu recenzję.
+W | [20s] {gracz}, wciel się w bardzo zarozumiałego celebrytę, który właśnie obraził się na obsługę za zbyt zimną wodę.
+W | [20s] {gracz}, odegraj paparazzi, który przez 20 sekund biega wokół {cel} robiąc wyimaginowane zdjęcia i wykrzykując pytania.
+W | [30s] {gracz}, zagraj prezentera gali wręczenia nagród i ogłoś zwycięzcę w kategorii „Największy śpioch roku” spośród obecnych.
+W | [20s] {gracz}, wciel się w trenera motywacyjnego z internetu i sprzedaj grupie swój kurs „Jak wstawać o 4 rano”.
+W | [30s] {gracz}, odegraj kelnera w pięciogwiazdkowej restauracji, który z wyższością serwuje {cel} zwykły kubek lub szklankę.
+W | [20s] {gracz}, zagraj spóźnionego ucznia tłumaczącego nauczycielowi, dlaczego pies zjadł mu nie tylko zeszyt, ale i cały plecak.
+W | [30s] {gracz}, wciel się w komentatora gali freak-fightowej i zapowiedz wyimaginowaną walkę {cel} przeciwko wielkiej gęsi.
+W | [20s] {gracz}, odegraj DJ-a, któremu na sekundę przed dropem wyłączył się prąd na całym festiwalu.
+W | [30s] {gracz}, zagraj agenta nieruchomości próbującego sprzedać ten pokój jako „luksusowy penthouse z widokiem na ocean”.
+W | [20s] {gracz}, wciel się w wkurzonego reżysera filmowego i popraw postawę siedzenia u trzech wybranych osób przy stole.
+W | [15s] {gracz}, dotknij kolejno czterech rogów tego pokoju i wróć na swoje miejsce, zanim skończy się czas!
+W | [15s] {gracz}, powiedz 5 rymów do imienia {cel} (mogą być kompletnie zmyślone i absurdalne) przed końcem stopera.
+W | [20s] {gracz}, wymień 10 polskich miast bez zająknięcia i bez powtarzania — na koniec krzyknij „BINGO!”.
+W | [15s] {gracz}, zrób po kolei 3 pompki, 3 przysiady i 3 wyskoki w miejscu, zanim upłynie czas.
+W | [20s] {gracz}, klaszcz w dłonie równo 30 razy, wykrzykując przy co piątym klaśnięciu nazwę jakiegoś owocu.
+W | [15s] {gracz}, zbij piątkę z absolutnie każdą osobą w pokoju i wróć na miejsce przed końcem czasu.
+W | [20s] {gracz}, wymień 8 rzeczy znajdujących się obecnie w tym pomieszczeniu, używając wyłącznie angielskich słów.
+W | [15s] {gracz}, wypowiedz alfabet od A do P bez pomyłki, stojąc przez cały czas na jednej nodze.
+W | [20s] {gracz}, wymyśl i wykrzycz 4 różne okrzyki bojowe, z którymi ruszyłbyś na kolejkę do kasy w Biedronce.
+W | [15s] {gracz}, zmień wyraz twarzy dokładnie 6 razy na 6 skrajnie różnych emocji — grupa liczy na głos!
+W | {gracz}, wybierz dowolną osobę przy stole — teraz ona musi przez jedną rundę mówić jak robot razem z Tobą.
+W | {gracz}, zarządzasz szybki toast całego stołu za najbardziej losową rzecz, na jaką teraz spojrzysz.
+W | {gracz}, przekaż to wyzwanie osobie {cel} — ale to Ty wybierasz, czy ma zrobić 10 przysiadów, czy zaśpiewać refren dowolnej piosenki!
+W | {gracz}, wybierz jedną piosenkę, która poleci w tle przez najbliższe 3 minuty — stół nie ma prawa narzekać.
+W | {gracz}, stwórz nową małą zasadę obowiązującą cały stół na 2 rundy (np. „przed każdym pytaniem trzeba klasnąć raz w dłonie”).
+W | {gracz}, wskaż dwie osoby, które muszą teraz zamienić się miejscami w ciągu 5 sekund.
+W | {gracz}, poproś każdą osobę przy stole o rzucenie jednego słowa, a potem ułóż z nich w 10 sekund jedno epickie zdanie.
+W | {gracz}, ogłoś głosowanie na „MVP dzisiejszego wieczoru” — zwycięzca dostaje owacje na stojąco od całej grupy.
+W | {gracz}, wykonaj wspólnie z całym stołem zsynchronizowaną „meksykańską falę” od lewej do prawej.
+W | {gracz}, masz kartę „Dzika Karta Imprezy” — wymyśl dowolne śmieszne, bezpieczne wyzwanie dla {cel} do zrobienia tu i teraz!
