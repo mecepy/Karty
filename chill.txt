@@ -1,0 +1,20 @@
+P | Jaki był najbardziej absurdalny zakup w Twoim życiu, którego wcale nie żałujesz?
+P | Gdybyś mógł na jeden dzień zamienić się życiem z kimś z tej ekipy, kogo byś wybrał?
+P | Jaka piosenka zawsze poprawia Ci humor, nawet jeśli wstydzisz się jej słuchać przy innych?
+P | Jaką najdziwniejszą wymówkę wymyśliłeś, żeby nie wyjść z domu?
+P | Co jest Twoim największym „guilty pleasure”, o którym mało kto wie?
+P | Gdybyś miał jutro wygrać milion złotych, jaka byłaby pierwsza rzecz, którą kupisz?
+P | Który film albo serial mógłbyś oglądać w kółko bez znudzenia?
+P | Jaką najbardziej bezużyteczną umiejętność posiadasz?
+P | O czym myślisz najczęściej przed samym zaśnięciem?
+P | Jaka była Twoja największa wpadka w szkole lub w pracy?
+W | [30s] {gracz}, wymień 10 rzeczy, których absolutnie nie wolno powiedzieć na pierwszej randce.
+W | {gracz}, mów z przesadzonym akcentem wybranym przez {cel} aż do swojej następnej tury.
+W | [20s] {gracz}, wymyśl i wyrecytuj krótki slogan reklamowy dla przedmiotu, który trzyma albo ma najbliżej {cel}.
+W | {gracz}, zrób najdziwniejszą minę, jaką potrafisz, i wytrzymaj tak 10 sekund, podczas gdy wszyscy się na Ciebie patrzą.
+W | [30s] {gracz}, opisz film bez używania tytułu i nazwisk aktorów — reszta musi zgadnąć, co to za tytuł.
+W | {gracz}, powiedz szczerze po jednym miłym komplemencie osobie po Twojej lewej i po Twojej prawej.
+W | [15s] {gracz}, wymień 5 rzeczy, które zniknęłyby ze świata, gdybyś został prezydentem na jeden dzień.
+W | {gracz}, pokaż ostatnie zdjęcie zrobione aparatem w Twoim telefonie (nie mema!) i wyjaśnij jego historię.
+W | {gracz}, przybij piątkę z {cel} w najbardziej przesadny, filmowy sposób w zwolnionym tempie.
+W | [30s] {gracz}, zanuć znaną piosenkę wybraną przez siebie — jeśli nikt nie zgadnie, w następnej rundzie bierzesz wyzwanie.
