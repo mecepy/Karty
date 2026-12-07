@@ -1,20 +1,201 @@
-P | Jakie pierwsze wrażenie zrobił na Tobie {cel}, kiedy się poznaliście, i jak bardzo to się zmieniło?
-P | Jaką jedną rzecz w swoim charakterze najtrudniej Ci zaakceptować?
-P | Kiedy ostatnio poczułeś, że naprawdę jesteś z siebie dumny?
-P | Czy jest jakaś osoba z przeszłości, do której chciałbyś jeszcze kiedyś napisać, ale się wahasz?
-P | Czego boisz się najbardziej, jeśli chodzi o najbliższe 5 lat Twojego życia?
-P | Jaka cecha u innych ludzi potrafi natychmiast zepsuć Twoją sympatię do nich?
-P | Kiedy ostatni raz płakałeś albo byłeś bardzo blisko i co to wywołało?
-P | Czy kiedykolwiek zerwałeś z kimś kontakt bez wyjaśnienia? Żałujesz tego?
-P | Jaka była najtrudniejsza prawda o sobie, jaką usłyszałeś od kogoś bliskiego?
-P | Co cenisz najbardziej w przyjaźni z {cel}?
-P | Czy uważasz, że ludzie naprawdę mogą się zmienić, czy tylko lepiej się maskują?
-P | Jaki moment w Twoim życiu najbardziej Cię ukształtował jako człowieka?
-P | Czy ukrywasz czasem przed znajomymi, że masz gorszy okres, żeby nikomu nie przeszkadzać?
-P | Gdybyś mógł cofnąć się o 3 lata i dać sobie jedną krótką radę, jak by brzmiała?
-P | Czego najbardziej brakuje Ci teraz w codziennym życiu?
-W | {gracz}, powiedz na głos jedną rzecz, za którą dawno chciałeś komuś podziękować, ale nigdy tego nie zrobiłeś.
-W | {gracz}, spójrz w oczy {cel} przez 20 sekund bez śmiania się i powiedz jedną szczerą rzecz, którą w tej osobie podziwiasz.
-W | {gracz}, zdradź jedną opinię, o której wiesz, że większość ludzi przy stole się z nią nie zgodzi.
-W | [30s] {gracz}, opisz siebie w 3 zdaniach tak, jak opisałby Cię ktoś, kto bardzo Cię nie lubi.
-W | {gracz}, wymień dwie cechy, które zabrałbyś od osób z tego pokoju, żeby stworzyć idealnego siebie.
+P | Jaką jedną rzecz w swoim charakterze najtrudniej Ci przed samym sobą zaakceptować?
+P | Kiedy ostatnio poczułeś, że zachowałeś się zupełnie niezgodnie z tym, za jakiego człowieka chcesz się uważać?
+P | Jaka Twoja cecha jest jednocześnie Twoją największą siłą i największym przekleństwem?
+P | Czy lubisz spędzać czas wyłącznie ze sobą, czy w ciszy za bardzo zaczynają Cię męczyć własne myśli?
+P | Jaką wersję siebie pokazujesz ludziom na co dzień, a jaki naprawdę jesteś, gdy zamykasz drzwi pokoju?
+P | Jaka była najtrudniejsza prawda o sobie, którą usłyszałeś od kogoś bliskiego i w głębi duszy wiedziałeś, że ma rację?
+P | Co w sobie najbardziej doceniasz, mimo że rzadko mówisz o tym głośno?
+P | Jaką swoją słabość ukrywasz przed ludźmi najskuteczniej?
+P | Czy uważasz, że dobrze siebie znasz, czy wciąż regularnie zaskakujesz samego siebie swoimi reakcjami?
+P | W jakich sytuacjach najczęściej zakładasz maskę i udajesz, że wszystko jest w porządku?
+P | Czego boisz się najbardziej, kiedy myślisz o najbliższych pięciu latach swojego życia?
+P | Jaka myśl albo obawa najczęściej wraca do Ciebie późno w nocy?
+P | Czego w życiu najbardziej boisz się stracić — i czy doceniasz to wystarczająco dzisiaj?
+P | Czy boisz się bardziej porażki, czy tego, co pomyślą o Tobie inni, jeśli Ci nie wyjdzie?
+P | Kiedy ostatni raz czułeś się przytłoczony oczekiwaniami innych wobec Ciebie?
+P | Czy potrafisz szczerze prosić o pomoc, kiedy nie dajesz rady, czy dusisz wszystko w sobie do końca?
+P | Jaki jest Twój największy nieuzasadniony lęk, o którym wiesz, że jest przesadzony, ale i tak działa?
+P | Czy boisz się samotności bardziej niż bycia w relacji, która tak naprawdę Cię nie uszczęśliwia?
+P | Co wywołuje w Tobie największy stres, choć dla większości ludzi wydaje się zwykłą codziennością?
+P | Kiedy ostatni raz zrezygnowałeś z czegoś ważnego wyłącznie ze strachu, a nie z braku chęci?
+P | Czego najbardziej żałujesz, że nie powiedziałeś komuś wtedy, gdy jeszcze był na to czas?
+P | Gdybyś mógł cofnąć się do jednego konkretnego dnia z przeszłości i podjąć inną decyzję, który dzień by to był?
+P | Czy jest w Twoim życiu osoba z przeszłości, do której chciałbyś kiedyś napisać, ale wiesz, że lepiej tego nie robić?
+P | Jaki błąd z ostatnich lat nauczył Cię najwięcej, mimo że wtedy kosztował Cię sporo nerwów?
+P | Czy jest jakaś decyzja, której kiedyś panicznie się bałeś, a dzisiaj dziękujesz sobie, że ją podjąłeś?
+P | Co z przeszłości wciąż czasem wraca do Ciebie z poczuciem winy, mimo że dawno powinieneś to sobie wybaczyć?
+P | Gdybyś mógł spotkać siebie sprzed trzech lat na ławce w parku, za co byś mu podziękował, a przed czym ostrzegł?
+P | Jaką szansę w życiu przegapiłeś przez zwykłe odkładanie na później?
+P | Czy tęsknisz czasem za dawną wersją siebie sprzed kilku lat, czy zdecydowanie wolisz to, kim jesteś teraz?
+P | Które wydarzenie z przeszłości najbardziej zmieniło Twoje podejście do ludzi?
+P | Jakie było Twoje zupełnie pierwsze wrażenie o {cel}, zanim naprawdę się poznaliście, i jak bardzo się zmieniło?
+P | Co najbardziej cenisz w znajomości z {cel}, choć może rzadko mówisz to wprost?
+P | W jakiej trudnej życiowej sytuacji bez wahania zadzwoniłbyś właśnie do {cel}?
+P | Jaką jedną rzecz w zachowaniu {cel} szczerze podziwiasz i chciałbyś mieć jej w sobie więcej?
+P | Czy była kiedyś chwila, kiedy {cel} nieświadomie bardzo Ci pomógł albo poprawił Ci dzień?
+P | Jak myślisz — co {cel} najbardziej ukrywa pod swoim codziennym spokojem albo humorem?
+P | Czego według Ciebie {cel} powinien częściej od siebie wymagać albo przeciwnie — w czym sobie odpuścić?
+P | Gdybyś miał opisać jedną szczerą różnicę między Tobą a {cel}, która sprawia, że dobrze się uzupełniacie, co by to było?
+P | Czy jest coś, o co od dawna chciałeś zapytać {cel}, ale nigdy nie było odpowiedniego momentu?
+P | Jaką jedną ważną radę życiową dałbyś dzisiaj {cel}, gdyby poprosił Cię o absolutną szczerość?
+P | Czy kiedykolwiek zakończyłeś bliską znajomość bez słowa wyjaśnienia? Z perspektywy czasu uważasz, że zrobiłeś słusznie?
+P | Czego najbardziej potrzebujesz od przyjaciela, kiedy masz naprawdę zły okres — rad, obecności czy rozproszenia?
+P | Czy zdarzyło Ci się kiedyś zauważyć, że to tylko Ty utrzymujesz jakąś znajomość przy życiu, i postanowiłeś przestać pisać pierwszy?
+P | Gdzie przebiega Twoja absolutna granica w przyjaźni, po której przekroczeniu nie ma już powrotu?
+P | Czy potrafisz utrzymać przyjaźń z kimś, kto ma zupełnie inne poglądy życiowe niż Ty?
+P | Czy czułeś kiedyś, że wyrastasz ze starego towarzystwa i już do niego nie pasujesz?
+P | Jaką najtrudniejszą prawdę musiałeś kiedyś powiedzieć przyjacielowi prosto w oczy dla jego dobra?
+P | Czy uważasz siebie za dobrego przyjaciela — w czym dajesz z siebie 100%, a co czasem zawalasz?
+P | Czy zdarzyło Ci się kiedyś czuć samotnym, siedząc w pokoju pełnym znajomych?
+P | Ilu ludzi w swoim życiu mógłbyś bez wahania obudzić o 3 w nocy z poważnym problemem?
+P | Czego nauczyły Cię Twoje dotychczasowe zauroczenia albo związki o tym, czego naprawdę potrzebujesz od drugiej osoby?
+P | Czy łatwiej Ci okazywać uczucia słowami, czynami, czy w ogóle masz z tym barierę?
+P | Jaki schemat albo błąd w relacjach uczuciowych zdarzało Ci się powtarzać więcej niż raz?
+P | Co według Ciebie zabija bliskość w związku szybciej niż wielka kłótnia?
+P | Czy kiedykolwiek zostałeś w jakiejś relacji dłużej, niż powinieneś, tylko z przyzwyczajenia albo strachu przed samotnością?
+P | Po czym najszybciej poznajesz, że naprawdę komuś na Tobie zależy, a nie tylko ładnie mówi?
+P | Czy potrafiłbyś wybaczyć kłamstwo w ważnej sprawie komuś, kogo bardzo kochasz?
+P | Jaką jedną rzecz w relacjach romantycznych ludzie najbardziej idealizują przez filmy i internet?
+P | Czy zdarzyło Ci się kiedyś uciec od kogoś fajnego tylko dlatego, że zaczęło robić się zbyt poważnie?
+P | Co jest dla Ciebie ważniejsze w długiej relacji — pełna zgodność charakterów czy umiejętność dogadywania się mimo różnic?
+P | Jaką jedną cechę swoich rodziców albo wychowawców zauważyłeś u siebie, choć przysięgałeś, że nigdy jej nie przejmiesz?
+P | Za co z dzieciństwa i wychowania jesteś dziś rodzinie najbardziej wdzięczny?
+P | Czego w Twoim domu rodzinnym prawie nigdy nie mówiło się na głos, choć wszyscy o tym wiedzieli?
+P | W jakim stopniu opinia Twojej rodziny wciąż wpływa na Twoje dorosłe lub życiowe decyzje?
+P | Jaką jedną rzecz zrobisz zupełnie inaczej niż Twoi rodzice, jeśli kiedyś będziesz wychowywać własne dzieci?
+P | Kiedy po raz pierwszy spojrzałeś na swoich rodziców po prostu jak na zwykłych ludzi ze swoimi błędami, a nie nieomylne autorytety?
+P | Czy jest temat, na który nigdy nie potrafisz spokojnie porozmawiać z rodziną?
+P | Która osoba z Twojej rodziny miała największy realny wpływ na to, jakim człowiekiem dzisiaj jesteś?
+P | Czy czujesz, że w domu możesz być w pełni sobą, czy przy rodzinie włączasz zupełnie inny tryb?
+P | Czego chciałbyś, żeby Twoi bliscy w domu wreszcie w pełni o Tobie zrozumieli?
+P | W jakiej sprawie sam czasem zachowujesz się jak hipokryta — krytykujesz to u innych, a potem robisz podobnie?
+P | Jaką wymówką najczęściej usprawiedliwiasz przed sobą własne lenistwo lub brak działania?
+P | Czy zdarza Ci się celowo prowokować kłótnię albo testować ludzi, żeby sprawdzić, czy im zależy?
+P | Kiedy ostatni raz wiedziałeś w trakcie sprzeczki, że nie masz racji, ale brnąłeś dalej z czystej dumy?
+P | Jaką jedną toksyczną lub męczącą cechę udało Ci się w sobie ostatnio zauważyć i próbujesz ją zmienić?
+P | Czy łatwo Ci przeprosić jako pierwszemu, kiedy naprawdę zawalisz sprawę?
+P | Czy zdarza Ci się oceniać ludzi zbyt surowo w pierwszej minucie, zanim dasz im szansę?
+P | Co najczęściej wywołuje w Tobie cichą irytację, którą potem wyładowujesz na osobach, które wcale nie zawiniły?
+P | Jaką część swojego życia obecnie najbardziej zaniedbujesz, mimo że dobrze o tym wiesz?
+P | Czy zdarza Ci się mówić ludziom to, co chcą usłyszeć, żeby uniknąć niewygodnej rozmowy?
+P | Czy wierzysz, że ludzie naprawdę potrafią się głęboko zmienić, czy większość tylko uczy się lepiej ukrywać?
+P | Czy są sytuacje, w których kłamstwo w dobrej wierze jest lepsze niż brutalna prawda?
+P | Co według Ciebie najlepiej sprawdza prawdziwy charakter człowieka — wielki sukces czy ciężki kryzys?
+P | Czy wolisz słyszeć bolesną prawdę od razu w twarz, czy wolisz, żeby ktoś oszczędził Ci niepotrzebnego ciosu?
+P | Jaka jest jedna zasada moralna, której nie złamałbyś nawet za bardzo duże pieniądze?
+P | Czy uważasz, że każdy zasługuje na drugą szansę, czy są rzeczy, po których zamykasz drzwi na zawsze?
+P | Czy w życiu bardziej kierujesz się chłodną logiką czy emocjami i intuicją — i co częściej Cię zawodzi?
+P | Czy wierzysz w karmę albo sprawiedliwość losu, czy świat jest po prostu chaotyczny i obojętny?
+P | Co jest według Ciebie gorsze — zdrada ze strony przyjaciela czy obojętność ze strony osoby, którą kochasz?
+P | Czy zdarzyło Ci się kiedyś stanąć po stronie kogoś, mimo że reszta grupy była przeciwko niemu?
+P | Jak naprawdę chciałbyś, żeby wyglądał Twój zwykły wtorek za pięć lat?
+P | Czy masz obecnie w życiu konkretny cel, który Cię napędza, czy raczej płyniesz z prądem i sprawdzasz, co wyjdzie?
+P | Czego najbardziej brakuje Ci w Twojej codzienności właśnie teraz, w tym momencie życia?
+P | Gdyby pieniądze i opinia innych nie miały żadnego znaczenia, czym zajmowałbyś się od poniedziałku?
+P | Czy boisz się czasem, że zmarnujesz swój potencjał na bezpieczne, ale nijakie życie?
+P | Jaką jedną rzecz musisz koniecznie zrobić albo zmienić w ciągu najbliższego roku, żeby być z siebie zadowolonym?
+P | Co musiałoby się wydarzyć w Twoim życiu, żebyś mógł szczerze powiedzieć: „Udało mi się”?
+P | Czy czujesz presję, że w swoim wieku powinieneś już mieć wszystko poukładane i wiedzieć, dokąd zmierzasz?
+P | Z jakiego jednego marzenia z przeszłości zrezygnowałeś i czy nadal trochę Cię to uwiera?
+P | Co daje Ci dzisiaj największe poczucie sensu, kiedy wszystko wokół wydaje się chaotyczne?
+P | Jak łatwo przychodzi Ci zaufanie nowej osobie — dajesz kredyt zaufania na start, czy każdy musi na niego ciężko zapracować?
+P | Kto albo jaka sytuacja sprawiła, że stałeś się bardziej ostrożny wobec ludzi niż kiedyś?
+P | Czy jest jedna granica, którą ludzie często u Ciebie przekraczają, bo jesteś dla nich zbyt wyrozumiały?
+P | Czy potrafisz powiedzieć komuś stanowcze „nie” bez wyrzutów sumienia i długiego tłumaczenia się?
+P | Kiedy ostatni raz zawiodłeś czyjeś zaufanie i co wtedy poczułeś?
+P | Co natychmiast sprawia, że tracisz szacunek do drugiej osoby, nawet jeśli wcześniej bardzo ją lubiłeś?
+P | Czy trzymasz ludzi na lekkim dystansie na wszelki wypadek, żeby nikt nie mógł Cię łatwo zranić?
+P | Jaką jedną rzecz musi zrobić człowiek, żebyś w pełni się przed nim otworzył?
+P | Czy zdarzyło Ci się kiedyś poświęcić własny spokój i granice tylko po to, żeby zadowolić kogoś innego?
+P | Jak reagujesz, kiedy ktoś próbuje Tobą manipulować albo wzbudzać w Tobie poczucie winy?
+P | Kiedy ostatni raz płakałeś albo byłeś tego bardzo blisko i co dokładnie przelało czarę?
+P | Jaki był najtrudniejszy okres w Twoim dotychczasowym życiu i co pomogło Ci z niego wyjść?
+P | Czy kiedy masz gorszy czas, wolisz zamknąć się w sobie na kilka dni, czy potrzebujesz z kimś o tym pogadać?
+P | Jaka drobna rzecz albo myśl potrafi wyciągnąć Cię z dołka, kiedy nic nie ma sensu?
+P | Czy ukrywasz czasem przed znajomymi, że przechodzisz gorszy moment, żeby nikogo nie obciążać?
+P | Jak wygląda Twój najbardziej niezdrowy sposób radzenia sobie ze stresem albo smutkiem?
+P | Kiedy ostatni raz poczułeś szczerą, głęboką ulgę, jakby spadł Ci kamień z serca?
+P | Czy zdarzyło Ci się kiedyś udawać przed wszystkimi świetny humor przez cały dzień, wracając do domu kompletnie wypalonym?
+P | Czego nauczyły Cię chwile, w których zostałeś z jakimś problemem zupełnie sam?
+P | Co powiedziałbyś dzisiaj osobie, która przechodzi dokładnie to samo, z czym Ty kiedyś nie mogłeś sobie poradzić?
+P | Jaka powszechnie powtarzana „mądrość życiowa” jest według Ciebie kompletną bzdurą?
+P | Co najbardziej irytuje Cię w tym, jak ludzie budują dzisiaj relacje przez internet i media społecznościowe?
+P | Jaka cecha u ludzi potrafi natychmiast zepsuć Twoją sympatię do nich, nawet zanim zamienicie pięć zdań?
+P | Czy uważasz, że nasze pokolenie ma trudniej czy łatwiej niż pokolenie naszych rodziców — i dlaczego?
+P | Jaki temat tabu w naszym społeczeństwie powinien wreszcie przestać być tematem wstydliwym?
+P | Co według Ciebie najbardziej niszczy dzisiaj ludzką pewność siebie?
+P | Czy uważasz, że w większości ludzie są z natury dobrzy, czy raczej egoistyczni i mili tylko wtedy, gdy im się to opłaca?
+P | Jaka rzecz, którą wszyscy wokół traktują jako normalną, wydaje Ci się w gruncie rzeczy dość smutna?
+P | Co Twoim zdaniem jest dzisiaj najbardziej przereklamowane, a ludzie wciąż gonią za tym jak szaleni?
+P | Gdybyś mógł wyeliminować jedną ludzką wadę u wszystkich na świecie naraz, co byś wybrał?
+P | Czego szczerze, po ludzku czasem zazdrościsz innym ludziom, nawet jeśli dobrze im życzysz?
+P | Czy często porównujesz swoje życie i postępy do rówieśników w internecie lub wokół siebie?
+P | Jaki kompleks z przeszłości kiedyś mocno Cię blokował, a dzisiaj już prawie w ogóle o nim nie myślisz?
+P | Czy jest jakaś rzecz w Twoim wyglądzie albo zachowaniu, przez którą wciąż czasem czujesz się niepewnie?
+P | Jak reagujesz na komplementy — potrafisz po prostu powiedzieć „dziękuję”, czy od razu je umniejszasz?
+P | Czy zdarzyło Ci się kiedyś poczuć ukłucie zazdrości o sukces bliskiego znajomego i było Ci z tym głupio?
+P | Czyja opinia na Twój temat potrafi Cię zaboleć najbardziej?
+P | Kiedy ostatni raz poczułeś się z siebie naprawdę, szczerze dumny bez żadnego „ale”?
+P | Czy masz czasem wrażenie, że inni ludzie widzą w Tobie więcej zalet niż Ty sam?
+P | Co najbardziej podnosi Twoją pewność siebie w dni, kiedy sam siebie nie lubisz?
+P | Kto przy tym stole jest według Ciebie najbardziej emocjonalnie dojrzały i dlaczego właśnie ta osoba?
+P | Do której osoby w tym pokoju poszedłbyś najpierw po szczerą, bezlitosną prawdę bez głaskania po głowie?
+P | Kogo w tym pokoju uważasz za osobę, która bierze na swoje barki za dużo i za rzadko odpoczywa?
+P | Kto z obecnych tutaj osób zmienił się na przestrzeni czasu najbardziej na plus według Twoich obserwacji?
+P | Czy jest przy tym stole osoba, którą chciałbyś poznać jeszcze lepiej, bo czujesz, że ma w sobie dużo więcej, niż pokazuje?
+P | Kto z naszej grupy najlepiej słucha innych, nie przerywając i nie oceniając?
+P | Gdybyś miał wskazać jedną rzecz, której nauczyłeś się dzięki komuś z tego pokoju, co by to było?
+P | Kogo z obecnych osób najtrudniej jest rozszyfrować, kiedy ma gorszy dzień?
+P | Co według Ciebie sprawia, że nasza ekipa lub ta znajomość przetrwała do dzisiaj?
+P | Czy zdarzyło Ci się kiedyś ukryć coś ważnego przed ludźmi z tego pokoju ze strachu przed ich oceną?
+P | Jak dużą rolę w Twoim poczuciu spokoju odgrywają pieniądze — i jaka kwota dałaby Ci pełny luz psychiczny?
+P | Czy wolałbyś wykonywać nudną, ale świetnie płatną pracę, czy robić coś z pasją za przeciętną pensję?
+P | Czy zdarza Ci się oceniać własną wartość przez pryzmat produktywności, ocen albo zarobków?
+P | Co wolisz poświęcić w młodym wieku — więcej wolnego czasu dla przyszłego sukcesu, czy mniej ambicji dla pełnego korzystania z tu i teraz?
+P | Czy wierzysz, że ciężka praca zawsze się opłaca, czy szczęście i kontakty mają większe znaczenie?
+P | Czy umiesz odpoczywać bez wyrzutów sumienia, że „powinieneś teraz robić coś pożytecznego”?
+P | Jaką jedną rzecz w życiu uważasz za bezcenną — taką, której nie kupisz za żadne pieniądze?
+P | Czy bardziej zależy Ci na tym, żeby być lubianym, czy żeby być szanowanym?
+P | Jak bardzo zależy Ci na tym, żeby zostawić po sobie jakiś ślad, zamiast po prostu spokojnie przeżyć życie?
+P | Co szybciej psuje ludzi — wielkie pieniądze czy nagła popularność?
+P | Jaka jest jedna rzecz o Tobie, która zazwyczaj bardzo zaskakuje ludzi, kiedy w końcu się o niej dowiadują?
+P | O czym marzysz po cichu od dawna, ale prawie nikomu o tym nie mówisz, żeby nie zapeszyć albo nie być wyśmianym?
+P | Jaki cichy lęk albo wrażliwy punkt masz w sobie, choć na zewnątrz sprawiasz wrażenie twardego?
+P | Czy jest jakiś talent albo zainteresowanie, które w sobie stłumiłeś, bo otoczenie uznało je za dziecinne lub nieopłacalne?
+P | Jakie jedno zdanie chciałbyś usłyszeć od kogoś ważnego, ale nigdy go jeszcze nie usłyszałeś?
+P | Co naprawdę myślisz o tym, jak aktualnie wygląda Twój etap życia — szczerze, bez kolorowania?
+P | Czy jest ktoś, komu nigdy nie zdążyłeś albo nie odważyłeś się za coś podziękować?
+P | Jaka książka, film, piosenka albo rozmowa realnie zmieniła sposób, w jaki patrzysz na świat?
+P | W jakim momencie swojego życia czułeś się najbardziej wolny i autentyczny?
+P | Gdybyś mógł jednym zdaniem opisać to, co teraz najbardziej siedzi Ci w głowie, jak by brzmiało?
+P | Kiedy poczułeś, że kończy się Twoje dzieciństwo i zaczyna prawdziwa odpowiedzialność za własne życie?
+P | Jakie przekonanie, za które kiedyś dałbyś sobie uciąć rękę, dzisiaj uważasz za kompletnie błędne?
+P | Który moment w ostatnich dwóch latach najbardziej Cię zahartował i ukształtował?
+P | Czego nauczyłeś się o sobie w tym roku, czego jeszcze rok temu w ogóle o sobie nie wiedziałeś?
+P | Jaką starą wersję swojego myślenia najtrudniej było Ci porzucić?
+P | Czy czujesz, że dorastasz szybciej niż Twoi rówieśnicy, dokładnie w tym samym tempie, czy wolniej?
+P | Jaka jedna mała zmiana nawyku dała Ci w życiu zaskakująco dużą poprawę?
+P | Co kiedyś wydawało Ci się końcem świata, a dzisiaj widzisz, że wyszło Ci tylko na dobre?
+P | Kogo ze swojego otoczenia uważasz za swój cichy wzór do naśladowania w konkretnej dziedzinie?
+P | Czy czujesz, że idziesz obecnie własną drogą, czy raczej ścieżką, którą ktoś podpowiedział Ci jako „bezpieczną”?
+P | Wolisz znać brutalną prawdę o tym, co naprawdę myślą o Tobie wszyscy znajomi, czy żyć w spokojnej nieświadomości?
+P | Wolisz zapomnieć wszystkie najgorsze wspomnienia razem z lekcjami, jakie Ci dały, czy zachować wszystko dokładnie tak, jak było?
+P | Wolisz mieć w życiu jedną absolutnie lojalną osobę na zawsze czy dwudziestu dobrych, wesołych znajomych?
+P | Wolisz wiedzieć dokładnie, co wydarzy się przez następne 10 lat, czy iść w przyszłość zupełnie w ciemno?
+P | Wolisz być osobą, która zawsze kocha mocniej, czy tą, która jest kochana mocniej?
+P | Wolisz przeżyć krótkie, ale ekstremalnie intensywne i pełne przygód życie, czy bardzo długie, spokojne i przewidywalne?
+P | Wolisz mieć pewność, że nigdy nikogo nie zranisz, czy pewność, że nikt nigdy nie zrani Ciebie?
+P | Wolisz móc cofnąć jeden wielki błąd z przeszłości czy dostać gwarancję jednej bezbłędnej decyzji w przyszłości?
+P | Wolisz, żeby ludzie zapamiętali Cię jako osobę niezwykle dobrą czy niezwykle skuteczną i osiągającą wielkie rzeczy?
+P | Wolisz mieć pełną kontrolę nad swoimi emocjami czy czuć wszystko dwa razy intensywniej?
+P | Jak chciałbyś, żeby opisali Cię Twoi bliscy w jednym zdaniu, kiedy nie ma Cię w pokoju?
+P | Czy wierzysz, że wszystko w życiu dzieje się po coś, czy sens nadajemy wydarzeniom dopiero po fakcie?
+P | Co jest jedną rzeczą, dla której warto się starać nawet wtedy, gdy wszystko idzie pod górkę?
+P | Czy na ten moment swojego życia jesteś bardziej wdzięczny za to, co masz, czy sfrustrowany tym, czego jeszcze brakuje?
+P | Gdybyś miał jutro wyjechać na rok bez kontaktu ze znajomymi, co powiedziałbyś na pożegnanie osobom przy tym stole?
+P | Czego w ludziach najbardziej Ci dzisiaj brakuje?
+P | Kiedy ostatni raz zatrzymałeś się w zwykły dzień i pomyślałeś: „W sumie w tej chwili jest naprawdę dobrze”?
+P | Jaką jedną rzecz chciałbyś, żeby ludzie pamiętali o Tobie za dwadzieścia lat?
+P | Gdybyś mógł dostać stuprocentowo szczerą odpowiedź na jedno pytanie o swoją przyszłość, o co byś zapytał?
+P | Co z dzisiejszej rozmowy albo ostatnich dni zostanie z Tobą na dłużej po wyjściu z tego pokoju?
+W | {gracz}, spójrz w oczy {cel} bez odwracania wzroku i powiedz jedną szcze
