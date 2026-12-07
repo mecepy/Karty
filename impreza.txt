@@ -1,0 +1,20 @@
+P | Kto z obecnych tutaj osób najgorzej kłamie i po czym to od razu widać?
+P | Kto z naszej paczki przetrwałby najdłużej podczas apokalipsy zombie, a kto odpadłby pierwszego dnia?
+P | Jaka jest najbardziej żenująca wiadomość, jaką kiedykolwiek wysłałeś do złej osoby?
+P | Gdyby ktoś z tego pokoju miał trafić za 5 lat na pierwszą stronę gazet, kto by to był i za co?
+P | Której decyzji z ostatniego roku najbardziej żałujesz, a z której śmiejesz się do dzisiaj?
+P | Jaki był Twój najgorszy pomysł na imprezie, który wydawał się genialny w tamtym momencie?
+P | Kogo z tego pokoju nigdy nie zostawiłbyś samego ze swoim odblokowanym telefonem?
+P | Jaką najgłupszą rzecz zrobiłeś, żeby zaimponować osobie, która Ci się podobała?
+P | Co najbardziej denerwuje Cię w zachowaniu ludzi na imprezach?
+P | Jakie kłamstwo z dzieciństwa utrzymałeś najdłużej?
+W | {gracz}, zamień się jednym elementem garderoby z {cel} na 3 kolejne rundy.
+W | {gracz}, przeczytaj na głos ostatnią wysłaną przez siebie wiadomość na Messengerze lub WhatsAppie (bez zdradzania odbiorcy).
+W | [30s] {gracz}, przekonaj wszystkich jak rasowy sprzedawca, dlaczego {cel} powinien zostać szefem NASA.
+W | {gracz}, pozwól osobie {cel} wybrać Ci nową ksywkę — każdy musi się tak do Ciebie zwracać przez kolejne 4 rundy.
+W | [20s] {gracz}, wymień 7 wymówek, dlaczego spóźniłeś się 3 godziny na własny ślub.
+W | {gracz}, odegraj bez słów scenkę, w której próbujesz wyjaśnić policjantowi, dlaczego masz w bagażniku żywą lamę.
+W | {gracz}, od teraz przez 2 pełne rundy nie możesz używać słów „tak” i „nie” — za każdą wpadkę robisz 5 przysiadów.
+W | {gracz}, zadzwoń albo wyślij głosówkę do znajomego spoza pokoju z tekstem wymyślonym wspólnie przez grupę (bez obrażania!).
+W | [30s] {gracz}, zrób 15 przysiadów albo 10 pompek — wybiera {cel}.
+W | {gracz}, naśladuj sposób mówienia i gestykulację {cel} przez całą następną rundę.
