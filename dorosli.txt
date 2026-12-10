@@ -1,399 +1,500 @@
-P | {gracz}, kto z obecnych tutaj przetrwałby najdłużej na bezludnej wyspie i dlaczego?
-P | Kto przy tym stole najgorzej kłamie, ale zawsze ma na to gotową wymówkę?
-P | {gracz}, jaka jest najbardziej absurdalna plotka, jaką o sobie słyszałeś?
-P | Kto z graczy najbardziej pasuje do roli szefa mafii, a kto do roli pierwszego podejrzanego?
-P | {gracz}, gdybyś miał w 10 sekund zamienić się życiem z {cel}, co byś zrobił jako pierwsze?
-P | Jaka piosenka powinna lecieć w tle za każdym razem, gdy {gracz} wchodzi do pokoju?
-P | {gracz}, czego najbardziej żałujesz po ostatniej mocniejszej imprezie lub wyjściu?
-P | Kto z tej ekipy najłatwiej wpada w tarapaty przez własny język?
-P | {gracz}, jaki był najdziwniejszy powód, dla którego ktoś odmówił wyjścia na imprezę?
-P | Gdyby zgasło światło na 5 minut, kto z obecnych zrobiłby największy chaos?
-P | {gracz}, z kim z obecnych osób najchętniej poszedłbyś na stand-up albo koncert?
-P | Jaki był najbardziej żenujący moment, w którym {gracz} udawał, że wszystko rozumie?
-P | Kto przy stole ma najbardziej podejrzany uśmiech, gdy nic nie mówi?
-P | {gracz}, jakiej jednej rzeczy nigdy nie powiedziałbyś głośno przed {cel}?
-P | Kto z nas najbardziej przesadza z opowieściami po dwóch łykach czegoś zimnego?
-P | {gracz}, jaki jest Twój najbardziej niepopularny pogląd na temat muzyki lub filmów?
-P | Kto z graczy najszybciej zasnąłby na stojąco podczas głośnej imprezy?
-P | {gracz}, jakie hasło najlepiej opisuje Twój styl bycia na domówkach?
-P | Gdyby każdy dostał rolę w filmie akcji, kto z obecnych byłby głównym złoczyńcą?
-P | {gracz}, co najdziwniejszego zdarzyło Ci się w drodze na spotkanie albo w drodze powrotnej?
-P | Kto z tej grupy najgorzej znosi przegraną w grach towarzyskich?
-P | {gracz}, jaki jest Twój ukryty talent, o którym większość tu siedzących nie ma pojęcia?
-P | Kto pierwszy wpadłby na pomysł, żeby zamawiać jedzenie o 3:00 w nocy?
-P | {gracz}, za co najbardziej lubisz towarzystwo {cel} na spotkaniach?
-P | Jaki był najbardziej nietrafiony prezent, jaki kiedykolwiek dostałeś?
-P | Kto z nas ma największy talent do zgubienia się w prostym miejscu?
-P | {gracz}, gdybyś miał wymyślić ksywkę dla {cel} na dzisiejszy wieczór, jak by brzmiała?
-P | Co najbardziej denerwuje Cię u ludzi podczas wspólnego grania albo oglądania filmu?
-P | Kto z graczy najpewniej przeżyłby apokalipsę zombie, a kto odpadłby w pierwszej godzinie?
-P | {gracz}, jaki jest Twój najbardziej absurdalny strach z dzieciństwa, który został do dziś?
-P | Kto przy stole najbardziej udaje, że ma wszystko zaplanowane?
-P | {gracz}, gdybyś mógł usunąć jedną rzecz z internetu na cały dzień, co by to było?
-P | Jaka była najbardziej szalona wymówka, jakiej użyłeś, żeby wyjść z nudnego spotkania?
-P | Kto z nas najszybciej wpada w śmiech, gdy trzeba zachować powagę?
-P | {gracz}, co w zachowaniu {cel} najbardziej Cię rozbraja?
-P | Gdybyście mieli otworzyć wspólny lokal, kto by gotował, a kto by go zamknął po 2 dniach?
-P | {gracz}, jaki jest Twój najbardziej pamiętny kulinarny eksperyment?
-P | Kto z obecnych najrzadziej patrzy na zegarek, gdy zaczyna się robić późno?
-P | {gracz}, w jakiej sytuacji ostatnio udawałeś, że nie słyszysz, jak ktoś Cię woła?
-P | Jaki jest najbardziej absurdalny trend w internecie, którego kompletnie nie czaisz?
-P | Kto z tej ekipy najlepiej odnalazłby się jako prowadzący teleturniej?
-P | {gracz}, co robisz najchętniej, gdy wszyscy inni już idą spać?
-P | Kto z graczy najłatwiej daje się wkręcić w głupi zakład?
-P | {gracz}, jaki jest Twój najbardziej nietypowy nawyk przed snem?
-P | Gdyby każdy musiał wygłosić 30-sekundowe przemówienie, kto miałby najwięcej do powiedzenia?
-P | {gracz}, co było najdziwniejszą rzeczą, jaką kiedykolwiek znalazłeś?
-P | Kto z obecnych ma największy dystans do samego siebie?
-P | {gracz}, gdybyś miał wybrać {cel} do wspólnej ucieczki przed ochroną, jak by to wyglądało?
-P | Jaka jest najbardziej absurdalna zasada, którą wprowadziłbyś na każdej domówce?
-P | Kto z nas najczęściej mówi „jeszcze tylko jeden odcinek / jedna runda”?
-P | {gracz}, jaki był Twój najbardziej nieudany żart, po którym zapadła cisza?
-P | Kto przy stole najbardziej pasuje do roli sędziego w sporze?
-P | {gracz}, czego najbardziej nie lubisz w byciu w centrum uwagi?
-P | Gdybyście mieli nagrać wspólny teledysk, kto miałby najbardziej dramatyczne wejście?
-P | {gracz}, jaki jest Twój najbardziej absurdalny zakup pod wpływem impulsu?
-P | Kto z graczy najtrudniej dochowuje tajemnic, gdy chodzi o coś naprawdę śmiesznego?
-P | {gracz}, co najbardziej lubisz w spontanicznych wyjściach bez żadnego planu?
-P | Jaka jest najbardziej dziwna rzecz, którą potrafisz zrobić szybciej niż większość ludzi?
-P | Kto z nas najgorzej radzi sobie z wyborem jednego filmu na wieczór?
-P | {gracz}, gdybyś miał ocenić atmosferę przy tym stole w skali od 1 do 10, co byś powiedział?
-P | Kto z obecnych najbardziej wygląda, jakby właśnie knuł coś wielkiego?
-P | {gracz}, jaki był najbardziej zaskakujący komplement, jaki usłyszałeś w tym roku?
-P | Co jest najbardziej irracjonalną rzeczą, którą robisz, gdy się stresujesz?
-P | Kto z graczy najpewniej wygrałby w papier, kamień, nożyce o życie?
-P | {gracz}, gdybyś miał podsumować ten wieczór jednym słowem, jakie by to było?
-P | Kto z nas najczęściej gubi wątek w połowie zdania?
-P | {gracz}, jakiej piosenki nie znosisz, ale znasz jej tekst na pamięć?
-P | Gdybyście mieli założyć zespół disco albo rock, kto grałby na trójkącie?
-P | {gracz}, co najdziwniejszego jadłeś albo piłeś z czystej ciekawości?
-P | Kto przy stole najłatwiej przekonuje innych do swoich pomysłów?
-P | {gracz}, jaki jest Twój najbardziej nietypowy sposób na poprawę humoru?
-P | Kto z graczy najbardziej przypomina postać z kreskówki i dlaczego?
-P | {gracz}, czego najbardziej boisz się w przyszłości, ale mówisz o tym na luzie?
-P | Gdyby każdy dostał magiczną moc na jeden wieczór, jakiej byś zażyczył sobie dla {cel}?
-P | {gracz}, jaka jest najbardziej absurdalna rzecz, o której kiedyś dyskutowałeś na poważnie?
-P | Kto z obecnych najrzadziej odpisuje na grupowym czacie?
-P | {gracz}, co w tej chwili najbardziej byś zjadł, gdyby pojawiło się na stole?
-P | Kto z nas najłatwiej wpada w zachwyt nad drobiazgami?
-P | {gracz}, jaki był Twój najbardziej pamiętny moment „czysty przypadek”?
-P | Gdybyście mieli wyjechać w góry w ciemno, kto by spakował najpotrzebniejsze rzeczy?
-P | {gracz}, co najbardziej lubisz w tym, jak reaguje {cel} na głupie żarty?
-P | Kto przy stole ma najbardziej charakterystyczny śmiech?
-P | {gracz}, jaka jest jedna rzecz, którą zawsze odkładasz na „potem”?
-P | Kto z graczy najpewniej zapomniałby hasła do własnego konta w kluczowym momencie?
-P | {gracz}, gdybyś miał napisać ostrzeżenie na drzwiach do swojego pokoju, co by tam pisało?
-P | Jaka jest najbardziej dziwna teoria spiskowa, jaką kiedykolwiek wymyśliłeś dla żartu?
-P | Kto z obecnych najlepiej udaje, że pracuje, gdy nic nie robi?
-P | {gracz}, jaki jest Twój najbardziej ulubiony żart, który nigdy się nie starzeje?
-P | Gdybyście mieli zagrać w kalambury, kto by najgorzej rysował?
-P | {gracz}, co najbardziej cenią w Tobie znajomi, gdy robi się luźniej?
-P | Kto z nas najczęściej mówi „zaraz wracam” i znika na pół godziny?
-P | {gracz}, jaki był najbardziej szalony pomysł, który na trzeźwo wydawał się genialny?
-P | Kto przy stole najbardziej lubi rządzić na padzie albo pilocie?
-P | {gracz}, jaka jest najbardziej absurdalna rzecz, którą kiedykolwiek obroniłeś w dyskusji?
-P | Gdyby każdy dostał tytuł „króla/królowej wieczoru” za coś konkretnego, za co byś go przyznał {cel}?
-P | {gracz}, co jest najbardziej nieoczywistą rzeczą, która potrafi Cię wkurzyć?
-P | Kto z graczy najłatwiej odgaduje, co zaraz powie druga osoba?
-P | {gracz}, jaki był Twój najbardziej pamiętny błąd w grze wieloosobowej?
-P | Kto z nas najchętniej zamieniłby ten wieczór na wielką bitwę na poduszki?
-P | {gracz}, co byś zrobił, gdyby ktoś teraz przerwał grę i ogłosił alarm żartobliwy?
-P | Jaka jest najbardziej dziwna rzecz, którą trzymasz w kieszeni, torbie lub plecaku?
-P | Kto z obecnych najdłużej potrafi opowiadać o jednej rzeczy?
-P | {gracz}, jaki jest Twój najbardziej ulubiony moment z dzisiejszego spotkania?
-P | Kto z graczy najpewniej zasnąłby podczas oglądania horroru?
-P | {gracz}, gdybyś miał wybrać jeden dźwięk jako swój dzwonek na resztę życia, co by to było?
-P | Kto przy stole ma najbardziej pokerową twarz podczas kłamstwa?
-P | {gracz}, co najdziwniejszego zrobiłeś, żeby nie wydać się, że coś zepsułeś?
-P | Gdybyście mieli wybrać hasło przewodnie tej domówki, jak by brzmiało?
-P | {gracz}, jaki jest Twój najbardziej nietypowy ulubiony smak?
-P | Kto z nas najłatwiej wpada w panikę z powodu baterii na 1%?
-P | {gracz}, co byś powiedział {cel}, gdybyście utknęli razem w kolejce na dwie godziny?
-P | Kto z graczy najbardziej przypomina szalonego wynalazcę?
-P | {gracz}, jaki był Twój najbardziej absurdalny sen z ostatniego miesiąca?
-P | Kto przy stole najrzadziej mówi „nie”?
-P | {gracz}, jaka jest najbardziej niepotrzebna wiedza, którą znasz na wylot?
-P | Gdybyście mieli otworzyć własną agencję detektywistyczną, jak by się nazywała?
-P | {gracz}, co najbardziej rozśmiesza Cię, gdy inni próbują być poważni?
-P | Kto z graczy najchętniej przejąłby kontrolę nad muzyką na cały wieczór?
-P | {gracz}, jaki jest Twój najbardziej ulubiony sposób na spędzenie leniwego popołudnia?
-P | Kto z nas najłatwiej zapomina, po co wszedł do kuchni?
-P | {gracz}, co byś zrobił, gdybyś wygrał milion złotych z warunkiem, że musisz wydać go w 24h?
-P | Kto z obecnych najbardziej wygląda, jakby znał skrót do każdego miejsca?
-P | {gracz}, jaki był Twój najbardziej zaskakujący zwrot akcji w zwykłym dniu?
-P | Kto z graczy najlepiej sprawdza się jako rozjemca, gdy robi się gorąco?
-P | {gracz}, co jest najbardziej nietypową rzeczą, w której jesteś naprawdę dobry?
-P | Gdyby każdy dostał rolę w sitcomie, jaką postać grałby {gracz}?
-P | Kto z nas najczęściej mówi „a u mnie działa”?
-P | {gracz}, jaka jest najbardziej absurdalna rzecz, którą kiedykolwiek napisałeś?
-P | Kto przy stole najbardziej lubi niespodziewane zwroty akcji?
-P | {gracz}, co byś zrobił, gdyby {cel} nagle zaczął mówić wyłącznie wierszem?
-P | Kto z graczy najdłużej potrafi nie sprawdzić telefonu?
-P | {gracz}, jaki jest Twój najbardziej ulubiony żart słowny?
-P | Gdybyście mieli założyć klub nocnych marków, kto byłby prezesem?
-P | {gracz}, co było najdziwniejszym powodem, dla którego ktoś się z Ciebie śmiał?
-P | Kto z nas najłatwiej daje się rozproszyć przez kota, psa albo powiadomienie?
-P | {gracz}, jaki jest Twój najbardziej ulubiony motyw przewodni w filmach lub grach?
-P | Kto przy stole najpewniej przetrwałby bez kawy cały tydzień?
-P | {gracz}, co najbardziej lubisz w tym, gdy plany całkowicie się sypią i robi się ciekawie?
-P | Kto z graczy najrzadziej narzeka na pogodę?
-P | {gracz}, gdybyś miał wymyślić supermoc dla {cel}, jaka by była?
-P | Kto z nas ma najbardziej nieprzewidywalne poczucie humoru?
-P | {gracz}, jaki był Twój najbardziej pamiętny moment „nie wierzę, że to się udało”?
-P | Gdybyście mieli zagrać turniej w dowolną grę, kto by faworyzował zwycięstwo?
-P | {gracz}, co jest najbardziej absurdalną rzeczą, którą kiedykolwiek obiecałeś?
-P | Kto przy stole najchętniej opowiada historie z serii „to było tak...”?
-P | {gracz}, jaka jest jedna rzecz, której nigdy byś nie zjadł nawet za zakład?
-P | Kto z graczy najbardziej wygląda, jakby wiedział coś, czego reszta jeszcze nie wie?
-P | {gracz}, co najbardziej lubisz we wspólnych spotkaniach w tym gronie?
-P | Kto z nas najszybciej znajduje rozwiązanie, gdy reszta kombinuje naokoło?
-P | {gracz}, jaki jest Twój najbardziej ulubiony cytat albo powiedzonko z internetu?
-P | Gdybyście mieli stworzyć własny hymn imprezowy, kto wymyśliłby refren?
-P | {gracz}, co było najdziwniejszym miejscem, w którym kiedykolwiek zasnąłeś?
-P | Kto z graczy najpewniej zgubiłby się w własnym domu po ciemku?
-P | {gracz}, jakiej jednej rzeczy najbardziej brakuje Ci, gdy jest zimno i ponuro?
-P | Kto przy stole ma najbardziej zaraźliwy entuzjazm do nowych pomysłów?
-P | {gracz}, co byś zrobił, gdyby nagle zniknęły wszystkie budziki na świecie?
-P | Kto z nas najłatwiej wpada na pomysł, żeby zrobić coś zupełnie od czapy?
-P | {gracz}, jaki był Twój najbardziej zabawny moment z {cel}?
-P | Kto z graczy najpewniej wygrałby konkurs na najbardziej dramatyczną minę?
-P | {gracz}, co jest najbardziej nietypowym pytaniem, jakie kiedykolwiek usłyszałeś?
-P | Gdybyście mieli otworzyć własną pizzerię lub burgerownię, jak by się nazywała?
-P | {gracz}, co najbardziej lubisz w tym, gdy wszyscy śmieją się z tego samego żartu?
-P | Kto przy stole najrzadziej traci cierpliwość?
-P | {gracz}, jaki jest Twój najbardziej ulubiony sposób na spędzenie piątkowego wieczoru?
-P | Kto z graczy najpewniej zapomniałby, o co miał zapytać?
-P | {gracz}, co byś zrobił, gdybyś mógł cofnąć jedną rzecz z dzisiejszego dnia?
-P | Kto z nas najłatwiej robi wrażenie osoby całkowicie wyluzowanej?
-P | {gracz}, jaki jest Twój najbardziej absurdalny pomysł na prezent dla kogoś?
-P | Gdybyście mieli nakręcić krótki film komediowy, kto by go reżyserował?
-P | {gracz}, co jest najbardziej charakterystycznym elementem Twojego stylu?
-P | Kto z graczy najchętniej podejmuje wyzwania bez zastanowienia?
-P | {gracz}, jaki był Twój najbardziej pamiętny moment z gier lub imprez?
-P | Kto przy stole ma najbardziej czujne ucho na plotki i ciekawostki?
-P | {gracz}, co byś zrobił, gdyby każdy przy stole musiał przez minutę mówić jak komentator e-sportu?
-P | Kto z nas najczęściej wymyśla nowe teorie na poczekaniu?
-P | {gracz}, jaki jest Twój najbardziej ulubiony moment roku?
-P | Kto z graczy najpewniej przetrwałby bez telefonu przez cały weekend?
-P | {gracz}, co najbardziej cenisz u ludzi, z którymi spędzasz wolny czas?
-P | Kto przy stole ma najbardziej nieprzewidywalne reakcje?
-P | {gracz}, jaki był Twój najbardziej szalony pomysł na spędzenie wakacji?
-P | Gdybyście mieli stworzyć własną drużynę na turniej, kto byłby kapitanem?
-P | {gracz}, co jest najbardziej zabawną rzeczą, którą o sobie wiesz?
-P | Kto z graczy najrzadziej bierze rzeczy zbyt serio?
-P | {gracz}, jaki jest Twój najbardziej ulubiony sposób na rozładowanie stresu?
-P | Kto przy stole ma najbardziej wyrazisty sposób opowiadania?
-P | {gracz}, co byś zrobił, gdybyś dostał nagle wolny miesiąc i nieograniczony budżet na podróże?
-P | Kto z nas najłatwiej wpada w dobry nastrój, gdy wchodzi do pokoju?
-P | {gracz}, jaki jest Twój najbardziej ulubiony żart, którym zawsze rozkręcasz towarzystwo?
-P | Kto z graczy najpewniej wygrałby pojedynek na najbardziej absurdalną wymówkę?
-P | {gracz}, co jest najbardziej zaskakującą rzeczą, którą potrafisz?
-P | Gdybyście mieli wymyślić motto na koniec dzisiejszego spotkania, jakie by to było?
-P | {gracz}, jaki jest Twój najbardziej ulubiony moment w tej grze?
-P | Kto z graczy najchętniej wchodzi w każdą nową przygodę?
-P | {gracz}, co byś powiedział {cel}, gdybyście właśnie wygrali główną nagrodę?
-P | Kto przy stole ma najbardziej niepowtarzalny styl?
-P | {gracz}, jaki jest Twój najbardziej szalony pomysł, który wciąż czeka na realizację?
-P | Kto z nas najłatwiej sprawia, że wszyscy wokół się uśmiechają?
-P | {gracz}, co najbardziej lubisz w tym gronie?
-P | Kto z graczy najpewniej wymyśliłby najdziwniejszą zasadę tej gry?
-P | {gracz}, jaki jest Twój najbardziej ulubiony sposób na świętowanie małych sukcesów?
-P | Kto przy stole ma największy luz?
-P | {gracz}, co jest najbardziej zabawnym wspomnieniem z ostatnich spotkań?
-P | {gracz}, gdybyś miał podsumować ten moment jednym uśmiechem, co byś powiedział?
-W | [20s] {gracz}, mów głosem spikera sportowego i komentuj każdy ruch {cel}.
-W | {gracz}, zamień się miejscem z {cel} i udawaj, że jesteś nim do swojej następnej tury.
-W | [15s] {gracz}, patrz w oczy {cel} i spróbuj nie mrugnąć ani nie parsknąć śmiechem.
-W | {gracz}, wygłoś 15-sekundowe przemówienie, jakbyś kandydował na króla domówki.
-W | [20s] {gracz}, opowiadaj o swoim ostatnim posiłku tak, jakby to był dramat sensacyjny.
-W | {gracz}, wymyśl na poczekaniu nową, absurdalną zasadę gry na najbliższe 3 rundy.
-W | [15s] {gracz}, zrób najbardziej dramatyczną minę świata, jakby właśnie spadł meteor.
-W | {gracz}, udawaj robota, który właśnie dostał zadanie podania szklanki wody albo zrobienia herbaty.
-W | [20s] {gracz}, rozmawiaj z {cel} wyłącznie za pomocą pytań.
-W | {gracz}, przybij „żółwika” każdej osobie przy stole i wymyśl jej śmieszny tytuł.
-W | [15s] {gracz}, udawaj, że prowadzisz program kulinarny i oceniasz to, co stoi na stole.
-W | {gracz}, powiedz komplement {cel}, ale w stylu surowego krytyka filmowego.
-W | [20s] {gracz}, mów tak, jakbyś był na samym dnie głębokiego oceanu i brakowało Ci powietrza.
-W | {gracz}, zrób minę „zdziwionego kota” i utrzymaj ją przez 10 sekund.
-W | [15s] {gracz}, spróbuj wyrecytować alfabet od tyłu albo wymienić 5 rzeczy na literę K.
-W | {gracz}, udawaj, że właśnie wygrałeś główną nagrodę w loterii i nie wiesz, co ze sobą zrobić.
-W | [20s] {gracz}, opisz {cel} bez używania żadnych przymiotników.
-W | {gracz}, zrób sobie i {cel} śmieszny wspólny gest powitalny.
-W | [15s] {gracz}, mów szeptem z ogromnym napięciem, jakby wszyscy wokół podsłuchiwali.
-W | {gracz}, wymyśl w 10 sekund nazwę dla fikcyjnego zespołu muzycznego z {cel}.
-W | [20s] {gracz}, udawaj, że jesteś przewodnikiem wycieczki po tym pokoju.
-W | {gracz}, zamień się z {cel} jakimś drobnym przedmiotem (np. długopisem, opaską, kubkiem) na 2 rundy.
-W | [15s] {gracz}, zrób „twarz pokerzysty”, podczas gdy reszta próbuje Cię rozśmieszyć.
-W | {gracz}, wygłoś prognozę pogody na jutro, ale w stylu pirata.
-W | [20s] {gracz}, mów bardzo powoli, jakbyś miał rozładowaną baterię.
-W | {gracz}, ułóż na głos 4-wersowy rym o {cel}.
-W | [15s] {gracz}, udawaj, że właśnie odkryłeś tajne przejście pod stołem.
-W | {gracz}, zrób gest „szefa” i wydaj jedno absurdalne polecenie.
-W | [20s] {gracz}, rozmawiaj z grupą tak, jakbyś był bohaterem filmu przyrodniczego.
-W | {gracz}, wybierz jedną osobę, której oddasz swój punkt, jeśli zdobędziesz go w tej rundzie.
-W | [15s] {gracz}, naśladuj dźwięk startującego samolotu albo starego modemu.
-W | {gracz}, wymyśl hasło reklamowe dla zwykłej łyżeczki albo kubka.
-W | [20s] {gracz}, mów z przesadną powagą o zupełnie błahej rzeczy.
-W | {gracz}, zrób ukłon jak artysta po wyprzedanym koncercie.
-W | [15s] {gracz}, udawaj, że próbujesz złapać niewidzialną muchę.
-W | {gracz}, wymyśl dla {cel} śmieszny okrzyk bojowy na kolejną turę.
-W | [20s] {gracz}, mów tak, jakbyś tłumaczył coś komuś, kto pierwszy raz widzi telefon.
-W | {gracz}, zrób minę „właśnie przypomniałem sobie, że coś zostawiłem w piekarniku”.
-W | [15s] {gracz}, przybij piątkę w zwolnionym tempie z {cel}.
-W | {gracz}, ułóż w 10 sekund plan ucieczki z nudnego spotkania.
-W | [20s] {gracz}, udawaj, że jesteś reporterem na czerwonym dywanie i zadaj {cel} jedno śmieszne pytanie.
-W | {gracz}, powiedz coś bardzo miłego {cel} z kamienną twarzą.
-W | [15s] {gracz}, zrób gest „nie słyszę cię” i udawaj, że nic nie dociera.
-W | {gracz}, wymyśl tytuł filmu, w którym {gracz} i {cel} grają główne role.
-W | [20s] {gracz}, mów tak, jakbyś był na szczycie wysokiej góry i wołał do reszty.
-W | {gracz}, zrób minę „pełen profesjonalizm”, nawet jeśli właśnie coś Ci nie wyszło.
-W | [15s] {gracz}, wymień 6 rzeczy, które możesz zjeść łyżką.
-W | {gracz}, udawaj, że jesteś ochroniarzem pilnującym wejścia do kuchni.
-W | [20s] {gracz}, rozmawiaj wyłącznie używając krótkich, urywanych zdań.
-W | {gracz}, ułóż hasło na koszulkę dla dzisiejszego spotkania.
-W | [15s] {gracz}, zrób gest „wszystko gra” i uśmiechnij się szeroko.
-W | {gracz}, udawaj, że właśnie czytasz tajne akta wywiadu.
-W | [20s] {gracz}, opowiadaj o pogodzie za oknem, jakby to była największa sensacja roku.
-W | {gracz}, wymyśl śmieszną wymówkę na spóźnienie o 45 minut.
-W | [15s] {gracz}, zrób minę „czysty luz” i oprzyj się wygodnie.
-W | {gracz}, udawaj, że jesteś nauczycielem sprawdzającym obecność na domówce.
-W | [20s] {gracz}, mów tak, jakbyś właśnie brał udział w emocjonującym finale.
-W | {gracz}, wybierz jedną osobę, z którą zatańczysz w miejscu albo zrobisz układ rąk.
-W | [15s] {gracz}, naśladuj dźwięk budzika o 6:00 rano w poniedziałek.
-W | {gracz}, wymyśl nazwę dla swojego wymyślonego superbohatera.
-W | [20s] {gracz}, udawaj, że jesteś sprzedawcą w telezakupach i zachwalasz zwykły przedmiot.
-W | {gracz}, zrób minę „zaskoczony jak nigdy” na dźwięk swojego imienia.
-W | [15s] {gracz}, wymień 5 rzeczy, których nie należy robić przed snem.
-W | {gracz}, ułóż razem z {cel} jedno wspólne zdanie, mówiąc na zmianę po jednym słowie.
-W | [20s] {gracz}, mów tak, jakbyś był w bibliotece i nie wolno Ci głośno oddychać.
-W | {gracz}, zrób gest „koniec tematu” i machnij ręką jak szef.
-W | [15s] {gracz}, udawaj, że właśnie piszesz wiadomość z zamkniętymi oczami (w powietrzu).
-W | {gracz}, wymyśl śmieszny slogan dla {gracz}.
-W | [20s] {gracz}, rozmawiaj tak, jakbyś był bohaterem bajki dla dzieci.
-W | {gracz}, zrób minę „nie mam pojęcia, o co chodzi”, gdy {cel} coś mówi.
-W | [15s] {gracz}, przybij „żółwika” {cel} z zamkniętymi oczami.
-W | {gracz}, wymyśl w 10 sekund nazwę dla swojego tajnego klubu.
-W | [20s] {gracz}, udawaj, że jesteś na konferencji prasowej po wielkim zwycięstwie.
-W | {gracz}, powiedz jedną rzecz, którą najbardziej lubisz w tym towarzystwie, w formie rymu.
-W | [15s] {gracz}, zrób gest „spokojnie, damy radę” i poklep się po ramieniu.
-W | {gracz}, udawaj, że jesteś detektywem badającym tajemnicę zaginionej przekąski.
-W | [20s] {gracz}, mów tak, jakbyś był w środku burzy i przekrzykiwał wiatr.
-W | {gracz}, wymyśl dla {cel} śmieszny tytuł szlachecki.
-W | [15s] {gracz}, zrób minę „właśnie wpadłem na genialny pomysł”.
-W | {gracz}, udawaj, że jesteś na gali rozdania nagród i dziękujesz za wyróżnienie.
-W | [20s] {gracz}, mów z przesadnym entuzjazmem, jakby każda sekunda była wielkim świętem.
-W | {gracz}, wymyśl nazwę dla swojego wymyślonego drinka bezalkoholowego.
-W | [15s] {gracz}, zrób gest „jeszcze chwilka” i trzymaj ten sam wyraz twarzy.
-W | {gracz}, udawaj, że jesteś spikerem radiowym z lat 90.
-W | {gracz}, powiedz komplement każdemu, kto siedzi po Twojej prawej stronie.
-W | [20s] {gracz}, mów tak, jakbyś był na treningu przed najważniejszym meczem.
-W | {gracz}, zrób minę „to było zbyt łatwe” po zakończeniu zadania.
-W | {gracz}, wymyśl wspólny plan na najszybszą przekąskę o północy.
-W | [15s] {gracz}, udawaj, że jesteś w windzie i właśnie zgasło światło.
-W | {gracz}, ułóż jedno zdanie, które brzmi jak cytat wielkiego filozofa.
-W | {gracz}, zrób gest „witamy w drużynie” w stronę {cel}.
-W | [20s] {gracz}, mów tak, jakbyś właśnie otwierał wielką wystawę sztuki.
-W | {gracz}, wymyśl śmieszną nazwę dla swojej spółki.
-W | [15s] {gracz}, zrób minę „coś tu nie gra” i rozejrzyj się dookoła.
-W | {gracz}, udawaj, że jesteś komentatorem e-sportowym tej gry.
-W | [20s] {gracz}, opisz swój ulubiony film bez używania tytułu ani imion bohaterów.
-W | {gracz}, przybij piątkę {cel} i zróbcie po jednym geście zwycięstwa.
-W | [15s] {gracz}, udawaj, że próbujesz złapać uciekającą skarpetkę.
-W | {gracz}, wymyśl hasło ostrzegawcze przed {gracz} na dzisiejszy wieczór.
-W | [20s] {gracz}, mów tak, jakbyś był na przesłuchaniu w filmie sensacyjnym.
-W | {gracz}, zrób gest „następny poziom” i pstryknij palcami.
-W | [15s] {gracz}, udawaj, że właśnie wybudzasz się z głębokiego snu.
-W | {gracz}, wymyśl nazwę dla swojego wymyślonego statku kosmicznego.
-W | [20s] {gracz}, mów tak, jakbyś był na aukcji sztuki i licytował ten pokój.
-W | {gracz}, zrób minę „nowy rekord odblokowany”.
-W | [15s] {gracz}, wymień 5 rzeczy, które zawsze warto mieć w kieszeni.
-W | {gracz}, udawaj, że jesteś pilotem samolotu i właśnie wlatujecie w turbulencje.
-W | [20s] {gracz}, rozmawiaj z {cel}, jakbyście nie widzieli się od dziesięciu lat.
-W | {gracz}, ułóż krótki okrzyk na cześć reszty graczy.
-W | [15s] {gracz}, zrób gest „działa jak należy” i skinieniem głowy potwierdź to wszystkim.
-W | {gracz}, udawaj, że jesteś szefem kuchni tłumaczącym przepis z pasją.
-W | [20s] {gracz}, mów tak, jakbyś był na scenie podczas bisu.
-W | {gracz}, wymyśl nazwę dla swojego wymyślonego festiwalu.
-W | [15s] {gracz}, zrób minę „pełen sukces” i trzymaj ją przez kilka sekund.
-W | {gracz}, udawaj, że próbujesz odczytać bardzo niewyraźny napis w powietrzu.
-W | {gracz}, ułóż jedno zabawne podsumowanie tej rundy.
-W | [20s] {gracz}, mów tak, jakbyś był na tajnej misji i przekazywał meldunek.
-W | {gracz}, zrób gest „na luzie” i uśmiechnij się do {cel}.
-W | [15s] {gracz}, naśladuj dźwięk dzwonka w szkole albo odgłos przeładowania.
-W | {gracz}, wymyśl śmieszną nazwę dla swojego wymyślonego programu telewizyjnego.
-W | [20s] {gracz}, udawaj, że jesteś sędzią sportowym i ogłaszasz wynik meczu.
-W | {gracz}, powiedz jedną rzecz, za którą najbardziej lubisz {cel}.
-W | [15s] {gracz}, zrób minę „zaskoczony, ale zadowolony”.
-W | {gracz}, ułóż krótki rym na zakończenie swojego wyzwania.
-W | [20s] {gracz}, mów tak, jakbyś był na prezentacji nowego, genialnego wynalazku.
-W | {gracz}, wymyśl hasło na koniec dzisiejszej gry.
-W | [15s] {gracz}, zrób gest „dobry ruch” i przybij piątkę najbliższej osobie.
-W | {gracz}, udawaj, że właśnie szukasz kluczy w ciemnym pokoju.
-W | [20s] {gracz}, mów tak, jakbyś był bohaterem westernu o południu.
-W | {gracz}, zrób minę „wszystko pod kontrolą” w najbardziej absurdalnej sytuacji.
-W | [15s] {gracz}, wymień 5 rzeczy, które kojarzą Ci się z udanym wieczorem.
-W | {gracz}, udawaj, że jesteś prezenterem wiadomości ze świata.
-W | [20s] {gracz}, rozmawiaj tak, jakbyś miał tylko 10 sekund na przekazanie najważniejszej rzeczy.
-W | {gracz}, wymyśl śmieszny tytuł dla {gracz} na resztę gry.
-W | [15s] {gracz}, zrób gest „brawo” w stronę {cel}.
-W | {gracz}, udawaj, że próbujesz otworzyć bardzo oporny słoik.
-W | [20s] {gracz}, mów tak, jakbyś był w środku wielkiego odliczania.
-W | {gracz}, ułóż jedno zdanie, które rozśmieszy resztę graczy.
-W | [15s] {gracz}, zrób minę „czysty profesjonalizm”.
-W | {gracz}, wymyśl nazwę dla swojego wymyślonego duetu z {cel}.
-W | [20s] {gracz}, udawaj, że jesteś narrator w filmie przyrodniczym o graczach.
-W | {gracz}, zrób gest „koniec tury” i przejdź dalej z uśmiechem.
-W | [15s] {gracz}, naśladuj odgłos wiatru albo syreny.
-W | {gracz}, wymyśl śmieszną wymówkę na to, że zapomniałeś słów.
-W | [20s] {gracz}, mów tak, jakbyś był na gali rozdania nagród za najlepszą minę.
-W | {gracz}, zrób minę „właśnie tak” po zakończeniu zdania.
-W | [15s] {gracz}, wymień 5 rzeczy, które najlepiej smakują na zimno.
-W | {gracz}, udawaj, że jesteś przewodnikiem po nieznanej planecie.
-W | [20s] {gracz}, mów z przesadnym, teatralnym patosem o zwykłej łyżce.
-W | {gracz}, przybij „żółwika” {cel} i wymyślcie wspólny okrzyk.
-W | [15s] {gracz}, zrób gest „nie ma sprawy” i uśmiechnij się szeroko.
-W | {gracz}, udawaj, że jesteś komentatorem mody i oceniasz czyjś strój.
-W | [20s] {gracz}, mów tak, jakbyś właśnie uciekał przed wielką lawiną.
-W | {gracz}, wymyśl hasło, które najlepiej opisuje dzisiejszą ekipę.
-W | [15s] {gracz}, zrób minę „pełen luz” i opowiedz jeden krótki żart.
-W | {gracz}, udawaj, że jesteś kapitanem statku podczas sztormu.
-W | [20s] {gracz}, mów tak, jakbyś był na wywiadzie po pobiciu rekordu.
-W | {gracz}, zrób gest „super pomysł” w stronę {cel}.
-W | [15s] {gracz}, wymień 5 rzeczy, które zawsze poprawiają Ci humor.
-W | {gracz}, udawaj, że właśnie odkryłeś, że zegarek śpieszy się o godzinę.
-W | [20s] {gracz}, mów tak, jakbyś był w środku tajnej narady.
-W | {gracz}, ułóż krótkie hasło na pożegnanie tej karty.
-W | [15s] {gracz}, zrób minę „nie wierzę, że to mówię”.
-W | {gracz}, przybij piątkę {cel} i zróbcie po jednym zabawnym geście.
-W | {gracz}, udawaj, że jesteś spikerem na lotnisku i ogłaszasz odlot.
-W | [20s] {gracz}, mów tak, jakbyś był w środku bardzo ważnego ogłoszenia.
-W | {gracz}, wymyśl śmieszną nazwę dla swojego wymyślonego klubu.
-W | [15s] {gracz}, zrób gest „wszystko gra” na koniec wyzwania.
-W | {gracz}, udawaj, że właśnie sprawdzasz, czy nie ma nikogo za plecami.
-W | [20s] {gracz}, mów tak, jakbyś był na scenie podczas wielkiego finału.
-W | {gracz}, ułóż jedno zdanie, które brzmi jak hasło z reklamy.
-W | [15s] {gracz}, zrób minę „czysty sukces” i wróć do gry.
-W | {gracz}, przybij piątkę {cel} na zakończenie tej serii.
-W | [20s] {gracz}, mów tak, jakbyś był w środku niesamowitej przygody.
-W | {gracz}, wymyśl śmieszną nazwę dla swojego wymyślonego projektu.
-W | [15s] {gracz}, zrób gest „następna karta” i uśmiechnij się.
-W | {gracz}, udawaj, że jesteś prezenterem pogody na Marsie.
-W | [20s] {gracz}, mów tak, jakbyś był na wywiadzie po wygranym finale.
-W | {gracz}, ułóż krótkie podsumowanie dzisiejszego wieczoru.
-W | [15s] {gracz}, zrób minę „pełen luz” i daj znać, że jesteś gotowy dalej.
-W | {gracz}, przybij „żółwika” osobie naprzeciwko.
-W | [20s] {gracz}, mów tak, jakbyś był bohaterem filmu przygodowego.
-W | {gracz}, wymyśl hasło na koniec tej tury.
-W | [15s] {gracz}, zrób gest „świetnie” i przejdź dalej.
-W | {gracz}, udawaj, że właśnie prowadzisz bardzo ważną rozmowę telefoniczną.
-W | [20s] {gracz}, mów tak, jakbyś był w środku wielkiego finału.
-W | {gracz}, ułóż jedno zabawne zdanie o {cel}.
-W | [15s] {gracz}, zrób minę „wszystko pod kontrolą”.
-W | {gracz}, przybij piątkę {cel} i uśmiechnij się do reszty.
-W | [20s] {gracz}, mów tak, jakbyś był na scenie po bisie.
-W | {gracz}, wymyśl śmieszną nazwę dla swojego wymyślonego zespołu.
-W | [15s] {gracz}, zrób gest „koniec” i wróć do gry.
-W | {gracz}, udawaj, że jesteś spikerem sportowym na finiszu wyścigu.
-W | [20s] {gracz}, mów tak, jakbyś był w środku wielkiego odkrycia.
-W | {gracz}, ułóż krótkie hasło na zakończenie wyzwania.
-W | {gracz}, zrób minę „czysty luz” i przekaż turę dalej.
+P | {gracz}, jaka jest Twoja najbardziej zakazana fantazja seksualna, której jeszcze nie zrealizowałeś?
+P | {gracz}, który fetysz kręci Cię najbardziej, mimo że wstydzisz się o nim mówić głośno?
+P | {gracz}, wolisz dominować w łóżku czy być całkowicie uległy?
+P | {gracz}, co myślisz o seksie z zawiązanymi oczami i związanymi rękami?
+P | {gracz}, czy kiedykolwiek fantazjowałeś o trójkącie i w jakiej konfiguracji?
+P | {gracz}, jaki dźwięk lub słowo podczas seksu natychmiast wyprowadza Cię z równowagi z podniecenia?
+P | {gracz}, czy kręci Cię seks w miejscu publicznym z realnym ryzykiem przyłapania?
+P | {gracz}, co sądzisz o używaniu jedzenia, bitej śmietany albo lodu w łóżku?
+P | {gracz}, jaki strój lub przebranie najbardziej rozpala Twoją wyobraźnię?
+P | {gracz}, czy pozwoliłbyś partnerowi na delikatne duszenie lub klapsy podczas zbliżenia?
+P | {gracz}, gdybyś mógł spełnić dziś jedną dziką zachciankę bez żadnych konsekwencji, co by to było?
+P | {gracz}, czy rajcuje Cię oglądanie siebie z partnerem w lustrze podczas seksu?
+P | {gracz}, czy kiedykolwiek marzyłeś o nagraniu własnej sekstaśmy?
+P | {gracz}, co bardziej Cię kręci: ostry, szybki seks czy powolna, długa gra wstępna?
+P | {gracz}, czy jest jakaś część ciała, na której punkcie masz absolutną obsesję?
+P | {gracz}, czy kręcą Cię brudne słowa szeptane prosto do ucha w trakcie zbliżenia?
+P | {gracz}, gdybyś mógł spędzić jedną noc z dowolną gwiazdą porno, kogo byś wybrał?
+P | {gracz}, czy kiedykolwiek myślałeś o odwiedzeniu klubu dla swingersów?
+P | {gracz}, jakie tabu seksualne najbardziej Cię ciekawi, nawet jeśli boisz się spróbować?
+P | {gracz}, czy lubisz, gdy w łóżku jest całkowicie ciemno, czy wolisz widzieć każdy szczegół?
+P | {gracz}, czy kręci Cię seks pod prysznicem lub w wannie, czy uważasz to za przereklamowane?
+P | {gracz}, jaka jest najbardziej niegrzeczna rola, w którą chciałbyś się wcielić podczas roleplayu?
+P | {gracz}, czy lubisz ciągnięcie za włosy, gryzienie i drapanie w łóżku?
+P | {gracz}, czy podnieca Cię myśl, że ktoś mógłby Was podglądać z ukrycia?
+P | {gracz}, czy spróbowałbyś kiedyś seksu z osobą tej samej płci z czystej ciekawości?
+P | {gracz}, jaka jedna rzecz w łóżku natychmiast gasi Twoje podniecenie do zera?
+P | {gracz}, wolisz poranny seks na śpiocha, szybki numerek w południe czy maraton o trzeciej w nocy?
+P | {gracz}, czy używałbyś kajdanek, pejcza lub opaski na oczy jako stałego elementu w sypialni?
+P | {gracz}, co sądzisz o seksie analnym – zdecydowane tak, nie czy jeszcze nie próbowałeś?
+P | {gracz}, czy podnieca Cię sama myśl o przygodnym seksie z kimś, kogo imienia nawet nie znasz?
+P | {gracz}, jakie miejsce na Twoim ciele jest najbardziej wrażliwe na pocałunki i dotyk?
+P | {gracz}, czy lubisz dostawać i wysyłać pikantne wiadomości w środku dnia w pracy lub szkole?
+P | {gracz}, czy kręci Cię, kiedy druga osoba przejmuje pełną inicjatywę i nie pyta o zgodę na kolejny krok?
+P | {gracz}, jaki zapach lub smak kojarzy Ci się najbardziej z seksem?
+P | {gracz}, czy chciałbyś kiedyś przeżyć seks w samochodzie w trakcie burzy?
+P | {gracz}, co bardziej na Ciebie działa: zmysłowy striptiz czy erotyczny masaż całego ciała?
+P | {gracz}, czy kiedykolwiek fantazjowałeś o kimś znacznie starszym od siebie?
+P | {gracz}, jakie słowo w łóżku uważasz za najseksowniejsze, a jakie za najbardziej żenujące?
+P | {gracz}, czy kręci Cię seks w bieliźnie, której nawet nie zdejmujecie do końca?
+P | {gracz}, czy mógłbyś uprawiać seks na balkonie hotelowym w samym środku miasta?
+P | {gracz}, czy bardziej pociąga Cię doświadczenie w łóżku, czy entuzjazm i chęć eksperymentowania?
+P | {gracz}, czy kręci Cię myśl o szybkim numerku w toalecie na imprezie lub w klubie?
+P | {gracz}, co myślisz o otwartych związkach albo układach typu friends with benefits?
+P | {gracz}, czy kiedykolwiek chciałeś być związany i zdany całkowicie na łaskę drugiej osoby?
+P | {gracz}, czy lubisz, gdy seks jest głośny i sąsiedzi wszystko słyszą, czy wolisz tłumić krzyki w poduszkę?
+P | {gracz}, jaka jest Twoja ulubiona pozycja seksualna i dlaczego właśnie ona?
+P | {gracz}, która pozycja z Kamasutry wygląda świetnie, ale w praktyce jest totalną porażką?
+P | {gracz}, czy wolałbyś zrezygnować na rok z seksu oralnego czy z klasycznego?
+P | {gracz}, czy podnieca Cię pomysł użycia wibratora sterowanego aplikacją w miejscu publicznym?
+P | {gracz}, gdybyś miał opisać swój wymarzony seks w trzech słowach, jakie by to były?
+P | {gracz}, jakie było najbardziej szalone lub niebezpieczne miejsce, w którym uprawiałeś seks?
+P | {gracz}, ile osób liczy obecnie Twoje „body count” i czy żałujesz którejkolwiek z nich?
+P | {gracz}, ile trwał Twój najdłuższy maraton łóżkowy bez większej przerwy?
+P | {gracz}, a ile trwał Twój absolutnie najkrótszy i najbardziej niezręczny numerek?
+P | {gracz}, w jakim wieku straciłeś dziewictwo i jak z perspektywy czasu oceniasz ten pierwszy raz?
+P | {gracz}, czy kiedykolwiek ktoś przyłapał Cię w trakcie seksu i jak z tego wybrnąłeś?
+P | {gracz}, czy miałeś kiedyś przygodę na jedną noc z osobą poznaną na aplikacji randkowej?
+P | {gracz}, ile maksymalnie razy doszedłeś w ciągu jednej doby?
+P | {gracz}, czy kiedykolwiek uprawiałeś seks w domu rodziców, kiedy oni byli za ścianą?
+P | {gracz}, czy zdarzyło Ci się zapomnieć imienia osoby, z którą właśnie spałeś?
+P | {gracz}, czy kiedykolwiek uprawiałeś seks na imprezie, gdy za drzwiami bawiła się reszta znajomych?
+P | {gracz}, jaki był najbardziej dziwaczny przedmiot, który wykorzystałeś w celach erotycznych?
+P | {gracz}, czy kiedykolwiek uprawiałeś seks pod wpływem alkoholu i następnego dnia tego pożałowałeś?
+P | {gracz}, czy złamałeś kiedyś łóżko albo zniszczyłeś mebel podczas ostrego zbliżenia?
+P | {gracz}, czy kiedykolwiek wylądowałeś z kimś w łóżku zaledwie godzinę po poznaniu?
+P | {gracz}, jaka była najbardziej absurdalna rzecz, którą ktoś powiedział Ci tuż po orgazmie?
+P | {gracz}, czy zdarzyło Ci się uprawiać seks na plaży, w lesie albo w parku?
+P | {gracz}, czy kiedykolwiek robiłeś to w samochodzie i w jakim dokładnie miejscu był zaparkowany?
+P | {gracz}, czy miałeś kiedyś seks z byłym partnerem długo po rozstaniu i czy było warto?
+P | {gracz}, jaki jest Twój najdziwniejszy rekord związany z seksem lub pocałunkami jednego wieczoru?
+P | {gracz}, czy kiedykolwiek udawałeś orgazm, żeby jak najszybciej zakończyć nieudane zbliżenie?
+P | {gracz}, czy zdarzyło Ci się zasnąć w trakcie seksu lub bezpośrednio w trakcie gry wstępnej?
+P | {gracz}, czy kiedykolwiek uprawiałeś seks w miejscu pracy, szkole albo na uczelni?
+P | {gracz}, jaka była najbardziej żenująca wpadka fizjologiczna, jaka przydarzyła Ci się w łóżku?
+P | {gracz}, czy kiedykolwiek dostałeś malinkę w tak widocznym miejscu, że nie dało się jej ukryć?
+P | {gracz}, czy miałeś kiedyś skurcz mięśnia w kluczowym momencie i musiałeś wszystko przerwać?
+P | {gracz}, czy uprawiałeś kiedyś seks w namiocie, wiedząc, że obok śpią inni znajomi?
+P | {gracz}, jaka była najlepsza noc w Twoim życiu i co sprawiło, że była aż tak dobra?
+P | {gracz}, a jaka była najgorsza noc w Twoim życiu, o której chciałbyś natychmiast zapomnieć?
+P | {gracz}, czy kiedykolwiek uprawiałeś seks w toalecie w pociągu, samolocie albo autobusie?
+P | {gracz}, czy zdarzyło Ci się kiedykolwiek pomylić imię partnera w trakcie uniesienia?
+P | {gracz}, czy byłeś kiedyś w sytuacji, w której pękła prezerwatywa i wpadłeś w totalną panikę?
+P | {gracz}, czy kiedykolwiek pocałowałeś więcej niż jedną osobę na tej samej imprezie?
+P | {gracz}, czy zdarzyło Ci się uciec nad ranem z czyjegoś mieszkania bez pożegnania?
+P | {gracz}, czy kiedykolwiek uprawiałeś seks na czyimś weselu lub rodzinnej uroczystości?
+P | {gracz}, jaka była najdziwniejsza prośba, jaką usłyszałeś w łóżku od partnera?
+P | {gracz}, czy kiedykolwiek odmówiłeś komuś seksu, kiedy oboje byliście już nadzy, i dlaczego?
+P | {gracz}, czy uprawiałeś kiedyś seks w basenie, jeziorze albo morzu?
+P | {gracz}, czy miałeś kiedyś romans wakacyjny, który skończył się dokładnie na lotnisku lub dworcu?
+P | {gracz}, czy kiedykolwiek rozmawiałeś z kimś przez telefon w trakcie seksu z inną osobą?
+P | {gracz}, jaka jest najdłuższa przerwa od seksu, jaką miałeś od swojego pierwszego razu?
+P | {gracz}, czy kiedykolwiek obudziłeś się obok kogoś i nie miałeś pojęcia, jak się tam znalazłeś?
+P | {gracz}, czy zdarzyło Ci się kiedykolwiek przerwać seks, bo wszedł pies, kot albo współlokator?
+P | {gracz}, czy miałeś kiedyś seks w przebieralni w sklepie z ubraniami?
+P | {gracz}, czy kiedykolwiek uprawiałeś seks przy włączonej muzyce i jaki to był najbardziej absurdalny utwór?
+P | {gracz}, czy miałeś kiedyś przygodę z osobą ze znacznie wyższej lub niższej ligi niż Twoja?
+P | {gracz}, czy zdarzyło Ci się użyć czegoś z kuchni zamiast lubrykantu?
+P | {gracz}, czy kiedykolwiek uprawiałeś seks na klatce schodowej albo w windzie?
+P | {gracz}, czy kiedykolwiek ktoś wystawił Ci ocenę za seks i jaka ona była?
+P | {gracz}, z której ze swoich dotychczasowych łóżkowych historii jesteś najbardziej dumny?
+P | Kto przy stole wygląda na osobę, która skrywa najbardziej wyuzdane fantazje?
+P | {gracz}, gdybyś musiał wybrać jedną osobę przy stole na wspólną noc bez zobowiązań, na kogo by padło?
+P | {gracz}, jak myślisz, jak {cel} sprawdza się w łóżku – raczej romantycznie czy totalnie ostro?
+P | Kto przy stole ma według Ciebie największe doświadczenie seksualne?
+P | {gracz}, którą część ciała u {cel} uważasz za najbardziej pociągającą?
+P | {gracz}, czy kiedykolwiek przeszła Ci przez głowę niegrzeczna myśl o kimś siedzącym w tym pokoju?
+P | Kto przy stole najprawdopodobniej miałby w domu ukrytą szufladę pełną gadżetów BDSM?
+P | {gracz}, gdybyś musiał pocałować {cel} z języczkiem albo wypić podwójnego shota, co wybierasz i dlaczego?
+P | Kto przy stole najczęściej udaje grzecznego, a w rzeczywistości jest największym diabłem w łóżku?
+P | {gracz}, jak oceniasz w skali od 1 do 10 seksapil {cel} w tej właśnie chwili?
+P | Kto przy stole mógłby bez problemu założyć konto na OnlyFans i zarobić na nim fortunę?
+P | {gracz}, z którą osobą przy stole najchętniej utknąłbyś w zepsutej windzie na całą noc?
+P | {gracz}, czy uważasz, że {cel} woli w łóżku wydawać rozkazy czy być posłuszny?
+P | Kto przy stole ma według Ciebie najbardziej bezwstydną historię wyszukiwania w trybie incognito?
+P | {gracz}, gdybyś miał rozebrać jedną osobę przy stole samym wzrokiem, na kim zatrzymałbyś oczy?
+P | Kto przy stole najprawdopodobniej uprawiał już seks w miejscu publicznym?
+P | {gracz}, gdyby {cel} zaprosił Cię dziś po imprezie na „oglądanie filmu”, jaka byłaby Twoja szczera odpowiedź?
+P | Kto przy stole ma największy temperament i nie dałby nikomu zasnąć do rana?
+P | {gracz}, z którą dwójką osób przy stole odważyłbyś się wejść w trójkąt?
+P | Kto przy stole najczęściej wysyła pikantne zdjęcia o późnych godzinach nocnych?
+P | {gracz}, co najbardziej rozbawiłoby Cię albo zaskoczyło, gdybyś zobaczył {cel} nago?
+P | Kto przy stole ma największe szanse zostać przyłapanym na szybkim numerku podczas imprezy?
+P | {gracz}, czy między Tobą a kimś z tego stołu było kiedyś napięcie seksualne?
+P | Kto przy stole najgorzej znosi celibat i najszybciej zaczyna szukać wrażeń?
+P | {gracz}, gdybyś musiał opisać całowanie z {cel} w swojej wyobraźni, jakie słowo przychodzi Ci na myśl?
+P | Kto przy stole wydaje Ci się najbardziej kinky, choć w ogóle tego po sobie nie pokazuje?
+P | {gracz}, czy zazdrościłeś kiedyś komuś przy stole jego partnera lub podbojów?
+P | Kto przy stole byłby najlepszym partnerem do układu friends with benefits?
+P | {gracz}, gdybyś musiał zrobić erotyczny masaż jednej osobie stąd, kogo wybierasz?
+P | Kto przy stole najgłośniej zachowuje się w sypialni według Twojej intuicji?
+P | {gracz}, jaką jedną cechę fizyczną ukradłbyś {cel} dla siebie?
+P | Kto przy stole ma według Ciebie najwięcej tajnych nagrań lub zdjęć w ukrytym folderze telefonu?
+P | {gracz}, gdyby cały pokój zagrał w rozbieranego pokera, kto pierwszy zostałby w samej bieliźnie?
+P | Kto przy stole ma najbardziej kuszące usta?
+P | {gracz}, gdybyś miał szepnąć {cel} coś absolutnie bezwstydnego, o czym by to było?
+P | Kto przy stole najprawdopodobniej wypróbował już wszystkie popularne zabawki erotyczne?
+P | {gracz}, czy kiedykolwiek śnił Ci się erotyczny sen z udziałem kogoś z obecnych tutaj osób?
+P | Kto przy stole najszybciej zgodziłby się na przygodny seks na wakacjach?
+P | {gracz}, z kim przy stole na pewno nie mógłbyś wylądować w łóżku, bo zaraz byście się roześmiali?
+P | Kto przy stole ma najseksowniejszy głos, gdy mówi szeptem?
+P | {gracz}, gdybyś miał wybrać jednego ochroniarza na noc i jednego kochanka na noc spośród graczy, kto by to był?
+P | Kto przy stole najczęściej fantazjuje w trakcie nudnych spotkań lub lekcji?
+P | {gracz}, co według Ciebie jest największą słabością {cel} w łóżku?
+P | Kto przy stole byłby najbardziej zazdrosny w otwartym związku?
+P | {gracz}, gdybyś musiał spędzić weekend w jednym łóżku z {cel}, jak szybko pękłyby bariery?
+P | Kto przy stole ma najbardziej uwodzicielskie spojrzenie po kilku drinkach?
+P | {gracz}, kogo przy stole chciałbyś zobaczyć w zmysłowym tańcu na rurze?
+P | Kto przy stole ma najbardziej szaloną przeszłość erotyczną, o której nikt tu jeszcze nie wie?
+P | {gracz}, gdybyś miał wystawić {cel} recenzję jako potencjalnemu kochankowi na podstawie samego pierwszego wrażenia, co byś napisał?
+P | Kto przy stole po tej grze będzie miał najwięcej do wyjaśnienia jutro rano?
+P | {gracz}, jaka jest najbardziej dziwaczna kategoria porno, którą kiedykolwiek wyszukałeś z czystej ciekawości?
+P | {gracz}, jak często się masturbujesz i kiedy był ostatni raz?
+P | {gracz}, czy posiadasz w domu jakieś zabawki erotyczne i która z nich jest Twoją ulubioną?
+P | {gracz}, czy kiedykolwiek wysłałeś komuś swoje nagie zdjęcie, a potem bałeś się, że wypłynie?
+P | {gracz}, czy miałeś kiedyś sytuację, że wysłałeś pikantną wiadomość lub fotkę do złej osoby?
+P | {gracz}, czy kiedykolwiek robiłeś sobie dobrze, myśląc o kimś, o kim absolutnie nie powinieneś myśleć?
+P | {gracz}, czy uprawiałeś kiedyś seks przez telefon, kamerkę albo na czacie wideo?
+P | {gracz}, co aktualnie masz zapisane w ukrytym folderze ze zdjęciami na telefonie?
+P | {gracz}, czy kiedykolwiek oglądałeś porno z partnerem i czy podkręciło to atmosferę?
+P | {gracz}, jaki był najbardziej wstydliwy moment, w którym ktoś nakrył Cię podczas masturbacji?
+P | {gracz}, czy czytasz czasem erotyki, fanfiki 18+ albo słuchasz erotycznych nagrań audio?
+P | {gracz}, czy kiedykolwiek zapłaciłeś za treści dla dorosłych albo subskrypcję na OnlyFans?
+P | {gracz}, jaki kolor bielizny masz teraz na sobie – i czy w ogóle masz bieliznę?
+P | {gracz}, czy kiedykolwiek wyszedłeś z domu bez bielizny tylko dla samego dreszczyku emocji?
+P | {gracz}, czy korzystałeś kiedyś z lubrykantu rozgrzewającego, chłodzącego albo smakowego?
+P | {gracz}, czy zdarzyło Ci się masturbować w miejscu publicznym, w pracy albo w gościach?
+P | {gracz}, jaka jest najdziwniejsza rzecz, która kiedykolwiek Cię podnieciła, choć w ogóle nie jest erotyczna?
+P | {gracz}, czy kiedykolwiek sprawdzałeś historię przeglądania partnera, żeby poznać jego fetysze?
+P | {gracz}, wolisz oglądać porno profesjonalne czy amatorskie nagrania zwykłych par?
+P | {gracz}, czy kiedykolwiek robiłeś sobie pikantne zdjęcia w lustrze tylko po to, żeby je potem skasować?
+P | {gracz}, czy lubisz, gdy partner wysyła Ci z zaskoczenia swoje gorące fotki bez zapowiedzi?
+P | {gracz}, czy miałeś kiedyś mokry sen tak realistyczny, że obudziłeś się totalnie skołowany?
+P | {gracz}, czy kiedykolwiek wszedłeś do sex-shopu stacjonarnego i co z niego wyniosłeś?
+P | {gracz}, czy zdarzyło Ci się kiedyś oglądać porno bez dźwięku, kiedy w pokoju obok siedziała rodzina?
+P | {gracz}, jaka część Twojego własnego ciała podoba Ci się najbardziej nago?
+P | {gracz}, czy kiedykolwiek kłamałeś partnerowi na temat tego, z iloma osobami spałeś wcześniej?
+P | {gracz}, czy masz na telefonie jakieś zdjęcia lub nagrania z byłym partnerem, których jeszcze nie usunąłeś?
+P | {gracz}, czy kiedykolwiek testowałeś aplikacje randkowe nastawione wyłącznie na szybki seks?
+P | {gracz}, co bardziej Cię nakręca: film, samo zdjęcie czy gorący opis tekstowy?
+P | {gracz}, czy kiedykolwiek zasnąłeś z odpalonym filmem dla dorosłych na telefonie lub laptopie?
+P | {gracz}, czy zdarzyło Ci się udawać przed znajomymi, że masz większe doświadczenie łóżkowe niż w rzeczywistości?
+P | {gracz}, czy kiedykolwiek podglądałeś kogoś przez okno albo uchylone drzwi?
+P | {gracz}, czy używałeś kiedyś domowych przedmiotów albo słuchawki prysznicowej jako zabawki erotycznej?
+P | {gracz}, czy kiedykolwiek pisałeś pikantne wiadomości pod fałszywym kontem z nieznajomymi?
+P | {gracz}, czy podnieca Cię sama wizja dostania niespodziewanego nagrania głosowego z jękami?
+P | {gracz}, czy kiedykolwiek sprawdzałeś w internecie techniki seksu oralnego przed ważnym spotkaniem?
+P | {gracz}, jaka jest najbardziej krępująca fraza, którą wpisujesz w wyszukiwarkę, gdy nikogo nie ma w pobliżu?
+P | {gracz}, czy zdarzyło Ci się kiedyś kupić seksowną bieliznę, której nikt jeszcze nie widział na żywo?
+P | {gracz}, czy wierzysz w to, że rozmiar naprawdę ma znaczenie, czy liczy się wyłącznie technika?
+P | {gracz}, czy kiedykolwiek miałeś ochotę nagrać tylko dźwięk z własnego seksu i potem go odsłuchać?
+P | {gracz}, czy zdarzyło Ci się przerwać rozmowę ze znajomymi, bo właśnie dostałeś zbyt gorącego SMS-a?
+P | {gracz}, czy kiedykolwiek robiłeś komuś sekretną sesję erotyczną telefonem?
+P | {gracz}, jak szybko po poznaniu nowej osoby zaczynasz wyobrażać ją sobie bez ubrań?
+P | {gracz}, czy kiedykolwiek wysłałeś komuś wiadomość „nie śpisz?” po drugiej w nocy z czysto fizycznych pobudek?
+P | {gracz}, czy kiedykolwiek ukrywałeś przed wszystkimi, że masz słabość do jakiegoś bardzo nietypowego fetyszu?
+P | {gracz}, czy wolisz całkowitą depilację u partnera, czy naturalność w ogóle Ci nie przeszkadza?
+P | {gracz}, czy kiedykolwiek próbowałeś tantry albo opóźniania orgazmu, żeby spotęgować doznania?
+P | {gracz}, co jest najbardziej bezwstydną rzeczą, jaką kiedykolwiek napisałeś komuś na komunikatorze?
+P | {gracz}, czy kiedykolwiek obudziłeś się w nocy wyłącznie z powodu zbyt intensywnego podniecenia?
+P | {gracz}, gdyby Twój telefon mógł ujawnić jedną tajemnicę z kategorii 18+, czego bałbyś się najbardziej?
+P | {gracz}, czy kiedykolwiek zdradziłeś partnera albo byłeś bardzo blisko przekroczenia tej granicy?
+P | {gracz}, czy kiedykolwiek byłeś tą „drugą osobą”, wiedząc, że ktoś ma stałego partnera?
+P | {gracz}, czy mógłbyś być w związku z osobą, z którą seks jest przeciętny, ale charakter idealny?
+P | {gracz}, czy kiedykolwiek myślałeś o kimś innym, uprawiając seks ze swoim partnerem?
+P | {gracz}, czy wybaczyłbyś jednorazową zdradę po alkoholu, gdybyś miał pewność, że to się nie powtórzy?
+P | {gracz}, co jest dla Ciebie gorszą zdradą: jednorazowy seks bez uczuć czy długi, gorący sexting?
+P | {gracz}, czy kiedykolwiek flirtowałeś z partnerem swojego znajomego tylko dla podbicia ego?
+P | {gracz}, czy zdarzyło Ci się zakochać w kimś, z kim miał to być wyłącznie układ na seks?
+P | {gracz}, czy kiedykolwiek wykorzystałeś seks, żeby się z kimś pogodzić po ogromnej kłótni?
+P | {gracz}, czy porównujesz w myślach swoich byłych partnerów pod względem umiejętności w łóżku?
+P | {gracz}, czy kiedykolwiek zerwałeś z kimś albo straciłeś zainteresowanie wyłącznie z powodu słabego seksu?
+P | {gracz}, czy zdarzyło Ci się całować z byłym partnerem, będąc już w nowym związku?
+P | {gracz}, czy kiedykolwiek miałeś ochotę na rodzeństwo albo bliskiego znajomego swojego partnera?
+P | {gracz}, co sądzisz o seksie na pierwszej randce – świetny test chemii czy zdecydowanie za wcześnie?
+P | {gracz}, czy kiedykolwiek umawiałeś się jednocześnie z dwiema osobami i sypiałeś z obiema?
+P | {gracz}, czy kiedykolwiek skłamałeś, że „było niesamowicie”, choć w rzeczywistości strasznie się nudziłeś?
+P | {gracz}, czy uważasz, że w długim związku potrzebne są ekstremalne urozmaicenia, żeby nie wkradła się nuda?
+P | {gracz}, czy pozwoliłbyś swojemu partnerowi na jednorazową przepustkę z wybraną gwiazdą albo inną osobą?
+P | {gracz}, czy kiedykolwiek przespałeś się z kimś z zemsty na byłym partnerze?
+P | {gracz}, jaka jest najbardziej toksyczna rzecz, którą zrobiłeś pod wpływem pożądania?
+P | {gracz}, czy kiedykolwiek wróciłeś do toksycznego byłego wyłącznie dlatego, że seks z nim był obłędny?
+P | {gracz}, czy kręci Cię lekka zazdrość partnera, kiedy ktoś inny podrywa Cię na imprezie?
+P | {gracz}, czy kiedykolwiek powiedziałeś komuś „kocham Cię” w łóżku wyłącznie pod wpływem emocji?
+P | {gracz}, czy zdarzyło Ci się sprawdzić czyjś telefon z podejrzeniem, że znajdziesz tam dowód zdrady?
+P | {gracz}, jaka jest maksymalna różnica wieku, przy której bez wahania poszedłbyś z kimś do łóżka?
+P | {gracz}, czy potrafisz oddzielić seks od uczuć, czy zawsze kończy się to przywiązaniem?
+P | {gracz}, czy kiedykolwiek odrzuciłeś kogoś w ostatniej chwili, bo z bliska okazał się totalnie nie w Twoim typie?
+P | {gracz}, co bardziej decyduje o chemii w łóżku: wygląd fizyczny czy pewność siebie i bezczelność?
+P | {gracz}, czy kiedykolwiek umawiałeś się z kimś tylko dla darmowych kolacji, prezentów lub wygodnego seksu?
+P | {gracz}, czy powiedziałbyś partnerowi wprost, gdyby nie potrafił Cię zaspokoić, czy cierpiałbyś w ciszy?
+P | {gracz}, czy kiedykolwiek żałowałeś, że nie przespałeś się z kimś, gdy miałeś idealną okazję?
+P | {gracz}, czy wolałbyś poznać dokładną liczbę byłych partnerów swojej drugiej połówki, czy wolisz nie wiedzieć?
+P | {gracz}, czy kiedykolwiek zablokowałeś kogoś z samego rana po wspólnej nocy bez słowa wyjaśnienia?
+P | {gracz}, czy zdarzyło Ci się pocałować kogoś wyłącznie na zakład albo dla wzbudzenia zazdrości?
+P | {gracz}, co najbardziej potrafi zabić pociąg do osoby, która początkowo wydawała się 10 na 10?
+P | {gracz}, czy kiedykolwiek fantazjowałeś o swoim nauczycielu, wykładowcy, szefie albo trenerze?
+P | {gracz}, czy zgodziłbyś się na układ „cukrowy” za bardzo duże pieniądze, gdyby nikt się o tym nie dowiedział?
+P | {gracz}, za jaką kwotę zgodziłbyś się zagrać w profesjonalnym filmie dla dorosłych?
+P | {gracz}, czy kiedykolwiek pożyczyłeś komuś albo sam dostałeś radę łóżkową, która całkowicie zmieniła grę?
+P | {gracz}, czy bardziej wstydzisz się swojej historii przeglądania czy listy osób, z którymi spałeś?
+P | {gracz}, czy zdarzyło Ci się kiedyś udawać, że nie pamiętasz pijackiej akcji z poprzedniej nocy, choć pamiętałeś każdy detal?
+P | {gracz}, czy kiedykolwiek wciągnąłeś kogoś do ciemnego pokoju na domówce z bardzo jasnym zamiarem?
+P | {gracz}, czy kiedykolwiek robiłeś komuś striptiz lub dostałeś prywatny taniec na kolanach?
+P | {gracz}, czy kiedykolwiek bawiłeś się w „butelkę” lub „prawda czy wyzwanie”, która poszła zdecydowanie za daleko?
+P | {gracz}, jaki jest Twój największy sekret z kategorii 18+, o którym nie wie nawet Twój najlepszy przyjaciel?
+P | {gracz}, czy uważasz się za dobrego w łóżku i jaką ocenę w skali 1-10 wystawiłbyś sam sobie?
+P | {gracz}, co jedna osoba musiałaby zrobić w tej chwili, żeby całkowicie straciłeś głowę?
+P | {gracz}, czy jest jakaś granica w seksie, o której kiedyś mówiłeś „nigdy”, a dziś już ją przekroczyłeś?
+P | {gracz}, czy kiedykolwiek czułeś podniecenie w kompletnie nieodpowiedniej sytuacji i nie mogłeś tego ukryć?
+P | {gracz}, gdyby ten wieczór miał się skończyć totalnym skandalem z Twoim udziałem, jak by on wyglądał?
+W | [30s] {gracz}, usiądź na kolanach {cel}, patrz mu prosto w oczy i powoli poruszaj biodrami w rytm wyimaginowanej muzyki.
+W | [45s] {gracz}, zrób {cel} zmysłowy, powolny taniec na kolanach (lap dance), nie używając przy tym rąk.
+W | [30s] {gracz}, wykonaj {cel} powolny, intymny masaż karku i ramion, szepcząc mu co chwilę do ucha jego imię.
+W | [20s] {gracz}, przytul się do {cel} od tyłu, obejmij go mocno w pasie i oddychaj mu ciepło w samą szyję.
+W | [30s] {gracz}, usiądź okrakiem na kolanach {cel} twarzą do niego i nie odrywaj wzroku od jego ust.
+W | {gracz}, przejedź powoli opuszkami palców po wewnętrznej stronie przedramienia i karku {cel}, wywołując u niego dreszcze.
+W | [30s] {gracz}, zamknij oczy, a {cel} poprowadzi Twoją dłoń po wybranej przez siebie części swojego ciała powyżej pasa.
+W | [20s] {gracz}, połóż dłoń na udzie {cel} i przesuwaj ją powoli coraz wyżej, aż powie „stop”.
+W | {gracz}, do swojej następnej tury siedź na kolanach {cel}, nie schodząc z nich ani na sekundę.
+W | [30s] {gracz}, zrób {cel} profesjonalny masaż ud, starając się, żeby ani razu nie roześmiał się z napięcia.
+W | [25s] {gracz}, oprzyj {cel} delikatnie o ścianę, zablokuj mu drogę rękami po obu stronach głowy i zbliż się na centymetr od jego twarzy.
+W | [20s] {gracz}, wpleć palce we włosy {cel}, lekko odchyl jego głowę do tyłu i patrz prosto na jego szyję.
+W | {gracz}, zrób {cel} zmysłowy masaż pleców pod jego koszulką przez całą minutę.
+W | [30s] {gracz}, zatańcz z {cel} bardzo ciasnego, prowokującego przytulańca, przywierając do niego całym ciałem.
+W | [20s] {gracz}, klęknij przed siedzącym {cel}, oprzyj dłonie na jego kolanach i patrz w górę najbardziej uwodzicielskim wzrokiem, na jaki Cię stać.
+W | {gracz}, przesuń delikatnie paznokciami wzdłuż kręgosłupa {cel} od karku aż po sam dół pleców.
+W | [30s] {gracz}, spleć swoje palce z palcami {cel}, przyciągnij go bardzo blisko i kołysz się z nim w absolutnej ciszy.
+W | {gracz}, zrób {cel} powolny masaż stóp albo łydek, traktując to jak wstęp do gorącej nocy.
+W | [20s] {gracz}, stań za siedzącym {cel}, przełóż ręce przez jego ramiona i delikatnie gładź jego obojczyki.
+W | [30s] {gracz}, połóż się na podłodze lub kanapie, a {cel} ma nad Tobą zrobić 10 bardzo powolnych pompek, zbliżając się za każdym razem na milimetr od Twoich ust.
+W | {gracz}, daj {cel} jednego soczystego, ale kontrolowanego klapsa w pośladek.
+W | [20s] {gracz}, przyciągnij {cel} za pasek od spodni lub krawędź koszulki bardzo blisko siebie i nie puszczaj.
+W | [30s] {gracz}, z zamkniętymi oczami rozpoznaj wyłącznie dotykiem dłoni trzy różne części ciała {cel} od szyi w górę.
+W | {gracz}, przejedź powoli grzbietem dłoni po policzku, szczęce i szyi {cel}, nie mówiąc ani jednego słowa.
+W | [40s] {gracz}, zatańcz dla {cel} prywatny taniec zmysłowy na środku pokoju, a on nie może Cię dotknąć.
+W | [20s] {gracz}, pozwól {cel} przytrzymać Twoje oba nadgarstki jedną ręką nad Twoją głową przy ścianie.
+W | {gracz}, usiądź tyłem między nogami {cel} i pozwól mu obejmować Cię mocno w talii przez dwie kolejne rundy.
+W | [30s] {gracz}, przytknij swoje czoło do czoła {cel}, zamknij oczy i zsynchronizuj z nim głęboki, ciężki oddech.
+W | {gracz}, zrób {cel} masaż klatki piersiowej i ramion, stojąc bezpośrednio za jego plecami.
+W | [25s] {gracz}, pozwól {cel} gładzić Twoje udo podczas gdy Ty próbujesz zachować kompletnie kamienną twarz.
+W | {gracz}, przełóż nogę przez kolana {cel} i trzymaj ją tam, rozmawiając z resztą jak gdyby nigdy nic przez dwie rundy.
+W | [20s] {gracz}, złap delikatnie {cel} za podbródek, unieś jego twarz i przyjrzyj mu się jak zdobyczy.
+W | {gracz}, pozwól {cel} zawiązać Ci oczy i przez 20 sekund delikatnie dotykać Twojej szyi i twarzy czymkolwiek zechce ze stołu.
+W | [30s] {gracz}, zrób z {cel} najbardziej zmysłowe, bliskie rozciąganie w parach, jakie potrafisz wymyślić.
+W | {gracz}, przytul się do {cel} tak mocno, żeby poczuć bicie jego serca, i policz głośno do dwudziestu.
+W | [25s] {gracz}, powoli rozmasuj dłonie i palce {cel}, patrząc przy tym bezczelnie prosto w jego oczy.
+W | {gracz}, pozwól {cel} wybrać dowolne miejsce na Twoim ręku lub nodze i napisać na nim palcem tajne, pikantne słowo, które musisz odgadnąć.
+W | [30s] {gracz}, usiądź naprzeciwko {cel} tak blisko, żeby Wasze kolana stykały się ze sobą, i nie przerywaj kontaktu wzrokowego.
+W | {gracz}, podnieś {cel} na rękach albo pozwól, żeby {cel} podniósł Ciebie, i przytrzymaj pozycję przez 10 sekund.
+W | [20s] {gracz}, delikatnie pociągnij {cel} za włosy z tyłu głowy i uśmiechnij się dwuznacznie.
+W | {gracz}, oprzyj głowę na kolanach {cel} i pozwól mu gładzić Twoje włosy i policzek do swojej następnej tury.
+W | [30s] {gracz}, zrób powolny taniec przy krześle, na którym siedzi {cel}, krążąc wokół niego coraz bliżej.
+W | {gracz}, połóż dłonie na biodrach {cel}, przyciągnij go jednym pewnym ruchem i zatrzymaj tuż przed sobą.
+W | [20s] {gracz}, sprawdź dotykiem palców puls na szyi {cel}, starając się sprawić, by zaczął bić znacznie szybciej.
+W | {gracz}, oprzyj plecy o klatkę piersiową {cel}, a on ma powoli przejechać dłońmi po Twoich bokach.
+W | [30s] {gracz}, udawaj, że nakładasz na ramiona i szyję {cel} niewidzialny olejek do masażu, wykonując bardzo powolne ruchy.
+W | {gracz}, daj się poprowadzić {cel} w jednym bardzo bliskim, zmysłowym obrocie tanecznym zakończonym głębokim pochyleniem.
+W | [20s] {gracz}, przyciśnij delikatnie palec wskazujący do ust {cel}, każąc mu milczeć, i patrz mu prosto w oczy.
+W | {gracz}, pozwól {cel} położyć dłoń na Twoim karku i trzymać ją tam przez całą następną rundę.
+W | [30s] {gracz}, zatańcz z {cel} w pełnym skupieniu, jakby nikogo innego nie było w tym pomieszczeniu.
+W | {gracz}, pocałuj powoli i zmysłowo szyję {cel} tuż poniżej ucha.
+W | {gracz}, weź kostkę lodu w usta i przejedź nią po szyi oraz obojczykach {cel}.
+W | {gracz}, pocałuj {cel} w kącik ust tak blisko, żeby poczuł Twój oddech na swoich wargach.
+W | [15s] {gracz}, powoli poliż i pocałuj płatek ucha {cel}, a na koniec delikatnie go przygryź.
+W | {gracz}, złóż gorący pocałunek na wewnętrznej stronie nadgarstka {cel}, nie spuszczając z niego wzroku.
+W | {gracz}, zrób {cel} body shota – zliż sól lub cukier z jego szyi albo obojczyka i wypij swój kieliszek.
+W | [20s] {gracz}, zbliż swoje usta na pół centymetra od ust {cel} i wytrzymaj tak bez pocałunku, czując jego oddech.
+W | {gracz}, pocałuj {cel} w szyję w taki sposób, żeby zostawić na niej delikatny ślad albo przynajmniej wywołać gęsią skórkę.
+W | {gracz}, przejedź językiem wzdłuż linii szczęki {cel} od ucha aż po sam podbródek.
+W | {gracz}, weź odrobinę bitej śmietany, sosu albo napoju na palec i zmysłowo nakarm nim {cel}.
+W | {gracz}, pocałuj {cel} w usta – krótko, ale z pełnym przekonaniem, albo oddaj jeden element garderoby.
+W | {gracz}, zrób ścieżkę z pięciu powolnych pocałunków od nadgarstka {cel} aż po jego ramię.
+W | [15s] {gracz}, dmuchaj bardzo powoli ciepłym powietrzem na szyję i ucho {cel}, aż się wzdrygnie.
+W | {gracz}, pocałuj {cel} prosto w obojczyk, przytrzymując przy tym jego ramię obiema dłońmi.
+W | {gracz}, przygryź delikatnie własną dolną wargę, wpatrując się w {cel}, a potem pocałuj go w policzek tuż przy ustach.
+W | {gracz}, przekaż {cel} z ust do ust kawałek owocu, żelka albo kostkę lodu bez użycia rąk.
+W | {gracz}, złóż powolny pocałunek na wewnętrznej stronie uda {cel} tuż nad kolanem.
+W | {gracz}, nanieś odrobinę napoju na swój palec, przejedź nim po ustach {cel}, a potem zliż resztę z własnego palca.
+W | [15s] {gracz}, szepnij gorącym oddechem prosto w ucho {cel} to, co chciałbyś mu zrobić, gdybyście zostali sami.
+W | {gracz}, pocałuj {cel} w kark od tyłu, niespodziewanie obejmując go w pasie.
+W | {gracz}, zrób {cel} namiętny pocałunek na dłoni, ale zamień go w powolne zlizanie kropelki napoju z jego palca.
+W | {gracz}, pozwól {cel} położyć kostkę lodu na Twoim brzuchu lub szyi i przesuwać ją, dopóki nie stopnieje do połowy.
+W | [20s] {gracz}, zamknij oczy, a {cel} ma złożyć trzy pocałunki w wybranych przez siebie miejscach od pasa w górę.
+W | {gracz}, zjedz coś drobnego prosto z dłoni lub obojczyka {cel} bez pomagania sobie rękami.
+W | {gracz}, pocałuj powoli brzuch {cel} tuż nad linią paska albo spodni.
+W | {gracz}, weź łyk swojego drinka i przekaż go {cel} bezpośrednio z ust do ust.
+W | {gracz}, zrób jeden długi, francuski pocałunek z {cel} albo wypij dwa pełne kieliszki pod rząd.
+W | [15s] {gracz}, muskaj lekko swoimi ustami policzek, ucho i szyję {cel}, ani razu nie przyciskając ich mocno.
+W | {gracz}, pocałuj ramię {cel} i delikatnie wbij w nie zęby na dwie sekundy.
+W | {gracz}, przejedź kostką lodu po własnych ustach, a potem natychmiast pocałuj szyję {cel}.
+W | {gracz}, zliż kroplę alkoholu lub soku z policzka {cel} tuż obok kącika jego ust.
+W | [15s] {gracz}, oddychaj głośno i ciężko prosto w szyję {cel}, udając, że ledwo się powstrzymujesz.
+W | {gracz}, pocałuj {cel} w skroń, potem w powiekę, a na końcu w sam kącik ust.
+W | {gracz}, włóż czubek palca {cel} do swoich ust, powoli go obliż i oddaj z bezczelnym uśmiechem.
+W | {gracz}, zrób {cel} szybki, zaskakujący pocałunek w usta z zaskoczenia, patrząc na reakcję całego stołu.
+W | {gracz}, pozwól {cel} zostawić ślad szminki lub pocałunku na Twojej szyi albo policzku i nie ścieraj go do końca gry.
+W | [20s] {gracz}, przyłóż swoje usta do karku {cel} i bardzo powoli przesuwaj je aż pod jego ucho.
+W | {gracz}, ugryź delikatnie dolną wargę {cel} albo zrezygnuj i zdejmij z siebie dwa elementy ubioru.
+W | {gracz}, napij się ze szklanki, którą {cel} trzyma między kolanami, bez użycia swoich rąk.
+W | {gracz}, pocałuj {cel} w środek pleców pod koszulką, unosząc ją tylko na chwilę.
+W | {gracz}, dmuchnij chłodnym powietrzem na mokry od pocałunku kawałek szyi {cel}.
+W | {gracz}, zrób powolny, zmysłowy pocałunek na palcach {cel}, całując każdy palec po kolei.
+W | [15s] {gracz}, przytrzymaj głowę {cel} obiema dłońmi i zbliżaj usta coraz bliżej, zatrzymując się w ostatnim ułamku sekundy.
+W | {gracz}, pozwól {cel} oblizać swój palec i przejechać nim po Twoich ustach.
+W | {gracz}, pocałuj {cel} w szyję z lewej strony, potem z prawej, a na końcu wybierz, która smakowała lepiej.
+W | {gracz}, powoli wciągnij z ust {cel} kawałek żelka lub paluszka, aż Wasze wargi się zetkną.
+W | {gracz}, złóż trzy szybkie, gorące pocałunki od obojczyka {cel} w stronę jego ucha.
+W | {gracz}, zmysłowo zliż piankę lub odrobinę napoju z górnej wargi {cel}.
+W | {gracz}, pozwól {cel} delikatnie ugryźć Cię w płatek ucha albo w szyję.
+W | [10s] {gracz}, daj {cel} najdłuższy, najbardziej namiętny pocałunek w policzek lub usta, na jaki oboje macie odwagę.
+W | {gracz}, zdejmij jeden wybrany element swojego ubrania (skarpetki i biżuteria się nie liczą) i nie zakładaj go przez trzy rundy.
+W | {gracz}, pozwól {cel} zdjąć z Ciebie skarpetkę lub buta wyłącznie przy użyciu zębów.
+W | {gracz}, odepnij pasek od spodni lub dwa górne guziki koszuli i zostań tak do końca tej kolejki.
+W | [30s] {gracz}, zrób bardzo powolny, teatralny striptiz polegający na zdjęciu bluzy lub koszulki w rytm muzyki z telefonu.
+W | {gracz}, zamień się górną częścią ubrania z {cel} i siedź tak przez kolejne trzy tury.
+W | {gracz}, pokaż wszystkim rąbek swojej bielizny, żeby potwierdzić, jaki kolor masz dziś na sobie.
+W | {gracz}, zdejmij koszulkę albo stanik pod koszulką bez zdejmowania samej koszulki i rzuć go na środek stołu.
+W | {gracz}, pozwól {cel} odpiąć Twój pasek lub rozpiąć suwak bluzy przy użyciu jednej ręki.
+W | [20s] {gracz}, zapozuj na środku pokoju w najbardziej prowokującej pozie rodem z rozkładówki magazynu dla dorosłych.
+W | {gracz}, zdejmij spodnie lub spódnicę na jedną pełną rundę – jeśli odmawiasz, pijesz podwójną kolejkę.
+W | {gracz}, wybierz jedną osobę przy stole, która musi zdjąć jeden element garderoby razem z Tobą.
+W | [25s] {gracz}, przejdź się przez pokój jak modelka bielizny, na końcu mrugając zalotnie do {cel}.
+W | {gracz}, wsuń kostkę lodu pod swoją koszulkę lub do dekoltu i nie wyciągaj jej, dopóki nie zjedzie w dół.
+W | {gracz}, pozwól {cel} zawiązać sobie oczy Twoją koszulką, krawatem albo paskiem na dwie kolejne tury.
+W | {gracz}, rozepnij rozporek albo podwiń koszulkę nad pępek i siedź tak przez najbliższe dwie tury.
+W | [20s] {gracz}, przyjmij na podłodze swoją ulubioną pozycję seksualną w wersji solo i zatrzymaj ją na zdjęciu w wyobraźni graczy.
+W | {gracz}, oddaj swoją bieliznę albo koszulkę jako fant na środek stołu – odzyskasz ją dopiero za pięć rund.
+W | {gracz}, pozwól {cel} włożyć rękę pod Twoją bluzę lub koszulkę na 15 sekund, ale tylko w okolice pleców lub brzucha.
+W | [30s] {gracz}, zatańcz twerka albo zmysłowe wyginanie bioder przed całym stołem bez ani jednego uśmiechu wstydu.
+W | {gracz}, zdejmij z siebie dwie rzeczy – albo jedną dużą – i ułóż je na kolanach {cel}.
+W | {gracz}, zamień się spodniami lub spódnicą z {cel} w sąsiednim pokoju i wróćcie do stołu.
+W | [20s] {gracz}, powoli rozepnij guzik lub zamek u ubrania {cel}, używając wyłącznie swoich zębów.
+W | {gracz}, siedź z gołymi ramionami lub bez koszulki przez kolejne trzy kolejki.
+W | {gracz}, załóż bluzę lub koszulę {cel} na gołe ciało, jeśli wcześniej zdejmiesz swoją górę.
+W | [15s] {gracz}, zaprezentuj na krześle najbardziej wyuzdaną pozę, jaką potrafisz wymyślić w ubraniu.
+W | {gracz}, pozwól {cel} poprawić Twoje ubranie tak, żeby wyglądało jego zdaniem najbardziej seksownie.
+W | {gracz}, podwiń nogawkę lub odsłoń fragment biodra i pozwól {cel} podpisać się tam markerem lub długopisem.
+W | [20s] {gracz}, udawaj, że powoli ściągasz z siebie wszystkie ubrania w filmie erotycznym, ale zatrzymaj się w kluczowym momencie.
+W | {gracz}, zdejmij wszystko oprócz bielizny na jedną szybką rundę albo wypij trzy kieliszki z rzędu.
+W | {gracz}, pozwól {cel} wybrać jeden element Twojego ubioru, którego masz się natychmiast pozbyć.
+W | [30s] {gracz}, zrób zmysłową sesję „na sucho” – zmieniaj co 5 sekund najbardziej kuszącą pozę, podczas gdy reszta udaje fotografów.
+W | {gracz}, zawiąż swoją koszulkę wysoko nad pępkiem jak crop top i noś ją tak przez resztę gry.
+W | {gracz}, pozwól {cel} rozpiąć Twój zegarek, bransoletkę lub pasek z zawiązanymi oczami.
+W | [15s] {gracz}, wypnij się prowokacyjnie w stronę {cel} i rzuć mu przez ramię najgorętsze spojrzenie wieczoru.
+W | {gracz}, weź pasek ze swoich spodni, owiń nim delikatnie nadgarstki {cel} i potrzymaj go tak przez jedną rundę.
+W | {gracz}, pokaż wszystkim swój ulubiony tatuaż, bliznę lub ukryty pieprzyk, nawet jeśli wymaga to częściowego rozebrania się.
+W | [20s] {gracz}, wykonaj przy ścianie lub drzwiach zmysłowy taniec z powolnym zjeżdżaniem w dół.
+W | {gracz}, oddaj {cel} swoją bluzę lub koszulkę na wyłączność i siedź w tym, co zostało pod spodem.
+W | {gracz}, pozwól {cel} zdecydować, czy masz zdjąć jedną rzecz, czy pocałować go w wybrane miejsce.
+W | [25s] {gracz}, zaprezentuj w zwolnionym tempie, jak zdejmujesz koszulkę w trakcie gorącej sceny filmowej.
+W | {gracz}, odepnij ramiączko lub odsłoń jedno ramię i nie zakrywaj go przez najbliższe trzy tury.
+W | {gracz}, zamień się butami i skarpetkami z {cel}, ale zdejmijcie je sobie nawzajem bez użycia rąk.
+W | [20s] {gracz}, zrób na podłodze koci grzbiet i spójrz na {cel} najbardziej prowokującym wzrokiem, na jaki Cię stać.
+W | {gracz}, pozwól {cel} wybrać pozycję, w której musisz siedzieć przy stole przez dwie kolejne rundy.
+W | {gracz}, wyjdź do drugiego pokoju, zdejmij bieliznę, wróć i połóż ją na stole jako dowód odwagi (albo wypij karną kolejkę).
+W | [15s] {gracz}, przejedź powoli dłońmi po własnym ciele od szyi aż po biodra, patrząc cały czas w oczy {cel}.
+W | {gracz}, pozwól {cel} zawiązać na swojej szyi chustkę, krawat lub pasek jak symboliczną obrożę na dwie rundy.
+W | {gracz}, zdejmij górną warstwę ubrania i daj się ocenić całemu stołowi w skali od 1 do 10.
+W | [20s] {gracz}, zademonstruj na poduszce swoją ulubioną technikę poruszania biodrami w łóżku.
+W | {gracz}, załóż na siebie wyłącznie koszulę lub bluzę {cel}, zdejmując swoją pod spodem, i wróć do gry.
+W | [20s] {gracz}, szepnij {cel} do ucha najbardziej wyuzdane zdanie, jakie przyjdzie Ci do głowy – reszta nie może go usłyszeć.
+W | [15s] {gracz}, udawaj najbardziej realistyczny orgazm życia, patrząc przy tym prosto w oczy {cel}.
+W | [30s] {gracz}, mów do {cel} najgłębszym, najseksowniejszym głosem i opisz krok po kroku, jak byś go dziś rozebrał.
+W | {gracz}, przeczytaj głośno losową etykietę z butelki lub opakowania tonem jak z gorącego filmu erotycznego.
+W | [20s] {gracz}, opowiedz wszystkim w szczegółach swoją najbardziej niegrzeczną fantazję, używając imienia {cel}.
+W | {gracz}, przez dwie kolejne rundy zwracaj się do {cel} wyłącznie per „Panie”, „Pani” albo „Mój/Moja niegrzeczny/a”.
+W | [15s] {gracz}, wydawaj zmysłowe jęki za każdym razem, gdy bierzesz łyk napoju, aż do swojej następnej tury.
+W | {gracz}, powiedz głośno jedną rzecz w ciele {cel}, na którą najbardziej masz dziś ochotę.
+W | [30s] {gracz}, odegraj z {cel} scenę gorącej kłótni kochanków, która kończy się absolutnym napięciem seksualnym.
+W | {gracz}, wymień na jednym wydechu pięć brudnych słów, które lubisz słyszeć w sypialni.
+W | [20s] {gracz}, zadzwoń na wyimaginowaną sekslinię – Ty jesteś operatorem, a {cel} jest Twoim stałym klientem.
+W | {gracz}, powiedz każdemu przy stole jeden dwuznaczny, bezczelny komplement z podtekstem 18+.
+W | [15s] {gracz}, zrób perfekcyjną imitację dźwięków z taniego filmu porno bez parsknięcia śmiechem.
+W | {gracz}, szepnij {cel} na ucho swój najbardziej wstydliwy fetysz, o którym nikt inny tu nie wie.
+W | [30s] {gracz}, opisz z pełnym przekonaniem, jak wyglądałaby wspólna noc między Tobą a {cel} w pokoju hotelowym.
+W | {gracz}, przez jedną pełną rundę kończ każde swoje zdanie słowami „...i dokładnie tak lubię to w łóżku”.
+W | [20s] {gracz}, wyrecytuj krótką instrukcję zakładania prezerwatywy najbardziej uwodzicielskim tonem na świecie.
+W | {gracz}, spójrz głęboko w oczy {cel} i powiedz mu wprost, co sprawiłoby, że straciłbyś nad sobą kontrolę.
+W | [15s] {gracz}, udawaj, że właśnie dostałeś najlepszy seks oralny w swoim życiu – liczy się mimika i dźwięki.
+W | {gracz}, wymyśl na poczekaniu gwiazdorską ksywkę porno dla siebie oraz dla {cel} i wyjaśnij skąd się wzięła.
+W | [30s] {gracz}, zagraj rolę surowego dominanta i wydaj {cel} trzy krótkie, bezwzględne rozkazy do wykonania w tym pokoju.
+W | {gracz}, powiedz głośno, która osoba z tego stołu najbardziej kusi Cię dziś wieczorem i dlaczego.
+W | [20s] {gracz}, odegraj na bananie, butelce lub ogórku instruktaż swojej najlepszej techniki oralnej.
+W | {gracz}, spytaj {cel} najbardziej bezwstydnym tonem, czy był dziś grzeczny, i wymierz mu karę słowną.
+W | [25s] {gracz}, opowiedz krótki, kompletnie zmyślony, ale bardzo pikantny sen, który niby miałeś o {cel}.
+W | {gracz}, za każdym razem, gdy {cel} coś powie przez najbliższe dwie rundy, przygryź wargę i cicho westchnij.
+W | [15s] {gracz}, zrób zmysłową reklamę wibratora, używając przedmiotu, który masz najbliżej siebie na stole.
+W | {gracz}, wskaż palcem osobę, z którą poszedłbyś dziś do łóżka, osobę do pocałunku i osobę do kajdanek.
+W | [20s] {gracz}, poproś {cel} na głos o pozwolenie na dotknięcie go, używając jak najbardziej pokornego tonu.
+W | {gracz}, powiedz prosto w twarz {cel} jedną nieprzyzwoitą rzecz, na którą nigdy nie odważyłbyś się na trzeźwo.
+W | [30s] {gracz}, komentuj ruchy {cel} jak reżyser na planie filmu dla dorosłych, dając mu konkretne wskazówki.
+W | {gracz}, zaśpiewaj fragment znanej piosenki tak, jakbyś właśnie miał szczytować.
+W | [15s] {gracz}, zbliż usta do ucha {cel} i policz powoli od 10 do 1, z każdym numerem mówiąc coraz ciszej i bardziej chrapliwie.
+W | {gracz}, opisz w trzech gorących zdaniach, jak smakowałby pocałunek z {cel}.
+W | [20s] {gracz}, odegraj z {cel} scenę przyłapania w ciemnym zaułku przez zazdrosnego partnera.
+W | {gracz}, przyznaj się głośno do jednej rzeczy z kategorii 18+, którą skłamałeś lub ukryłeś wcześniej tego wieczoru.
+W | [15s] {gracz}, spójrz na {cel} i powiedz „Zabierz mnie stąd” tak przekonująco, żeby cały stół zamilkł.
+W | {gracz}, wymień głośno trzy miejsca w tym mieszkaniu, w których najchętniej uprawiałbyś seks z {cel}.
+W | [25s] {gracz}, przeczytaj trzy ostatnie wysłane przez siebie wiadomości z telefonu tak, jakby były czystym sextingiem.
+W | {gracz}, powiedz {cel} jedno zdanie, które według Ciebie na sto procent zaciągnęłoby go do łóżka.
+W | [20s] {gracz}, zrób pokaz najlepszego „dirty talku” do pustego krzesła, wyobrażając sobie, że siedzi na nim {cel}.
+W | {gracz}, przez całą kolejną rundę odpowiadaj na każde pytanie wyłącznie zmysłowym szeptem prosto do ucha pytającego.
+W | [15s] {gracz}, odegraj mimiką twarzy przejście od niewinnego flirtu do czystego, dzikiego pożądania.
+W | {gracz}, powiedz głośno, co Twoim zdaniem {cel} ma na sobie pod ubraniem i jak bardzo by Ci się to spodobało.
+W | [20s] {gracz}, wciel się w rolę seks-terapeuty i wystaw {cel} diagnozę jego ukrytych pragnień.
+W | {gracz}, nazwij głośno swoją ulubioną pozycję łóżkową i pokaż rękami, jak dokładnie wygląda w akcji.
+W | [15s] {gracz}, szepnij {cel} hasło bezpieczeństwa, którego używałbyś, gdybyście dziś zostali sami.
+W | {gracz}, powiedz każdemu z graczy, czy według Ciebie jest w łóżku typem „aniołka”, „bestii” czy „leniwca”.
+W | [20s] {gracz}, nagraj na głos na dyktafon 10-sekundowe zmysłowe wyznanie dla {cel} i puść je na głośniku całemu stołowi.
+W | {gracz}, wyznaj bez ogródek, kto przy tym stole najbardziej rozprasza Cię swoim wyglądem dzisiaj wieczorem.
+W | {gracz}, daj swój odblokowany telefon {cel} na 30 sekund – może przejrzeć wyłącznie Twoje ostatnio wyszukiwane hasła lub galerię zdjęć.
+W | {gracz}, wyślij do ostatniej osoby przeciwnej płci (lub sympatii) na swojej liście czatów wiadomość: „Nie mogę dziś przestać myśleć o tym, jak całujesz” i nie tłumacz się przez 5 minut.
+W | {gracz}, pokaż wszystkim ostatnie pikantne lub najbardziej zawstydzające zdjęcie, jakie masz w telefonie (albo wypij dwa karne shoty).
+W | {gracz}, napisz do swojego byłego lub dawnego zauroczenia: „Śniłeś mi się dzisiaj w bardzo niegrzecznej wersji” i pokaż ekran graczom.
+W | {gracz}, pozwól {cel} wysłać jedną prowokującą, ale nieobraźliwą wiadomość z Twojego telefonu do dowolnej osoby z Twoich ostatnich 5 czatów.
+W | {gracz}, otwórz przeglądarkę na telefonie, wpisz jedną literę wybraną przez {cel} i pokaż wszystkim pierwszą podpowiedź z historii.
+W | {gracz}, zrób sobie z {cel} bardzo dwuznaczne, gorące selfie z bliskiej odległości i ustaw je na chwilę jako tapetę blokady.
+W | {gracz}, zadzwoń do losowego znajomego spoza imprezy i na głośnomówiącym spytaj go całkiem poważnie, jaki lubrykant poleca.
+W | {gracz}, odczytaj na głos ostatnią dwuznaczną lub pikantną rozmowę, jaką prowadziłeś na komunikatorze.
+W | {gracz}, wyślij głosówkę do wybranej przez {cel} osoby z Twoich kontaktów, mówiąc zmysłowym głosem: „Szkoda, że Cię tu dzisiaj ze mną nie ma”.
+W | {gracz}, pokaż wszystkim swoje ostatnie trzy polubione posty lub profile na Instagramie albo TikToku i wytłumacz się z nich.
+W | {gracz}, wejdź na aplikację randkową lub Instagrama i napisz komuś wybranemu przez {cel} najbardziej bezczelny tekst na podryw.
+W | {gracz}, zrób sobie zdjęcie w wyuzdanej pozie z {cel} i wyślij je na wspólną grupę znajomych bez żadnego opisu.
+W | {gracz}, pozwól {cel} zajrzeć na 15 sekund do Twojego folderu „Ukryte” albo „Ostatnio usunięte” w galerii.
+W | {gracz}, ustaw w opisie lub relacji na komunikatorze na 10 minut tekst: „Ktoś chętny na noc bez snu? Pytam dla kolegi”.
+W | {gracz}, wypij shota z pępka lub dekoltu {cel} bez używania swoich dłoni.
+W | {gracz}, zrób z {cel} zakład na „papier, kamień, nożyce” – przegrany zdejmuje jedną część ubrania i pije pełny kieliszek.
+W | {gracz}, zamknij się z {cel} w łazience lub sąsiednim pokoju na równe 2 minuty – nikt nie pyta, co tam robiliście.
+W | {gracz}, wypij swojego drinka, siedząc okrakiem na {cel}, podczas gdy on trzyma Twoją szklankę.
+W | {gracz}, zagraj z {cel} w „7 minut w niebie” w wersji ekspresowej – macie 60 sekund za zamkniętymi drzwiami.
+W | {gracz}, pozwól {cel} zmieszać dla Ciebie „eliksir odwagi” z dostępnych napojów i wypij go duszkiem, patrząc mu w oczy.
+W | {gracz}, przejdź na czworakach od swojego krzesła do {cel} i zrób mu delikatny znak zębami na kolanie lub dłoni.
+W | {gracz}, weź kartę do gry i przekaż ją wyłącznie za pomocą zasysania ustami do ust {cel} – jeśli spadnie, całujecie się naprawdę.
+W | {gracz}, pozwól {cel} narysować szminką lub długopisem małe serduszko w miejscu, które sam wybierze powyżej pasa.
+W | {gracz}, do końca następnej rundy pijesz wyłącznie wtedy, gdy {cel} sam przyłoży Ci szklankę do ust.
+W | [30s] {gracz}, weź z {cel} jeden długi makaron, żelka lub słomkę i zjedzcie ją z obu końców aż do spotkania ust.
+W | {gracz}, wypij dwa karne kieliszki albo pozwól całemu stołowi zadecydować o jednym wspólnym wyzwaniu dla Ciebie i {cel}.
+W | {gracz}, schowaj mały przedmiot (np. monetę lub kapsel) gdzieś przy swoim ciele i pozwól {cel} przeszukać Cię dłońmi, aż go znajdzie.
+W | {gracz}, zawiąż sobie oczy – dwie wybrane osoby ze stołu pocałują Cię w policzek lub szyję, a Ty musisz zgadnąć, która z nich to {cel}.
+W | {gracz}, zrób z {cel} wyścig w jak najszybszym wypiciu drinka bez użycia rąk, trzymając szklanki na stole.
+W | {gracz}, usiądź z {cel} pod jednym kocem na dwie pełne kolejki – reszta nie ma prawa podglądać, co dzieje się pod spodem.
+W | {gracz}, pozwól {cel} wysmarować odrobiną napoju lub kremu wybrane miejsce na Twojej szyi i zetrzyj to wyłącznie jego ubraniem lub ręką.
+W | {gracz}, rzuć monetą z {cel} – orzeł oznacza gorący pocałunek w szyję, reszka oznacza zdjęcie jednego ubrania przez przegranego.
+W | {gracz}, napij się prosto z ust {cel} albo oddaj mu kontrolę nad swoim telefonem na jedną minutę.
+W | {gracz}, stań na środku pokoju z zamkniętymi oczami i pozwól, żeby {cel} szepnął Ci jedno polecenie, które musisz natychmiast wykonać bez zdradzania go reszcie.
+W | {gracz}, wybierz osobę ze stołu, która wydaje Ci się najbardziej nieśmiała, i zrób jej 15-sekundowy flirt z pełnym kontaktem wzrokowym.
+W | {gracz}, pozwól {cel} ustawić timer na 30 sekund i robić z Tobą dowolną rzecz w granicach Twojej zgody, podczas gdy Ty masz ręce za plecami.
+W | {gracz}, weź lód w usta, podaj go bezpośrednio do ust {cel} i zobaczcie, kto dłużej wytrzyma bez wyplucia.
+W | {gracz}, zamień się z {cel} jedną częścią bielizny lub górnego ubioru w łazience i wróćcie z kamiennymi twarzami.
+W | {gracz}, pokaż w telefonie swój najbardziej żenujący lub pikantny zrzut ekranu z ostatniego miesiąca.
+W | {gracz}, wyszukaj w telefonie zdjęcie gwiazdy, z którą przespałbyś się bez wahania, i porównaj ją publicznie do {cel}.
+W | {gracz}, pozwól {cel} zrobić Ci „test na grzeczność” – zada Ci trzy szybkie pytania 18+ na ucho, a Ty musisz na głos odpowiedzieć tylko „tak” lub „nie”.
+W | {gracz}, wyślij do losowej osoby ze swojej listy znajomych same trzy emotki ognia i brzoskwini, a potem pokaż odpowiedź, gdy przyjdzie.
+W | {gracz}, zatańcz z {cel} do pierwszej wolnej piosenki z playlisty tak blisko, żeby nie zmieściła się między Wami kartka papieru.
+W | {gracz}, przytul mocno każdą osobę przy stole, ale przy {cel} zatrzymaj się trzy razy dłużej i szepnij mu coś na ucho.
+W | {gracz}, oddaj swój kieliszek {cel}, który zdecyduje, czy pijesz go normalnie, czy w pozycji klęczącej prosto z jego ręki.
+W | {gracz}, odegraj z {cel} na środku pokoju najbardziej namiętną scenę z filmu romantycznego, jaką znasz, podkręcając ją do wersji 18+.
+W | {gracz}, pozwól całemu stołowi przegłosować, czy masz teraz pocałować {cel} w szyję, zatańczyć mu na kolanach czy zdjąć koszulkę.
+W | {gracz}, wybierz najbardziej odważne wyzwanie z dotychczasowych, które ktoś inny wcześniej odrzucił, i wykonaj je bez mrugnięcia okiem z {cel}.
+W | {gracz}, zamknij tę rundę z przytupem: szepnij {cel}, co zrobicie po zakończeniu tej gry, i przypieczętuj to gorącym pocałunkiem w wybrane przez niego miejsce.
