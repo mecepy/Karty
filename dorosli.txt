@@ -404,7 +404,7 @@ W | [30s] {gracz}, mów do {cel} najgłębszym, najseksowniejszym głosem i opis
 W | {gracz}, przeczytaj głośno losową etykietę z butelki lub opakowania tonem jak z gorącego filmu erotycznego.
 W | [20s] {gracz}, opowiedz wszystkim w szczegółach swoją najbardziej niegrzeczną fantazję, używając imienia {cel}.
 W | {gracz}, przez dwie kolejne rundy zwracaj się do {cel} wyłącznie per „Panie”, „Pani” albo „Mój/Moja niegrzeczny/a”.
-W | [15s] {gracz}, wydawaj zmysłowe jęki za każdym razem, gdy bierzesz łyk napoju, aż do swojej następnej tury.
+W | [tajne] [15s] {gracz}, wydawaj zmysłowe jęki za każdym razem, gdy bierzesz łyk napoju, aż do swojej następnej tury.
 W | {gracz}, powiedz głośno jedną rzecz w ciele {cel}, na którą najbardziej masz dziś ochotę.
 W | [30s] {gracz}, odegraj z {cel} scenę gorącej kłótni kochanków, która kończy się absolutnym napięciem seksualnym.
 W | {gracz}, wymień na jednym wydechu pięć brudnych słów, które lubisz słyszeć w sypialni.
@@ -423,7 +423,7 @@ W | {gracz}, powiedz głośno, która osoba z tego stołu najbardziej kusi Cię 
 W | [20s] {gracz}, odegraj na bananie, butelce lub ogórku instruktaż swojej najlepszej techniki oralnej.
 W | {gracz}, spytaj {cel} najbardziej bezwstydnym tonem, czy był dziś grzeczny, i wymierz mu karę słowną.
 W | [25s] {gracz}, opowiedz krótki, kompletnie zmyślony, ale bardzo pikantny sen, który niby miałeś o {cel}.
-W | {gracz}, za każdym razem, gdy {cel} coś powie przez najbliższe dwie rundy, przygryź wargę i cicho westchnij.
+W | [tajne] {gracz}, za każdym razem, gdy {cel} coś powie przez najbliższe dwie rundy, przygryź wargę i cicho westchnij.
 W | [15s] {gracz}, zrób zmysłową reklamę wibratora, używając przedmiotu, który masz najbliżej siebie na stole.
 W | {gracz}, wskaż palcem osobę, z którą poszedłbyś dziś do łóżka, osobę do pocałunku i osobę do kajdanek.
 W | [20s] {gracz}, poproś {cel} na głos o pozwolenie na dotknięcie go, używając jak najbardziej pokornego tonu.
