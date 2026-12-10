@@ -71,3 +71,503 @@ BOMB | [16s] Przekazujcie telefon dalej! Każdy musi podać nazwę miasta w Pols
 BOMB | [20s] Przekazujcie telefon dalej! Każdy podaje tytuł filmu lub serialu. U kogo wybuchnie, robi 5 przysiadów!
 BOMB | [15s] Przekazujcie telefon dalej! Każdy podaje rzecz, którą znajdziesz w kuchni!
 BOMB | [18s] Przekazujcie telefon dalej! Każdy podaje zwierzę na dowolną literę — bez powtórzeń!
+ALL | Wszyscy muszą w 5 sekund dotknąć czegoś czerwonego. Kto ostatni, robi 5 przysiadów!
+ALL | Wszyscy muszą w 5 sekund dotknąć czegoś wykonanego z metalu. Ostatnia osoba klaszcze 10 razy!
+ALL | Wszyscy muszą w 5 sekund podnieść obie stopy nad podłogę. Kto ostatni, dostaje przezwisko od {gracz}.
+ALL | Na 3, 2, 1 wszyscy wskazują palcem na osobę, która ich zdaniem ma dzisiaj najwięcej energii.
+ALL | Wszyscy zamieniają się miejscami o dwa krzesła w lewo na najbliższą rundę.
+ALL | Wszyscy zamykają oczy i na znak {gracz} próbują jednocześnie klasnąć w dłonie po 5 sekundach ciszy.
+ALL | Kto przy stole ma na sobie najwięcej kolorów, wymyśla jedną szybką pozę dla całej grupy.
+ALL | Wszyscy pokazują jednocześnie na palcach liczbę od 1 do 5. Osoby, które pokazały tę samą liczbę, przybijają sobie piątkę!
+ALL | Na 3, 2, 1 wszyscy wstają z miejsc. Kto podniesie się ostatni, robi 5 pajacyków!
+ALL | Wszyscy muszą w 6 sekund dotknąć czegoś zielonego albo drewnianego. Kto ostatni, mówi komplement osobie po prawej.
+ALL | Każdy gracz po kolei musi w 3 sekundy podać jedną rzecz, którą jadł dzisiaj. Kto się zatnie, robi ukłon.
+ALL | Wszyscy sprawdzają procent baterii w telefonie. Osoba z najniższym wynikiem robi 5 przysiadów!
+ALL | Wszyscy sprawdzają procent baterii w telefonie. Osoba z najwyższym wynikiem może zamienić miejscami dwie dowolne osoby!
+ALL | Na 3, 2, 1 wszyscy robią najbardziej poważną minę świata. Kto pierwszy się uśmiechnie, przegrywa rundę!
+ALL | Wszyscy wyciągają przed siebie ręce — na 3, 2, 1 pokazujecie kciuk w górę albo w dół. Mniejszość robi 3 przysiady!
+ALL | Kto przy stole ma najdłuższe włosy, wybiera piosenkę, która poleci w tle przez najbliższe 3 minuty.
+ALL | Kto przy stole wstał dzisiaj najwcześniej, dostaje gromkie brawa od całej reszty!
+ALL | Kto przy stole wstał dzisiaj najpóźniej, musi opowiedzieć w jednym zdaniu swój ostatni sen.
+ALL | Wszyscy mówią po kolei liczby od 1 w górę — zamiast każdej liczby podzielnej przez 3 trzeba klasnąć. Kto się pomyli, przegrywa!
+ALL | Na 3, 2, 1 wszyscy zakładają ręce za głowę. Kto zrobi to jako ostatni, siedzi tak do końca następnej tury.
+ALL | Wszyscy muszą w 5 sekund wskazać w pokoju coś okrągłego — bez powtarzania cudzych wyborów!
+ALL | Każdy gracz musi w 5 sekund powiedzieć jedno słowo opisujące dzisiejsze spotkanie, bez powtórzeń.
+ALL | Wszyscy sprawdzają ostatnio użyte emoji w telefonie. {gracz} wybiera, kto ma najdziwniejsze!
+ALL | Na 3, 2, 1 wszyscy zamykają oczy i wskazują palcem, gdzie według nich znajduje się północ. Sprawdźcie na kompasie!
+ALL | Kto ma najwięcej nieodczytanych powiadomień na ekranie telefonu, ten w następnej turze mówi szeptem.
+ALL | Wszyscy stają na palcach stóp. Kto pierwszy opuści pięty na podłogę, mówi wszystkim „Dzień dobry” głosem spikera!
+ALL | Wszyscy podają sobie po kręgu wyimaginowaną gorącą patelnię z odpowiednią mimiką — kto zrobi to najmniej przekonująco, robi 5 przysiadów.
+ALL | Na 3, 2, 1 wszyscy mówią jednocześnie nazwę dowolnego owocu. Jeśli ktokolwiek powie to samo, przybijacie podwójną piątkę!
+ALL | Kto przy stole ma na sobie skarpetki z wzorkiem albo w innym kolorze niż czarny i biały, wygrywa szacunek stołu i wybiera ofiarę 5 przysiadów.
+ALL | Wszyscy kładą obie dłonie płasko na stole (lub kolanach). Na hasło {gracz} „START” trzeba je jak najszybciej podnieść nad głowę — ostatni przegrywa!
+ALL | Każdy po kolei wymienia jedną rzecz, którą lubi w osobie po swojej prawej stronie — szybko, bez zastanowienia!
+ALL | Wszyscy sprawdzają dzisiejszą liczbę kroków w telefonie. Osoba z najmniejszym wynikiem robi 10 pajacyków dla zdrowia!
+ALL | Na 3, 2, 1 wszyscy robią pozę posągu greckiego. {gracz} ocenia, kto wygląda najbardziej epicko!
+ALL | Wszyscy muszą w 5 sekund dotknąć jakiejś ściany w tym pokoju. Kto ostatni wróci na miejsce, śpiewa fragment „Sto lat”.
+ALL | Każdy gracz przy stole musi bez używania rąk (tylko głową) skinąć na powitanie każdemu z osobna z pełną powagą.
+ALL | Wszyscy sprawdzają, kto ma najbliżej do swoich kolejnych urodzin. Ta osoba wymyśla jedno szybkie pytanie dla całej grupy!
+ALL | Na 3, 2, 1 wszyscy pokazują na palcach ocenę dzisiejszego tygodnia od 1 do 10. Osoba z najniższą oceną dostaje grupowe brawa na pocieszenie!
+ALL | Wszyscy muszą w 5 sekund dotknąć czegoś białego, co nie jest ich własnym ubraniem. Kto ostatni, robi 5 przysiadów!
+ALL | Każdy gracz po kolei rzuca jedną nazwę polskiego miasta — każda kolejna musi zaczynać się na ostatnią literę poprzedniej!
+ALL | Wszyscy wstrzymują na chwilę rozmowę — kto pierwszy wyda jakikolwiek dźwięk lub się zaśmieje, przegrywa rundę!
+ALL | Kto ma przy sobie najwięcej kluczy w kieszeni lub torbie, ten na jedną rundę staje się „Strażnikiem Stołu” i decyduje, kto siedzi gdzie.
+ALL | Wszyscy robią razem zsynchronizowaną „meksykańską falę” z rąk dwa razy w prawo i raz w lewo.
+ALL | Na 3, 2, 1 wszyscy mrugają wyłącznie lewym okiem. Komu zamkną się oba oczy, robi śmieszną minę!
+ALL | Każdy przy stole podaje jeden tytuł filmu, który ostatnio oglądał — kto nie pamięta żadnego, robi 5 przysiadów.
+ALL | Wszyscy sprawdzają godzinę ostatniej wysłanej wiadomości w telefonie. Kto pisał najdawniej, dostaje tytuł „Offline Legend”.
+ALL | Na 3, 2, 1 wszyscy dotykają czubka swojego nosa lewym łokciem (albo chociaż próbują). Kto najszybciej odpuści, przegrywa!
+ALL | Wszyscy muszą w 6 sekund dotknąć czegoś miękkiego. Kto ostatni, musi przez jedną rundę mówić niezwykle uprzejmie.
+ALL | Każdy gracz po kolei dokłada jedno słowo do zmyślonej wymówki, dlaczego spóźniliście się wszyscy na lot.
+ALL | Kto ma przy sobie najmniej gotówki w portfelu lub kieszeni, wymyśla jedną bezpieczną minę, którą muszą powtórzyć wszyscy!
+ALL | Na 3, 2, 1 wszyscy pokazują palcem w sufit. Kto ostatni, klaszcze 5 razy nad głową.
+ALL | Wszyscy w pokoju robią szybką rundę „Papier, kamień, nożyce” z osobą po swojej prawej stronie — przegrani robią po 5 przysiadów!
+ALL | Każdy gracz musi w 5 sekund rzucić nazwę jakiegoś zwierzęcia na pierwszą literę swojego imienia.
+ALL | Wszyscy zamykają oczy, a {gracz} mówi jedną cyfrę od 1 do 5 — każdy bez podglądania podnosi tyle palców, ile chce, ale nikt nie może trafić cyfry {gracz}!
+ALL | Kto przy stole ma największy rozmiar buta, wybiera nową pozycję rąk dla {cel} na najbliższą rundę.
+ALL | Wszyscy po kolei wydają krótki odgłos swojego ulubionego zwierzęcia — kto odmówi, robi 5 przysiadów!
+ALL | Na 3, 2, 1 wszyscy wskazują palcem na osobę, z którą najchętniej założyliby restaurację.
+ALL | Wszyscy kładą dłoń na czubku głowy. Ostatnia osoba musi wypowiedzieć trudny łamaniec „W czasie suszy szosa sucha”.
+ALL | Każdy przy stole sprawdza, ile ma otwartych kart w przeglądarce w telefonie. Rekordzista dostaje owacje na stojąco!
+ALL | Wszyscy próbują jednocześnie kręcić prawą ręką kółka do przodu, a lewą do tyłu przez 10 sekund — kto się pogubi pierwszy, odpada!
+ALL | Na 3, 2, 1 wszyscy wstają, robią jeden pełny obrót wokół własnej osi i siadają z powrotem. Kto ostatni, przegrywa!
+ALL | Każdy gracz mówi na głos jedną rzecz, którą zabrałby w kosmos — bez powtórzeń!
+ALL | Kto przy stole ma na sobie okulary, zegarek albo pierścionek, musi zamienić się miejscem z pierwszą osobą bez żadnego z tych dodatków.
+ALL | Wszyscy zamykają oczy na 3 sekundy, otwierają je i natychmiast mówią nazwę pierwszej rzeczy, na którą spojrzeli.
+ALL | Na 3, 2, 1 wszyscy wznoszą szklanki, kubki albo puste dłonie w uroczystym toaście za hasło rzucone przez {gracz}!
+ALL | Wszyscy sprawdzają, ile dokładnie zdjęć mają obecnie w galerii telefonu. Osoba z największą liczbą pokazuje ostatnie zdjęcie widoku lub jedzenia.
+ALL | Każdy gracz po kolei rzuca nazwę słynnego zespołu lub wokalisty — kto nie zdąży w 4 sekundy, robi 5 pajacyków.
+ALL | Wszyscy muszą w 5 sekund dotknąć podłogi obiema dłońmi. Kto ostatni, mówi głośno „Jestem gotowy na wszystko!”.
+ALL | Na 3, 2, 1 wszyscy uśmiechają się najszerzej jak potrafią i trzymają ten uśmiech przez 10 sekund bez mrugnięcia.
+ALL | Każdy przy stole podaje jedno słowo rymujące się ze słowem „noc” — bez powtórzeń!
+ALL | Wszyscy przybijają sobie piątkę z osobą po lewej i po prawej na znak nowej fali energii przy stole!
+LOCK | [20s] {gracz}, zrób najbardziej przekonującą reklamę telewizyjną swoich butów lub skarpetek. Bez wymówek!
+LOCK | [15s] {gracz}, zrób 12 pajacyków, licząc głośno od tyłu od dwunastu do zera!
+LOCK | {gracz}, przez dwie kolejne rundy musisz trzymać ręce splecione za plecami, kiedy mówisz.
+LOCK | [20s] {gracz}, opowiedz krótko o dzisiejszej pogodzie głosem podekscytowanego komentatora sportowego!
+LOCK | {gracz}, usiądź na podłodze po turecku na jedną pełną rundę — zero powrotu na krzesło wcześniej!
+LOCK | [15s] {gracz}, zrób deskę (plank) przez 15 sekund na środku pokoju. Nie ma odrzucenia!
+LOCK | {gracz}, zamień się bluzą, swetrem albo czapką z {cel} na najbliższe 2 rundy.
+LOCK | [20s] {gracz}, zaśpiewaj głośno „Wlazł kotek na płotek” albo „Sto lat” w stylu dramatycznej opery!
+LOCK | {gracz}, powiedz każdej osobie przy stole jeden szczery, konkretny komplement bez powtarzania przymiotników.
+LOCK | [tajne] {gracz}, przez najbliższe 2 rundy wpleć naturalnie w rozmowę słowo „traktor” tak, żeby nikt się nie zorientował!
+LOCK | [tajne] {gracz}, zanim miną dwie kolejne rundy, użyj naturalnie w rozmowie słowa „kalafior” bez zdradzania swojej misji!
+LOCK | [tajne] {gracz}, w ciągu dwóch najbliższych tur wpleć naturalnie w jakiekolwiek zdanie słowo „latarnia”.
+LOCK | [tajne] {gracz}, do końca następnej kolejki wpleć dyskretnie w rozmowę słowo „parasolka”.
+LOCK | [tajne] {gracz}, w ciągu dwóch kolejnych rund dyskretnie naśladuj postawę siedzącą {cel} — nie daj się przyłapać!
+LOCK | [tajne] {gracz}, podczas najbliższej rundy dwa razy bardzo poważnie popraw coś niewidzialnego na swoim ramieniu, sprawdzając reakcję stołu.
+LOCK | [20s] {gracz}, przejdź się przez pokój tam i z powrotem jak model na paryskim wybiegu z poważną miną.
+LOCK | {gracz}, oddaj swój telefon na środek stołu ekranem do dołu na 3 pełne rundy — zero zerkania!
+LOCK | [15s] {gracz}, wypowiedz trzy razy z rzędu coraz szybciej zdanie „Stół z powyłamywanymi nogami”.
+LOCK | {gracz}, pokaż grupie swoją aktualną tapetę na ekranie blokady i opowiedz w dwóch zdaniach jej historię.
+LOCK | [20s] {gracz}, udawaj, że jesteś bardzo surowym jurorem talent show i oceń sposób, w jaki dzisiaj siedzi {cel}.
+LOCK | {gracz}, przez 2 pełne rundy kończ każdą swoją wypowiedź słowami „...i takie są fakty”.
+LOCK | [15s] {gracz}, stań na jednej nodze z zamkniętymi oczami i wytrzymaj bez podpierania się do końca czasu!
+LOCK | {gracz}, zrób niski, teatralny ukłon przed {cel} i nazwij go nowym arystokratycznym tytułem na najbliższą rundę.
+LOCK | [20s] {gracz}, zatańcz 20 sekund na środku pokoju bez żadnej muzyki — pełne zaangażowanie!
+LOCK | {gracz}, przez jedną pełną rundę mów do wszystkich wyłącznie bardzo cichym, konspiracyjnym szeptem.
+LOCK | [15s] {gracz}, zrób 8 głębokich przysiadów, przy każdym krzycząc inną nazwę owocu!
+LOCK | {gracz}, pozwól {cel} ułożyć Twoje ręce w jedną zabawną (ale bezpieczną) pozę — musisz tak wytrzymać całą rundę.
+LOCK | [20s] {gracz}, odegraj dramatyczną scenę pożegnania z pustą szklanką lub kubkiem, jakby wyjeżdżał na zawsze.
+LOCK | {gracz}, przeczytaj na głos ostatni bezpieczny mem albo tytuł ostatnio oglądanego filmu na YouTube w swoim telefonie.
+LOCK | [15s] {gracz}, wymień 6 rzeczy w kolorze czarnym, które widzisz w tym pomieszczeniu, bez zająknięcia!
+LOCK | {gracz}, przez dwie kolejne rundy nie wolno Ci się uśmiechnąć ani roześmiać — za każdą wpadkę robisz 3 przysiady!
+LOCK | [20s] {gracz}, mów głosem nawigacji GPS i wytłumacz {cel}, jak dojść z jego krzesła do najbliższego okna.
+LOCK | {gracz}, zamień się kubkiem albo miejscem przy stole z osobą siedzącą dokładnie naprzeciwko Ciebie na 2 rundy.
+LOCK | [15s] {gracz}, spróbuj utrzymać długopis między górną wargą a nosem bez użycia rąk aż do końca czasu!
+LOCK | {gracz}, pokaż grupie swoje trzy najczęściej używane emoji na klawiaturze i ułóż z nich jedno zdanie.
+LOCK | [20s] {gracz}, wygłoś krótką, płomienną mowę motywacyjną dla całej grupy, jakbyście właśnie wychodzili na finał mistrzostw świata!
+LOCK | {gracz}, przez całą kolejną rundę mów o sobie wyłącznie w trzeciej osobie, używając swojego pełnego imienia.
+LOCK | [15s] {gracz}, wykonaj solówkę życia na niewidzialnej gitarze elektrycznej z odpowiednią mimiką twarzy!
+LOCK | {gracz}, zadzwoń lub udawaj rozmowę z wyimaginowanym szefem przez 15 sekund, tłumacząc się z absolutnie absurdalnego spóźnienia.
+LOCK | [20s] {gracz}, odegraj w zwolnionym tempie scenę, w której biegniesz na uciekający autobus i w ostatniej chwili go łapiesz.
+LOCK | {gracz}, wyjdź na 5 sekund za drzwi pokoju i wejdź z powrotem jak gwiazda rocka witająca wielki stadion!
+LOCK | [15s] {gracz}, spróbuj przeliterować od tyłu imię {cel} przed końcem czasu!
+LOCK | {gracz}, przez dwie kolejne kolejki zanim coś powiesz, musisz najpierw raz klasnąć w dłonie.
+LOCK | [20s] {gracz}, przekonaj cały stół z kamienną twarzą, że ziemia jest w kształcie pączka z dziurką.
+LOCK | {gracz}, spróbuj utrzymać poduszkę lub książkę na głowie i przejść pięć kroków do przodu bez jej upuszczenia.
+LOCK | [15s] {gracz}, wydaj kolejno odgłosy trzech zupełnie różnych zwierząt wybranych przez {cel}.
+LOCK | {gracz}, pozwól osobie {cel} wybrać jedną bezpieczną piosenkę, do której przez 15 sekund robisz profesjonalny playback!
+LOCK | [20s] {gracz}, przeczytaj etykietę najbliższego przedmiotu ze stołu głosem groźnego pirata.
+LOCK | {gracz}, przez najbliższą rundę musisz siedzieć wyprostowany idealnie jak struna — zero opierania się o oparcie!
+LOCK | [15s] {gracz}, zrób 5 pompek (albo 10 przysiadów), a {cel} liczy każde powtórzenie bardzo wolno.
+LOCK | {gracz}, narysuj palcem w powietrzu swoje imię używając wyłącznie łokcia, podczas gdy grupa patrzy z powagą.
+LOCK | [20s] {gracz}, odegraj parodię tego, jak według Ciebie {cel} wstaje rano w poniedziałek po zaledwie 4 godzinach snu.
+LOCK | {gracz}, ułóż z trzech drobnych przedmiotów ze stołu małą rzeźbę i nadaj jej tytuł jak w galerii sztuki nowoczesnej.
+LOCK | [15s] {gracz}, zrób najbardziej absurdalny taniec robota na środku pokoju aż do zera na stoperze!
+LOCK | {gracz}, przez dwie kolejne tury na wszystko, co powie {cel}, reagujesz pełnym podziwu „Niesamowite!”.
+LOCK | [20s] {gracz}, wygłoś krótką, śmiertelnie poważną prognozę pogody na jutro, zapowiadając opady frytek i burzę z popcornu.
+LOCK | {gracz}, spróbuj trafić zwiniętą kulką papieru do kubka lub na środek stołu swoją słabszą ręką (masz 3 rzuty).
+LOCK | [15s] {gracz}, utrzymaj absolutnie kamienną twarz, podczas gdy {cel} próbuje Cię rozśmieszyć bez dotykania!
+LOCK | {gracz}, wybierz dowolny przedmiot leżący przed Tobą i przez 15 sekund wyznaj mu szczerą wdzięczność za wierną służbę.
+LOCK | [20s] {gracz}, zrób szybki rap freestyle o osobach siedzących przy tym stole — bez zatrzymywania się!
+LOCK | {gracz}, usiądź na krześle tyłem do oparcia (okrakiem) i siedź tak przez dwie kolejne rundy.
+LOCK | [15s] {gracz}, wypowiedz alfabet od A do M stojąc na jednej nodze bez podpierania się!
+LOCK | {gracz}, zrób z {cel} pojedynek na niemruganie — nie możesz przerwać, dopóki jedno z Was nie mrugnie!
+LOCK | [20s] {gracz}, odegraj kucharza z programu kulinarnego, który z wielką dumą opisuje przepis na zwykłą kanapkę z masłem.
+LOCK | {gracz}, przybij piątkę osobie po Twojej lewej i po Twojej prawej, mówiąc im coś miłego głosem króla z bajki.
+ABCD | {gracz}, bez jakiej jednej aplikacji na telefonie miałbyś największy problem przez tydzień? || YouTube ; Spotify / Muzyka ; Mapy / Nawigacja ; Komunikator ze znajomymi
+ABCD | {gracz}, w jakim świecie z filmów lub gier wolałbyś zamieszkać na miesiąc? || Świat magii i zamków ; Cyberpunkowe miasto przyszłości ; Kosmiczna stacja ; Spokojna wioska z anime
+ABCD | {gracz}, co najbardziej psuje Ci poranek w zwykły dzień tygodnia? || Brak ciepłej wody ; Zaspany budzik ; Deszcz i zimno ; Brak ulubionego jedzenia w lodówce
+ABCD | {gracz}, jaki środek transportu wybierasz na długą wakacyjną trasę? || Pociąg z kawą ; Własne auto z dobrą playlistą ; Samolot i szybki lot ; Kamper bez żadnego planu
+ABCD | {gracz}, jaką dodatkową umiejętność chciałbyś dostać od ręki jednym kliknięciem? || Biegła gra na gitarze lub pianinie ; Znakomite gotowanie ; Płynne mówienie w 5 językach ; Genialna pamięć fotograficzna
+ABCD | {gracz}, co wybierasz na idealny, wolny piątkowy wieczór? || Domówka z tą ekipą ; Maraton filmowy pod kocem ; Nocne granie na PC lub konsoli ; Spontaniczny wypad na miasto
+ABCD | {gracz}, gdybyś mógł mieć w pokoju jedną szaloną rzecz za darmo, co bierzesz? || Profesjonalny symulator wyścigowy ; Ogromne kino z projektorem 4K ; Prywatny ekspres i barek ; Ściana wspinaczkowa
+ABCD | {gracz}, którą porę roku mógłbyś przedłużyć do sześciu miesięcy w roku? || Słoneczna wiosna ; Gorące lato ; Złota jesień ; Śnieżna zima
+ABCD | {gracz}, jaki dodatek do frytek wygrywa u Ciebie bez żadnej dyskusji? || Sos czosnkowy ; Klasyczny ketchup ; Sos serowy lub BBQ ; Same frytki z samą solą
+ABCD | {gracz}, gdybyś miał wystąpić w programie telewizyjnym, gdzie poszedłbyś najchętniej? || Milionerzy ; MasterChef ; Survival na bezludnej wyspie ; Jeden z dziesięciu
+ABCD | {gracz}, co robisz jako pierwsze, kiedy dostajesz nieoczekiwany dzień wolny? || Śpię do południa ; Nadrabiam seriale i gry ; Jadę gdzieś na spontanie ; Spotykam się ze znajomymi
+ABCD | {gracz}, jaki styl mieszkania jest najbliżej Twojego ideału? || Nowoczesny loft w centrum ; Drewniany domek w górach ; Mały domek nad jeziorem ; Apartament z widokiem na ocean
+ABCD | {gracz}, czego najbardziej żałowałbyś, gdyby zniknęło na rok ze sklepów? || Czekolada i słodycze ; Chipsy i słone przekąski ; Pizza i fast food ; Lody
+ABCD | {gracz}, w jakiej epoce historycznej wytrzymałbyś najdłużej jako turysta? || Starożytny Rzym ; Średniowiecze z rycerzami ; Szalone lata 80. ; Przyszłość w roku 2150
+ABCD | {gracz}, co jest Twoim największym wrogiem w codziennym życiu? || Kolejki w sklepie ; Słaby zasięg i wolne Wi-Fi ; Rozładowana bateria ; Wczesne wstawanie
+ABCD | {gracz}, jak najczęściej podejmujesz trudne życiowe decyzje? || Robię chłodną listę za i przeciw ; Jadę czysto na intuicji ; Radzę się bliskich znajomych ; Odkładam do ostatniej chwili
+ABCD | {gracz}, gdybyś miał założyć własny biznes z ekipą, co by to było? || Klimatyczna kawiarnia lub pub ; Studio gier wideo ; Food truck na festiwalach ; Kanał rozrywkowy w sieci
+ABCD | {gracz}, jaki rodzaj muzyki najlepiej działa na Ciebie podczas pracy lub nauki? || Rock i metal ; Rap i hip-hop ; Elektronika i lo-fi ; Kompletna cisza
+ABCD | {gracz}, czego absolutnie nie znosisz podczas oglądania filmu z innymi? || Ciągłego gadania i komentowania ; Głośnego chrupania jedzenia ; Patrzenia w telefon i pytania „co się stało?” ; Spojlerowania fabuły
+ABCD | {gracz}, gdybyś mógł mieć magiczny przycisk, jaką funkcję byś wybrał? || Cofnięcie ostatnich 10 sekund ; Natychmiastowa teleportacja do domu ; Zawsze idealna pogoda ; Automatyczne sprzątanie pokoju
+ABCD | {gracz}, jak zazwyczaj reagujesz na niespodziewaną zmianę planów? || Super, lubię spontan ; Trochę się wkurzam, ale ogarniam ; Natychmiast układam plan B ; Wracam do domu pod koc
+ABCD | {gracz}, który gatunek gier wideo wciąga Cię na najdłuższe godziny? || Otwarte światy i RPG ; Strzelanki i akcja ; Strategie i budowanie ; Gry kooperacyjne ze znajomymi
+ABCD | {gracz}, co wolisz jako pierwszy posiłek dnia w weekend? || Jajecznica lub tosty na ciepło ; Naleśniki lub gofry na słodko ; Płatki z mlekiem w minutę ; Zaczynam od samej kawy lub herbaty
+ABCD | {gracz}, jakiego zwierzaka wybrałbyś na wiernego towarzysza podróży? || Duży, lojalny pies ; Niezależny, cwany kot ; Gadająca papuga ; Mały, oswojony lis
+ABCD | {gracz}, gdybyś musiał nosić ubrania w jednym kolorze przez rok, co wybierasz? || Klasyczna czerń ; Ciemna zieleń lub oliwka ; Granat i odcienie niebieskiego ; Beż i szarości
+ABCD | {gracz}, co jest dla Ciebie ważniejsze w nowym telefonie? || Bateria trzymająca dwa dni ; Świetny aparat ; Szybkość i płynny ekran ; Wytrzymałość na upadki
+ABCD | {gracz}, jaka jest Twoja ulubiona forma aktywności fizycznej? || Siłownia i trening siłowy ; Rower lub bieganie ; Gry zespołowe ze znajomymi ; Długie spacery bez pośpiechu
+ABCD | {gracz}, co robisz, kiedy nagle wyłączą prąd i internet na cały wieczór? || Odpalam planszówki lub karty ; Idę spać wcześniej niż zwykle ; Wychodzę na spacer lub do znajomych ; Czytam książkę przy świeczce
+ABCD | {gracz}, gdybyś dostał darmowy bilet na jedno wydarzenie, gdzie idziesz? || Wielki koncert ulubionego zespołu ; Finał mistrzostw świata na stadionie ; Wyścig Formuły 1 na żywo ; Wielki festiwal pod namiotami
+ABCD | {gracz}, który nawyk w kinie lub na kanapie najlepiej Cię opisuje? || Zjadam cały popcorn przed końcem reklam ; Oszczędzam przekąski na finał ; Piję głównie wodę lub colę ; Wolę oglądać bez żadnego jedzenia
+ABCD | {gracz}, z jakiej jednej rzeczy w domu korzystasz częściej, niż sam sobie uświadamiasz? || Słuchawki ; Ulubiony kubek ; Poduszka lub koc ; Ładowarka do telefonu
+ABCD | {gracz}, gdybyś mógł usłyszeć odpowiedź na jedną zagadkę świata, o co pytasz? || Czy istnieje życie w kosmosie? ; Jak dokładnie zbudowano piramidy? ; Co jest na samym dnie oceanów? ; Jak będzie wyglądać Ziemia za 1000 lat?
+ABCD | {gracz}, jak spędzasz zazwyczaj ostatnie 15 minut przed zaśnięciem? || Scrolluję telefon w ciemności ; Słucham muzyki lub podcastu ; Analizuję losowe myśli z całego dnia ; Zasypiam w trzy sekundy po przyłożeniu głowy
+ABCD | {gracz}, jaka kuchnia świata wygrywa u Ciebie, gdy zamawiasz coś dobrego? || Włoska (pizza i makarony) ; Azjatycka (ramen, sushi, wok) ; Amerykańska (burgery i grill) ; Klasyczna polska domowa
+ABCD | {gracz}, gdybyś musiał zamienić się pracą na tydzień, kogo wybierasz? || Pilot samolotu ; Fotograf przyrodniczy ; Tester nowych samochodów ; Szef kuchni w restauracji
+ABCD | {gracz}, w jakiej roli najczęściej kończysz podczas wspólnego wyjazdu ekipy? || Główny organizator i nawigator ; Kierowca lub DJ ; Osoba od jedzenia i zakupów ; Ten, kto po prostu płynie z prądem
+ABCD | {gracz}, jaki typ humoru rozbawia Cię najszybciej? || Czarny humor i sarkazm ; Totalny absurd i suche żarty ; Przypadkowe wpadki z życia ; Memy i ironia z internetu
+ABCD | {gracz}, gdybyś miał zapisać się jutro na darmowy kurs, co wybierasz? || Fotografia i montaż wideo ; Sztuki walki lub samoobrona ; Programowanie i elektronika ; Kurs barmański lub kulinarny
+ABCD | {gracz}, co jest najgorszym uczuciem w trakcie upalnego lata? || Komary w nocy w pokoju ; Brak klimatyzacji w autobusie ; Roztopione lody na dłoni ; Parząca kierownica lub fotel w aucie
+ABCD | {gracz}, a co jest najgorsze podczas mroźnej zimy? || Zimne stopy i przemoczone buty ; Skrobanie szyb o 6 rano ; Śliskie chodniki ; Ciemność już o godzinie 16:00
+ABCD | {gracz}, na co wydałbyś nieoczekiwane 1000 zł znalezione dzisiaj w starej kurtce? || Nowy sprzęt lub gadżet ; Krótki spontaniczny wypad ; Ubrania i buty ; Odkładam na większy cel
+ABCD | {gracz}, jak zachowujesz się, kiedy przegrywasz w grę ze znajomymi? || Śmieję się i gramy dalej ; Natychmiast żądam rewanżu ; Zaczynam dokładnie analizować zasady ; Obwiniam pecha lub kontroler
+ABCD | {gracz}, gdybyś miał nagrać płytę muzyczną, jaki to byłby gatunek? || Ciężki rock lub metal ; Klasyczny rap ; Wakacyjny pop do auta ; Elektronika i bity instrumentalne
+ABCD | {gracz}, co najbardziej cenisz w dobrym przyjacielu? || Lojalność bez względu na wszystko ; Podobne poczucie humoru ; Szczerość prosto w oczy ; Gotowość do spontanicznych akcji
+ABCD | {gracz}, jaki byłby Twój pierwszy krok podczas wyimaginowanej apokalipsy zombie? || Zbieram zapasy ze sklepu ; Pakuję ekipę w auto i uciekam w góry ; Barykaduję mieszkanie ; Szukam broni i generatora prądu
+ABCD | {gracz}, co wybierasz na idealny wakacyjny nocleg? || Hotel z basenem i śniadaniem ; Namiot nad dzikim jeziorem ; Górskie schronisko ; Mały domek z własnym ogrodem
+ABCD | {gracz}, kiedy czujesz, że masz w ciągu dnia najwięcej kreatywnych pomysłów? || Zaraz po obudzeniu ; W trakcie spaceru lub jazdy ; Pod prysznicem ; Późną nocą, gdy powinienem już spać
+ABCD | {gracz}, co najbardziej podnosi Ci ciśnienie za kółkiem lub w komunikacji miejskiej? || Głośne oglądanie filmików bez słuchawek ; Zastawianie drzwi przy wysiadaniu ; Brak kierunkowskazów ; Spóźniony autobus lub pociąg
+ABCD | {gracz}, gdybyś mógł opanować jeden sport ekstremalny bez żadnego ryzyka, co wybierasz? || Skok ze spadochronem ; Nurkowanie głębinowe ; Rajdy samochodowe ; Wspinaczka wysokogórska
+ABCD | {gracz}, jak zazwyczaj podchodzisz do pakowania się na kilkudniowy wyjazd? || Wszystko spakowane dzień wcześniej z listą ; Pakuję się godzinę przed wyjściem ; Zawsze biorę dwa razy za dużo ubrań ; Biorę jeden plecak na totalnym luzie
+ABCD | {gracz}, która drobna przyjemność działa na Ciebie najlepiej po ciężkim dniu? || Gorący prysznic ; Dobre jedzenie na ciepło ; Ulubiona muzyka na słuchawkach ; Długa drzemka
+ABCD | {gracz}, gdybyś mógł wrócić do jednego szkolnego przedmiotu w świetnej wersji, co wybierasz? || Historia i ciekawostki ze świata ; Informatyka i grafika ; Fizyka z eksperymentami ; WF na pełnej hali
+ABCD | {gracz}, jaki typ serialu potrafi Cię wciągnąć na cały weekend bez przerwy? || Mroczny kryminał z zagadką ; Sitcom i lekka komedia ; Sci-fi z alternatywną przyszłością ; Serial akcji o policji lub przestępcach
+ABCD | {gracz}, jak wolisz załatwiać codzienne sprawy ze znajomymi? || Krótkie wiadomości tekstowe ; Szybki telefon na 30 sekund ; Długie głosówki ; Spotkanie twarzą w twarz
+ABCD | {gracz}, co najbardziej zdradza, że jesteś już naprawdę zmęczony? || Przestaję się odzywać ; Zaczynam śmiać się ze wszystkiego ; Tracę cierpliwość w sekundę ; Patrzę tępo w jeden punkt
+ABCD | {gracz}, gdybyś mógł stworzyć jeden przedmiot z niczego, co byś zmaterializował teraz? || Świeżą gorącą pizzę ; Powerbank z nieskończoną energią ; Teleport do łóżka ; Walizkę z gotówką
+ABCD | {gracz}, która gra towarzysko-imprezowa wygrywa u Ciebie najczęściej? || Prawda czy Wyzwanie i karty ; Kalambury ; Mafia lub Tajniacy ; Klasyczne karty lub planszówki
+ABCD | {gracz}, co wolisz oglądać w deszczowe popołudnie? || Film z dzieciństwa z sentymentu ; Najnowszy kinowy hit ; Długi materiał na YouTube ; Transmisję na żywo lub sport
+ABCD | {gracz}, jak najchętniej świętujesz swoje urodziny? || Wielka domówka ze znajomymi ; Kameralne wyjście w małym gronie ; Krótki wyjazd gdzieś dalej ; Spokojny dzień po swojemu bez zamieszania
+ABCD | {gracz}, jaką cechę u nowo poznanej osoby zauważasz jako pierwszą? || Poczucie humoru ; Pewność siebie i głos ; Szczerość i brak udawania ; Styl i energię
+ABCD | {gracz}, co wybierasz na długą bezsenną noc w trasie? || Głośne śpiewanie w aucie ; Głębokie rozmowy o życiu ; Mocny podcast kryminalny ; Spokojna muzyka i cisza
+ABCD | {gracz}, gdybyś miał przez miesiąc jeść tylko jeden rodzaj słodyczy, co zostaje? || Czekolada z orzechami ; Żelki i kwaśne cukierki ; Domowe ciasto lub sernik ; Batony i wafelki
+ABCD | {gracz}, jaki styl gry w grach wieloosobowych najlepiej do Ciebie pasuje? || Taktyk i lider drużyny ; Wsparcie i leczenie ekipy ; Totalny chaos i atak na pierwszą linię ; Samotny wilk na uboczu mapy
+ABCD | {gracz}, co szybciej przekonuje Cię do wyjścia z domu w leniwy dzień? || Obietnica dobrego jedzenia ; Hasło „jedziemy tylko na chwilę” ; Dobra ekipa na miejscu ; Nuda w czterech ścianach
+ABCD | {gracz}, gdybyś mógł na jeden dzień zamienić się w zwierzę, co wybierasz? || Orzeł szybujący nad górami ; Kot śpiący 18 godzin na słońcu ; Delfin w oceanie ; Wilk w lesie
+ABCD | {gracz}, który dźwięk otoczenia najbardziej Cię relaksuje? || Deszcz bębniący o parapet ; Trzaskający ogień w ognisku ; Szum fal nad morzem ; Nocna cisza za miastem
+ABCD | {gracz}, jak reagujesz na niespodziewany komplement od obcej osoby? || Uśmiecham się i dziękuję ; Zaczynam się podejrzliwie zastanawiać, o co chodzi ; Natychmiast oddaję komplement ; Lekko się peszę, ale poprawia mi to dzień
+ABCD | {gracz}, co jest dla Ciebie większym luksusem w dorosłym życiu? || Dużo wolnego czasu ; Brak martwienia się o rachunki ; Zdrowy sen po 8 godzin dziennie ; Praca, którą naprawdę się lubi
+ABCD | {gracz}, gdybyś miał wybrać jeden gadżet z filmów sci-fi do codziennego użytku, co bierzesz? || Miecz świetlny ; Deskolotka z „Powrotu do przyszłości” ; Plecak odrzutowy ; Okulary z tłumaczem wszystkich języków
+ABCD | {gracz}, jak oceniasz swoją orientację w terenie w nowym mieście? || Wbudowany kompas, nigdy się nie gubię ; Z Google Maps trafię wszędzie ; Potrafię zgubić się na prostej drodze ; Zawsze idę za znajomymi
+ABCD | {gracz}, co najbardziej zapamiętujesz z udanych wyjazdów? || Ludzi i wspólny śmiech ; Widoki i klimat miejsc ; Lokalne jedzenie ; Nieplanowane przygody i wpadki
+ABCD | {gracz}, gdybyś miał dostać własny program na YouTube z wielkim budżetem, co robisz? || Testy szalonych gadżetów i DIY ; Podróże w najbardziej dziwne miejsca świata ; Kulinarne wyzwania ; Komediowe eksperymenty z ekipą
+ABCD | {gracz}, jaki prezent najbardziej ucieszyłby Cię bez okazji? || Praktyczny gadżet, o którym wspominałem ; Wspólny wypad lub bilet na wydarzenie ; Coś własnoręcznie zrobionego ; Dobre jedzenie prosto pod drzwi
+ABCD | {gracz}, czym najczęściej kierujesz się przy wyborze filmu na wieczór? || Ocenami i recenzjami ; Obsadą i reżyserem ; Zwiastunem i klimatem ; Poleceniem od znajomych
+ABCD | {gracz}, co według Ciebie najlepiej podsumowuje dzisiejszą rozgrywkę? || Totalny chill i reset ; Czysty chaos i dużo śmiechu ; Walka o każdy punkt ; Najlepsza ekipa przy stole
+VOTE | Głosowanie: kto przy tym stole najszybciej wydałby całą wygraną w lotto na kompletnie zbędne gadżety?
+VOTE | Głosowanie: kto z obecnych tutaj osób ma największe szanse zostać w przyszłości milionerem?
+VOTE | Głosowanie: kto przy stole najczęściej mówi „już wychodzę”, kiedy jeszcze nie założył butów?
+VOTE | Głosowanie: kto z naszej ekipy najlepiej poradziłby sobie jako tajny agent pod przykrywką?
+VOTE | Głosowanie: kto przy tym stole najgorzej znosi porażkę w grach planszowych lub komputerowych?
+VOTE | Głosowanie: komu z tego pokoju nigdy nie oddalibyście sterowania playlistą na ważnej imprezie?
+VOTE | Głosowanie: kto z obecnych ma największy talent do opowiadania historii tak, że wszyscy słuchają?
+VOTE | Głosowanie: kto przy stole najprędzej adoptowałby bezdomnego psa albo kota w drodze ze sklepu?
+VOTE | Głosowanie: kto z tej grupy najczęściej zapomina, gdzie położył swój telefon, klucze albo portfel?
+VOTE | Głosowanie: kto przy stole najlepiej sprawdziłby się w roli negocjatora podczas kłótni?
+VOTE | Głosowanie: kto z obecnych najszybciej dogadałby się z obcokrajowcem bez znajomości ani jednego słowa w jego języku?
+VOTE | Głosowanie: kto przy tym stole ma najbardziej zaraźliwy śmiech?
+VOTE | Głosowanie: kto z naszej grupy pierwszy straciłby nerwy, gdybyśmy utknęli na 4 godziny w zepsutej windzie?
+VOTE | Głosowanie: kto przy stole najprędzej wkręciłby się w dziwną teorię spiskową o 2 w nocy?
+VOTE | Głosowanie: kto z obecnych najczęściej robi zakupy pod wpływem nagłego impulsu?
+VOTE | Głosowanie: kto przy tym stole najlepiej gotuje albo ma największy potencjał na szefa kuchni?
+VOTE | Głosowanie: kto z naszej ekipy najprawdopodobniej spóźniłby się na własny lot na wakacje?
+VOTE | Głosowanie: kto przy stole najczęściej ratuje ekipę z opresji dzięki chłodnej głowie?
+VOTE | Głosowanie: kto z obecnych ma najdziwniejsze lub najbardziej kreatywne pomysły po północy?
+VOTE | Głosowanie: kto przy tym stole najszybciej zasnąłby na głośnej domówce?
+VOTE | Głosowanie: kto z tej grupy ma największe szanse wystąpić kiedyś w telewizji z kompletnie absurdalnego powodu?
+VOTE | Głosowanie: kto przy stole najlepiej utrzymuje kamienną twarz, kiedy kłamie w grze takiej jak Mafia?
+VOTE | Głosowanie: kto z obecnych tutaj osób najdłużej wybiera danie z menu w restauracji?
+VOTE | Głosowanie: kto przy stole najczęściej sprawdza telefon podczas wspólnego oglądania filmu?
+VOTE | Głosowanie: kto z naszej paczki najchętniej rzuciłby wszystko i wyjechał jutro w Bieszczady albo w podróż życia?
+VOTE | Głosowanie: kto przy tym stole zawsze wie o wszystkich nowinkach i plotkach jako pierwszy?
+VOTE | Głosowanie: kto z obecnych najlepiej odnalazłby się jako komentator sportowy albo streamer?
+VOTE | Głosowanie: kto przy stole najprędzej zepsułby prostą instrukcję składania mebli?
+VOTE | Głosowanie: kto z tej grupy potrafi rozbroić każdą poważną sytuację jednym głupim żartem?
+VOTE | Głosowanie: kto przy stole najczęściej chodzi spać grubo po drugiej w nocy?
+VOTE | Głosowanie: kto z obecnych ma najbardziej charakterystyczny styl ubierania się?
+VOTE | Głosowanie: kto przy tym stole najprędzej pomyliłby pociąg albo autobus i pojechał w złą stronę?
+VOTE | Głosowanie: kto z naszej ekipy jest największym perfekcjonistą?
+VOTE | Głosowanie: kto przy stole najczęściej obiecuje, że „od poniedziałku zmienia życie”?
+VOTE | Głosowanie: kto z obecnych najspokojniej zareagowałby, gdyby przed domem wylądowało UFO?
+VOTE | Głosowanie: kto przy tym stole ma w telefonie największy bałagan i najwięcej niepotrzebnych screenów?
+VOTE | Głosowanie: kto z naszej grupy najlepiej poradziłby sobie bez internetu przez cały tydzień?
+VOTE | Głosowanie: kto przy stole najczęściej pożycza od innych ładowarkę, długopis albo chusteczki?
+VOTE | Głosowanie: kto z obecnych najprędzej wziąłby udział w skoku ze spadochronem bez sekundy wahania?
+VOTE | Głosowanie: kto przy tym stole jest największym dramatycznym aktorem, kiedy tylko złapie katar?
+VOTE | Głosowanie: kto z naszej ekipy robi najlepsze zdjęcia ze wspólnych wypadów?
+VOTE | Głosowanie: kto przy stole najczęściej mówi „nie jestem głodny”, a potem zjada połowę cudzych frytek?
+VOTE | Głosowanie: kto z obecnych ma największą szansę zostać legendarnym memem w internecie?
+VOTE | Głosowanie: kto przy tym stole najlepiej zna się na technologii i zawsze naprawia innym sprzęt?
+VOTE | Głosowanie: kto z tej grupy najszybciej popadłby w panikę przy spotkaniu z wielkim pająkiem?
+VOTE | Głosowanie: kto przy stole najczęściej przekłada budzik po pięć razy każdego ranka?
+VOTE | Głosowanie: kto z obecnych tutaj osób ma w sobie najwięcej spokoju nawet w totalnym chaosie?
+VOTE | Głosowanie: kto przy tym stole najprędzej założyłby własny kanał na YouTube lub TikToku?
+VOTE | Głosowanie: kto z naszej ekipy najlepiej prowadzi albo prowadziłby samochód na długiej trasie?
+VOTE | Głosowanie: kto przy stole najczęściej zostawia innych na „wyświetlono” i zapomina odpisać?
+VOTE | Głosowanie: kto z obecnych ma największy talent do przypadkowego psucia rzeczy w najmniej odpowiednim momencie?
+VOTE | Głosowanie: kto przy tym stole wygrałby teleturniej z wiedzy ogólnej?
+VOTE | Głosowanie: kto z tej grupy najprędzej wdałby się w dyskusję z obcą osobą w kolejce do kasy?
+VOTE | Głosowanie: kto przy stole najczęściej przynosi najlepsze przekąski lub napoje na spotkania?
+VOTE | Głosowanie: kto z obecnych ma najbardziej niespodziewane, zaskakujące hobby lub zainteresowania?
+VOTE | Głosowanie: kto przy tym stole najlepiej sprawdziłby się jako lider naszej ekipy na bezludnej wyspie?
+VOTE | Głosowanie: kto z naszej paczki najdłużej szykuje się przed wyjściem z domu?
+VOTE | Głosowanie: kto przy stole najczęściej śpiewa pod nosem albo w samochodzie, myśląc, że nikt nie słyszy?
+VOTE | Głosowanie: kto z obecnych potrafi zasnąć w absolutnie każdej pozycji i w każdym hałasie?
+VOTE | Głosowanie: kto przy tym stole najprędzej zjadłby coś bardzo ostrego wyłącznie na zakład?
+VOTE | Głosowanie: kto z tej grupy zawsze ma najlepszą ripostę w ułamku sekundy?
+VOTE | Głosowanie: kto przy stole najczęściej zmienia zdanie w ostatniej sekundzie przed podjęciem decyzji?
+VOTE | Głosowanie: kto z obecnych mógłby bez problemu przetrwać miesiąc jedząc wyłącznie pizzę i makaron?
+VOTE | Głosowanie: kto przy tym stole jest największym nocnym filozofem na imprezach?
+VOTE | Głosowanie: kto z naszej ekipy ma największą kolekcję niepotrzebnych, ale fajnych gadżetów w pokoju?
+VOTE | Głosowanie: kto przy stole najprędzej kupiłby bilet lotniczy o 3 w nocy na totalnym spontanie?
+VOTE | Głosowanie: kto z obecnych tutaj osób ma najbardziej tajemniczą aurę?
+VOTE | Głosowanie: kto przy tym stole jest najbardziej lojalnym kompanem na trudne czasy?
+VOTE | Głosowanie: kto z naszej grupy rozkręca atmosferę, kiedy robi się trochę za cicho?
+VOTE | Głosowanie: kto przy tym stole zasługuje na tytuł MVP dzisiejszej gry do tego momentu?
+RULE | [3r] Zakaz używania słowa „ale” oraz „no”. Kto się pomyli, robi 3 przysiady!
+RULE | [3r] Przed każdym wzięciem łyka napoju trzeba wznieść krótki toast w stronę osoby po prawej.
+RULE | [4r] Każdy gracz musi mówić minimalnie ciszej niż zwykle — jak w tajnej bazie szpiegowskiej!
+RULE | [3r] Zakaz opierania łokci o stół lub kolana. Za każdą wpadkę 3 przysiady!
+RULE | [2r] Wszystkie zdania muszą kończyć się słowem „bez odbioru” jak przez krótkofalówkę!
+RULE | [3r] Zakaz używania jakichkolwiek anglicyzmów (np. „ok”, „chill”, „super”, „nice”). Tylko czysta polszczyzna!
+RULE | [3r] Kiedy ktokolwiek przeczyta kartę, cały stół musi zgodnie powiedzieć „Mądre słowa!”.
+RULE | [2r] Do wszystkich przy stole trzeba zwracać się per „Pan” lub „Pani” z pełną kulturą!
+RULE | [3r] Zakaz dotykania własnej twarzy i włosów rękami. Kto się zapomni, klaszcze 3 razy nad głową!
+RULE | [4r] Za każdym razem, gdy padnie czyjeś imię, ta osoba musi natychmiast podnieść kciuk w górę.
+RULE | [2r] Każdy gracz musi pić lub podnosić przedmioty ze stołu wyłącznie swoją słabszą ręką!
+RULE | [3r] Zakaz używania słowa „ja” i „mnie” — trzeba omijać je albo mówić o sobie w trzeciej osobie!
+RULE | [3r] Przed każdą odpowiedzią gracz musi krótko odchrząknąć jak ważny profesor na wykładzie.
+RULE | [2r] Za każdym razem, gdy ktoś powie jakąkolwiek liczbę, reszta stołu musi klasnąć raz w dłonie!
+RULE | [3r] Zakaz pokazywania zębów podczas uśmiechu i śmiechu — wolno się śmiać tylko z zamkniętymi ustami!
+RULE | [3r] Każdy gracz przed wylosowaniem nowej karty musi podziękować telefonowi, mówiąc „Dziękuję, maszyno”.
+RULE | [4r] Zakaz mówienia słów „w sumie” oraz „ogólnie”. Za każdą wpadkę 3 przysiady!
+RULE | [2r] Wszyscy siedzą wyprostowani jak na uroczystym obiedzie — zero garbienia się i opierania o krzesło!
+RULE | [3r] Za każdym razem, gdy ktoś przeklnie, musi natychmiast powiedzieć komplement osobie po lewej stronie!
+RULE | [3r] Wszystkie pytania i odpowiedzi trzeba zaczynać od słów „Z całym szacunkiem...”.
+RULE | [2r] Zakaz używania dłoni do gestykulacji podczas mówienia — ręce muszą leżeć spokojnie!
+RULE | [3r] Kiedy ktoś weźmie do ręki swój telefon (poza grą), musi głośno ogłosić „Sprawdzam giełdę!”.
+RULE | [3r] Zakaz mówienia słów „nie wiem” — trzeba zawsze wymyślić jakąkolwiek konkretną odpowiedź!
+RULE | [4r] Za każdym razem, gdy ktoś kichnie, kaszlnie albo ziewnie, wszyscy mówią chórem „Na zdrowie, kapitanie!”.
+RULE | [2r] Każdy gracz musi mówić o dwa tony niższym lub wyższym głosem niż normalnie!
+RULE | [3r] Zakaz patrzenia na osobę, do której właśnie mówisz — patrz na kogoś innego przy stole!
+RULE | [3r] Przed każdą wypowiedzią trzeba najpierw pstryknąć palcami (albo stuknąć raz w stół).
+RULE | [2r] Wszystkie zdania wypowiadane przez graczy muszą brzmieć jak bardzo podekscytowany komunikat z radia!
+RULE | [3r] Zakaz mówienia „dobra” oraz „spoko” — zamiast tego trzeba mówić „wyśmienicie”!
+RULE | [3r] Kiedy ktoś przy stole weźmie łyk napoju, osoba po jego lewej musi kiwnąć głową z aprobatą.
+RULE | [2r] Każdy gracz trzyma przynajmniej jeden palec na krawędzi stołu lub kolanie aż do końca zasady.
+RULE | [3r] Zakaz mówienia w liczbie pojedynczej o sobie — wszyscy mówią jak królowie („My uważamy, że...”)!
+RULE | [4r] Za każdym razem, gdy padnie słowo „gra” albo „karta”, wszyscy dotykają swojego nosa — kto ostatni, przegrywa!
+RULE | [2r] Po każdej zakończonej odpowiedzi cały stół bije krótkie, kulturalne brawa jak na turnieju tenisa.
+RULE | [3r] Zakaz używania słów „chyba” i „może” — od teraz przy tym stole panuje 100% pewności!
+RULE | [3r] Gracz, który akurat ma swoją turę, musi na czas czytania karty wstać z miejsca!
+RULE | [2r] Wszystko, co mówicie, musi kończyć się pytaniem retorycznym „...czyż nie?”!
+RULE | [3r] Zakaz trzymania rąk w kieszeniach. Kto schowa dłoń, robi 5 przysiadów!
+RULE | [3r] Za każdym razem, gdy ktoś powie słowo „telefon”, musi natychmiast klepnąć się po kolanie.
+RULE | [4r] Wszyscy zwracają się do siebie wyłącznie po pierwszej literze imienia (np. „Słuchaj, M...”).
+RULE | [2r] Zanim gracz odpowie na kartę, musi na 2 sekundy zrobić dramatyczną pauzę i spojrzeć w sufit.
+RULE | [3r] Zakaz przerywania komukolwiek w pół zdania — kto przerwie, oddaje głos i robi 3 przysiady!
+RULE | [3r] Zamiast śmiać się normalnie, trzeba mówić głośno i wyraźnie „HA-HA-HA” jak robot!
+RULE | [2r] Każdy, kto chce zabrać głos poza swoją turą, musi najpierw grzecznie podnieść rękę jak w szkole!
+RULE | [3r] Zakaz wymawiania słów „bardzo” i „strasznie” — za każdą pomyłkę szybki ukłon przed stołem!
+RULE | [3r] Osoba, która ostatnio trzymała telefon z grą, staje się „Królem” — nikt nie może patrzeć jej prosto w oczy!
+RULE | [2r] Przed każdym nowym zdaniem gracz musi wskazać palcem dowolny przedmiot w pokoju.
+RULE | [3r] Zakaz mówienia „ej” oraz „ty” — pełna arystokratyczna etykieta przy stole!
+RULE | [4r] Jeśli ktoś ziewnie, musi natychmiast wstać, zrobić jeden obrót i usiąść z powrotem.
+RULE | [2r] Wszyscy mówią w lekko zwolnionym tempie, jakby film leciał w prędkości 0.75x!
+RULE | [3r] Zamiast słowa „nie” wszyscy używają hasła „absolutnie wykluczone”, a zamiast „tak” — „bez wątpienia”!
+RULE | [3r] Za każdym razem, gdy ktoś oprze brodę na ręce, musi natychmiast wyprostować plecy i powiedzieć „Czujność!”.
+RULE | [2r] Każdy gracz podczas swojej tury musi trzymać jedną stopę lekko uniesioną nad podłogą.
+RULE | [3r] Kiedy karta dotyczy kogoś konkretnego, wszyscy oprócz tej osoby muszą jednocześnie kiwnąć głową!
+RULE | [3r] Na czas obowiązywania tej zasady nikt nie może narzekać — za każde narzekanie trzeba powiedzieć 2 komplementy!
+PAUSE | [1r] {gracz} dostaje bilet VIP do strefy relaksu i spokojnie omija swoją następną turę!
+PAUSE | [2r] {gracz} wpadł w korki po drodze na swoją kolejkę — pauzuje przez 2 najbliższe tury!
+PAUSE | [1r] {gracz} wciela się w tajnego obserwatora — w następnej turze tylko patrzy i ocenia resztę!
+PAUSE | [2r] {gracz} zarządza przymusową przerwę techniczną i ładuje baterie przez 2 swoje tury.
+PAUSE | [1r] {gracz} wylosował kartę nietykalności — omija 1 swoją kolejkę bez żadnych strat!
+PAUSE | [2r] {gracz} utknął w poczekalni gry — wraca do losowania kart dopiero po 2 swoich turach!
+PAUSE | [1r] {gracz} robi sobie szybką drzemkę taktyczną i odpuszcza 1 najbliższą kolejkę.
+PAUSE | [2r] {gracz} zostaje honorowym sędzią stołu na 2 swoje tury — sam nie losuje, ale pilnuje zasad!
+PAUSE | [1r] {gracz} włącza tryb samolotowy i znika z radaru gry na 1 swoją turę.
+PAUSE | [2r] {gracz} dostał awaryjną przerwę na złapanie oddechu — pauzuje przez 2 kolejne tury!
+PAUSE | [1r] {gracz} ma wolny przelot — omija swoją następną turę i obserwuje chaos z boku.
+PAUSE | [2r] {gracz} trafił na ławkę rezerwowych na 2 swoje tury — czas na regenerację!
+PAUSE | [1r] {gracz} dostaje immunitet na 1 swoją turę — w tym czasie żadna karta go nie rusza!
+PAUSE | [2r] {gracz} wchodzi w tryb cichego komentatora i odpoczywa od losowania przez 2 tury.
+PAUSE | [1r] {gracz} zgubił bilet na następną kolejkę — czeka jedną pełną turę, aż wróci do gry!
+PAUSE | [2r] {gracz} odbywa misję zwiadowczą z boku stołu i omija 2 swoje tury.
+PAUSE | [1r] {gracz} dostaje jednorazową przepustkę spokoju i pauzuje przez 1 swoją kolejkę.
+PAUSE | [2r] {gracz} przechodzi na tryb oszczędzania energii — wraca do akcji po 2 swoich turach!
+PAUSE | [1r] {gracz} zostaje na jedną turę oficjalnym DJ-em i fotoreporterem stołu zamiast losować kartę.
+PAUSE | [2r] {gracz} ma przymusowe wakacje all-inclusive od tej gry na 2 swoje tury!
+PAUSE | [1r] {gracz} dostaje złotą tarczę spokoju i bezpiecznie omija 1 swoją następną turę.
+PAUSE | [2r] {gracz} wsiadł do złego pociągu i wraca na stację dopiero po 2 swoich turach!
+PAUSE | [1r] {gracz} wchodzi w tryb „tylko popcorn” — ogląda jedną swoją kolejkę zupełnie z boku.
+PAUSE | [2r] {gracz} zawiesza działalność przy stole na 2 swoje tury z powodu nagłego ataku luzu!
+PAUSE | [1r] {gracz} dostaje chwilę na przemyślenie taktyki i omija 1 najbliższą turę.
+STEAL | {gracz}, kradniesz 1 punkt od {cel}! Chyba że {cel} w 5 sekund poda 5 nazw owoców bez zająknięcia.
+STEAL | {gracz}, możesz zabrać 1 punkt od {cel}, jeśli zrobisz przed nim 5 szybkich przysiadów!
+STEAL | {gracz}, pojedynek na niemruganie z {cel}! Jeśli {cel} mrugnie pierwszy, zabierasz mu 1 punkt!
+STEAL | {gracz}, wygrywasz 1 punkt od {cel}, jeśli bez podglądania zgadniesz kolor jego skarpetek lub butów!
+STEAL | {gracz}, podatek za dobry humor! Zabierasz 1 punkt od {cel}, jeśli rozśmieszysz go w 10 sekund!
+STEAL | {gracz}, możesz ukraść 1 punkt od {cel}, jeśli podasz z pamięci miesiąc jego urodzin (lub ulubioną potrawę)!
+STEAL | {gracz}, szybka runda w „kamień, papier, nożyce” z {cel} do dwóch wygranych — wygrana daje Ci jego 1 punkt!
+STEAL | {gracz}, kradniesz 1 punkt od {cel}, chyba że {cel} natychmiast zrobi 5 pajacyków!
+STEAL | {gracz}, jeśli w 8 sekund wymyślisz 3 rymy do imienia {cel}, bezkarnie zabierasz mu 1 punkt!
+STEAL | {gracz}, przejęcie wrogie! Zabierasz 1 punkt od {cel}, chyba że ten powie Ci teraz 2 szczere komplementy!
+STEAL | {gracz}, rzuć monetą (albo wybierz parzystą/nieparzystą w grze palcami z {cel}) — jeśli wygrasz, zabierasz 1 punkt od {cel}!
+STEAL | {gracz}, możesz zabrać 1 punkt od {cel}, jeśli bez pomyłki przeliterujesz jego imię od tyłu!
+STEAL | {gracz}, kradniesz 1 punkt od {cel}, jeśli na 3, 2, 1 wskażesz dokładnie ten sam kierunek (lewo/prawo/góra/dół) co on!
+STEAL | {gracz}, szybki pojedynek na kciuki z {cel} — jeśli wygrasz, natychmiast przejmujesz jego 1 punkt!
+STEAL | {gracz}, możesz ukraść 1 punkt od {cel}, jeśli przez 10 sekund utrzymasz równowagę na jednej nodze z zamkniętymi oczami!
+STEAL | {gracz}, cło na granicy stołu! Zabierasz 1 punkt od {cel}, jeśli ma mniej procent baterii w telefonie niż Ty!
+STEAL | {gracz}, kradniesz 1 punkt od {cel}, jeśli zgadniesz z dokładnością do 1 godziny, o której dzisiaj wstał!
+STEAL | {gracz}, jeśli {cel} nie wymieni w 6 sekund 4 stolic europejskich, bezlitośnie zabierasz mu 1 punkt!
+STEAL | {gracz}, możesz zabrać 1 punkt od {cel}, jeśli zaśpiewasz mu 5 sekund dowolnej piosenki z pełnym zaangażowaniem!
+STEAL | {gracz}, napad na bank punktów! Zabierasz 1 punkt od {cel}, chyba że ten przybije piątkę wszystkim przy stole w mniej niż 6 sekund!
+STEAL | {gracz}, kradniesz 1 punkt od {cel}, jeśli w 10 sekund powiesz 5 słów zaczynających się na pierwszą literę jego imienia!
+STEAL | {gracz}, możesz przejąć 1 punkt od {cel}, jeśli wygrasz z nim szybką rundę w „kto szybciej powie słowo na literę K”!
+STEAL | {gracz}, jeśli w 5 sekund dotkniesz czegoś w takim samym kolorze jak koszulka lub bluza {cel}, zabierasz mu 1 punkt!
+STEAL | {gracz}, kradniesz 1 punkt od {cel}, chyba że {cel} bezbłędnie powie „Król Karol kupił królowej Karolinie korale koloru koralowego”!
+STEAL | {gracz}, możesz zabrać 1 punkt od {cel}, jeśli opowiesz krótki żart, przy którym chociaż jedna osoba przy stole się uśmiechnie!
+STEAL | {gracz}, kontrola skarbowa! Jeśli {cel} ma na sobie jakikolwiek element ubioru w kolorze czarnym, możesz zabrać mu 1 punkt!
+STEAL | {gracz}, kradniesz 1 punkt od {cel}, jeśli trafisz kulką papieru do kubka lub na środek stołu za pierwszą próbą!
+STEAL | {gracz}, możesz zabrać 1 punkt od {cel}, jeśli zgadniesz jego ulubioną porę roku za pierwszym strzałem!
+STEAL | {gracz}, szybki test refleksu z {cel}: kto pierwszy położy dłoń na środku stołu na znak grupy, ten wygrywa — jeśli Ty, zabierasz punkt!
+STEAL | {gracz}, kradniesz 1 punkt od {cel}, chyba że {cel} w 5 sekund wymieni 3 tytuły filmów z ostatniego roku!
+STEAL | {gracz}, jeśli powiesz {cel} jeden tak oryginalny komplement, że grupa przyzna Ci rację, przejmujesz jego 1 punkt!
+STEAL | {gracz}, możesz ukraść 1 punkt od {cel}, jeśli policzysz głośno od 15 do 1 wspak w mniej niż 8 sekund bez pomyłki!
+STEAL | {gracz}, piracki abordaż! Bez żadnej walki zabierasz 1 punkt od {cel}, ale musisz ukłonić mu się z szacunkiem!
+STEAL | {gracz}, kradniesz 1 punkt od {cel}, jeśli {cel} ma dzisiaj na liczniku mniej kroków w telefonie niż Ty!
+STEAL | {gracz}, możesz przejąć 1 punkt od {cel}, jeśli zgadniesz, czy {cel} woli góry czy morze oraz kawę czy herbatę (oba trafienia = punkt)!
+STEAL | {gracz}, jeśli w 8 sekund wymienisz 5 rzeczy, które znajdują się w kieszeniach, torbie lub pokoju {cel} (on weryfikuje), bierzesz punkt!
+STEAL | {gracz}, kradniesz 1 punkt od {cel}, chyba że ten wytrzyma 10 sekund w pozycji deski (plank) tu i teraz!
+STEAL | {gracz}, możesz zabrać 1 punkt od {cel}, jeśli przez 10 sekund będziesz mówić do niego jak szarmancki rycerz z epoki!
+STEAL | {gracz}, loteria piracka! Ty i {cel} mówicie po jednej liczbie od 1 do 10 — kto jest bliżej liczby pomyślanej przez osobę po lewej, wygrywa; jeśli Ty, bierzesz punkt!
+STEAL | {gracz}, darmowy skok na kasę! Zabierasz 1 punkt od {cel}, ale w ramach rekompensaty musisz mu przynieść lub podać coś ze stołu!
+DOUBLE | [20s] {gracz}, wymień 10 polskich miast na literę K lub W bez zająknięcia. Sukces = +2 pkt, odrzucenie = -1 pkt!
+DOUBLE | [20s] {gracz}, wymień 10 marek samochodów z Europy i Azji. Sukces = +2 pkt, odrzucenie = -1 pkt!
+DOUBLE | [25s] {gracz}, wymień 12 zwierząt żyjących w lesie lub w wodzie. Sukces = +2 pkt, odrzucenie = -1 pkt!
+DOUBLE | [20s] {gracz}, wymień 10 filmów, w których występuje jakiś superbohater albo akcja dzieje się w kosmosie. Sukces = +2 pkt!
+DOUBLE | [15s] {gracz}, policz głośno od 30 do 0 co dwa (30, 28, 26...) bez ani jednej pomyłki! Sukces = +2 pkt!
+DOUBLE | [25s] {gracz}, wymień 10 krajów spoza Europy. Sukces = +2 pkt, odrzucenie = -1 pkt!
+DOUBLE | [20s] {gracz}, wymień 10 instrumentów muzycznych bez powtarzania. Sukces = +2 pkt, odrzucenie = -1 pkt!
+DOUBLE | [20s] {gracz}, wymień 10 zawodów, w których używa się kasku, munduru albo narzędzi. Sukces = +2 pkt!
+DOUBLE | [25s] {gracz}, wymień 12 rzeczy, które można kupić w zwykłym supermarkecie na literę P lub M. Sukces = +2 pkt!
+DOUBLE | [20s] {gracz}, wymień 10 dyscyplin sportowych rozgrywanych na igrzyskach olimpijskich. Sukces = +2 pkt!
+DOUBLE | [tajne] [30s] {gracz}, pokaż kalamburami bez dźwięku hasło „Naprawa przebitej opony” — jeśli grupa zgadnie = +2 pkt!
+DOUBLE | [tajne] [30s] {gracz}, pokaż kalamburami bez dźwięku hasło „Spóźnienie na pociąg” — jeśli grupa zgadnie = +2 pkt!
+DOUBLE | [tajne] [30s] {gracz}, pokaż kalamburami bez dźwięku hasło „Pierwsza jazda na łyżwach” — jeśli zgadną = +2 pkt!
+DOUBLE | [tajne] [30s] {gracz}, pokaż kalamburami bez dźwięku hasło „Walka z zacinającą się drukarką” — jeśli zgadną = +2 pkt!
+DOUBLE | [tajne] [30s] {gracz}, pokaż kalamburami bez dźwięku hasło „Wspinaczka na Mount Everest” — jeśli zgadną = +2 pkt!
+DOUBLE | [tajne] [30s] {gracz}, pokaż kalamburami bez dźwięku hasło „Polowanie na komara w ciemności” — jeśli zgadną = +2 pkt!
+DOUBLE | [tajne] [30s] {gracz}, pokaż kalamburami bez dźwięku hasło „Gotowanie przypalonego obiadu” — jeśli zgadną = +2 pkt!
+DOUBLE | [tajne] [30s] {gracz}, pokaż kalamburami bez dźwięku hasło „Skok ze spadochronem” — jeśli grupa zgadnie = +2 pkt!
+DOUBLE | [tajne] [30s] {gracz}, pokaż kalamburami bez dźwięku hasło „Mycie wielkiego, opornego psa” — jeśli zgadną = +2 pkt!
+DOUBLE | [tajne] [30s] {gracz}, pokaż kalamburami bez dźwięku hasło „Rozbijanie namiotu podczas burzy” — jeśli zgadną = +2 pkt!
+DOUBLE | [tajne] [30s] {gracz}, pokaż kalamburami bez dźwięku hasło „Egzamin na prawo jazdy” — jeśli grupa zgadnie = +2 pkt!
+DOUBLE | [tajne] [30s] {gracz}, pokaż kalamburami bez dźwięku hasło „Wizyta u fryzjera z tragicznym efektem” — jeśli zgadną = +2 pkt!
+DOUBLE | [tajne] [30s] {gracz}, pokaż kalamburami bez dźwięku hasło „Poszukiwanie skarbu wykrywaczem metalu” — jeśli zgadną = +2 pkt!
+DOUBLE | [tajne] [30s] {gracz}, pokaż kalamburami bez dźwięku hasło „Kradzież ostatniego kawałka ciasta w nocy” — jeśli zgadną = +2 pkt!
+DOUBLE | [tajne] [30s] {gracz}, pokaż kalamburami bez dźwięku hasło „Awaria windy między piętrami” — jeśli zgadną = +2 pkt!
+DOUBLE | [30s] {gracz}, zrób 20 przysiadów albo 15 pompek przed końcem czasu! Sukces = +2 pkt, odrzucenie = -1 pkt!
+DOUBLE | [30s] {gracz}, utrzymaj pozycję „krzesełka przy ścianie” (wall sit) przez pełne 30 sekund! Sukces = +2 pkt!
+DOUBLE | [30s] {gracz}, wytrzymaj 30 sekund w idealnej desce (plank), opowiadając w tym czasie o swoim ulubionym filmie! Sukces = +2 pkt!
+DOUBLE | [20s] {gracz}, utrzymaj równowagę w pozycji „jaskółki” na jednej nodze bez podpierania się! Sukces = +2 pkt!
+DOUBLE | [20s] {gracz}, zrób 25 szybkich pajacyków przed końcem czasu! Sukces = +2 pkt, odrzucenie = -1 pkt!
+DOUBLE | [20s] {gracz}, wyrecytuj bezbłędnie wszystkie 12 miesięcy od tyłu (od grudnia do stycznia) bez zająknięcia! Sukces = +2 pkt!
+DOUBLE | [15s] {gracz}, wymień 8 słów na literę R, które nie są imionami ani nazwami miast! Sukces = +2 pkt!
+DOUBLE | [20s] {gracz}, powiedz bezbłędnie alfabet od A do Z (bez polskich znaków) w maksymalnie 10 sekund, a potem ostatnie 5 liter od tyłu! Sukces = +2 pkt!
+DOUBLE | [25s] {gracz}, wymień 10 znanych zespołów muzycznych lub piosenkarzy z Polski i ze świata! Sukces = +2 pkt!
+DOUBLE | [20s] {gracz}, wymień 10 tytułów gier wideo lub gier planszowych bez zająknięcia! Sukces = +2 pkt!
+DOUBLE | {gracz}, pokaż wszystkim swoje ostatnie 3 wyszukiwania w Google lub YouTube bez żadnego kasowania! Odwaga = +2 pkt!
+DOUBLE | {gracz}, przeczytaj na głos ostatnią notatkę z telefonu albo przedostatnią wysłaną wiadomość (bez nazwisk)! Odwaga = +2 pkt!
+DOUBLE | {gracz}, opowiedz o największej wpadce w szkole, pracy albo na imprezie, o której tu jeszcze nie mówiłeś! Odwaga = +2 pkt!
+DOUBLE | {gracz}, powiedz szczerze, co było Twoją najbardziej nietrafioną decyzją w tym roku i czego Cię nauczyła! Odwaga = +2 pkt!
+DOUBLE | {gracz}, pozwól {cel} ustawić Ci zabawne (bezpieczne) zdjęcie jako tapetę ekranu blokady na 1 godzinę! Odwaga = +2 pkt!
+DOUBLE | [30s] {gracz}, zaśpiewaj głośno cały refren wybranej przez grupę znanej piosenki bez patrzenia w tekst! Sukces = +2 pkt!
+DOUBLE | [25s] {gracz}, zrób 25-sekundowy freestyle rapowy lub rymowaną opowieść o osobach siedzących przy tym stole! Sukces = +2 pkt!
+DOUBLE | [20s] {gracz}, odegraj parodię dwóch wybranych osób ze stołu tak, żeby reszta bezbłędnie zgadła, kogo grasz! Sukces = +2 pkt!
+DOUBLE | [30s] {gracz}, przekonaj stół jak adwokat w sądzie, dlaczego {cel} zasługuje na pomnik w centrum miasta! Sukces = +2 pkt!
+DOUBLE | [20s] {gracz}, opowiedz krótki żart albo śmieszną historię — musisz rozśmieszyć przynajmniej połowę stołu! Sukces = +2 pkt!
+DOUBLE | [15s] {gracz}, nie mrugnij ani razu i nie uśmiechnij się, podczas gdy cały stół próbuje Cię rozśmieszyć bez dotykania! Sukces = +2 pkt!
+DOUBLE | [20s] {gracz}, napisz w notatniku telefonu z zamkniętymi oczami zdanie „Wygrywam dzisiaj podwójne punkty” z maksymalnie 2 literówkami! Sukces = +2 pkt!
+DOUBLE | [20s] {gracz}, zbuduj wieżę z minimum 6 bezpiecznych przedmiotów ze stołu, która utrzyma się przez 3 sekundy! Sukces = +2 pkt!
+DOUBLE | [15s] {gracz}, wymień 8 rzeczy, które absolutnie nie powinny znaleźć się w kieszeni spodni podczas prania! Sukces = +2 pkt!
+DOUBLE | [20s] {gracz}, wymień 10 smaków lub składników pizzy bez ani jednej powtórki! Sukces = +2 pkt!
+DOUBLE | [25s] {gracz}, wymień 10 słynnych postaci z kreskówek, bajek lub filmów animowanych! Sukces = +2 pkt!
+DOUBLE | [20s] {gracz}, wymień 8 rzeczy, które świecą albo wydają dźwięk! Sukces = +2 pkt!
+DOUBLE | [25s] {gracz}, wymień 10 aplikacji mobilnych, które zna prawie każdy! Sukces = +2 pkt!
+DOUBLE | [20s] {gracz}, zanuć bez słów motyw z dwóch znanych piosenek lub filmów — jeśli grupa zgadnie oba = +2 pkt!
+DOUBLE | [20s] {gracz}, zrób z {cel} szybki pojedynek na 3 pytania z wiedzy ogólnej (pyta reszta stołu) — jeśli wygrasz, zgarniasz +2 pkt!
+BOMB | [18s] Przekazujcie telefon dalej! Każdy musi podać nazwę owocu lub warzywa. Bez powtórzeń!
+BOMB | [16s] Przekazujcie telefon dalej! Każdy podaje nazwę kraju na świecie. U kogo wybuchnie, robi 5 przysiadów!
+BOMB | [20s] Przekazujcie telefon dalej! Każdy podaje tytuł gry wideo lub gry planszowej. Bez powtórzeń!
+BOMB | [18s] Przekazujcie telefon dalej! Każdy podaje imię męskie lub żeńskie na literę M lub K!
+BOMB | [15s] Przekazujcie telefon dalej! Każdy podaje rzecz, którą można znaleźć w łazience!
+BOMB | [20s] Przekazujcie telefon dalej! Każdy podaje nazwę zespołu muzycznego lub znanego wokalisty!
+BOMB | [18s] Przekazujcie telefon dalej! Każdy podaje dyscyplinę sportową. U kogo wybuchnie, przegrywa turę!
+BOMB | [16s] Przekazujcie telefon dalej! Każdy podaje markę ubrań albo butów. Bez powtórzeń!
+BOMB | [18s] Przekazujcie telefon dalej! Każdy podaje nazwę zawodu. U kogo wybuchnie, robi 5 pajacyków!
+BOMB | [20s] Przekazujcie telefon dalej! Każdy podaje słodką przekąskę, ciasto albo markę słodyczy!
+BOMB | [15s] Przekazujcie telefon dalej! Każdy podaje rzecz, która znajduje się w tym pokoju!
+BOMB | [18s] Przekazujcie telefon dalej! Każdy podaje składnik, który można położyć na pizzę lub kanapkę!
+BOMB | [20s] Przekazujcie telefon dalej! Każdy podaje nazwę stolicy dowolnego państwa świata!
+BOMB | [16s] Przekazujcie telefon dalej! Każdy podaje rzecz, którą zabiera się na wakacje nad morze!
+BOMB | [18s] Przekazujcie telefon dalej! Każdy podaje markę napoju, wody albo soku ze sklepu!
+BOMB | [20s] Przekazujcie telefon dalej! Każdy podaje postać z bajki, kreskówki albo filmu superbohaterskiego!
+BOMB | [15s] Przekazujcie telefon dalej! Każdy podaje kolor (poza białym i czarnym — dozwolone odcienie)!
+BOMB | [18s] Przekazujcie telefon dalej! Każdy podaje nazwę aplikacji na telefon lub strony internetowej!
+BOMB | [20s] Przekazujcie telefon dalej! Każdy podaje rzecz, która działa na prąd lub baterie!
+BOMB | [16s] Przekazujcie telefon dalej! Każdy podaje nazwę części ciała (od głowy do stóp, bez powtórzeń)!
+BOMB | [18s] Przekazujcie telefon dalej! Każdy podaje rodzaj pojazdu lub środka transportu!
+BOMB | [20s] Przekazujcie telefon dalej! Każdy podaje nazwę instrumentu muzycznego albo gatunku muzyki!
+BOMB | [15s] Przekazujcie telefon dalej! Każdy podaje rzecz wykonaną z drewna lub metalu!
+BOMB | [18s] Przekazujcie telefon dalej! Każdy podaje nazwę rzeki, morza, oceanu albo pasma górskiego!
+BOMB | [20s] Przekazujcie telefon dalej! Każdy podaje nazwisko znanego aktora, sportowca lub celebryty!
+BOMB | [16s] Przekazujcie telefon dalej! Każdy podaje rzecz, którą można znaleźć w szkolnym lub podróżnym plecaku!
+BOMB | [18s] Przekazujcie telefon dalej! Każdy podaje nazwę dania obiadowego albo zupy!
+BOMB | [20s] Przekazujcie telefon dalej! Każdy podaje słowo zaczynające się na literę „S” — bez powtórzeń!
+BOMB | [18s] Przekazujcie telefon dalej! Każdy podaje słowo zaczynające się na literę „P” — bez powtórzeń!
+BOMB | [16s] Przekazujcie telefon dalej! Każdy podaje nazwę rasy psa albo gatunku ptaka!
+BOMB | [18s] Przekazujcie telefon dalej! Każdy podaje przedmiot, który można znaleźć w warsztacie lub garażu!
+BOMB | [20s] Przekazujcie telefon dalej! Każdy podaje nazwę sieci sklepów, supermarketów lub restauracji fast food!
+BOMB | [15s] Przekazujcie telefon dalej! Każdy podaje rzecz, która jest mniejsza od Twojej dłoni!
+BOMB | [18s] Przekazujcie telefon dalej! Każdy podaje rzecz, która jest okrągła!
+BOMB | [20s] Przekazujcie telefon dalej! Każdy podaje słowo w języku angielskim, które rozumie każdy w Polsce!
+BOMB | [16s] Przekazujcie telefon dalej! Każdy podaje wymówkę, dlaczego spóźniłeś się na spotkanie!
+BOMB | [18s] Przekazujcie telefon dalej! Każdy podaje nazwę elementu garderoby lub dodatku do ubioru!
+BOMB | [20s] Przekazujcie telefon dalej! Każdy podaje rzecz, którą można robić w deszczowy weekend w domu!
+BOMB | [16s] Przekazujcie telefon dalej! Każdy podaje nazwę przyprawy, ziół albo sosu z kuchni!
+BOMB | [18s] Przekazujcie telefon dalej! Każdy podaje gatunek drzewa, kwiatu albo rośliny!
+BOMB | [20s] Przekazujcie telefon dalej! Każdy podaje słynny zabytek, miasto turystyczne albo cud świata!
+BOMB | [15s] Przekazujcie telefon dalej! Każdy podaje słowo mające dokładnie 3 lub 4 litery!
+BOMB | [18s] Przekazujcie telefon dalej! Każdy podaje rzecz, która zawsze jest zimna albo mroźna!
+BOMB | [20s] Przekazujcie telefon dalej! Każdy podaje prezent, który nadaje się na urodziny znajomego!
+BOMB | [18s] Przekazujcie telefon dalej! Każdy podaje zwierzę żyjące w wodzie, dżungli lub na sawannie!
