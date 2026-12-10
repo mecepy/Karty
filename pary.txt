@@ -1,1 +1,202 @@
-
+W | [15s] {gracz} i {cel}, zróbcie sobie nawzajem komplement bez użycia żadnych przymiotników.
+W | {gracz} i {cel}, zamieńcie się miejscami przy stole na 2 rundy.
+W | [20s] {gracz} i {cel}, udawajcie przez chwilę komentatorów sportowych tej gry.
+W | {gracz} i {cel}, przybijcie sobie „żółwika” i wymyślcie własny okrzyk zwycięstwa.
+W | [15s] {gracz} i {cel}, patrzcie sobie w oczy i nie możecie się zaśmiać.
+W | {gracz} i {cel}, wymyślcie w 10 sekund nazwę dla Waszego wspólnego zespołu.
+W | [20s] {gracz} i {cel}, rozmawiajcie ze sobą wyłącznie pytaniami.
+W | {gracz} i {cel}, ułóżcie razem krótki slogan reklamowy o {cel}.
+W | [15s] {gracz} i {cel}, zróbcie synchroniczny ruch ręką w tym samym momencie.
+W | {gracz} i {cel}, wybierzcie razem jedną osobę z grupy, której oddacie po 1 punkcie (jeśli włączone).
+W | [20s] {gracz} i {cel}, opowiedzcie na zmianę jedną historię, dokładając po jednym słowie.
+W | {gracz} i {cel}, podajcie sobie dłonie i udawajcie szefów wielkiej korporacji.
+W | [15s] {gracz} i {cel}, naśladujcie jednocześnie dźwięki zwierząt.
+W | {gracz} i {cel}, wymyślcie wspólny tytuł filmu, w którym gracie główne role.
+W | [20s] {gracz} i {cel}, mówcie tylko szeptem.
+W | {gracz} i {cel}, ułóżcie na głos 4-wersowy rym o tym spotkaniu.
+W | [15s] {gracz} i {cel}, zróbcie sobie nawzajem ukłon jak aktorzy po premierze.
+W | {gracz} i {cel}, wybierzcie razem najśmieszniejsze słowo i użyjcie go w zdaniu.
+W | [20s] {gracz} i {cel}, udawajcie, że sprzedajecie sobie nawzajem zwykły długopis lub łyżeczkę.
+W | {gracz} i {cel}, wymyślcie wspólny gest pożegnania na koniec wieczoru.
+W | [15s] {gracz} i {cel}, spróbujcie powiedzieć jednocześnie to samo słowo.
+W | {gracz} i {cel}, wymyślcie dla siebie nawzajem nowe, śmieszne ksywki na tę rundę.
+W | [20s] {gracz} i {cel}, opiszcie swój ulubiony posiłek bez użycia nazw jedzenia.
+W | {gracz} i {cel}, zróbcie minę „zdziwionego kota” w tym samym momencie.
+W | [15s] {gracz} i {cel}, udawajcie, że rozbrajacie bombę, mówiąc spokojnym głosem.
+W | {gracz} i {cel}, ułóżcie razem listę 3 rzeczy, które zabralibyście na festiwal.
+W | [20s] {gracz} i {cel}, mówcie bardzo powoli, jakbyście byli w zwolnionym tempie.
+W | {gracz} i {cel}, wymyślcie hasło wyborcze dla {gracz} na przewodniczącego grupy.
+W | [15s] {gracz} i {cel}, zróbcie jednocześnie „twarz pokerzysty”.
+W | {gracz} i {cel}, wymyślcie wspólny plan ucieczki z nudnej lekcji albo spotkania.
+W | [20s] {gracz} i {cel}, rozmawiajcie tak, jakbyście byli bohaterami filmu noir.
+W | {gracz} i {cel}, wymyślcie razem nazwę dla swojej tajnej bazy.
+W | [15s] {gracz} i {cel}, podajcie sobie po kolei 3 rzeczy, które lubicie w tym pokoju/miejscu.
+W | {gracz} i {cel}, udawajcie, że właśnie wygraliście główną nagrodę w loterii.
+W | [20s] {gracz} i {cel}, mówcie wyłącznie pełnymi zdaniami z przesadną powagą.
+W | {gracz} i {cel}, ułóżcie razem krótki plan na idealny weekend.
+W | [15s] {gracz} i {cel}, zróbcie z rąk „ramkę” i spójrzcie przez nią na resztę stołu.
+W | {gracz} i {cel}, wymyślcie śmieszną wymówkę na spóźnienie w duecie.
+W | [20s] {gracz} i {cel}, udawajcie robotów, którzy dopiero uczą się ludzkich emocji.
+W | {gracz} i {cel}, wybierzcie razem jedną piosenkę, która najlepiej pasuje do {cel}.
+W | [15s] {gracz} i {cel}, przybijcie piątkę w zwolnionym tempie.
+W | {gracz} i {cel}, wymyślcie razem nazwę dla własnego kanału lub podcastu.
+W | [20s] {gracz} i {cel}, mówcie tak, jakbyście relacjonowali pogodę na innej planecie.
+W | {gracz} i {cel}, zróbcie jednocześnie minę „wszystko pod kontrolą”.
+W | {gracz} i {cel}, wymyślcie wspólny toast (z wody, soku albo herbaty).
+W | [15s] {gracz} i {cel}, udawajcie, że jesteście w windzie i utknęliście między piętrami.
+W | {gracz} i {cel}, ułóżcie razem 3 powody, dla których jesteście świetnym duetem.
+W | [20s] {gracz} i {cel}, mówcie z przesadnym, teatralnym patosem.
+W | {gracz} i {cel}, wymyślcie nazwę dla swojego wspólnego ataku specjalnego w grze.
+W | [15s] {gracz} i {cel}, zróbcie równocześnie gest „szefa” machającego ręką.
+W | {gracz} i {cel}, wymyślcie razem motto życiowe na najbliższy tydzień.
+W | [20s] {gracz} i {cel}, udawajcie, że właśnie odkryliście coś niesamowitego pod stołem.
+W | {gracz} i {cel}, zróbcie sobie nawzajem krótką pochwałę w stylu trenera motywacyjnego.
+W | [15s] {gracz} i {cel}, spróbujcie przez cały czas trzymać uśmiech od ucha do ucha.
+W | {gracz} i {cel}, wymyślcie razem nazwę dla swojego wymyślonego drinka bezalkoholowego.
+W | [20s] {gracz} i {cel}, rozmawiajcie tak, jakbyście byli na przesłuchaniu w filmie.
+W | {gracz} i {cel}, ułóżcie w 15 sekund plan napadu na lodówkę po północy.
+W | [15s] {gracz} i {cel}, zróbcie z rąk kształt serca lub gwiazdy w tym samym momencie.
+W | {gracz} i {cel}, wymyślcie dla siebie nawzajem zabawny tytuł szlachecki.
+W | [20s] {gracz} i {cel}, mówcie tak, jakbyście byli spikerami radiowymi z lat 80.
+W | {gracz} i {cel}, wybierzcie razem jedną rzecz, którą zawsze robicie za późno.
+W | [15s] {gracz} i {cel}, przywitajcie się tak, jakbyście nie widzieli się od 10 lat.
+W | {gracz} i {cel}, wymyślcie wspólny plan na wypadek apokalipsy zombie.
+W | [20s] {gracz} i {cel}, udawajcie, że oceniacie ten stół jak surowi jurorzy kulinarni.
+W | {gracz} i {cel}, ułóżcie razem krótki okrzyk bojowy przed kolejną rundą.
+W | [15s] {gracz} i {cel}, zróbcie jednocześnie minę „coś tu nie gra”.
+W | {gracz} i {cel}, wymyślcie nazwę dla swojego wspólnego albumu muzycznego.
+W | [20s] {gracz} i {cel}, mówcie wyłącznie z entuzjazmem na poziomie 100%.
+W | {gracz} i {cel}, wybierzcie razem jedną rzecz, którą {gracz} powinien przestać robić.
+W | [15s] {gracz} i {cel}, zróbcie wspólnie prosty układ rąk (np. klaśnięcie + pstryknięcie).
+W | {gracz} i {cel}, wymyślcie śmieszną nazwę dla swojej spółki.
+W | [20s] {gracz} i {cel}, udawajcie, że prowadzicie program przyrodniczy o osobach przy stole.
+W | {gracz} i {cel}, ułóżcie razem jedno zdanie, które brzmi jak cytat z wielkiego filozofa.
+W | [15s] {gracz} i {cel}, zróbcie minę „właśnie przypomniałem sobie hasło”.
+W | {gracz} i {cel}, wymyślcie wspólny plan na idealny dzień bez telefonu.
+W | [20s] {gracz} i {cel}, mówcie tak, jakbyście byli na szczycie wysokiej góry i wołali do siebie.
+W | {gracz} i {cel}, wybierzcie razem najzabawniejszą rzecz, jaką powiedział ktoś przy stole.
+W | [15s] {gracz} i {cel}, przybijcie sobie „piątkę” za plecami albo pod stołem.
+W | {gracz} i {cel}, wymyślcie nazwę dla swojego wspólnego superbohatera.
+W | [20s] {gracz} i {cel}, udawajcie, że właśnie czytacie tajny raport wywiadu.
+W | {gracz} i {cel}, ułóżcie razem rymowankę o {cel}.
+W | [15s] {gracz} i {cel}, zróbcie jednocześnie gest „zastanawiam się głęboko”.
+W | {gracz} i {cel}, wymyślcie wspólny plan na darmowy, genialny wieczór.
+W | [20s] {gracz} i {cel}, mówcie jakbyście byli w środku burzy i przekrzykiwali wiatr.
+W | {gracz} i {cel}, wybierzcie razem jedną cechę, którą warto w sobie pielęgnować.
+W | [15s] {gracz} i {cel}, zróbcie wspólnie „kółko” z dłoni i zajrzyjcie przez nie.
+W | {gracz} i {cel}, wymyślcie zabawny tytuł dla swojej wspólnej autobiografii.
+W | [20s] {gracz} i {cel}, udawajcie, że jesteście dwójką detektywów rozwiązujących zagadkę.
+W | {gracz} i {cel}, ułóżcie razem jedno absurdalne prawo, które powinno obowiązywać w tym pokoju.
+W | [15s] {gracz} i {cel}, zróbcie minę „nie mam pojęcia, o co chodzi”.
+W | {gracz} i {cel}, wymyślcie wspólny plan na otwarcie własnego food trucka.
+W | [20s] {gracz} i {cel}, mówcie tak, jakbyście byli w bibliotece i nie wolno Wam podnieść głosu.
+W | {gracz} i {cel}, wybierzcie razem jedną rzecz, w której macie identyczny gust.
+W | [15s] {gracz} i {cel}, przybijcie sobie podwójną piątkę na koniec zadania.
+W | {gracz} i {cel}, wymyślcie nazwę dla swojego wspólnego statku kosmicznego.
+W | [20s] {gracz} i {cel}, udawajcie, że jesteście na gali rozdania Oskarów i odbieracie statuetkę.
+W | {gracz} i {cel}, ułóżcie razem 3-wyrazowy opis tego wieczoru.
+W | [15s] {gracz} i {cel}, zróbcie jednocześnie gest „brawo, świetny ruch”.
+W | {gracz} i {cel}, wymyślcie wspólny plan na ucieczkę z bezludnej wyspy.
+W | [20s] {gracz} i {cel}, mówcie tak, jakbyście byli bohaterami bajki dla dzieci.
+W | {gracz} i {cel}, wybierzcie razem jedną rzecz, którą najbardziej lubicie w tej grze.
+W | [15s] {gracz} i {cel}, zróbcie równocześnie minę „zaskoczony jak nigdy”.
+W | {gracz} i {cel}, wymyślcie nazwę dla swojego wspólnego klubu fanów.
+W | [20s] {gracz} i {cel}, udawajcie, że jesteście dwójką naukowców badających ten stół.
+W | {gracz} i {cel}, ułóżcie razem hasło na koszulkę dla Waszego duetu.
+W | [15s] {gracz} i {cel}, zróbcie gest „nie słyszę cię” w tym samym momencie.
+W | {gracz} i {cel}, wymyślcie wspólny plan na najszybszy obiad świata.
+W | [20s] {gracz} i {cel}, mówcie tak, jakbyście byli w środku ekscytującego pościgu.
+W | {gracz} i {cel}, wybierzcie razem jedną rzecz, której nigdy byście nie zrobili.
+W | [15s] {gracz} i {cel}, przybijcie sobie „żółwika” z zamkniętymi oczami.
+W | {gracz} i {cel}, wymyślcie nazwę dla swojego wspólnego tajnego hasła.
+W | [20s] {gracz} i {cel}, udawajcie, że jesteście na prezentacji nowego, rewolucyjnego produktu.
+W | {gracz} i {cel}, ułóżcie razem rymowankę o {gracz}.
+W | [15s] {gracz} i {cel}, zróbcie jednocześnie gest „jeszcze chwilka”.
+W | {gracz} i {cel}, wymyślcie wspólny plan na wyprawę w nieznane.
+W | [20s] {gracz} i {cel}, mówcie tak, jakbyście byli w środku bardzo ważnej narady.
+W | {gracz} i {cel}, wybierzcie razem jedną rzecz, którą warto zmienić w codziennej rutynie.
+W | [15s] {gracz} i {cel}, zróbcie równocześnie minę „pełen profesjonalizm”.
+W | {gracz} i {cel}, wymyślcie nazwę dla swojego wspólnego festiwalu.
+W | [20s] {gracz} i {cel}, udawajcie, że jesteście na treningu przed wielkim meczem.
+W | {gracz} i {cel}, ułóżcie razem jedno zdanie, które brzmi jak zwiastun filmu.
+W | [15s] {gracz} i {cel}, przybijcie sobie piątkę i uśmiechnijcie się do kamery/stołu.
+W | {gracz} i {cel}, wymyślcie wspólny plan na zdobycie mistrzostwa świata w czymś absurdalnym.
+W | [20s] {gracz} i {cel}, mówcie tak, jakbyście byli w środku tajnej misji.
+W | {gracz} i {cel}, wybierzcie razem jedną rzecz, którą najbardziej lubicie w sobie nawzajem.
+W | [15s] {gracz} i {cel}, zróbcie jednocześnie gest „spokojnie, damy radę”.
+W | {gracz} i {cel}, wymyślcie nazwę dla swojego wspólnego bractwa.
+W | [20s] {gracz} i {cel}, udawajcie, że jesteście na aukcji sztuki i licytujecie ten stół.
+W | {gracz} i {cel}, ułóżcie razem krótki tekst powitalny dla nowego gracza.
+W | [15s] {gracz} i {cel}, zróbcie równocześnie minę „właśnie wpadłem na pomysł”.
+W | {gracz} i {cel}, wymyślcie wspólny plan na idealny poranek po nieprzespanej nocy.
+W | {gracz} i {cel}, mówcie tak, jakbyście byli w środku emocjonującego finału.
+W | {gracz} i {cel}, wybierzcie razem jedną rzecz, którą zawsze macie ze sobą.
+W | [15s] {gracz} i {cel}, przybijcie sobie piątkę w stylu „na luzie”.
+W | {gracz} i {cel}, wymyślcie nazwę dla swojego wspólnego patentu na życie.
+W | [20s] {gracz} i {cel}, udawajcie, że jesteście na konferencji prasowej po wygranym finale.
+W | {gracz} i {cel}, ułóżcie razem jedno zabawne hasło ostrzegawcze przed Waszym duetem.
+W | [15s] {gracz} i {cel}, zróbcie jednocześnie gest „koniec tematu”.
+W | {gracz} i {cel}, wymyślcie wspólny plan na przetrwanie poniedziałkowego poranka.
+W | [20s] {gracz} i {cel}, mówcie tak, jakbyście byli w środku wielkiego odkrycia naukowego.
+W | {gracz} i {cel}, wybierzcie razem jedną rzecz, w której świetnie się uzupełniacie.
+W | [15s] {gracz} i {cel}, zróbcie równocześnie minę „to było zbyt łatwe”.
+W | {gracz} i {cel}, wymyślcie nazwę dla swojego wspólnego programu rozrywkowego.
+W | [20s] {gracz} i {cel}, udawajcie, że jesteście dwójką ochroniarzy pilnujących wejścia.
+W | {gracz} i {cel}, ułóżcie razem krótki okrzyk na cześć reszty graczy.
+W | [15s] {gracz} i {cel}, przybijcie sobie piątkę i zamieńcie się jeszcze jednym uśmiechem.
+W | {gracz} i {cel}, wymyślcie wspólny plan na najszybszą ucieczkę przed deszczem.
+W | [20s] {gracz} i {cel}, mówcie tak, jakbyście byli w środku wielkiego finału turnieju.
+W | {gracz} i {cel}, wybierzcie razem jedną rzecz, którą warto zrobić jeszcze dziś.
+W | [15s] {gracz} i {cel}, zróbcie jednocześnie gest „witamy w drużynie”.
+W | {gracz} i {cel}, wymyślcie nazwę dla swojego wspólnego kącika gier.
+W | [20s] {gracz} i {cel}, udawajcie, że jesteście na gali wręczenia nagród za najlepszy duet.
+W | {gracz} i {cel}, ułóżcie razem rymowankę o tym, jak gracie w tę grę.
+W | [15s] {gracz} i {cel}, zróbcie równocześnie minę „nowy rekord odblokowany”.
+W | {gracz} i {cel}, wymyślcie wspólny plan na najlepszą przekąskę o północy.
+W | [20s] {gracz} i {cel}, mówcie tak, jakbyście byli w środku przygody życia.
+W | {gracz} i {cel}, wybierzcie razem jedną rzecz, której nigdy nie zapomnicie z tego spotkania.
+W | [15s] {gracz} i {cel}, przybijcie sobie piątkę i zróbcie po jednym geście zwycięstwa.
+W | {gracz} i {cel}, wymyślcie nazwę dla swojego wspólnego trybu trudności.
+W | [20s] {gracz} i {cel}, udawajcie, że jesteście dwójką narratorów w filmie przyrodniczym.
+W | {gracz} i {cel}, ułóżcie razem jedno zdanie podsumowujące Wasz duet.
+W | [15s] {gracz} i {cel}, zróbcie jednocześnie gest „działa jak należy”.
+W | {gracz} i {cel}, wymyślcie wspólny plan na wyjazd w jedno miejsce w Polsce.
+W | [20s] {gracz} i {cel}, mówcie tak, jakbyście byli w środku bardzo tajnego spotkania.
+W | {gracz} i {cel}, wybierzcie razem jedną rzecz, którą warto powtórzyć przy następnej okazji.
+W | [15s] {gracz} i {cel}, zróbcie równocześnie minę „pełen sukces”.
+W | {gracz} i {cel}, wymyślcie nazwę dla swojego wspólnego znaku rozpoznawczego.
+W | [20s] {gracz} i {cel}, udawajcie, że jesteście na premierze własnego filmu.
+W | {gracz} i {cel}, ułóżcie razem krótkie hasło na koniec tej tury.
+W | [15s] {gracz} i {cel}, przybijcie sobie „żółwika” i odetchnijcie z ulgą.
+W | {gracz} i {cel}, wymyślcie wspólny plan na najlepszą wycieczkę jednodniową.
+W | [20s] {gracz} i {cel}, mówcie tak, jakbyście byli w środku ważnego ogłoszenia.
+W | {gracz} i {cel}, wybierzcie razem jedną rzecz, którą świetnie robicie bez słów.
+W | [15s] {gracz} i {cel}, zróbcie jednocześnie gest „następny poziom”.
+W | {gracz} i {cel}, wymyślcie nazwę dla swojego wspólnego duetu na całe życie.
+W | [20s] {gracz} i {cel}, udawajcie, że jesteście na scenie podczas bisu.
+W | {gracz} i {cel}, ułóżcie razem jedno zabawne podsumowanie tej rundy.
+W | [15s] {gracz} i {cel}, zróbcie równocześnie minę „czysty luz”.
+W | {gracz} i {cel}, wymyślcie wspólny plan na idealny wieczór filmowy.
+W | [20s] {gracz} i {cel}, mówcie tak, jakbyście byli w środku wielkiego odliczania.
+W | {gracz} i {cel}, wybierzcie razem jedną rzecz, która najlepiej łączy Wasz duet.
+W | [15s] {gracz} i {cel}, przybijcie sobie piątkę i przejdźcie dalej z uśmiechem.
+W | {gracz} i {cel}, wymyślcie nazwę dla swojego wspólnego tajnego planu.
+W | [20s] {gracz} i {cel}, udawajcie, że jesteście na wywiadzie po wielkim zwycięstwie.
+W | {gracz} i {cel}, ułóżcie razem rymowankę o tym, kto ma dziś lepszy dzień.
+W | [15s] {gracz} i {cel}, zróbcie jednocześnie gest „wszystko gra”.
+W | {gracz} i {cel}, wymyślcie wspólny plan na wyprawę za miasto.
+W | [20s] {gracz} i {cel}, mówcie tak, jakbyście byli w środku niesamowitej przygody.
+W | {gracz} i {cel}, wybierzcie razem jedną rzecz, za którą najbardziej lubicie swój duet.
+W | [15s] {gracz} i {cel}, zróbcie równocześnie minę „po prostu my”.
+W | {gracz} i {cel}, wymyślcie nazwę dla swojego wspólnego hasła na koniec gry.
+W | [20s] {gracz} i {cel}, udawajcie, że jesteście na wielkim finale rozgrywek.
+W | {gracz} i {cel}, ułóżcie razem jedno zdanie, które rozśmieszy resztę graczy.
+W | [15s] {gracz} i {cel}, przybijcie sobie piątkę na pożegnanie tej karty.
+W | {gracz} i {cel}, wymyślcie wspólny plan na świetny dzień w przyszłości.
+W | [20s] {gracz} i {cel}, mówcie tak, jakbyście byli w środku wielkiego finału.
+W | {gracz} i {cel}, wybierzcie razem jedną rzecz, która najlepiej opisuje Wasz duet.
+W | [15s] {gracz} i {cel}, zróbcie jednocześnie gest „dobry duet”.
+W | {gracz} i {cel}, wymyślcie nazwę dla swojego wspólnego nowego projektu.
+W | [20s] {gracz} i {cel}, udawajcie, że jesteście na scenie po wygranej.
+W | {gracz} i {cel}, ułóżcie razem krótki okrzyk na zakończenie wyzwania.
+W | [15s] {gracz} i {cel}, przybijcie sobie piątkę i wróćcie do gry.
