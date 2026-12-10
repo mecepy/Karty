@@ -200,3 +200,249 @@ W | {gracz} i {cel}, wymyślcie nazwę dla swojego wspólnego nowego projektu.
 W | [20s] {gracz} i {cel}, udawajcie, że jesteście na scenie po wygranej.
 W | {gracz} i {cel}, ułóżcie razem krótki okrzyk na zakończenie wyzwania.
 W | [15s] {gracz} i {cel}, przybijcie sobie piątkę i wróćcie do gry.
+P | {gracz} i {cel}: kto z was lepiej zna drugą osobę i po czym to widać?
+P | Kto z duetu {gracz} i {cel} szybciej wpada w panikę w trudnej sytuacji?
+P | Kto z was — {gracz} czy {cel} — jest bardziej uparty przy swoim zdaniu?
+P | {gracz}, jakie jest pierwsze wrażenie, które zrobił na Tobie {cel}?
+P | {cel}, co najbardziej imponuje Ci u {gracz}?
+P | Kto z was częściej zaczyna kłótnie lub przekomarzanie: {gracz} czy {cel}?
+P | Kto z was pierwszy wyciąga rękę na zgodę po sprzeczce: {gracz} czy {cel}?
+P | {gracz} i {cel}: w jakiej grze lub sporcie stworzylibyście najlepszy duet?
+P | Jaki wspólny film, serial albo gra najlepiej opisuje relację {gracz} i {cel}?
+P | Kto z was jest większym śpiochem: {gracz} czy {cel}?
+P | Kto z was szybciej odpisuje na wiadomości: {gracz} czy {cel}?
+P | {gracz}, czego {cel} nie robi, a według Ciebie powinien spróbować?
+P | {cel}, w czym {gracz} jest absolutnie niezastąpiony?
+P | Kto z was ma gorsze poczucie kierunku: {gracz} czy {cel}?
+P | Gdyby {gracz} i {cel} trafili na bezludną wyspę, kto by dowodził, a kto marudził?
+P | Kto z was wydaje więcej pieniędzy na drobiazgi: {gracz} czy {cel}?
+P | {gracz} i {cel}: jaki jest Wasz najbardziej pamiętny wspólny moment?
+P | Kto z was częściej zmienia plany na ostatnią chwilę: {gracz} czy {cel}?
+P | Kto z was ma większy dystans do siebie: {gracz} czy {cel}?
+P | {gracz}, co najbardziej rozśmiesza {cel}, gdy ma gorszy dzień?
+P | {cel}, jaka cecha charakteru {gracz} pomaga Wam w trudnych chwilach?
+P | Kto z was jest większym nocnym markiem: {gracz} czy {cel}?
+P | Kto z was częściej spóźnia się na spotkania: {gracz} czy {cel}?
+P | {gracz} i {cel}: w jakim biznesie albo projekcie bylibyście niepokonani?
+P | Kto z was szybciej się denerwuje za kierownicą albo w korku: {gracz} czy {cel}?
+P | {gracz}, jaki jest największy plus bycia w duecie z {cel}?
+P | {cel}, jaki jest największy minus bycia w duecie z {cel}?
+P | Kto z was częściej bierze na siebie odpowiedzialność: {gracz} czy {cel}?
+P | Kto z was ma lepszą pamięć do detali i dat: {gracz} czy {cel}?
+P | {gracz} i {cel}: jaki jest Wasz wspólny „wewnętrzny żart”, którego nikt inny nie rozumie?
+P | Kto z was jest bardziej towarzyski, a kto woli spokój: {gracz} czy {cel}?
+P | {gracz}, w jakiej sytuacji {cel} zachował się najbardziej dojrzale?
+P | {cel}, w jakiej sytuacji {gracz} zachował się najbardziej zaskakująco?
+P | Kto z was lepiej gotuje albo robi lepszą kawę/herbatę: {gracz} czy {cel}?
+P | Kto z was częściej mówi „zobaczymy” i nic z tego nie wynika: {gracz} czy {cel}?
+P | {gracz} i {cel}: gdybyście mieli napisać książkę, o czym by była?
+P | Kto z was bardziej przejmuje się opinią innych ludzi: {gracz} czy {cel}?
+P | {gracz}, co {cel} robi najlepiej na świecie?
+P | {cel}, czego {gracz} boi się najbardziej (choć może się nie przyznawać)?
+P | Kto z was ma większy talent do pakowania walizek lub plecaka: {gracz} czy {cel}?
+P | Kto z was szybciej się nudzi: {gracz} czy {cel}?
+P | {gracz} i {cel}: jakie miasto albo kraj chcielibyście odwiedzić razem?
+P | Kto z was jest bardziej pamiętliwy, a kto szybciej wybacza: {gracz} czy {cel}?
+P | {gracz}, jakiego nawyku u {cel} nigdy byś nie zmienił?
+P | {cel}, jakiego nawyku u {gracz} nigdy byś nie zmienił?
+P | Kto z was częściej gubi klucze, telefon albo drobne rzeczy: {gracz} czy {cel}?
+P | Kto z was lepiej radzi sobie z technologią i sprzętem: {gracz} czy {cel}?
+P | {gracz} i {cel}: jaka piosenka kojarzy Wam się od razu z tą drugą osobą?
+P | Kto z was częściej przesadza z optymizmem, a kto z realizmem: {gracz} czy {cel}?
+P | {gracz}, czym {cel} potrafi Cię najbardziej zaskoczyć?
+P | {cel}, czym {gracz} potrafi Cię najbardziej zaskoczyć?
+P | Kto z was jest lepszym słuchaczem, a kto woli mówić: {gracz} czy {cel}?
+P | Kto z was częściej potrzebuje chwili samotności: {gracz} czy {cel}?
+P | {gracz} i {cel}: jaki wspólny cel chcielibyście zrealizować w ciągu roku?
+P | Kto z was ma bardziej szalone pomysły: {gracz} czy {cel}?
+P | {gracz}, w czym {cel} ma rację, nawet jeśli trudno Ci to przyznać?
+P | {cel}, w czym {gracz} ma rację, nawet jeśli trudno Ci to przyznać?
+P | Kto z was szybciej podejmuje decyzje: {gracz} czy {cel}?
+P | Kto z was jest bardziej wrażliwy na krytykę: {gracz} czy {cel}?
+P | {gracz} i {cel}: jaki jest najdziwniejszy wspólny posiłek, jaki jedliście?
+P | Kto z was lepiej pociesza w trudny dzień: {gracz} czy {cel}?
+P | {gracz}, jaki jest Twój ulubiony wspólny moment z {cel} z ostatniego miesiąca?
+P | {cel}, jaki jest Twój ulubiony wspólny moment z {gracz} z ostatniego miesiąca?
+P | Kto z was częściej mówi „jeszcze pięć minut”: {gracz} czy {cel}?
+P | Kto z was jest bardziej zorganizowany: {gracz} czy {cel}?
+P | {gracz} i {cel}: gdybyście mieli otworzyć własny lokal, co by w nim było?
+P | Kto z was ma bardziej ekspresyjną mimikę i gestykulację: {gracz} czy {cel}?
+P | {gracz}, czego nowego nauczyłeś się dzięki {cel}?
+P | {cel}, czego nowego nauczyłeś się dzięki {gracz}?
+P | Kto z was częściej wpada na genialne pomysły o późnej porze: {gracz} czy {cel}?
+P | Kto z was jest bardziej cierpliwy: {gracz} czy {cel}?
+P | {gracz} i {cel}: w jakim programie telewizyjnym albo teleturnieju bylibyście świetnym duetem?
+P | Kto z was bardziej lubi rywalizację: {gracz} czy {cel}?
+P | {gracz}, jakie słowo albo powiedzonko od razu kojarzy Ci się z {cel}?
+P | {cel}, jakie słowo albo powiedzonko od razu kojarzy Ci się z {gracz}?
+P | Kto z was częściej robi zdjęcia lub nagrywa chwile: {gracz} czy {cel}?
+P | Kto z was szybciej się zakochuje albo przywiązuje: {gracz} czy {cel}?
+P | {gracz} i {cel}: jaki był Wasz najśmieszniejszy niewypał podczas wspólnego wyjścia?
+P | Kto z was lepiej improwizuje, gdy coś idzie nie po planie: {gracz} czy {cel}?
+P | {gracz}, co podziwiasz u {cel} w codziennym życiu?
+P | {cel}, co podziwiasz u {gracz} w codziennym życiu?
+P | Kto z was ma bardziej wybredny gust muzyczny lub filmowy: {gracz} czy {cel}?
+P | Kto z was częściej mówi „a nie mówiłem”: {gracz} czy {cel}?
+P | {gracz} i {cel}: jaki jest Wasz idealny wspólny dzień wolny?
+P | Kto z was bardziej dba o porządek: {gracz} czy {cel}?
+P | {gracz}, w jakiej roli {cel} sprawdziłby się najlepiej w filmie akcji?
+P | {cel}, w jakiej roli {gracz} sprawdziłby się najlepiej w komedii?
+P | Kto z was szybciej się stresuje przed ważnym wydarzeniem: {gracz} czy {cel}?
+P | Kto z was ma lepsze wyczucie czasu: {gracz} czy {cel}?
+P | {gracz} i {cel}: jaki jest najbardziej nietypowy temat, o którym potraficie rozmawiać godzinami?
+P | Kto z was jest bardziej spontaniczny: {gracz} czy {cel}?
+P | {gracz}, co najtrudniej wytłumaczyć {cel}, gdy chodzi o Twoje zdanie?
+P | {cel}, co najtrudniej wytłumaczyć {gracz}, gdy chodzi o Twoje zdanie?
+P | Kto z was częściej zamawia to samo w restauracji: {gracz} czy {cel}?
+P | Kto z was lepiej negocjuje i przekonuje innych: {gracz} czy {cel}?
+P | {gracz} i {cel}: gdybyście mieli własny zespół muzyczny, jak by się nazywał?
+P | Kto z was jest bardziej skłonny do ryzyka: {gracz} czy {cel}?
+P | {gracz}, za co najbardziej cenisz lojalność {cel}?
+P | {cel}, za co najbardziej cenisz lojalność {gracz}?
+P | Kto z was ma większy apetyt na słodycze lub słone przekąski: {gracz} czy {cel}?
+P | Kto z was częściej mówi „nie mam w co się ubrać”: {gracz} czy {cel}?
+P | {gracz} i {cel}: jak wyglądałby Wasz wspólny plakat filmowy?
+P | Kto z was szybciej się obraża, a szybciej odobraża: {gracz} czy {cel}?
+P | {gracz}, co w zachowaniu {cel} wywołuje u Ciebie największy uśmiech?
+P | {cel}, co w zachowaniu {gracz} wywołuje u Ciebie największy uśmiech?
+P | Kto z was lepiej znosi chłód, a kto upał: {gracz} czy {cel}?
+P | Kto z was częściej ma rację w sporach o fakty: {gracz} czy {cel}?
+P | {gracz} i {cel}: jaki jest Wasz najbardziej szalony wspólny pomysł?
+P | Kto z was jest bardziej ostrożny: {gracz} czy {cel}?
+P | {gracz}, jaki komplement chciałbyś częściej słyszeć od {cel}?
+P | {cel}, jaki komplement chciałbyś częściej słyszeć od {gracz}?
+P | Kto z was częściej zapomina, co chciał powiedzieć: {gracz} czy {cel}?
+P | Kto z was lepiej radzi sobie z presją czasu: {gracz} czy {cel}?
+P | {gracz} i {cel}: jakie dwie skrajne cechy łączą Wasz duet?
+P | Kto z was częściej jest duszą towarzystwa: {gracz} czy {cel}?
+P | {gracz}, czego {cel} nigdy nie potrafi Ci odmówić?
+P | {cel}, czego {gracz} nigdy nie potrafi Ci odmówić?
+P | Kto z was jest bardziej marzycielski: {gracz} czy {cel}?
+P | Kto z was szybciej się ekscytuje nowościami: {gracz} czy {cel}?
+P | {gracz} i {cel}: jaki jest Wasz najbardziej klasyczny wspólny schemat?
+P | Kto z was lepiej odczytuje nastrój drugiej osoby: {gracz} czy {cel}?
+P | {gracz}, co Cię najbardziej ujęło w {cel} od chwili, gdy się poznaliście?
+P | {cel}, co Cię najbardziej ujęło w {gracz} od chwili, gdy się poznaliście?
+P | Kto z was częściej zostawia wszystko na ostatnią chwilę: {gracz} czy {cel}?
+P | Kto z was jest bardziej stanowczy: {gracz} czy {cel}?
+P | {gracz} i {cel}: jaki jest najlepszy prezent, jaki moglibyście sobie zrobić bez okazji?
+P | Kto z was ma większy dystans do głupich żartów: {gracz} czy {cel}?
+P | {gracz}, jaka jest najbardziej nieoczywista zaleta {cel}?
+P | {cel}, jaka jest najbardziej nieoczywista zaleta {gracz}?
+P | Kto z was częściej mówi „spokojnie, ogarniemy”: {gracz} czy {cel}?
+P | Kto z was ma bardziej wyraziste zdanie na każdy temat: {gracz} czy {cel}?
+P | {gracz} i {cel}: co byście zrobili, gdybyście wygrali wspólny bilet na koncert lub mecz?
+P | Kto z was jest bardziej ciekawski: {gracz} czy {cel}?
+P | {gracz}, co w relacji z {cel} daje Ci największe poczucie bezpieczeństwa?
+P | {cel}, co w relacji z {gracz} daje Ci największe poczucie bezpieczeństwa?
+P | Kto z was częściej zmienia zdanie w trakcie rozmowy: {gracz} czy {cel}?
+P | Kto z was jest bardziej konsekwentny: {gracz} czy {cel}?
+P | {gracz} i {cel}: jaki jest najbardziej zabawny zbieg okoliczności między Wami?
+P | Kto z was szybciej się śmieje w nieodpowiednim momencie: {gracz} czy {cel}?
+P | {gracz}, jakiego żartu {cel} nie rozumiesz, ale i tak się śmiejesz?
+P | {cel}, jakiego żartu {gracz} nie rozumiesz, ale i tak się śmiejesz?
+P | Kto z was częściej planuje, a kto działa na żywioł: {gracz} czy {cel}?
+P | Kto z was jest bardziej wygadany: {gracz} czy {cel}?
+P | {gracz} i {cel}: jaki jest Wasz najbardziej udany wspólny wyjazd lub spacer?
+P | Kto z was bardziej przejmuje się drobiazgami: {gracz} czy {cel}?
+P | {gracz}, w czym {cel} jest lepszy od Ciebie bez żadnego wysiłku?
+P | {cel}, w czym {gracz} jest lepszy od Ciebie bez żadnego wysiłku?
+P | Kto z was częściej mówi „czemu nie”: {gracz} czy {cel}?
+P | Kto z was lepiej znosi porażki w grach: {gracz} czy {cel}?
+P | {gracz} i {cel}: jakie hasło najlepiej opisałoby Wasz duet?
+P | Kto z was częściej ma rację co do ludzi: {gracz} czy {cel}?
+P | {gracz}, co najbardziej lubisz robić razem z {cel} w ciszy?
+P | {cel}, co najbardziej lubisz robić razem z {gracz} w ciszy?
+P | Kto z was szybciej się gubi w opowieści: {gracz} czy {cel}?
+P | Kto z was jest bardziej bezpośredni: {gracz} czy {cel}?
+P | {gracz} i {cel}: jaki jest najbardziej szalony plan, który prawie zrealizowaliście?
+P | Kto z was częściej mówi „jeszcze jedna runda”: {gracz} czy {cel}?
+P | {gracz}, jaki jest Twój ulubiony wspólny rytuał z {cel}?
+P | {cel}, jaki jest Twój ulubiony wspólny rytuał z {gracz}?
+P | Kto z was bardziej lubi niespodzianki: {gracz} czy {cel}?
+P | Kto z was lepiej trzyma nerwy na wodzy: {gracz} czy {cel}?
+P | {gracz} i {cel}: w jakiej epoce historycznej bylibyście najlepszym duetem?
+P | Kto z was częściej mówi „to nie moja wina”: {gracz} czy {cel}?
+P | {gracz}, co najbardziej podziwiasz w tym, jak {cel} radzi sobie z problemami?
+P | {cel}, co najbardziej podziwiasz w tym, jak {gracz} radzi sobie z problemami?
+P | Kto z was jest bardziej otwarty na nowe znajomości: {gracz} czy {cel}?
+P | Kto z was częściej zmienia temat rozmowy: {gracz} czy {cel}?
+P | {gracz} i {cel}: jaki jest Wasz najbardziej pamiętny wspólny poranek lub wieczór?
+P | Kto z was jest bardziej zaradny w nagłej sytuacji: {gracz} czy {cel}?
+P | {gracz}, jakie zachowanie {cel} od razu rozpoznajesz po jednym geście?
+P | {cel}, jakie zachowanie {gracz} od razu rozpoznajesz po jednym geście?
+P | Kto z was częściej robi z igły widły: {gracz} czy {cel}?
+P | Kto z was lepiej potrafi rozładować napięcie: {gracz} czy {cel}?
+P | {gracz} i {cel}: gdybyście mieli nagrać wspólny podcast, o czym byście gadali?
+P | Kto z was jest bardziej uparty w szukaniu odpowiedzi: {gracz} czy {cel}?
+P | {gracz}, co najbardziej cenisz w poczuciu humoru {cel}?
+P | {cel}, co najbardziej cenisz w poczuciu humoru {gracz}?
+P | Kto z was częściej ma problem z wyborem jednej opcji: {gracz} czy {cel}?
+P | Kto z was jest bardziej lojalny aż do przesady: {gracz} czy {cel}?
+P | {gracz} i {cel}: jaki jest Wasz najbardziej nietypowy wspólny talent?
+P | Kto z was szybciej się rozprasza: {gracz} czy {cel}?
+P | {gracz}, co sprawia, że od razu wiesz, że {cel} ma dobry humor?
+P | {cel}, co sprawia, że od razu wiesz, że {gracz} ma dobry humor?
+P | Kto z was częściej mówi „no przecież mówiłem”: {gracz} czy {cel}?
+P | Kto z was jest bardziej skłonny do kompromisów: {gracz} czy {cel}?
+P | {gracz} i {cel}: jaki jest Wasz najbardziej szalony wspólny pomysł na przyszłość?
+P | Kto z was lepiej potrafi przekonać resztę stołu do swojego zdania: {gracz} czy {cel}?
+P | {gracz}, za co najbardziej lubisz towarzystwo {cel}?
+P | {cel}, za co najbardziej lubisz towarzystwo {gracz}?
+P | Kto z was częściej mówi „zobaczmy, co się stanie”: {gracz} czy {cel}?
+P | Kto z was jest bardziej uważny na szczegóły: {gracz} czy {cel}?
+P | {gracz} i {cel}: jaki jest najzabawniejszy wspólny moment z dzisiejszego spotkania?
+P | Kto z was szybciej się poddaje, a kto walczy do końca: {gracz} czy {cel}?
+P | {gracz}, jaka jest jedna rzecz, za którą szczerze dziękujesz {cel}?
+P | {cel}, jaka jest jedna rzecz, za którą szczerze dziękujesz {gracz}?
+P | Kto z was częściej wpada w tarapaty przez własną ciekawość: {gracz} czy {cel}?
+P | Kto z was jest bardziej pewny siebie: {gracz} czy {cel}?
+P | {gracz} i {cel}: co czyni Wasz duet wyjątkowym na tle reszty?
+P | Kto z was częściej mówi „to będzie świetny pomysł”: {gracz} czy {cel}?
+P | {gracz}, jak opisałbyś {cel} w trzech słowach?
+P | {cel}, jak opisałbyś {gracz} w trzech słowach?
+P | Kto z was lepiej znosi długie podróże: {gracz} czy {cel}?
+P | Kto z was częściej zaczyna śmiać się pierwszy: {gracz} czy {cel}?
+P | {gracz} i {cel}: jakie hasło najlepiej podsumowuje Waszą przyjaźń lub relację?
+P | Kto z was ma większy dystans do siebie, gdy przegrywa: {gracz} czy {cel}?
+P | {gracz}, co w {cel} nigdy Cię nie nudzi?
+P | {cel}, co w {gracz} nigdy Cię nie nudzi?
+P | Kto z was częściej kończy zdania za drugą osobę: {gracz} czy {cel}?
+P | Kto z was jest bardziej nieprzewidywalny: {gracz} czy {cel}?
+P | {gracz} i {cel}: co byście zrobili, gdybyście mieli nagle wolny cały tydzień tylko dla siebie?
+P | Kto z was ma lepsze wyczucie żartu sytuacyjnego: {gracz} czy {cel}?
+P | {gracz}, jaka jest Twoja ulubiona wspólna cecha {gracz} i {cel}?
+P | {cel}, jaka jest Twoja ulubiona wspólna cecha {gracz} i {cel}?
+P | Kto z was częściej mówi „jeszcze jeden” na sam koniec: {gracz} czy {cel}?
+P | Kto z was jest bardziej szczery aż do bólu: {gracz} czy {cel}?
+P | {gracz} i {cel}: jaki jest Wasz najlepszy wspólny znak rozpoznawczy?
+P | Kto z was szybciej łapie aluzje: {gracz} czy {cel}?
+P | {gracz}, co w {cel} najbardziej Cię zaskoczyło po dłuższym poznaniu?
+P | {cel}, co w {gracz} najbardziej Cię zaskoczyło po dłuższym poznaniu?
+P | Kto z was ma większą cierpliwość do reszty grupy: {gracz} czy {cel}?
+P | Kto z was częściej mówi „a co mi tam”: {gracz} czy {cel}?
+P | {gracz} i {cel}: gdybyście mieli wybrać wspólny hymn duetu, co by to było?
+P | Kto z was jest bardziej czujny i spostrzegawczy: {gracz} czy {cel}?
+P | {gracz}, jaka jest najfajniejsza rzecz, którą przeżyliście razem z {cel}?
+P | {cel}, jaka jest najfajniejsza rzecz, którą przeżyliście razem z {gracz}?
+P | Kto z was częściej ma rację w kłótniach bez dowodów: {gracz} czy {cel}?
+P | Kto z was jest bardziej energiczny: {gracz} czy {cel}?
+P | {gracz} i {cel}: jaki jest Wasz najbardziej udany wspólny żart?
+P | Kto z was szybciej wpada w euforię: {gracz} czy {cel}?
+P | {gracz}, czego najbardziej brakuje Ci, gdy nie widzisz się z {cel}?
+P | {cel}, czego najbardziej brakuje Ci, gdy nie widzisz się z {gracz}?
+P | Kto z was jest lepszym strategiem w grach: {gracz} czy {cel}?
+P | Kto z was częściej mówi „dobra, robimy to”: {gracz} czy {cel}?
+P | {gracz} i {cel}: co najlepiej opisuje Wasz styl działania jako drużyny?
+P | Kto z was ma bardziej zaraźliwy śmiech: {gracz} czy {cel}?
+P | {gracz}, co w {cel} sprawia, że zawsze warto go słuchać?
+P | {cel}, co w {gracz} sprawia, że zawsze warto go słuchać?
+P | Kto z was częściej wymyśla nowe zasady w trakcie gry: {gracz} czy {cel}?
+P | Kto z was jest bardziej lojalnym wspólnikiem: {gracz} czy {cel}?
+P | {gracz} i {cel}: jaki jest Wasz najbardziej szalony wspólny rekord?
+P | Kto z was szybciej mówi „nie wierzę”: {gracz} czy {cel}?
+P | {gracz}, jaka jest jedna cecha {cel}, którą chciałbyś skopiować do siebie?
+P | {cel}, jaka jest jedna cecha {gracz}, którą chciałbyś skopiować do siebie?
+P | Kto z was lepiej potrafi rozśmieszyć kogoś w 5 sekund: {gracz} czy {cel}?
+P | Kto z was jest bardziej nieugięty: {gracz} czy {cel}?
+P | {gracz} i {cel}: czym Wasz duet wyróżnia się najbardziej w tym towarzystwie?
