@@ -1,448 +1,500 @@
-W | [15s] {gracz} i {cel}, zróbcie sobie nawzajem komplement bez użycia żadnych przymiotników.
-W | {gracz} i {cel}, zamieńcie się miejscami przy stole na 2 rundy.
-W | [20s] {gracz} i {cel}, udawajcie przez chwilę komentatorów sportowych tej gry.
-W | {gracz} i {cel}, przybijcie sobie „żółwika” i wymyślcie własny okrzyk zwycięstwa.
-W | [15s] {gracz} i {cel}, patrzcie sobie w oczy i nie możecie się zaśmiać.
-W | {gracz} i {cel}, wymyślcie w 10 sekund nazwę dla Waszego wspólnego zespołu.
-W | [20s] {gracz} i {cel}, rozmawiajcie ze sobą wyłącznie pytaniami.
-W | {gracz} i {cel}, ułóżcie razem krótki slogan reklamowy o {cel}.
-W | [15s] {gracz} i {cel}, zróbcie synchroniczny ruch ręką w tym samym momencie.
-W | {gracz} i {cel}, wybierzcie razem jedną osobę z grupy, której oddacie po 1 punkcie (jeśli włączone).
-W | [20s] {gracz} i {cel}, opowiedzcie na zmianę jedną historię, dokładając po jednym słowie.
-W | {gracz} i {cel}, podajcie sobie dłonie i udawajcie szefów wielkiej korporacji.
-W | [15s] {gracz} i {cel}, naśladujcie jednocześnie dźwięki zwierząt.
-W | {gracz} i {cel}, wymyślcie wspólny tytuł filmu, w którym gracie główne role.
-W | [20s] {gracz} i {cel}, mówcie tylko szeptem.
-W | {gracz} i {cel}, ułóżcie na głos 4-wersowy rym o tym spotkaniu.
-W | [15s] {gracz} i {cel}, zróbcie sobie nawzajem ukłon jak aktorzy po premierze.
-W | {gracz} i {cel}, wybierzcie razem najśmieszniejsze słowo i użyjcie go w zdaniu.
-W | [20s] {gracz} i {cel}, udawajcie, że sprzedajecie sobie nawzajem zwykły długopis lub łyżeczkę.
-W | {gracz} i {cel}, wymyślcie wspólny gest pożegnania na koniec wieczoru.
-W | [15s] {gracz} i {cel}, spróbujcie powiedzieć jednocześnie to samo słowo.
-W | {gracz} i {cel}, wymyślcie dla siebie nawzajem nowe, śmieszne ksywki na tę rundę.
-W | [20s] {gracz} i {cel}, opiszcie swój ulubiony posiłek bez użycia nazw jedzenia.
-W | {gracz} i {cel}, zróbcie minę „zdziwionego kota” w tym samym momencie.
-W | [15s] {gracz} i {cel}, udawajcie, że rozbrajacie bombę, mówiąc spokojnym głosem.
-W | {gracz} i {cel}, ułóżcie razem listę 3 rzeczy, które zabralibyście na festiwal.
-W | [20s] {gracz} i {cel}, mówcie bardzo powoli, jakbyście byli w zwolnionym tempie.
-W | {gracz} i {cel}, wymyślcie hasło wyborcze dla {gracz} na przewodniczącego grupy.
-W | [15s] {gracz} i {cel}, zróbcie jednocześnie „twarz pokerzysty”.
-W | {gracz} i {cel}, wymyślcie wspólny plan ucieczki z nudnej lekcji albo spotkania.
-W | [20s] {gracz} i {cel}, rozmawiajcie tak, jakbyście byli bohaterami filmu noir.
-W | {gracz} i {cel}, wymyślcie razem nazwę dla swojej tajnej bazy.
-W | [15s] {gracz} i {cel}, podajcie sobie po kolei 3 rzeczy, które lubicie w tym pokoju/miejscu.
-W | {gracz} i {cel}, udawajcie, że właśnie wygraliście główną nagrodę w loterii.
-W | [20s] {gracz} i {cel}, mówcie wyłącznie pełnymi zdaniami z przesadną powagą.
-W | {gracz} i {cel}, ułóżcie razem krótki plan na idealny weekend.
-W | [15s] {gracz} i {cel}, zróbcie z rąk „ramkę” i spójrzcie przez nią na resztę stołu.
-W | {gracz} i {cel}, wymyślcie śmieszną wymówkę na spóźnienie w duecie.
-W | [20s] {gracz} i {cel}, udawajcie robotów, którzy dopiero uczą się ludzkich emocji.
-W | {gracz} i {cel}, wybierzcie razem jedną piosenkę, która najlepiej pasuje do {cel}.
-W | [15s] {gracz} i {cel}, przybijcie piątkę w zwolnionym tempie.
-W | {gracz} i {cel}, wymyślcie razem nazwę dla własnego kanału lub podcastu.
-W | [20s] {gracz} i {cel}, mówcie tak, jakbyście relacjonowali pogodę na innej planecie.
-W | {gracz} i {cel}, zróbcie jednocześnie minę „wszystko pod kontrolą”.
-W | {gracz} i {cel}, wymyślcie wspólny toast (z wody, soku albo herbaty).
-W | [15s] {gracz} i {cel}, udawajcie, że jesteście w windzie i utknęliście między piętrami.
-W | {gracz} i {cel}, ułóżcie razem 3 powody, dla których jesteście świetnym duetem.
-W | [20s] {gracz} i {cel}, mówcie z przesadnym, teatralnym patosem.
-W | {gracz} i {cel}, wymyślcie nazwę dla swojego wspólnego ataku specjalnego w grze.
-W | [15s] {gracz} i {cel}, zróbcie równocześnie gest „szefa” machającego ręką.
-W | {gracz} i {cel}, wymyślcie razem motto życiowe na najbliższy tydzień.
-W | [20s] {gracz} i {cel}, udawajcie, że właśnie odkryliście coś niesamowitego pod stołem.
-W | {gracz} i {cel}, zróbcie sobie nawzajem krótką pochwałę w stylu trenera motywacyjnego.
-W | [15s] {gracz} i {cel}, spróbujcie przez cały czas trzymać uśmiech od ucha do ucha.
-W | {gracz} i {cel}, wymyślcie razem nazwę dla swojego wymyślonego drinka bezalkoholowego.
-W | [20s] {gracz} i {cel}, rozmawiajcie tak, jakbyście byli na przesłuchaniu w filmie.
-W | {gracz} i {cel}, ułóżcie w 15 sekund plan napadu na lodówkę po północy.
-W | [15s] {gracz} i {cel}, zróbcie z rąk kształt serca lub gwiazdy w tym samym momencie.
-W | {gracz} i {cel}, wymyślcie dla siebie nawzajem zabawny tytuł szlachecki.
-W | [20s] {gracz} i {cel}, mówcie tak, jakbyście byli spikerami radiowymi z lat 80.
-W | {gracz} i {cel}, wybierzcie razem jedną rzecz, którą zawsze robicie za późno.
-W | [15s] {gracz} i {cel}, przywitajcie się tak, jakbyście nie widzieli się od 10 lat.
-W | {gracz} i {cel}, wymyślcie wspólny plan na wypadek apokalipsy zombie.
-W | [20s] {gracz} i {cel}, udawajcie, że oceniacie ten stół jak surowi jurorzy kulinarni.
-W | {gracz} i {cel}, ułóżcie razem krótki okrzyk bojowy przed kolejną rundą.
-W | [15s] {gracz} i {cel}, zróbcie jednocześnie minę „coś tu nie gra”.
-W | {gracz} i {cel}, wymyślcie nazwę dla swojego wspólnego albumu muzycznego.
-W | [20s] {gracz} i {cel}, mówcie wyłącznie z entuzjazmem na poziomie 100%.
-W | {gracz} i {cel}, wybierzcie razem jedną rzecz, którą {gracz} powinien przestać robić.
-W | [15s] {gracz} i {cel}, zróbcie wspólnie prosty układ rąk (np. klaśnięcie + pstryknięcie).
-W | {gracz} i {cel}, wymyślcie śmieszną nazwę dla swojej spółki.
-W | [20s] {gracz} i {cel}, udawajcie, że prowadzicie program przyrodniczy o osobach przy stole.
-W | {gracz} i {cel}, ułóżcie razem jedno zdanie, które brzmi jak cytat z wielkiego filozofa.
-W | [15s] {gracz} i {cel}, zróbcie minę „właśnie przypomniałem sobie hasło”.
-W | {gracz} i {cel}, wymyślcie wspólny plan na idealny dzień bez telefonu.
-W | [20s] {gracz} i {cel}, mówcie tak, jakbyście byli na szczycie wysokiej góry i wołali do siebie.
-W | {gracz} i {cel}, wybierzcie razem najzabawniejszą rzecz, jaką powiedział ktoś przy stole.
-W | [15s] {gracz} i {cel}, przybijcie sobie „piątkę” za plecami albo pod stołem.
-W | {gracz} i {cel}, wymyślcie nazwę dla swojego wspólnego superbohatera.
-W | [20s] {gracz} i {cel}, udawajcie, że właśnie czytacie tajny raport wywiadu.
-W | {gracz} i {cel}, ułóżcie razem rymowankę o {cel}.
-W | [15s] {gracz} i {cel}, zróbcie jednocześnie gest „zastanawiam się głęboko”.
-W | {gracz} i {cel}, wymyślcie wspólny plan na darmowy, genialny wieczór.
-W | [20s] {gracz} i {cel}, mówcie jakbyście byli w środku burzy i przekrzykiwali wiatr.
-W | {gracz} i {cel}, wybierzcie razem jedną cechę, którą warto w sobie pielęgnować.
-W | [15s] {gracz} i {cel}, zróbcie wspólnie „kółko” z dłoni i zajrzyjcie przez nie.
-W | {gracz} i {cel}, wymyślcie zabawny tytuł dla swojej wspólnej autobiografii.
-W | [20s] {gracz} i {cel}, udawajcie, że jesteście dwójką detektywów rozwiązujących zagadkę.
-W | {gracz} i {cel}, ułóżcie razem jedno absurdalne prawo, które powinno obowiązywać w tym pokoju.
-W | [15s] {gracz} i {cel}, zróbcie minę „nie mam pojęcia, o co chodzi”.
-W | {gracz} i {cel}, wymyślcie wspólny plan na otwarcie własnego food trucka.
-W | [20s] {gracz} i {cel}, mówcie tak, jakbyście byli w bibliotece i nie wolno Wam podnieść głosu.
-W | {gracz} i {cel}, wybierzcie razem jedną rzecz, w której macie identyczny gust.
-W | [15s] {gracz} i {cel}, przybijcie sobie podwójną piątkę na koniec zadania.
-W | {gracz} i {cel}, wymyślcie nazwę dla swojego wspólnego statku kosmicznego.
-W | [20s] {gracz} i {cel}, udawajcie, że jesteście na gali rozdania Oskarów i odbieracie statuetkę.
-W | {gracz} i {cel}, ułóżcie razem 3-wyrazowy opis tego wieczoru.
-W | [15s] {gracz} i {cel}, zróbcie jednocześnie gest „brawo, świetny ruch”.
-W | {gracz} i {cel}, wymyślcie wspólny plan na ucieczkę z bezludnej wyspy.
-W | [20s] {gracz} i {cel}, mówcie tak, jakbyście byli bohaterami bajki dla dzieci.
-W | {gracz} i {cel}, wybierzcie razem jedną rzecz, którą najbardziej lubicie w tej grze.
-W | [15s] {gracz} i {cel}, zróbcie równocześnie minę „zaskoczony jak nigdy”.
-W | {gracz} i {cel}, wymyślcie nazwę dla swojego wspólnego klubu fanów.
-W | [20s] {gracz} i {cel}, udawajcie, że jesteście dwójką naukowców badających ten stół.
-W | {gracz} i {cel}, ułóżcie razem hasło na koszulkę dla Waszego duetu.
-W | [15s] {gracz} i {cel}, zróbcie gest „nie słyszę cię” w tym samym momencie.
-W | {gracz} i {cel}, wymyślcie wspólny plan na najszybszy obiad świata.
-W | [20s] {gracz} i {cel}, mówcie tak, jakbyście byli w środku ekscytującego pościgu.
-W | {gracz} i {cel}, wybierzcie razem jedną rzecz, której nigdy byście nie zrobili.
-W | [15s] {gracz} i {cel}, przybijcie sobie „żółwika” z zamkniętymi oczami.
-W | {gracz} i {cel}, wymyślcie nazwę dla swojego wspólnego tajnego hasła.
-W | [20s] {gracz} i {cel}, udawajcie, że jesteście na prezentacji nowego, rewolucyjnego produktu.
-W | {gracz} i {cel}, ułóżcie razem rymowankę o {gracz}.
-W | [15s] {gracz} i {cel}, zróbcie jednocześnie gest „jeszcze chwilka”.
-W | {gracz} i {cel}, wymyślcie wspólny plan na wyprawę w nieznane.
-W | [20s] {gracz} i {cel}, mówcie tak, jakbyście byli w środku bardzo ważnej narady.
-W | {gracz} i {cel}, wybierzcie razem jedną rzecz, którą warto zmienić w codziennej rutynie.
-W | [15s] {gracz} i {cel}, zróbcie równocześnie minę „pełen profesjonalizm”.
-W | {gracz} i {cel}, wymyślcie nazwę dla swojego wspólnego festiwalu.
-W | [20s] {gracz} i {cel}, udawajcie, że jesteście na treningu przed wielkim meczem.
-W | {gracz} i {cel}, ułóżcie razem jedno zdanie, które brzmi jak zwiastun filmu.
-W | [15s] {gracz} i {cel}, przybijcie sobie piątkę i uśmiechnijcie się do kamery/stołu.
-W | {gracz} i {cel}, wymyślcie wspólny plan na zdobycie mistrzostwa świata w czymś absurdalnym.
-W | [20s] {gracz} i {cel}, mówcie tak, jakbyście byli w środku tajnej misji.
-W | {gracz} i {cel}, wybierzcie razem jedną rzecz, którą najbardziej lubicie w sobie nawzajem.
-W | [15s] {gracz} i {cel}, zróbcie jednocześnie gest „spokojnie, damy radę”.
-W | {gracz} i {cel}, wymyślcie nazwę dla swojego wspólnego bractwa.
-W | [20s] {gracz} i {cel}, udawajcie, że jesteście na aukcji sztuki i licytujecie ten stół.
-W | {gracz} i {cel}, ułóżcie razem krótki tekst powitalny dla nowego gracza.
-W | [15s] {gracz} i {cel}, zróbcie równocześnie minę „właśnie wpadłem na pomysł”.
-W | {gracz} i {cel}, wymyślcie wspólny plan na idealny poranek po nieprzespanej nocy.
-W | {gracz} i {cel}, mówcie tak, jakbyście byli w środku emocjonującego finału.
-W | {gracz} i {cel}, wybierzcie razem jedną rzecz, którą zawsze macie ze sobą.
-W | [15s] {gracz} i {cel}, przybijcie sobie piątkę w stylu „na luzie”.
-W | {gracz} i {cel}, wymyślcie nazwę dla swojego wspólnego patentu na życie.
-W | [20s] {gracz} i {cel}, udawajcie, że jesteście na konferencji prasowej po wygranym finale.
-W | {gracz} i {cel}, ułóżcie razem jedno zabawne hasło ostrzegawcze przed Waszym duetem.
-W | [15s] {gracz} i {cel}, zróbcie jednocześnie gest „koniec tematu”.
-W | {gracz} i {cel}, wymyślcie wspólny plan na przetrwanie poniedziałkowego poranka.
-W | [20s] {gracz} i {cel}, mówcie tak, jakbyście byli w środku wielkiego odkrycia naukowego.
-W | {gracz} i {cel}, wybierzcie razem jedną rzecz, w której świetnie się uzupełniacie.
-W | [15s] {gracz} i {cel}, zróbcie równocześnie minę „to było zbyt łatwe”.
-W | {gracz} i {cel}, wymyślcie nazwę dla swojego wspólnego programu rozrywkowego.
-W | [20s] {gracz} i {cel}, udawajcie, że jesteście dwójką ochroniarzy pilnujących wejścia.
-W | {gracz} i {cel}, ułóżcie razem krótki okrzyk na cześć reszty graczy.
-W | [15s] {gracz} i {cel}, przybijcie sobie piątkę i zamieńcie się jeszcze jednym uśmiechem.
-W | {gracz} i {cel}, wymyślcie wspólny plan na najszybszą ucieczkę przed deszczem.
-W | [20s] {gracz} i {cel}, mówcie tak, jakbyście byli w środku wielkiego finału turnieju.
-W | {gracz} i {cel}, wybierzcie razem jedną rzecz, którą warto zrobić jeszcze dziś.
-W | [15s] {gracz} i {cel}, zróbcie jednocześnie gest „witamy w drużynie”.
-W | {gracz} i {cel}, wymyślcie nazwę dla swojego wspólnego kącika gier.
-W | [20s] {gracz} i {cel}, udawajcie, że jesteście na gali wręczenia nagród za najlepszy duet.
-W | {gracz} i {cel}, ułóżcie razem rymowankę o tym, jak gracie w tę grę.
-W | [15s] {gracz} i {cel}, zróbcie równocześnie minę „nowy rekord odblokowany”.
-W | {gracz} i {cel}, wymyślcie wspólny plan na najlepszą przekąskę o północy.
-W | [20s] {gracz} i {cel}, mówcie tak, jakbyście byli w środku przygody życia.
-W | {gracz} i {cel}, wybierzcie razem jedną rzecz, której nigdy nie zapomnicie z tego spotkania.
-W | [15s] {gracz} i {cel}, przybijcie sobie piątkę i zróbcie po jednym geście zwycięstwa.
-W | {gracz} i {cel}, wymyślcie nazwę dla swojego wspólnego trybu trudności.
-W | [20s] {gracz} i {cel}, udawajcie, że jesteście dwójką narratorów w filmie przyrodniczym.
-W | {gracz} i {cel}, ułóżcie razem jedno zdanie podsumowujące Wasz duet.
-W | [15s] {gracz} i {cel}, zróbcie jednocześnie gest „działa jak należy”.
-W | {gracz} i {cel}, wymyślcie wspólny plan na wyjazd w jedno miejsce w Polsce.
-W | [20s] {gracz} i {cel}, mówcie tak, jakbyście byli w środku bardzo tajnego spotkania.
-W | {gracz} i {cel}, wybierzcie razem jedną rzecz, którą warto powtórzyć przy następnej okazji.
-W | [15s] {gracz} i {cel}, zróbcie równocześnie minę „pełen sukces”.
-W | {gracz} i {cel}, wymyślcie nazwę dla swojego wspólnego znaku rozpoznawczego.
-W | [20s] {gracz} i {cel}, udawajcie, że jesteście na premierze własnego filmu.
-W | {gracz} i {cel}, ułóżcie razem krótkie hasło na koniec tej tury.
-W | [15s] {gracz} i {cel}, przybijcie sobie „żółwika” i odetchnijcie z ulgą.
-W | {gracz} i {cel}, wymyślcie wspólny plan na najlepszą wycieczkę jednodniową.
-W | [20s] {gracz} i {cel}, mówcie tak, jakbyście byli w środku ważnego ogłoszenia.
-W | {gracz} i {cel}, wybierzcie razem jedną rzecz, którą świetnie robicie bez słów.
-W | [15s] {gracz} i {cel}, zróbcie jednocześnie gest „następny poziom”.
-W | {gracz} i {cel}, wymyślcie nazwę dla swojego wspólnego duetu na całe życie.
-W | [20s] {gracz} i {cel}, udawajcie, że jesteście na scenie podczas bisu.
-W | {gracz} i {cel}, ułóżcie razem jedno zabawne podsumowanie tej rundy.
-W | [15s] {gracz} i {cel}, zróbcie równocześnie minę „czysty luz”.
-W | {gracz} i {cel}, wymyślcie wspólny plan na idealny wieczór filmowy.
-W | [20s] {gracz} i {cel}, mówcie tak, jakbyście byli w środku wielkiego odliczania.
-W | {gracz} i {cel}, wybierzcie razem jedną rzecz, która najlepiej łączy Wasz duet.
-W | [15s] {gracz} i {cel}, przybijcie sobie piątkę i przejdźcie dalej z uśmiechem.
-W | {gracz} i {cel}, wymyślcie nazwę dla swojego wspólnego tajnego planu.
-W | [20s] {gracz} i {cel}, udawajcie, że jesteście na wywiadzie po wielkim zwycięstwie.
-W | {gracz} i {cel}, ułóżcie razem rymowankę o tym, kto ma dziś lepszy dzień.
-W | [15s] {gracz} i {cel}, zróbcie jednocześnie gest „wszystko gra”.
-W | {gracz} i {cel}, wymyślcie wspólny plan na wyprawę za miasto.
-W | [20s] {gracz} i {cel}, mówcie tak, jakbyście byli w środku niesamowitej przygody.
-W | {gracz} i {cel}, wybierzcie razem jedną rzecz, za którą najbardziej lubicie swój duet.
-W | [15s] {gracz} i {cel}, zróbcie równocześnie minę „po prostu my”.
-W | {gracz} i {cel}, wymyślcie nazwę dla swojego wspólnego hasła na koniec gry.
-W | [20s] {gracz} i {cel}, udawajcie, że jesteście na wielkim finale rozgrywek.
-W | {gracz} i {cel}, ułóżcie razem jedno zdanie, które rozśmieszy resztę graczy.
-W | [15s] {gracz} i {cel}, przybijcie sobie piątkę na pożegnanie tej karty.
-W | {gracz} i {cel}, wymyślcie wspólny plan na świetny dzień w przyszłości.
-W | [20s] {gracz} i {cel}, mówcie tak, jakbyście byli w środku wielkiego finału.
-W | {gracz} i {cel}, wybierzcie razem jedną rzecz, która najlepiej opisuje Wasz duet.
-W | [15s] {gracz} i {cel}, zróbcie jednocześnie gest „dobry duet”.
-W | {gracz} i {cel}, wymyślcie nazwę dla swojego wspólnego nowego projektu.
-W | [20s] {gracz} i {cel}, udawajcie, że jesteście na scenie po wygranej.
-W | {gracz} i {cel}, ułóżcie razem krótki okrzyk na zakończenie wyzwania.
-W | [15s] {gracz} i {cel}, przybijcie sobie piątkę i wróćcie do gry.
-P | {gracz} i {cel}: kto z was lepiej zna drugą osobę i po czym to widać?
-P | Kto z duetu {gracz} i {cel} szybciej wpada w panikę w trudnej sytuacji?
-P | Kto z was — {gracz} czy {cel} — jest bardziej uparty przy swoim zdaniu?
-P | {gracz}, jakie jest pierwsze wrażenie, które zrobił na Tobie {cel}?
-P | {cel}, co najbardziej imponuje Ci u {gracz}?
-P | Kto z was częściej zaczyna kłótnie lub przekomarzanie: {gracz} czy {cel}?
-P | Kto z was pierwszy wyciąga rękę na zgodę po sprzeczce: {gracz} czy {cel}?
-P | {gracz} i {cel}: w jakiej grze lub sporcie stworzylibyście najlepszy duet?
-P | Jaki wspólny film, serial albo gra najlepiej opisuje relację {gracz} i {cel}?
-P | Kto z was jest większym śpiochem: {gracz} czy {cel}?
-P | Kto z was szybciej odpisuje na wiadomości: {gracz} czy {cel}?
-P | {gracz}, czego {cel} nie robi, a według Ciebie powinien spróbować?
-P | {cel}, w czym {gracz} jest absolutnie niezastąpiony?
-P | Kto z was ma gorsze poczucie kierunku: {gracz} czy {cel}?
-P | Gdyby {gracz} i {cel} trafili na bezludną wyspę, kto by dowodził, a kto marudził?
-P | Kto z was wydaje więcej pieniędzy na drobiazgi: {gracz} czy {cel}?
-P | {gracz} i {cel}: jaki jest Wasz najbardziej pamiętny wspólny moment?
-P | Kto z was częściej zmienia plany na ostatnią chwilę: {gracz} czy {cel}?
-P | Kto z was ma większy dystans do siebie: {gracz} czy {cel}?
-P | {gracz}, co najbardziej rozśmiesza {cel}, gdy ma gorszy dzień?
-P | {cel}, jaka cecha charakteru {gracz} pomaga Wam w trudnych chwilach?
-P | Kto z was jest większym nocnym markiem: {gracz} czy {cel}?
-P | Kto z was częściej spóźnia się na spotkania: {gracz} czy {cel}?
-P | {gracz} i {cel}: w jakim biznesie albo projekcie bylibyście niepokonani?
-P | Kto z was szybciej się denerwuje za kierownicą albo w korku: {gracz} czy {cel}?
-P | {gracz}, jaki jest największy plus bycia w duecie z {cel}?
-P | {cel}, jaki jest największy minus bycia w duecie z {cel}?
-P | Kto z was częściej bierze na siebie odpowiedzialność: {gracz} czy {cel}?
-P | Kto z was ma lepszą pamięć do detali i dat: {gracz} czy {cel}?
-P | {gracz} i {cel}: jaki jest Wasz wspólny „wewnętrzny żart”, którego nikt inny nie rozumie?
-P | Kto z was jest bardziej towarzyski, a kto woli spokój: {gracz} czy {cel}?
-P | {gracz}, w jakiej sytuacji {cel} zachował się najbardziej dojrzale?
-P | {cel}, w jakiej sytuacji {gracz} zachował się najbardziej zaskakująco?
-P | Kto z was lepiej gotuje albo robi lepszą kawę/herbatę: {gracz} czy {cel}?
-P | Kto z was częściej mówi „zobaczymy” i nic z tego nie wynika: {gracz} czy {cel}?
-P | {gracz} i {cel}: gdybyście mieli napisać książkę, o czym by była?
-P | Kto z was bardziej przejmuje się opinią innych ludzi: {gracz} czy {cel}?
-P | {gracz}, co {cel} robi najlepiej na świecie?
-P | {cel}, czego {gracz} boi się najbardziej (choć może się nie przyznawać)?
-P | Kto z was ma większy talent do pakowania walizek lub plecaka: {gracz} czy {cel}?
-P | Kto z was szybciej się nudzi: {gracz} czy {cel}?
-P | {gracz} i {cel}: jakie miasto albo kraj chcielibyście odwiedzić razem?
-P | Kto z was jest bardziej pamiętliwy, a kto szybciej wybacza: {gracz} czy {cel}?
-P | {gracz}, jakiego nawyku u {cel} nigdy byś nie zmienił?
-P | {cel}, jakiego nawyku u {gracz} nigdy byś nie zmienił?
-P | Kto z was częściej gubi klucze, telefon albo drobne rzeczy: {gracz} czy {cel}?
-P | Kto z was lepiej radzi sobie z technologią i sprzętem: {gracz} czy {cel}?
-P | {gracz} i {cel}: jaka piosenka kojarzy Wam się od razu z tą drugą osobą?
-P | Kto z was częściej przesadza z optymizmem, a kto z realizmem: {gracz} czy {cel}?
-P | {gracz}, czym {cel} potrafi Cię najbardziej zaskoczyć?
-P | {cel}, czym {gracz} potrafi Cię najbardziej zaskoczyć?
-P | Kto z was jest lepszym słuchaczem, a kto woli mówić: {gracz} czy {cel}?
-P | Kto z was częściej potrzebuje chwili samotności: {gracz} czy {cel}?
-P | {gracz} i {cel}: jaki wspólny cel chcielibyście zrealizować w ciągu roku?
-P | Kto z was ma bardziej szalone pomysły: {gracz} czy {cel}?
-P | {gracz}, w czym {cel} ma rację, nawet jeśli trudno Ci to przyznać?
-P | {cel}, w czym {gracz} ma rację, nawet jeśli trudno Ci to przyznać?
-P | Kto z was szybciej podejmuje decyzje: {gracz} czy {cel}?
-P | Kto z was jest bardziej wrażliwy na krytykę: {gracz} czy {cel}?
-P | {gracz} i {cel}: jaki jest najdziwniejszy wspólny posiłek, jaki jedliście?
-P | Kto z was lepiej pociesza w trudny dzień: {gracz} czy {cel}?
-P | {gracz}, jaki jest Twój ulubiony wspólny moment z {cel} z ostatniego miesiąca?
-P | {cel}, jaki jest Twój ulubiony wspólny moment z {gracz} z ostatniego miesiąca?
-P | Kto z was częściej mówi „jeszcze pięć minut”: {gracz} czy {cel}?
-P | Kto z was jest bardziej zorganizowany: {gracz} czy {cel}?
-P | {gracz} i {cel}: gdybyście mieli otworzyć własny lokal, co by w nim było?
-P | Kto z was ma bardziej ekspresyjną mimikę i gestykulację: {gracz} czy {cel}?
-P | {gracz}, czego nowego nauczyłeś się dzięki {cel}?
-P | {cel}, czego nowego nauczyłeś się dzięki {gracz}?
-P | Kto z was częściej wpada na genialne pomysły o późnej porze: {gracz} czy {cel}?
-P | Kto z was jest bardziej cierpliwy: {gracz} czy {cel}?
-P | {gracz} i {cel}: w jakim programie telewizyjnym albo teleturnieju bylibyście świetnym duetem?
-P | Kto z was bardziej lubi rywalizację: {gracz} czy {cel}?
-P | {gracz}, jakie słowo albo powiedzonko od razu kojarzy Ci się z {cel}?
-P | {cel}, jakie słowo albo powiedzonko od razu kojarzy Ci się z {gracz}?
-P | Kto z was częściej robi zdjęcia lub nagrywa chwile: {gracz} czy {cel}?
-P | Kto z was szybciej się zakochuje albo przywiązuje: {gracz} czy {cel}?
-P | {gracz} i {cel}: jaki był Wasz najśmieszniejszy niewypał podczas wspólnego wyjścia?
-P | Kto z was lepiej improwizuje, gdy coś idzie nie po planie: {gracz} czy {cel}?
-P | {gracz}, co podziwiasz u {cel} w codziennym życiu?
-P | {cel}, co podziwiasz u {gracz} w codziennym życiu?
-P | Kto z was ma bardziej wybredny gust muzyczny lub filmowy: {gracz} czy {cel}?
-P | Kto z was częściej mówi „a nie mówiłem”: {gracz} czy {cel}?
-P | {gracz} i {cel}: jaki jest Wasz idealny wspólny dzień wolny?
-P | Kto z was bardziej dba o porządek: {gracz} czy {cel}?
-P | {gracz}, w jakiej roli {cel} sprawdziłby się najlepiej w filmie akcji?
-P | {cel}, w jakiej roli {gracz} sprawdziłby się najlepiej w komedii?
-P | Kto z was szybciej się stresuje przed ważnym wydarzeniem: {gracz} czy {cel}?
-P | Kto z was ma lepsze wyczucie czasu: {gracz} czy {cel}?
-P | {gracz} i {cel}: jaki jest najbardziej nietypowy temat, o którym potraficie rozmawiać godzinami?
-P | Kto z was jest bardziej spontaniczny: {gracz} czy {cel}?
-P | {gracz}, co najtrudniej wytłumaczyć {cel}, gdy chodzi o Twoje zdanie?
-P | {cel}, co najtrudniej wytłumaczyć {gracz}, gdy chodzi o Twoje zdanie?
-P | Kto z was częściej zamawia to samo w restauracji: {gracz} czy {cel}?
-P | Kto z was lepiej negocjuje i przekonuje innych: {gracz} czy {cel}?
-P | {gracz} i {cel}: gdybyście mieli własny zespół muzyczny, jak by się nazywał?
-P | Kto z was jest bardziej skłonny do ryzyka: {gracz} czy {cel}?
-P | {gracz}, za co najbardziej cenisz lojalność {cel}?
-P | {cel}, za co najbardziej cenisz lojalność {gracz}?
-P | Kto z was ma większy apetyt na słodycze lub słone przekąski: {gracz} czy {cel}?
-P | Kto z was częściej mówi „nie mam w co się ubrać”: {gracz} czy {cel}?
-P | {gracz} i {cel}: jak wyglądałby Wasz wspólny plakat filmowy?
-P | Kto z was szybciej się obraża, a szybciej odobraża: {gracz} czy {cel}?
-P | {gracz}, co w zachowaniu {cel} wywołuje u Ciebie największy uśmiech?
-P | {cel}, co w zachowaniu {gracz} wywołuje u Ciebie największy uśmiech?
-P | Kto z was lepiej znosi chłód, a kto upał: {gracz} czy {cel}?
-P | Kto z was częściej ma rację w sporach o fakty: {gracz} czy {cel}?
-P | {gracz} i {cel}: jaki jest Wasz najbardziej szalony wspólny pomysł?
-P | Kto z was jest bardziej ostrożny: {gracz} czy {cel}?
-P | {gracz}, jaki komplement chciałbyś częściej słyszeć od {cel}?
-P | {cel}, jaki komplement chciałbyś częściej słyszeć od {gracz}?
-P | Kto z was częściej zapomina, co chciał powiedzieć: {gracz} czy {cel}?
-P | Kto z was lepiej radzi sobie z presją czasu: {gracz} czy {cel}?
-P | {gracz} i {cel}: jakie dwie skrajne cechy łączą Wasz duet?
-P | Kto z was częściej jest duszą towarzystwa: {gracz} czy {cel}?
-P | {gracz}, czego {cel} nigdy nie potrafi Ci odmówić?
-P | {cel}, czego {gracz} nigdy nie potrafi Ci odmówić?
-P | Kto z was jest bardziej marzycielski: {gracz} czy {cel}?
-P | Kto z was szybciej się ekscytuje nowościami: {gracz} czy {cel}?
-P | {gracz} i {cel}: jaki jest Wasz najbardziej klasyczny wspólny schemat?
-P | Kto z was lepiej odczytuje nastrój drugiej osoby: {gracz} czy {cel}?
-P | {gracz}, co Cię najbardziej ujęło w {cel} od chwili, gdy się poznaliście?
-P | {cel}, co Cię najbardziej ujęło w {gracz} od chwili, gdy się poznaliście?
-P | Kto z was częściej zostawia wszystko na ostatnią chwilę: {gracz} czy {cel}?
-P | Kto z was jest bardziej stanowczy: {gracz} czy {cel}?
-P | {gracz} i {cel}: jaki jest najlepszy prezent, jaki moglibyście sobie zrobić bez okazji?
-P | Kto z was ma większy dystans do głupich żartów: {gracz} czy {cel}?
-P | {gracz}, jaka jest najbardziej nieoczywista zaleta {cel}?
-P | {cel}, jaka jest najbardziej nieoczywista zaleta {gracz}?
-P | Kto z was częściej mówi „spokojnie, ogarniemy”: {gracz} czy {cel}?
-P | Kto z was ma bardziej wyraziste zdanie na każdy temat: {gracz} czy {cel}?
-P | {gracz} i {cel}: co byście zrobili, gdybyście wygrali wspólny bilet na koncert lub mecz?
-P | Kto z was jest bardziej ciekawski: {gracz} czy {cel}?
-P | {gracz}, co w relacji z {cel} daje Ci największe poczucie bezpieczeństwa?
-P | {cel}, co w relacji z {gracz} daje Ci największe poczucie bezpieczeństwa?
-P | Kto z was częściej zmienia zdanie w trakcie rozmowy: {gracz} czy {cel}?
-P | Kto z was jest bardziej konsekwentny: {gracz} czy {cel}?
-P | {gracz} i {cel}: jaki jest najbardziej zabawny zbieg okoliczności między Wami?
-P | Kto z was szybciej się śmieje w nieodpowiednim momencie: {gracz} czy {cel}?
-P | {gracz}, jakiego żartu {cel} nie rozumiesz, ale i tak się śmiejesz?
-P | {cel}, jakiego żartu {gracz} nie rozumiesz, ale i tak się śmiejesz?
-P | Kto z was częściej planuje, a kto działa na żywioł: {gracz} czy {cel}?
-P | Kto z was jest bardziej wygadany: {gracz} czy {cel}?
-P | {gracz} i {cel}: jaki jest Wasz najbardziej udany wspólny wyjazd lub spacer?
-P | Kto z was bardziej przejmuje się drobiazgami: {gracz} czy {cel}?
-P | {gracz}, w czym {cel} jest lepszy od Ciebie bez żadnego wysiłku?
-P | {cel}, w czym {gracz} jest lepszy od Ciebie bez żadnego wysiłku?
-P | Kto z was częściej mówi „czemu nie”: {gracz} czy {cel}?
-P | Kto z was lepiej znosi porażki w grach: {gracz} czy {cel}?
-P | {gracz} i {cel}: jakie hasło najlepiej opisałoby Wasz duet?
-P | Kto z was częściej ma rację co do ludzi: {gracz} czy {cel}?
-P | {gracz}, co najbardziej lubisz robić razem z {cel} w ciszy?
-P | {cel}, co najbardziej lubisz robić razem z {gracz} w ciszy?
-P | Kto z was szybciej się gubi w opowieści: {gracz} czy {cel}?
-P | Kto z was jest bardziej bezpośredni: {gracz} czy {cel}?
-P | {gracz} i {cel}: jaki jest najbardziej szalony plan, który prawie zrealizowaliście?
-P | Kto z was częściej mówi „jeszcze jedna runda”: {gracz} czy {cel}?
-P | {gracz}, jaki jest Twój ulubiony wspólny rytuał z {cel}?
-P | {cel}, jaki jest Twój ulubiony wspólny rytuał z {gracz}?
-P | Kto z was bardziej lubi niespodzianki: {gracz} czy {cel}?
-P | Kto z was lepiej trzyma nerwy na wodzy: {gracz} czy {cel}?
-P | {gracz} i {cel}: w jakiej epoce historycznej bylibyście najlepszym duetem?
-P | Kto z was częściej mówi „to nie moja wina”: {gracz} czy {cel}?
-P | {gracz}, co najbardziej podziwiasz w tym, jak {cel} radzi sobie z problemami?
-P | {cel}, co najbardziej podziwiasz w tym, jak {gracz} radzi sobie z problemami?
-P | Kto z was jest bardziej otwarty na nowe znajomości: {gracz} czy {cel}?
-P | Kto z was częściej zmienia temat rozmowy: {gracz} czy {cel}?
-P | {gracz} i {cel}: jaki jest Wasz najbardziej pamiętny wspólny poranek lub wieczór?
-P | Kto z was jest bardziej zaradny w nagłej sytuacji: {gracz} czy {cel}?
-P | {gracz}, jakie zachowanie {cel} od razu rozpoznajesz po jednym geście?
-P | {cel}, jakie zachowanie {gracz} od razu rozpoznajesz po jednym geście?
-P | Kto z was częściej robi z igły widły: {gracz} czy {cel}?
-P | Kto z was lepiej potrafi rozładować napięcie: {gracz} czy {cel}?
-P | {gracz} i {cel}: gdybyście mieli nagrać wspólny podcast, o czym byście gadali?
-P | Kto z was jest bardziej uparty w szukaniu odpowiedzi: {gracz} czy {cel}?
-P | {gracz}, co najbardziej cenisz w poczuciu humoru {cel}?
-P | {cel}, co najbardziej cenisz w poczuciu humoru {gracz}?
-P | Kto z was częściej ma problem z wyborem jednej opcji: {gracz} czy {cel}?
-P | Kto z was jest bardziej lojalny aż do przesady: {gracz} czy {cel}?
-P | {gracz} i {cel}: jaki jest Wasz najbardziej nietypowy wspólny talent?
-P | Kto z was szybciej się rozprasza: {gracz} czy {cel}?
-P | {gracz}, co sprawia, że od razu wiesz, że {cel} ma dobry humor?
-P | {cel}, co sprawia, że od razu wiesz, że {gracz} ma dobry humor?
-P | Kto z was częściej mówi „no przecież mówiłem”: {gracz} czy {cel}?
-P | Kto z was jest bardziej skłonny do kompromisów: {gracz} czy {cel}?
-P | {gracz} i {cel}: jaki jest Wasz najbardziej szalony wspólny pomysł na przyszłość?
-P | Kto z was lepiej potrafi przekonać resztę stołu do swojego zdania: {gracz} czy {cel}?
-P | {gracz}, za co najbardziej lubisz towarzystwo {cel}?
-P | {cel}, za co najbardziej lubisz towarzystwo {gracz}?
-P | Kto z was częściej mówi „zobaczmy, co się stanie”: {gracz} czy {cel}?
-P | Kto z was jest bardziej uważny na szczegóły: {gracz} czy {cel}?
-P | {gracz} i {cel}: jaki jest najzabawniejszy wspólny moment z dzisiejszego spotkania?
-P | Kto z was szybciej się poddaje, a kto walczy do końca: {gracz} czy {cel}?
-P | {gracz}, jaka jest jedna rzecz, za którą szczerze dziękujesz {cel}?
-P | {cel}, jaka jest jedna rzecz, za którą szczerze dziękujesz {gracz}?
-P | Kto z was częściej wpada w tarapaty przez własną ciekawość: {gracz} czy {cel}?
-P | Kto z was jest bardziej pewny siebie: {gracz} czy {cel}?
-P | {gracz} i {cel}: co czyni Wasz duet wyjątkowym na tle reszty?
-P | Kto z was częściej mówi „to będzie świetny pomysł”: {gracz} czy {cel}?
-P | {gracz}, jak opisałbyś {cel} w trzech słowach?
-P | {cel}, jak opisałbyś {gracz} w trzech słowach?
-P | Kto z was lepiej znosi długie podróże: {gracz} czy {cel}?
-P | Kto z was częściej zaczyna śmiać się pierwszy: {gracz} czy {cel}?
-P | {gracz} i {cel}: jakie hasło najlepiej podsumowuje Waszą przyjaźń lub relację?
-P | Kto z was ma większy dystans do siebie, gdy przegrywa: {gracz} czy {cel}?
-P | {gracz}, co w {cel} nigdy Cię nie nudzi?
-P | {cel}, co w {gracz} nigdy Cię nie nudzi?
-P | Kto z was częściej kończy zdania za drugą osobę: {gracz} czy {cel}?
-P | Kto z was jest bardziej nieprzewidywalny: {gracz} czy {cel}?
-P | {gracz} i {cel}: co byście zrobili, gdybyście mieli nagle wolny cały tydzień tylko dla siebie?
-P | Kto z was ma lepsze wyczucie żartu sytuacyjnego: {gracz} czy {cel}?
-P | {gracz}, jaka jest Twoja ulubiona wspólna cecha {gracz} i {cel}?
-P | {cel}, jaka jest Twoja ulubiona wspólna cecha {gracz} i {cel}?
-P | Kto z was częściej mówi „jeszcze jeden” na sam koniec: {gracz} czy {cel}?
-P | Kto z was jest bardziej szczery aż do bólu: {gracz} czy {cel}?
-P | {gracz} i {cel}: jaki jest Wasz najlepszy wspólny znak rozpoznawczy?
-P | Kto z was szybciej łapie aluzje: {gracz} czy {cel}?
-P | {gracz}, co w {cel} najbardziej Cię zaskoczyło po dłuższym poznaniu?
-P | {cel}, co w {gracz} najbardziej Cię zaskoczyło po dłuższym poznaniu?
-P | Kto z was ma większą cierpliwość do reszty grupy: {gracz} czy {cel}?
-P | Kto z was częściej mówi „a co mi tam”: {gracz} czy {cel}?
-P | {gracz} i {cel}: gdybyście mieli wybrać wspólny hymn duetu, co by to było?
-P | Kto z was jest bardziej czujny i spostrzegawczy: {gracz} czy {cel}?
-P | {gracz}, jaka jest najfajniejsza rzecz, którą przeżyliście razem z {cel}?
-P | {cel}, jaka jest najfajniejsza rzecz, którą przeżyliście razem z {gracz}?
-P | Kto z was częściej ma rację w kłótniach bez dowodów: {gracz} czy {cel}?
-P | Kto z was jest bardziej energiczny: {gracz} czy {cel}?
-P | {gracz} i {cel}: jaki jest Wasz najbardziej udany wspólny żart?
-P | Kto z was szybciej wpada w euforię: {gracz} czy {cel}?
-P | {gracz}, czego najbardziej brakuje Ci, gdy nie widzisz się z {cel}?
-P | {cel}, czego najbardziej brakuje Ci, gdy nie widzisz się z {gracz}?
-P | Kto z was jest lepszym strategiem w grach: {gracz} czy {cel}?
-P | Kto z was częściej mówi „dobra, robimy to”: {gracz} czy {cel}?
-P | {gracz} i {cel}: co najlepiej opisuje Wasz styl działania jako drużyny?
-P | Kto z was ma bardziej zaraźliwy śmiech: {gracz} czy {cel}?
-P | {gracz}, co w {cel} sprawia, że zawsze warto go słuchać?
-P | {cel}, co w {gracz} sprawia, że zawsze warto go słuchać?
-P | Kto z was częściej wymyśla nowe zasady w trakcie gry: {gracz} czy {cel}?
-P | Kto z was jest bardziej lojalnym wspólnikiem: {gracz} czy {cel}?
-P | {gracz} i {cel}: jaki jest Wasz najbardziej szalony wspólny rekord?
-P | Kto z was szybciej mówi „nie wierzę”: {gracz} czy {cel}?
-P | {gracz}, jaka jest jedna cecha {cel}, którą chciałbyś skopiować do siebie?
-P | {cel}, jaka jest jedna cecha {gracz}, którą chciałbyś skopiować do siebie?
-P | Kto z was lepiej potrafi rozśmieszyć kogoś w 5 sekund: {gracz} czy {cel}?
-P | Kto z was jest bardziej nieugięty: {gracz} czy {cel}?
-P | {gracz} i {cel}: czym Wasz duet wyróżnia się najbardziej w tym towarzystwie?
+P | {gracz}, co było Twoją pierwszą, absolutnie szczerą myślą o {cel}, kiedy zobaczyliście się pierwszy raz?
+P | {gracz}, jaka jest jedna mała rzecz w zachowaniu {cel}, która potajemnie działa Ci na nerwy, ale nigdy nie robisz z tego afery?
+P | {gracz}, w którym dokładnie momencie zrozumiałeś, że {cel} to nie jest zwykły znajomy, tylko ktoś naprawdę bliski?
+P | {gracz}, co najbardziej podziwiasz w charakterze {cel}, ale rzadko mówisz mu to wprost?
+P | {gracz}, czy kiedykolwiek ukryłeś coś przed {cel}, żeby go nie zranić albo nie zdenerwować?
+P | Kto z nas dwojga szybciej wyciąga rękę na zgodę po sprzeczce, a kto potrafi milczeć godzinami?
+P | {gracz}, jak myślisz, jaka jest największa słabość {cel}, do której sam niechętnie się przyznaje?
+P | {gracz}, co w Waszej relacji cenisz absolutnie najbardziej i nigdy nie chciałbyś tego stracić?
+P | {gracz}, czy zdarzyło Ci się kiedyś być zazdrosnym o czas, który {cel} poświęcał komuś innemu?
+P | {gracz}, jaką jedną cechę {cel} chciałbyś na stałe skopiować dla siebie?
+P | Kto z nas dwojga jest większym realistą, a kto częściej buja w obłokach?
+P | {gracz}, czy istnieje temat, o którym boisz się porozmawiać z {cel}, mimo że jesteście tak blisko?
+P | {gracz}, po czym natychmiast poznajesz, że {cel} ma gorszy dzień, nawet jeśli zarzeka się, że „wszystko gra”?
+P | {gracz}, jaki jest Twój ulubiony nawyk lub tik {cel}, który zawsze poprawia Ci humor?
+P | {gracz}, czy kiedykolwiek skłamałeś {cel} w drobnej sprawie, która do dziś nie wyszła na jaw?
+P | Kto z nas dwojga gorzej znosi krytykę i szybciej bierze wszystko do siebie?
+P | {gracz}, co według Ciebie jest największą supermocą {cel} w kontaktach z innymi ludźmi?
+P | {gracz}, czy pamiętasz chwilę, kiedy {cel} naprawdę mocno Ci zaimponował?
+P | {gracz}, jak sądzisz, co {cel} najbardziej lubi w Tobie?
+P | {gracz}, czy kiedykolwiek obawiałeś się, że Wasze drogi mogą się kiedyś rozejść?
+P | Kto z nas dwojga jest większym bałaganiarzem, a kto szybciej wpada w szał przez nieporządek?
+P | {gracz}, jaka rada od {cel} okazała się najlepszą, jaką kiedykolwiek dostałeś?
+P | {gracz}, a jaka rada od {cel} była kompletnym niewypałem?
+P | {gracz}, czego najbardziej brakowałoby Ci w codzienności, gdyby {cel} wyjechał na rok bez zasięgu?
+P | {gracz}, czy uważasz, że jesteście do siebie bardziej podobni, czy działacie na zasadzie przeciwieństw?
+P | Kto z nas dwojga częściej spóźnia się na spotkania i wymyśla przy tym najbardziej kreatywne wymówki?
+P | {gracz}, w jakiej sytuacji {cel} zachował się wobec Ciebie najlepiej, jak tylko można było?
+P | {gracz}, czy zdarzyło Ci się kiedyś, że {cel} zawiódł Cię czymś, o czym już nawet nie pamięta?
+P | {gracz}, jak opisałbyś {cel} osobie, która nigdy go nie widziała, używając tylko trzech słów?
+P | {gracz}, co według Ciebie jest najbardziej niezrozumianą cechą {cel} przez resztę otoczenia?
+P | Kto z nas dwojga częściej podejmuje decyzje pod wpływem impulsu, a kto analizuje wszystko dziesięć razy?
+P | {gracz}, czy czujesz, że przy {cel} możesz być w stu procentach sobą bez żadnej maski?
+P | {gracz}, jaka jedna rzecz natychmiast zdradza, że {cel} coś kombinuje albo próbuje coś ukryć?
+P | {gracz}, czy kiedykolwiek broniłeś {cel} przed innymi ludźmi, kiedy go przy tym nie było?
+P | {gracz}, co najbardziej zmieniło się w Tobie dzięki znajomości z {cel}?
+P | Kto z nas dwojga lepiej dochowuje tajemnic, a komu szybciej wymsknie się coś przy innych?
+P | {gracz}, gdybyś mógł usunąć jedną rzecz, która czasem wywołuje napięcie między Wami, co by to było?
+P | {gracz}, w czym {cel} jest absolutnie nie do zastąpienia?
+P | {gracz}, czy jest jakaś cecha, za którą na początku nie lubiłeś {cel}, a teraz ją uwielbiasz?
+P | {gracz}, jak oceniasz Waszą komunikację w skali od 1 do 10 i czego brakuje do pełnej dziesiątki?
+P | Kto z nas dwojga częściej przejmuje rolę „tego odpowiedzialnego”, kiedy robi się gorąco?
+P | {gracz}, czy zdarzyło Ci się kiedyś udawać przed {cel}, że coś Ci się podoba, tylko żeby nie było mu przykro?
+P | {gracz}, jaki drobny gest ze strony {cel} znaczy dla Ciebie więcej, niż on przypuszcza?
+P | {gracz}, o co najczęściej potraficie się pokłócić albo posprzeczać w pięć sekund?
+P | {gracz}, czy uważasz, że {cel} zna Cię lepiej niż Ty sam znasz siebie?
+P | Kto z nas dwojga szybciej wpada w panikę w kryzysowej sytuacji?
+P | {gracz}, za co najbardziej chciałbyś dzisiaj podziękować {cel}?
+P | {gracz}, czy jest coś, za co nigdy jeszcze szczerze nie przeprosiłeś {cel}?
+P | {gracz}, co sprawia, że z {cel} nawet kompletna cisza nie jest niezręczna?
+P | {gracz}, gdybyś miał podsumować Waszą relację tytułem filmu, jaki byłby to tytuł?
+P | {gracz}, jakie jest Twoje absolutnie ulubione wspólne wspomnienie z {cel}, do którego wracasz w gorsze dni?
+P | {gracz}, jaka była najbardziej absurdalna lub kompromitująca sytuacja, w którą wpakowaliście się razem?
+P | {gracz}, czy pamiętasz dokładny moment, w którym pierwszy raz śmialiście się razem aż do łez?
+P | {gracz}, jaki był najdziwniejszy prezent, jaki kiedykolwiek dostałeś od {cel} lub sam mu dałeś?
+P | {gracz}, czy pamiętasz Waszą pierwszą naprawdę długą, nocną rozmowę i o czym wtedy mówiliście?
+P | {gracz}, która wspólna wycieczka, wyjście albo impreza okazała się totalną katastrofą, a dziś wspominasz ją ze śmiechem?
+P | {gracz}, jaki był najbardziej niezręczny moment między Wami z samego początku znajomości?
+P | {gracz}, czy pamiętasz, w co dokładnie był ubrany {cel} podczas jakiegoś wyjątkowego dla Was dnia?
+P | {gracz}, jaki jest Wasz najlepszy wspólny „inside joke”, którego absolutnie nikt poza Wami nie rozumie?
+P | {gracz}, kiedy ostatni raz {cel} totalnie Cię zaskoczył czymś, czego się po nim w ogóle nie spodziewałeś?
+P | {gracz}, jaka piosenka natychmiast przypomina Ci o {cel}, kiedy tylko gdzieś ją usłyszysz?
+P | {gracz}, czy był taki dzień, w którym pomyślałeś: „bez {cel} nie dałbym rady tego przetrwać”?
+P | {gracz}, jaki był najbardziej szalony, spontaniczny pomysł, na który namówił Cię {cel}?
+P | {gracz}, czy pamiętasz Waszą najpoważniejszą kłótnię i jak wtedy udało się Wam z niej wyjść?
+P | {gracz}, jakie wspólne zdjęcie z {cel} lubisz najbardziej i dlaczego akurat to?
+P | {gracz}, czy zdarzyło Wam się kiedyś razem uciekać przed kimś, przed pogodą albo przed kłopotami?
+P | {gracz}, jaki najgłupszy zakład kiedykolwiek przegraliście lub wygraliście między sobą?
+P | {gracz}, co było najśmieszniejszym tekstem, jaki kiedykolwiek padł z ust {cel} w kompletnie nieodpowiednim momencie?
+P | {gracz}, czy pamiętasz moment, kiedy byliście przekonani, że macie ogromny przypał, ale jakimś cudem się upiekło?
+P | {gracz}, jakie miejsce w mieście lub okolicy kojarzy Ci się wyłącznie z {cel}?
+P | {gracz}, kiedy {cel} rozbawił Cię tak bardzo, że nie mogłeś złapać oddechu?
+P | {gracz}, czy był moment, w którym źle oceniłeś zachowanie {cel}, a potem okazało się, że miał rację?
+P | {gracz}, jaki wspólny posiłek albo nocne jedzenie zapadło Ci najbardziej w pamięć?
+P | {gracz}, czy zdarzyło Ci się kiedyś płakać przy {cel} i jak wspominasz jego reakcję?
+P | {gracz}, jaki był najbardziej spontaniczny wypad, na który pojechaliście lub poszliście bez żadnego planu?
+P | {gracz}, co najbardziej wspominasz z okresu, kiedy dopiero zaczynaliście spędzać ze sobą mnóstwo czasu?
+P | {gracz}, czy istnieje wspólna historia z {cel}, której nigdy nie możecie opowiedzieć rodzicom?
+P | {gracz}, jaki był najlepszy wspólny wieczór, podczas którego tak naprawdę nie robiliście nic wielkiego?
+P | {gracz}, czy pamiętasz, jaki pierwszy mem, filmik albo wiadomość sprawił, że zaczęliście dużo pisać?
+P | {gracz}, w jakiej wspólnej sytuacji czułeś się najbezpieczniej na świecie właśnie dzięki obecności {cel}?
+P | {gracz}, jaka była najdłuższa rozmowa telefoniczna lub czat, jaki przeprowadziliście bez przerwy?
+P | {gracz}, czy pamiętasz chwilę, kiedy oboje pomyśleliście dokładnie to samo w tej samej sekundzie?
+P | {gracz}, jaka wspólna porażka w grze, sporcie albo zadaniu najbardziej Was zbliżyła?
+P | {gracz}, czy zdarzyło się, że ktoś zupełnie obcy wziął Was za rodzeństwo albo parę, kiedy było inaczej?
+P | {gracz}, co było najbardziej wzruszającą rzeczą, jaką {cel} kiedykolwiek dla Ciebie zrobił?
+P | {gracz}, jaki film lub serial obejrzany razem z {cel} wspominasz najlepiej?
+P | {gracz}, czy pamiętasz jakąś plotkę o Was dwojgu, która krążyła wśród znajomych?
+P | {gracz}, który dzień w tym roku spędzony z {cel} chciałbyś przeżyć dokładnie jeszcze raz?
+P | {gracz}, czy zdarzyło Wam się kiedyś zasnąć podczas rozmowy albo oglądania czegoś i obudzić się w dziwnej pozycji?
+P | {gracz}, jaka była najdziwniejsza godzina, o której zadzwoniłeś do {cel} albo on do Ciebie, i o co chodziło?
+P | {gracz}, czy pamiętasz pierwszą rzecz, którą sobie nawzajem pożyczyliście – i czy kiedykolwiek wróciła?
+P | {gracz}, jaki moment pokazał Ci, że możecie na sobie polegać nawet w ciemno?
+P | {gracz}, w jakiej wspólnej akcji to Ty byłeś tym głosem rozsądku, a {cel} podkręcał chaos?
+P | {gracz}, a w jakiej sytuacji to {cel} musiał hamować Twoje szalone pomysły?
+P | {gracz}, jaki zapach, smak albo pora roku najbardziej przywołuje Ci wspomnienia z {cel}?
+P | {gracz}, czy pamiętasz moment, kiedy byliście na siebie wściekli, ale i tak wybuchnęliście śmiechem?
+P | {gracz}, jaka jest najbardziej szalona rzecz, którą zrobiliście razem z nudów?
+P | {gracz}, czy jest jakaś dawna obietnica między Wami, której jeszcze nie spełniliście?
+P | {gracz}, które wspólne święto, urodziny albo Sylwestra wspominasz najcieplej?
+P | {gracz}, gdybyś miał zachować w pamięci tylko jedno jedyne wspomnienie z {cel}, które by to było?
+P | {gracz}, czego w życiu boisz się najbardziej, ale rzadko mówisz o tym głośno?
+P | {gracz}, jak wyobrażasz sobie Waszą relację za dziesięć lat od dzisiaj?
+P | {gracz}, jaka jest jedna rzecz, której potrzebujesz, gdy masz doła – pocieszenia, odwrócenia uwagi czy samej obecności w ciszy?
+P | {gracz}, co w Twoim życiu daje Ci teraz największy stres, a o czym {cel} może nawet nie wiedzieć w pełni?
+P | {gracz}, jakie jest Twoje największe marzenie, które wydaje Ci się trochę zbyt szalone, żeby się udało?
+P | {gracz}, kiedy ostatni raz czułeś się naprawdę, głęboko szczęśliwy i spełniony?
+P | {gracz}, co sprawia, że czujesz się naprawdę doceniony i ważny dla drugiej osoby?
+P | {gracz}, jaki swój własny kompleks lub niepewność najtrudniej Ci zaakceptować?
+P | {gracz}, gdybyś mógł wysłać wiadomość do samego siebie sprzed pięciu lat, co byś napisał?
+P | {gracz}, co według Ciebie jest największą przeszkodą w tym, żebyś spełnił swoje obecne cele?
+P | {gracz}, jaka jedna decyzja z przeszłości najbardziej ukształtowała osobę, którą dziś jesteś?
+P | {gracz}, czy łatwo przychodzi Ci proszenie o pomoc, czy wolisz dusić problemy w sobie aż do wybuchu?
+P | {gracz}, co najbardziej potrafi Cię zranić w słowach bliskiej osoby?
+P | {gracz}, jak myślisz, czy {cel} ma w sobie coś, o czym marzy, ale boi się spróbować?
+P | {gracz}, w jakich momentach czujesz się najbardziej niezrozumiany przez świat?
+P | {gracz}, jaka wartość w życiu jest dla Ciebie absolutnie nienegocjowalna?
+P | {gracz}, czy jest w Twoim życiu ktoś z przeszłości, za kim czasem nadal tęsknisz, choć wiesz, że lepiej bez niego?
+P | {gracz}, czego najbardziej żałujesz, że nie zrobiłeś do tej pory?
+P | {gracz}, jak wygląda Twój absolutnie wymarzony, idealny dzień od rana do nocy?
+P | {gracz}, co w zachowaniu innych ludzi najszybciej sprawia, że tracisz do nich zaufanie?
+P | {gracz}, czy potrafisz wybaczać naprawdę, czy zawsze zostaje w Tobie mała zadra?
+P | {gracz}, jakiej jednej rzeczy chciałbyś, żeby ludzie o Tobie nigdy nie zapomnieli?
+P | {gracz}, kiedy czujesz, że najbardziej dojrzałeś jako człowiek?
+P | {gracz}, czy uważasz, że w życiu wszystko dzieje się z jakiegoś powodu, czy to czysty przypadek?
+P | {gracz}, co najbardziej motywuje Cię do wstawania rano, kiedy kompletnie nie masz siły?
+P | {gracz}, czy jest jakaś cecha u Twoich rodziców lub bliskich, której bardzo nie chcesz powielać w przyszłości?
+P | {gracz}, jakie miejsce na świecie koniecznie chcesz zobaczyć razem z {cel}?
+P | {gracz}, w jakim momencie swojego życia byłeś z siebie najbardziej dumny?
+P | {gracz}, czy boisz się zmian, czy raczej ekscytuje Cię to, że nie wiesz, co będzie za rok?
+P | {gracz}, co sprawia, że natychmiast tracisz energię i masz ochotę zamknąć się w pokoju?
+P | {gracz}, gdybyś nie musiał przejmować się pieniędzmi ani opinią innych, czym zajmowałbyś się na co dzień?
+P | {gracz}, jak myślisz, w czym będziesz absolutnie świetny za pięć lat?
+P | {gracz}, czy często przejmujesz się rzeczami, na które nie masz żadnego wpływu?
+P | {gracz}, jaka była najtrudniejsza lekcja życiowa, jaką dostałeś do tej pory?
+P | {gracz}, co według Ciebie utrzymuje bliskie relacje przy życiu, kiedy mija pierwszy zachwyt?
+P | {gracz}, czy zdarza Ci się czuć samotnie nawet wtedy, gdy wokół jest pełno ludzi?
+P | {gracz}, jaki jest Twój największy osobisty cel na najbliższe dwanaście miesięcy?
+P | {gracz}, co musiałoby się wydarzyć, żebyś uznał ten rok za absolutnie udany?
+P | {gracz}, czy łatwiej Ci okazywać uczucia słowami, czynami, dotykiem czy prezentami?
+P | {gracz}, czego najbardziej boisz się w temacie dorosłości i przyszłości?
+P | {gracz}, jak reagujesz, kiedy ktoś bardzo bliski zaczyna się od Ciebie oddalać?
+P | {gracz}, co jest jedną rzeczą, którą chciałbyś usłyszeć częściej od {cel}?
+P | {gracz}, czy wierzysz w bratnie dusze – niezależnie od tego, czy to miłość, czy przyjaźń?
+P | {gracz}, jaka piosenka najlepiej opisuje Twój obecny stan ducha?
+P | {gracz}, co daje Ci największe poczucie spokoju, kiedy w głowie masz totalny chaos?
+P | {gracz}, czy uważasz, że zasługujesz na więcej szczęścia, niż sam sobie pozwalasz przyjąć?
+P | {gracz}, gdybyś mógł podarować {cel} jedną życiową gwarancję na przyszłość, co by to było?
+P | {gracz}, jaka jest jedna prawda o Tobie, którą rozumie tylko {cel}?
+P | {gracz}, czy boisz się, że kiedyś rozczarujesz ludzi, na których najbardziej Ci zależy?
+P | {gracz}, jak chciałbyś, żeby wyglądał Wasz wspólny dzień za dokładnie pięć lat?
+P | {gracz}, gdybyśmy mieli założyć razem własny biznes, co by to było i kto z nas doprowadziłby go do bankructwa?
+P | {gracz}, gdyby wybuchła apokalipsa zombie, jaka byłaby rola Twoja, a jaka rola {cel}?
+P | {gracz}, wolałbyś zamienić się ciałami z {cel} na 24 godziny czy móc czytać w jego myślach przez jedną godzinę?
+P | {gracz}, gdybyś dostał milion złotych, ale pod warunkiem, że nie możesz widzieć ani słyszeć {cel} przez dwa lata – bierzesz?
+P | Kto z nas dwojga pierwszy zostałby wyrzucony z programu reality show i za co dokładnie?
+P | {gracz}, gdybyśmy razem trafili do więzienia za głupi pomysł, kto z nas wymyśliłby ten pomysł, a kto sypnąłby się na przesłuchaniu?
+P | {gracz}, gdybyś mógł na jeden dzień przejąć pełną kontrolę nad social mediami {cel}, co byś wrzucił?
+P | Kto z nas dwojga przeżyłby dłużej sam w dzikim lesie bez telefonu i zapałek?
+P | {gracz}, gdybyśmy wygrali razem 10 milionów w lotto, na co pierwsze wydalibyście pieniądze jako duet?
+P | {gracz}, wolałbyś, żeby {cel} przez tydzień wybierał Twoje ubrania, czy żeby przez tydzień odpisywał za Ciebie na wszystkie wiadomości?
+P | Kto z nas dwojga gorzej kłamie i natychmiast zdradza się mimiką twarzy?
+P | {gracz}, gdyby {cel} zadzwonił do Ciebie o trzeciej w nocy i powiedział „potrzebuję łopaty, nie pytaj”, co byś zrobił?
+P | {gracz}, gdybyśmy mieli wspólnie wystąpić w teleturnieju wiedzy, w jakiej kategorii rozwalilibyśmy system, a w jakiej spalilibyśmy się ze wstydu?
+P | Kto z nas dwojga częściej udaje, że słucha, kiedy w głowie leci zupełnie inna piosenka?
+P | {gracz}, gdybyś mógł cofnąć się w czasie i zobaczyć {cel} jako małego dzieciaka, jak myślisz – polubilibyście się wtedy?
+P | {gracz}, wolałbyś zamieszkać z {cel} w mikroskopijnej kawalerce przez rok, czy podróżować z nim przez miesiąc bez żadnego planu?
+P | Kto z nas dwojga pierwszy zjadłby coś podejrzanego z lodówki, żeby sprawdzić, czy jeszcze jest dobre?
+P | {gracz}, gdyby o nas dwojgu nakręcono serial na Netflixie, jaki byłby jego gatunek i kto by nas zagrał?
+P | {gracz}, gdybyś musiał powierzyć {cel} wybór swojego pierwszego (lub kolejnego) tatuażu, zaufałbyś mu?
+P | Kto z nas dwojga jest lepszym kucharzem, a kto potrafi przypalić nawet wodę na herbatę?
+P | {gracz}, gdybyśmy mogli natychmiast teleportować się w dowolne miejsce na Ziemi na weekend, gdzie zabierasz {cel}?
+P | {gracz}, wolałbyś zawsze wygrywać z {cel} w każdą grę, czy żeby {cel} zawsze przegrywał w najśmieszniejszy możliwy sposób?
+P | Kto z nas dwojga prędzej adoptowałby bezdomnego kota albo psa w drodze ze sklepu bez żadnego konsultowania?
+P | {gracz}, gdybyś wiedział, że jutro stracisz pamięć z ostatniego roku, jakie trzy rzeczy o {cel} zapisałbyś sobie na kartce?
+P | {gracz}, gdyby {cel} nagle stał się sławnym celebrytą, jak myślisz – z jakiego powodu?
+P | Kto z nas dwojga szybciej zgubiłby się w obcym mieście z rozładowanym telefonem?
+P | {gracz}, gdybyś musiał stworzyć dla {cel} profil na aplikacji albo CV, jak brzmiałaby jego największa zaleta i największa wada?
+P | {gracz}, wolałbyś znać wszystkie sekrety z przeszłości {cel}, czy mieć pewność, że nigdy w przyszłości nie będzie miał przed Tobą tajemnic?
+P | Kto z nas dwojga częściej mówi „już wychodzę z domu”, kiedy jeszcze nawet nie ma na sobie spodni?
+P | {gracz}, gdybyś musiał wybrać jedną supermoc wyłącznie dla {cel}, żeby ułatwić mu życie, co by to było?
+P | {gracz}, gdybyśmy zostali uwięzieni na 12 godzin w zepsutej windzie bez zasięgu, po jakim czasie zaczęlibyśmy wariować?
+P | Kto z nas dwojga szybciej wydałby całą wypłatę na kompletnie niepotrzebne pierdoły?
+P | {gracz}, gdybyś mógł wymazać jeden film, serial albo grę z pamięci Was obojga, żeby przeżyć to razem od zera – co wybierasz?
+P | {gracz}, wolałbyś, żeby {cel} przeczytał wszystkie Twoje notatki w telefonie, czy zobaczył Twoją pełną historię wyszukiwania z ostatniego miesiąca?
+P | Kto z nas dwojga jest większym dramatycznym aktorem, kiedy tylko złapie zwykłe przeziębienie?
+P | {gracz}, gdybyśmy mieli wspólnie napaść na bank jak w filmie akcji, kto układa plan, a kto psuje go w trzeciej minucie?
+P | {gracz}, gdybyś mógł na jedną minutę zamienić się z {cel} gustem muzycznym, czyją playlistę szybciej byś wyłączył?
+P | Kto z nas dwojga lepiej poradziłby sobie jako tajny agent pod przykrywką?
+P | {gracz}, gdybyś dostał zakaz używania telefonu przez miesiąc i mógł wysyłać do {cel} tylko jeden list tygodniowo, o czym byś pisał?
+P | {gracz}, gdyby {cel} był postacią z gry wideo, jakie byłyby jego trzy główne statystyki (np. siła, charyzma, chaos)?
+P | Kto z nas dwojga ma gorsze wyczucie czasu i częściej zapomina o ważnych datach?
+P | {gracz}, wolałbyś, żebyśmy przez rok jedli wyłącznie ulubione jedzenie {cel}, czy wyłącznie Twoje najmniej lubiane?
+P | {gracz}, gdybyś musiał oddać {cel} swój telefon na 24 godziny albo swoje konto bankowe na godzinę – co jest bezpieczniejsze?
+P | Kto z nas dwojga prędzej wdałby się w dyskusję z obcą osobą na ulicy lub w autobusie?
+P | {gracz}, gdybyśmy mieli stworzyć kapsułę czasu do otwarcia za 20 lat, jaką jedną rzecz wrzuciłbyś tam od siebie?
+P | {gracz}, gdyby {cel} zamienił się na dzień w zwierzę, jakie zwierzę najbardziej pasuje do jego charakteru?
+P | Kto z nas dwojga dłużej potrafi przeglądać telefon przed snem, obiecując sobie „jeszcze tylko 5 minut”?
+P | {gracz}, gdybyś mógł przeżyć jedno wydarzenie z przeszłości {cel} jego oczami, co byś wybrał?
+P | {gracz}, wolałbyś mieć absolutną gwarancję, że zawsze będziecie mieszkać w tym samym mieście, czy że zawsze będziecie bogaci, ale na różnych kontynentach?
+P | {gracz}, gdyby ta gra miała wyłonić ostatecznego lidera naszego duetu, dlaczego to właśnie Ty powinieneś nim zostać?
+P | {gracz}, jaki jest Twój najbardziej dziwaczny nawyk, kiedy jesteś sam w domu, o którym {cel} jeszcze nie ma pojęcia?
+P | {gracz}, czy jest jakaś rzecz, którą zrobiłeś w ostatnim miesiącu i pomyślałeś: „oby {cel} się o tym nie dowiedział”?
+P | {gracz}, jaka jest najbardziej żenująca rzecz, jaką ostatnio wpisałeś w wyszukiwarkę Google lub YouTube?
+P | {gracz}, czy kiedykolwiek sprawdzałeś czat z {cel} od samego początku, żeby poczytać stare wiadomości?
+P | {gracz}, jaki jest Twój największy wstydliwy guilty pleasure (piosenka, serial, jedzenie), o którym mało kto wie?
+P | {gracz}, czy zdarzyło Ci się kiedyś udawać, że śpisz albo że nie masz zasięgu, żeby po prostu pobyć samemu?
+P | {gracz}, jaka była najbardziej niezręczna sytuacja w Twoim życiu uczuciowym lub towarzyskim, o której jeszcze nie opowiadałeś {cel}?
+P | {gracz}, czy masz w telefonie jakieś zrzuty ekranu wiadomości od {cel}, które zachowałeś na pamiątkę albo jako „haka”?
+P | {gracz}, co było największą głupotą, jaką zrobiłeś w życiu, i do dziś dziwisz się, że uszło Ci to na sucho?
+P | {gracz}, czy kiedykolwiek śniło Ci się coś kompletnie dziwnego albo dwuznacznego z udziałem {cel}?
+P | {gracz}, jaki jest najbardziej absurdalny powód, dla którego kiedyś płakałeś lub byłeś wściekły?
+P | {gracz}, czy zdarzyło Ci się kiedyś skasować wiadomość pisaną do {cel} w ostatniej sekundzie, bo była zbyt szczera?
+P | {gracz}, co z Twojej galerii zdjęć w telefonie wywołałoby największe zdziwienie u {cel}?
+P | {gracz}, czy kiedykolwiek stalkowałeś w sieci osobę, której nie lubisz, tylko po to, żeby się podenerwować?
+P | {gracz}, jaki był Twój najgorszy pomysł na prezent, fryzurę albo stylówkę, którego dziś się wstydzisz?
+P | {gracz}, czy zdarzyło Ci się kiedyś obgadywać z {cel} kogoś, kto stał dosłownie dwa metry dalej?
+P | {gracz}, jaka jest najbardziej dziecinna rzecz, którą wciąż uwielbiasz robić?
+P | {gracz}, czy kiedykolwiek zmyśliłeś drobną historię tylko po to, żeby rozmowa z {cel} była ciekawsza?
+P | {gracz}, o jakiej jednej osobie ze swojej przeszłości najrzadziej wspominasz, bo wciąż budzi w Tobie dziwne emocje?
+P | {gracz}, czy kiedykolwiek podsłuchałeś rozmowę o sobie i co dokładnie wtedy usłyszałeś?
+P | {gracz}, jaki jest Twój najbardziej irytujący nawyk przy jedzeniu albo piciu, z którego sam zdajesz sobie sprawę?
+P | {gracz}, czy masz jakąś tajną notatkę w telefonie, której absolutnie nikomu byś nie przeczytał?
+P | {gracz}, co było najbardziej impulsywnym zakupem w Twoim życiu, którego wstydziłeś się przed innymi?
+P | {gracz}, czy zdarzyło Ci się kiedyś zepsuć coś u {cel} albo w jego obecności i udać, że to nie Twoja wina?
+P | {gracz}, jaka jest najbardziej kontrowersyjna opinia, jaką masz, ale rzadko mówisz ją głośno?
+P | {gracz}, czy kiedykolwiek porównywałeś siebie do {cel} i czułeś lekki kompleks na jakimś punkcie?
+P | {gracz}, jaką jedną rzecz chciałbyś, żeby {cel} o Tobie wiedział, ale jakoś nigdy nie było okazji powiedzieć?
+P | {gracz}, czy zdarzyło Ci się kiedyś wyciszyć powiadomienia od {cel} na kilka godzin, bo potrzebowałeś świętego spokoju?
+P | {gracz}, jaki był najbardziej krępujący moment, kiedy ktoś przyłapał Cię na śpiewaniu, tańczeniu albo gadaniu do siebie?
+P | {gracz}, co najbardziej potrafi Cię wyprowadzić z równowagi w ułamku sekundy?
+P | {gracz}, czy kiedykolwiek przeczytałeś cudzą wiadomość na ekranie telefonu {cel} przez ramię?
+P | {gracz}, jaki jest Twój najbardziej niezdrowy nawyk, z którym próbujesz walczyć, ale średnio Ci wychodzi?
+P | {gracz}, czy miałeś kiedyś takie zauroczenie kimś kompletnie nieosiągalnym lub dziwnym, że dziś pękasz ze śmiechu?
+P | {gracz}, jaka plotka na Twój własny temat najbardziej Cię kiedyś rozbawiła albo wkurzyła?
+P | {gracz}, czy kiedykolwiek uciekłeś z jakiegoś spotkania lub lekcji, wymyślając totalnie absurdalną historię?
+P | {gracz}, jakie jest jedno kłamstwo, które powtarzasz ludziom automatycznie (np. „już prawie jestem”)?
+P | {gracz}, czy zdarzyło Ci się kiedyś polubić przez przypadek stare zdjęcie kogoś, kogo wcale nie miałeś sprawdzać?
+P | {gracz}, co było najbardziej bezczelną rzeczą, jaką kiedykolwiek powiedziałeś komuś prosto w twarz?
+P | {gracz}, czy istnieje jakiś zapach, dźwięk albo faktura, która doprowadza Cię do absolutnego szału?
+P | {gracz}, jaką jedną tajemnicę z dzieciństwa możesz zdradzić {cel} właśnie w tej sekundzie?
+P | {gracz}, czy kiedykolwiek udawałeś przed {cel}, że pamiętasz coś, o czym mówi, chociaż nie miałeś pojęcia, o co chodzi?
+P | {gracz}, jaka aplikacja w Twoim telefonie zabiera Ci stanowczo za dużo życia i wstydzisz się jej wyniku?
+P | {gracz}, czy zdarzyło Ci się kiedyś zjeść w tajemnicy przekąskę, która należała do kogoś innego?
+P | {gracz}, jaki był najdziwniejszy sen, jaki kiedykolwiek Ci się przyśnił i pamiętasz go do dzisiaj?
+P | {gracz}, czy kiedykolwiek wystawiłeś kogoś do wiatru i czujesz wyrzuty sumienia do dziś?
+P | {gracz}, co w wyglądzie lub stylu {cel} podoba Ci się najbardziej, nawet jeśli rzadko to komentujesz?
+P | {gracz}, czy jest jakiś film, piosenka albo gra, którą udawałeś, że znasz, żeby nie wyjść na dziwaka?
+P | {gracz}, jak szybko potrafisz zaufać nowej osobie i jak szybko potrafisz ją kompletnie skreślić?
+P | {gracz}, co jest jedną rzeczą, której {cel} na sto procent o Tobie nie zgadnie, nawet gdyby miał pięć prób?
+P | {gracz}, gdybyś musiał w tej chwili wyznać jedną szczerą rzecz bez żadnego filtra, co powiesz {cel}?
+W | [30s] {gracz}, wymień jak najszybciej pięć ulubionych rzeczy {cel} (jedzenie, kolor, piosenka, film, zajęcie) – {cel} weryfikuje każdą odpowiedź.
+W | {gracz}, zamknij oczy i opisz z pamięci dokładny ubiór {cel} od stóp do głów, włącznie z kolorem skarpetek lub butów.
+W | [20s] {gracz}, zgadnij, jaka była pierwsza aplikacja, którą {cel} dzisiaj otworzył po przebudzeniu, oraz jaką ma obecnie tapetę na telefonie.
+W | {gracz}, napiszcie oboje w tajemnicy na kartce lub w telefonie odpowiedź na pytanie: „Gdzie najchętniej pojechalibyśmy na wakacje?” i pokażcie na trzy-cztery.
+W | [30s] {gracz}, opowiedz w trzech zdaniach historię z życia {cel} dokładnie tak, jak on zawsze ją opowiada, z jego ulubionymi słówkami.
+W | {gracz}, spróbuj bezbłędnie podać datę urodzin, drugie imię (jeśli ma) oraz ulubione zamówienie z fast foodu {cel}.
+W | [15s] {gracz}, na „trzy-cztery” powiedzcie razem z {cel} pierwsze słowo, które przychodzi Wam na myśl na hasło „idealny wieczór” – sprawdzamy telepatię.
+W | {gracz}, zgadnij, czego {cel} najbardziej nie cierpi jeść oraz jakiej piosenki nie może słuchać bez przewracania oczami.
+W | [30s] {gracz}, wymień trzy nawyki {cel}, które robi nieświadomie, kiedy jest zestresowany albo skupiony.
+W | {gracz}, napisz w tajemnicy, jaką ocenę w skali 1–10 dałbyś sobie z wiedzy o {cel}, a potem {cel} zadaje Ci trzy trudne pytania weryfikacyjne.
+W | [20s] {gracz}, spróbuj wyrecytować z pamięci numer telefonu {cel} lub jego dokładną nazwę użytkownika na Instagramie/Discordzie.
+W | {gracz}, wskaż dokładnie trzy rzeczy w tym pokoju, które według Ciebie najbardziej pasują do stylu lub charakteru {cel}.
+W | [15s] {gracz}, zróbcie test synchroniczności: na trzy-cztery wybierzcie razem liczbę od 1 do 10 – macie trzy próby, żeby trafić tę samą.
+W | {gracz}, zgadnij, jaki był największy dziecięcy strach {cel} oraz kim chciał zostać, jak dorośnie.
+W | [30s] {gracz}, ułóż w głowie i podaj na głos top 3 rzeczy, które natychmiast poprawiają humor {cel}.
+W | {gracz}, bez patrzenia w telefon zgadnij, ile procent baterii ma w tej chwili telefon {cel} – dopuszczalny margines błędu to 10%.
+W | [20s] {gracz}, na trzy-cztery powiedzcie razem ulubioną porę roku, ulubiony napój i ulubioną porę dnia {cel}.
+W | {gracz}, opisz z pamięci pokój lub ulubione miejsce w domu {cel}, wymieniając minimum pięć konkretnych przedmiotów.
+W | [30s] {gracz}, zgadnij, co {cel} robi jako pierwsze, kiedy wraca zmęczony do domu, oraz jak śpi (na brzuchu, boku czy plecach).
+W | {gracz}, spróbuj przewidzieć, jak {cel} odpowie na pytanie „Kawa, herbata czy energetyk?” oraz „Góry czy morze?”, zanim on się odezwie.
+W | [20s] {gracz}, wymień trzy filmy, seriale lub gry, które {cel} poleca absolutnie każdemu.
+W | {gracz}, zgadnij, którą ze swoich wad {cel} uważa za najbardziej uciążliwą – potem {cel} potwierdza lub prostuje.
+W | [30s] {gracz}, powiedz na głos, jaką jedną rzecz {cel} zawsze zabiera ze sobą, wychodząc z domu, oprócz telefonu, kluczy i portfela.
+W | {gracz}, napiszcie równocześnie na telefonach jedną rzecz, za którą najbardziej siebie cenicie, i zamieńcie się ekranami.
+W | [15s] {gracz}, zróbcie test skojarzeń: {cel} rzuca 5 losowych słów, a Ty musisz w ułamku sekundy odpowiedzieć dokładnie tak, jak odpowiedziałby {cel}.
+W | {gracz}, zgadnij, kto jest obecnie ostatnią osobą (poza Tobą), z którą {cel} pisał na komunikatorze.
+W | [30s] {gracz}, wymień pięć rzeczy, które gwarantują, że {cel} natychmiast się wkurzy albo zirytuje.
+W | {gracz}, spróbuj bez zaglądania opisać dokładny kolor oczu {cel} oraz wskazać, czy ma jakieś charakterystyczne znamiona lub blizny na twarzy/dłoniach.
+W | [20s] {gracz}, zgadnij, jakiego wykonawcy muzycznego {cel} słuchał najczęściej w tym tygodniu.
+W | {gracz}, dokończ trzy zdania zaczęte przez {cel} tak, żeby trafić w to, co dokładnie miał na myśli.
+W | [30s] {gracz}, powiedz z pamięci, o której godzinie {cel} najczęściej chodzi spać i ile budzików potrzebuje rano, żeby wstać.
+W | {gracz}, zgadnij, jaki prezent sprawiłby {cel} dziś największą radość, gdyby nie było żadnego limitu budżetu.
+W | [20s] {gracz}, na trzy-cztery pokażcie palcami na osobę z Waszej dwójki, która: częściej ma rację, głośniej się śmieje i gorzej znosi głód.
+W | {gracz}, zgadnij, jaki jest ulubiony zapach, pora dnia i sposób spędzania wolnej niedzieli {cel}.
+W | [30s] {gracz}, wymień trzy cele lub marzenia, o których {cel} mówił Ci w ciągu ostatniego roku.
+W | {gracz}, bez pytania zgadnij, jaki jest obecny rozmiar buta {cel} oraz jaki jest jego dokładny wzrost.
+W | [20s] {gracz}, odgadnij, którą z dwóch opcji wybierze {cel}: „zawsze za zimno czy zawsze za gorąco”, „słodkie czy słone”, „psy czy koty”.
+W | {gracz}, opisz w czterech zdaniach, jak wyglądałby idealny weekend zaplanowany od A do Z przez {cel}.
+W | [30s] {gracz}, zgadnij, jaką jedną umiejętność {cel} chciałby posiąść z dnia na dzień bez żadnego wysiłku.
+W | {gracz}, powiedz na głos, z kim z Waszych wspólnych znajomych lub rodziny {cel} dogaduje się najlepiej, a z kim najtrudniej.
+W | [15s] {gracz}, zróbcie błyskawiczny quiz „Prawda czy fałsz”: {cel} mówi o sobie trzy fakty (jeden zmyślony), a Ty musisz bezbłędnie wskazać kłamstwo.
+W | {gracz}, zgadnij, jak {cel} ma Cię zapisanego w swoich kontaktach w telefonie – a potem sprawdźcie to na ekranie.
+W | [30s] {gracz}, wymień trzy słowa albo powiedzonka, których {cel} nadużywa w rozmowach i na czacie.
+W | {gracz}, zgadnij, jaka była najgorsza ocena lub największa szkolna wpadka {cel}.
+W | [20s] {gracz}, na trzy-cztery powiedzcie jednocześnie ulubione wspólne jedzenie, które zamawiacie lub jecie razem.
+W | {gracz}, zgadnij, jaką rzecz z dzieciństwa {cel} do dziś trzyma w domu z sentymentu.
+W | [30s] {gracz}, wymień trzy sytuacje, w których {cel} zawsze reaguje śmiechem, nawet jeśli nie powinien.
+W | {gracz}, zgadnij, czy {cel} woli planować wszystko z wyprzedzeniem, czy totalnie iść na żywioł, i podaj konkretny dowód z Waszego życia.
+W | [20s] {gracz}, spróbuj przewidzieć dokładną reakcję {cel}, gdyby teraz wygrał 1000 złotych w zdrapce.
+W | {gracz}, wystaw {cel} szczerą „kartę postaci” – podaj jego największy atut, słaby punkt i jedną rzecz, bez której nie funkcjonuje.
+W | [30s] {gracz}, patrz prosto w oczy {cel} w kompletnej ciszy – bez śmiechu, bez odwracania wzroku i bez komentowania.
+W | [20s] {gracz}, przytul mocno {cel} i nie puszczaj, dopóki stoper nie dobiegnie do zera – im bardziej niezręcznie na początku, tym lepiej na końcu.
+W | [30s] {gracz}, zrób {cel} solidny, rozluźniający masaż karku i ramion, starając się trafić w najbardziej spięte punkty.
+W | {gracz}, usiądź z {cel} plecami do pleców na podłodze, splećcie ramiona i spróbujcie wspólnie wstać bez podpierania się rękami.
+W | [20s] {gracz}, przytknij swoje czoło do czoła {cel}, zamknij oczy i postaraj się zsynchronizować z nim spokojny oddech.
+W | {gracz}, zamknij oczy i zrób test zaufania – pozwól, żeby {cel} poprowadził Cię za rękę po pokoju między przeszkodami.
+W | [30s] {gracz}, zatańcz z {cel} powolnego, przesadnie poważnego walca po pokoju bez żadnej muzyki w tle.
+W | {gracz}, złap {cel} za obie dłonie i przez 15 sekund mów mu na zmianę po jednym szczerym powodzie, dla którego cieszysz się, że go masz.
+W | [20s] {gracz}, zagraj z {cel} w lustro: {cel} wykonuje powolne ruchy rękami i mimiką, a Ty musisz je idealnie skopiować w czasie rzeczywistym.
+W | {gracz}, oprzyj głowę na ramieniu {cel} i siedź tak spokojnie przez dwie kolejne karty, jakby nic się nie działo.
+W | [30s] {gracz}, z zamkniętymi oczami rozpoznaj wyłącznie dotykiem dłoni trzy różne przedmioty, które {cel} kolejno włoży Ci w ręce.
+W | {gracz}, trzymaj {cel} za mały palec (jak przy obietnicy) przez całą kolejną rundę – jeśli puścisz, {cel} wymyśla Ci małe zadanie.
+W | [20s] {gracz}, połóż swoją dłoń płasko na dłoni {cel} i spróbuj wyczuć jego tętno albo ciepło, patrząc mu prosto w oczy.
+W | {gracz}, wymyślcie i przećwiczcie na poczekaniu Wasz własny, skomplikowany, 5-elementowy sekretny uścisk dłoni (handshake).
+W | [30s] {gracz}, pozwól {cel} zawiązać Ci oczy – {cel} napisze palcem na Twoich plecach krótkie słowo, a Ty musisz je odgadnąć.
+W | {gracz}, zamień się z {cel} bluzą, swetrem albo innym elementem wierzchnim i noś go przez najbliższe pięć kart.
+W | [20s] {gracz}, usiądźcie tak blisko, żeby stykały się Wasze ramiona, i spróbujcie nie parsknąć śmiechem, robiąc sobie nawzajem głupie miny.
+W | {gracz}, zrób {cel} masaż dłoni i palców przez 20 sekund, traktując go jak gościa w luksusowym spa.
+W | [30s] {gracz}, spróbuj podnieść {cel} (albo wziąć na barana) na 5 sekund – jeśli różnica wagi na to nie pozwala, zróbcie wspólną figurę akrobatyczną na podłodze.
+W | {gracz}, pozwól {cel} ułożyć Twoje włosy w najzabawniejszą fryzurę świata i nie poprawiaj jej przez trzy kolejne karty.
+W | [20s] {gracz}, zróbcie pojedynek na kciuki (thumb war) najpierw prawą, a potem lewą ręką – przegrany robi 10 przysiadów.
+W | {gracz}, pozwól {cel} narysować długopisem lub zmywalnym pisakiem mały symbol Waszej relacji na Twojej dłoni lub nadgarstku.
+W | [30s] {gracz}, usiądź naprzeciwko {cel} i na zmianę mówcie po jednym słowie, układając wspólną historię bez zatrzymywania się na dłużej niż sekundę.
+W | {gracz}, nakarm {cel} wybraną przekąską lub podaj mu łyk napoju tak, żeby nie musiał używać własnych rąk.
+W | [20s] {gracz}, przytul {cel} od tyłu i kiwajcie się razem na boki w ciszy, próbując zgadnąć, jaką melodię drugie nuci w głowie.
+W | {gracz}, zawiąż sobie oczy i spróbuj rozpoznać, którą z trzech rzeczy z pokoju lub kuchni {cel} podsuwa Ci pod nos do powąchania.
+W | [30s] {gracz}, stańcie naprzeciwko siebie i zróbcie razem 10 zsynchronizowanych przysiadów, trzymając się za obie ręce.
+W | {gracz}, połóż dłonie na ramionach {cel}, spójrz mu głęboko w oczy i wygłoś śmiertelnie poważną przysięgę lojalności.
+W | [20s] {gracz}, spróbujcie razem przejść z jednego końca pokoju na drugi, trzymając między swoimi czołami lub ramionami poduszkę albo kartkę papieru tak, żeby nie spadła.
+W | {gracz}, przybij z {cel} dziesięć różnych piątek w dziesięciu różnych stylach (np. z wyskokiem, w zwolnionym tempie, za plecami).
+W | [30s] {gracz}, połóżcie się obok siebie na podłodze lub łóżku i przez pół minuty patrzcie w sufit, mówiąc głośno pierwszą myśl, jaka wpadnie Wam do głowy.
+W | {gracz}, pozwól {cel} wybrać jedną wygodną pozycję, w której macie siedzieć obok siebie przez najbliższe trzy tury.
+W | [20s] {gracz}, zróbcie test zaufania z upadkiem do tyłu: stań tyłem do {cel} z rękami na krzyż i daj się pewnie złapać.
+W | {gracz}, spróbuj rozśmieszyć {cel} w ciągu 20 sekund bez dotykania go i bez mówienia ani jednego słowa – liczy się tylko mimika i gesty.
+W | [30s] {gracz}, zatańczcie razem do pierwszej losowej piosenki z playlisty, traktując ten pokój jak parkiet na największym koncercie.
+W | {gracz}, pozwól {cel} zawiązać Ci sznurówki (albo poprawić kołnierz/kaptur) jedną ręką, bez żadnej Twojej pomocy.
+W | [20s] {gracz}, połóżcie obie dłonie płasko na stole i zagrajcie w refleks – kto szybciej klepnie dłoń drugiego przed jej cofnięciem.
+W | {gracz}, szepnij {cel} prosto do ucha jedną bardzo ważną rzecz, za którą go szanujesz, tak żeby sam dźwięk miał wagę.
+W | [30s] {gracz}, usiądźcie na jednym krześle albo ściśnijcie się na jednym końcu kanapy i wytrzymajcie tak bez zsuwania się przez cały czas na stoperze.
+W | {gracz}, zrób {cel} krótkie rozciąganie pleców lub ramion, delikatnie pomagając mu się rozluźnić.
+W | [20s] {gracz}, przytknijcie nos do nosa (pocałunek eskimoski) i spróbujcie wytrzymać bez śmiechu aż do końca odliczania.
+W | {gracz}, zamknij oczy i spróbuj bez podglądania trafić palcem wskazującym dokładnie w czubek nosa {cel}.
+W | [30s] {gracz}, zróbcie wspólną „rzeźbę”: macie 30 sekund, żeby wymyślić i zastygnąć w najbardziej epickiej pozie z plakatu filmowego.
+W | {gracz}, oddaj {cel} swoją rękę – przez dwie następne karty to on decyduje, co ta ręka trzyma albo gdzie leży.
+W | [20s] {gracz}, zbliżcie się i przez 20 sekund rozmawiajcie ze sobą wyłącznie szeptem, jakbyście zdradzali najpilniej strzeżony sekret państwowy.
+W | {gracz}, spróbuj odgadnąć z zamkniętymi oczami, który z pięciu palców {cel} właśnie dotykasz.
+W | [30s] {gracz}, wykonajcie razem zsynchronizowany układ taneczny z trzech wymyślonych na poczekaniu kroków.
+W | {gracz}, oprzyj swoje plecy o plecy {cel} i odpowiadajcie na dwa kolejne pytania bez oglądania się na siebie.
+W | [20s] {gracz}, zróbcie wyścig w jak najdłuższym utrzymaniu kontaktu wzrokowego bez mrugania – przegrany mówi wygranemu trzy komplementy.
+W | {gracz}, przybij z {cel} żółwika, przytul go mocno i powiedz mu jedno zdanie, które chciałbyś, żeby zapamiętał z tego wieczoru.
+W | {gracz}, pokaż {cel} pięć ostatnich zdjęć w swojej galerii bez przewijania i opowiedz kontekst każdego z nich.
+W | {gracz}, otwórz swoje notatki w telefonie i przeczytaj {cel} na głos ostatnią zapisaną notatkę (chyba że to hasła do banku – wtedy przedostatnią).
+W | {gracz}, zróbcie sobie teraz najbardziej nieudane, podwójne selfie z absurdalnymi minami i ustaw je na 15 minut jako tapetę blokady.
+W | {gracz}, oddaj odblokowany telefon {cel} na 20 sekund – może wpisać jedną dowolną literę w pasku wyszukiwania w Google i zobaczyć podpowiedzi z historii.
+W | {gracz}, pokaż {cel} swoje statystyki czasu przed ekranem z ostatniego tygodnia i wspólnie pośmiejcie się z aplikacji numer jeden.
+W | {gracz}, przewiń Wasz wspólny czat losowo bardzo daleko w górę, zatrzymaj palec w ciemno i przeczytaj na głos pięć wiadomości z tamtego dnia.
+W | {gracz}, pokaż {cel} najstarsze wspólne zdjęcie, jakie masz zapisane w swoim telefonie.
+W | {gracz}, pozwól {cel} wybrać jedno zdjęcie z Twojej galerii, które opiszesz w trzech zdaniach jak przewodnik w muzeum.
+W | {gracz}, pokaż {cel} swoje ostatnie pięć wyszukiwań na YouTube albo TikToku i wytłumacz się z każdego z nich.
+W | {gracz}, otwórz swój folder „Ulubione” w galerii i pokaż {cel} trzy losowe zdjęcia z samego dołu listy.
+W | {gracz}, pozwól {cel} zmienić Twoją ksywkę na Waszym wspólnym czacie (np. Messenger/WhatsApp) i zostaw ją tak na 48 godzin.
+W | {gracz}, nagrajcie razem 10-sekundowe wideo-wiadomość dla samych siebie z przyszłości (do obejrzenia za dokładnie rok) i zapisz je w galerii.
+W | {gracz}, pokaż {cel} swój ostatni zapisany mem lub filmik, który wysłałeś komukolwiek w tym tygodniu.
+W | {gracz}, otwórz aplikację muzyczną i pokaż {cel} pierwszą piosenkę z listy „Ostatnio słuchane”, po czym wspólnie posłuchajcie jej refrenu.
+W | {gracz}, wyślij na głosówkę do {cel} (mimo że siedzi obok) 10-sekundową, absurdalną reklamę Waszej dwójki, żeby została na pamiątkę w czacie.
+W | {gracz}, pokaż {cel} swoją listę alarmów i nazwy budzików, które masz ustawione w telefonie.
+W | {gracz}, pozwól {cel} zrobić Ci teraz jedno totalnie przypadkowe zdjęcie z zaskoczenia i wyślij je sobie nawzajem na pamiątkę.
+W | {gracz}, otwórz swój koszyk w ulubionym sklepie internetowym albo listę obserwowanych rzeczy i pokaż {cel}, na co ostatnio chorujesz.
+W | {gracz}, wyszukaj w Waszym czacie słowo „przepraszam” albo „kocham” lub „pomocy” i przeczytaj najśmieszniejszy trafiony fragment.
+W | {gracz}, pokaż {cel} najbardziej wstydliwy lub bezsensowny zrzut ekranu, jaki obecnie zajmuje pamięć w Twoim telefonie.
+W | {gracz}, pozwól {cel} ustawić Wam nowy wspólny motyw lub domyślną emotkę w Waszej rozmowie na komunikatorze.
+W | {gracz}, zadzwońcie razem na głośnomówiącym do wspólnego znajomego i przez 15 sekund mówcie na zmianę po jednym słowie, układając jedno zdanie.
+W | {gracz}, pokaż {cel} swoje zdjęcie sprzed minimum czterech lat, którego nie wrzuciłbyś dziś do sieci.
+W | {gracz}, pozwól {cel} sprawdzić, jaką piosenkę masz ustawioną jako dzwonek, i wspólnie wybierzcie nową (albo najbardziej komiczną) na ten wieczór.
+W | {gracz}, otwórz w galerii wyszukiwarkę i wpisz imię {cel} albo słowo „jedzenie” – pokaż, ile zdjęć wyskoczyło i wybierz najdziwniejsze.
+W | {gracz}, wyślij do wybranego wspólnego znajomego zdjęcie samych Waszych butów lub dłoni z podpisem „Zaczynamy tajną misję”.
+W | {gracz}, pokaż {cel} ostatnie trzy rzeczy, które polubiłeś na Instagramie, TikToku albo X.
+W | {gracz}, zróbcie sobie wspólną sesję 3 szybkich zdjęć: „poważni biznesmeni”, „totalny chaos” i „okładka albumu muzycznego”.
+W | {gracz}, pozwól {cel} na 15 sekund przejrzeć Twoje ostatnio używane emotki na klawiaturze i odgadnąć, jaki miałeś ostatnio humor.
+W | {gracz}, puść {cel} na głośniku najbardziej losową wiadomość głosową z Waszego starego czatu.
+W | {gracz}, pokaż {cel} listę ostatnich pięciu filmów lub seriali, które obejrzałeś lub przerwałeś w połowie.
+W | {gracz}, ustaw w swoim telefonie przypomnienie na dokładnie za miesiąc o treści wymyślonej przez {cel}.
+W | {gracz}, otwórz swoją mapę lub historię miejsc i pokaż {cel} ostatnie ciekawe miejsce, w którym byłeś bez niego.
+W | {gracz}, pozwól {cel} napisać krótką, tajemniczą notatkę w Twoim telefonie, którą wolno Ci przeczytać dopiero jutro rano.
+W | {gracz}, sprawdź głośno w swojej galerii, które zdjęcie ma najgorszy kadr w tym miesiącu, i pokaż je {cel}.
+W | {gracz}, otwórz swój kalendarz i wspólnie z {cel} wpiszcie jedną konkretną datę na Wasze następne wspólne wyjście lub atrakcję.
+W | {gracz}, pokaż {cel} pierwszą osobę na swojej liście kontaktów (alfabetycznie) oraz ostatnią, i opowiedz, kim są.
+W | {gracz}, nagrajcie razem 5-sekundowy filmik w zwolnionym tempie (slow-mo), na którym robicie najbardziej dramatyczny obrót głową.
+W | {gracz}, pokaż {cel} listę aplikacji na ostatnim ekranie swojego telefonu – tych, o których nawet zapomniałeś, że je masz.
+W | {gracz}, wyszukaj w Google swoje imię z dopiskiem „mem” i pokaż {cel} pierwszy wynik, który wyskoczy.
+W | {gracz}, pozwól {cel} dodać trzy dowolne, absolutnie losowe piosenki do Twojej głównej playlisty na tydzień.
+W | {gracz}, pokaż {cel} swoje ostatnie zamówienie z jedzenia na dowóz albo ostatni paragon, jaki pamiętasz.
+W | {gracz}, napiszcie wspólnie jedną absurdalną wiadomość na czacie z samych emotek i spróbujcie ją nawzajem przetłumaczyć.
+W | {gracz}, otwórz aparat i nagraj 10-sekundową recenzję dzisiejszego dnia w stylu vlogera, z {cel} w roli współprowadzącego.
+W | {gracz}, pokaż {cel} tapetę, którą miałeś wcześniej (lub wybierz z galerii zdjęcie, które idealnie nadawałoby się na Waszą wspólną tapetę).
+W | {gracz}, wejdź w statystyki kroków w telefonie z ostatnich 7 dni i sprawdźcie, kto z Was dwojga był bardziej aktywny.
+W | {gracz}, wyślij {cel} na czacie jedno zdjęcie z Twojej galerii, którego jeszcze nigdy mu nie wysyłałeś, a zawsze chciałeś.
+W | {gracz}, pozwól {cel} wybrać losowy kontakt z Twojego telefonu (tylko z bliskich znajomych), a Ty opowiesz pierwszą śmieszną historię z tą osobą.
+W | {gracz}, posłuchajcie wspólnie przez 20 sekund piosenki, którą ostatnio najczęściej puszczałeś, kiedy byłeś sam.
+W | {gracz}, zróbcie teraz wspólne zdjęcie w lustrze albo z samowyzwalacza, które będzie oficjalną pamiątką tej rozgrywki.
+W | [30s] {gracz}, zamień się w {cel} – naśladuj jego głos, postawę, sposób siedzenia i najczęstsze teksty, podczas gdy on ocenia trafność.
+W | [20s] {gracz}, wygłoś płomienne, oscarowe przemówienie dziękczynne, w którym za cały swój życiowy sukces dziękujesz wyłącznie {cel}.
+W | [30s] {gracz}, odegraj z {cel} scenę przypadkowego spotkania w sklepie po 20 latach rozłąki, kiedy oboje udajecie milionerów.
+W | {gracz}, przez dwie kolejne karty mów do {cel} wyłącznie jak średniowieczny rycerz lub dworzanin zwracający się do króla.
+W | [25s] {gracz}, włącz rolę surowego krytyka filmowego i zrecenzuj dzisiejszy strój oraz fryzurę {cel} w najbardziej elegancki sposób.
+W | {gracz}, wymyśl na poczekaniu cztery wersy piosenki (albo krótkiego rapu) o Waszej relacji i zaśpiewaj je {cel} z pełną powagą.
+W | [30s] {gracz}, odegrajcie wspólnie z {cel} scenę rozmowy o pracę, w której Ty ubiegasz się o posadę „najlepszego towarzysza życia”.
+W | {gracz}, przez trzy następne karty musisz zaczynać każde swoje zdanie od słów „Jak słusznie zauważył mój genialny towarzysz...”.
+W | [20s] {gracz}, opowiedz {cel} najbardziej nudną rzecz, jaką dziś robiłeś, ale głosem lektora ze zwiastuna hollywoodzkiego thrillera.
+W | {gracz}, wciel się w wróżbitę i wywróż z linii papilarnych na dłoni {cel} jego najbardziej absurdalną przyszłość za pięć lat.
+W | [30s] {gracz}, odegraj z {cel} dramatyczną kłótnię z telenoweli o to, kto zjadł ostatni kawałek pizzy – z pełną gestykulacją.
+W | {gracz}, zrób {cel} profesjonalny, 20-sekundowy „roast” z przymrużeniem oka, a potem od razu zrekompensuj go jednym szczerym komplementem.
+W | [20s] {gracz}, udawaj, że jesteś komentatorem sportowym relacjonującym na żywo, jak {cel} bierze łyk napoju albo zmienia pozycję.
+W | {gracz}, przez dwie kolejne tury rozmawiaj z {cel} wyłącznie z wybranym przez niego akcentem lub tonem głosu.
+W | [30s] {gracz}, odegrajcie scenę, w której {cel} jest kosmitą pierwszy raz na Ziemi, a Ty musisz mu wytłumaczyć, czym jest telefon i po co ludzie się śmieją.
+W | {gracz}, spróbuj przekonać {cel} w 20 sekund jak najlepszy sprzedawca świata, żeby kupił od Ciebie pustą szklankę lub poduszkę za 1000 zł.
+W | [20s] {gracz}, zaśpiewaj fragment ulubionej piosenki {cel} w wersji operowej albo bardzo powolnej ballady.
+W | {gracz}, wymyśl na poczekaniu nową, oficjalną ksywkę dla {cel} na resztę tej gry i uzasadnij ją w dwóch zdaniach.
+W | [30s] {gracz}, odegraj bez użycia słów (kalambury) jakieś Wasze słynne wspólne wspomnienie – {cel} musi zgadnąć, o który dzień chodzi.
+W | {gracz}, stań na środku i wygłoś krótką, przesadnie dramatyczną mowę pożegnalną do swojej ulubionej rzeczy w pokoju.
+W | [20s] {gracz}, udawaj, że prowadzisz wywiad na czerwonym dywanie z wielką gwiazdą światowego formatu, którą jest dzisiaj {cel}.
+W | {gracz}, opowiedz {cel} krótką bajkę na dobranoc wymyśloną na poczekaniu, w której głównymi bohaterami jesteście Wy dwoje jako zwierzęta.
+W | [30s] {gracz}, odegraj z {cel} scenę z filmu akcji: rozbrajacie wspólnie tykającą bombę, ale macie tylko dwie sprzeczne instrukcje.
+W | {gracz}, przez dwie kolejne karty nie wolno Ci używać słów „tak”, „nie” ani „no” – za każdą wpadkę robisz śmieszną minę wybraną przez {cel}.
+W | [20s] {gracz}, przeczytaj etykietę najbliższego przedmiotu albo losowy akapit z internetu tak, jakby to był najbardziej wzruszający list miłosny/przyjacielski.
+W | {gracz}, wciel się w trenera personalnego i przez 20 sekund krzycz do {cel} najbardziej absurdalne hasła motywacyjne.
+W | [30s] {gracz}, odegrajcie razem scenę z horroru, w której słyszycie dziwny dźwięk w pokoju obok i kłócicie się, kto ma pójść sprawdzić.
+W | {gracz}, powiedz {cel} trzy absolutnie zmyślone, absurdalne fakty o swojej rodzinie lub przeszłości z całkowicie kamienną twarzą – sprawdź, czy uwierzy.
+W | [20s] {gracz}, zrób pokaz tego, jak według Ciebie {cel} zachowuje się, kiedy spóźnia się rano i szuka kluczy po całym mieszkaniu.
+W | {gracz}, przez jedną pełną rundę kończ każde swoje zdanie słowami „...i tego właśnie nauczył mnie {cel}”.
+W | [30s] {gracz}, wciel się w psychologa i przeprowadź z {cel} błyskawiczną sesję analizy jego najbardziej dziwacznego nawyku.
+W | {gracz}, wymyśl z {cel} w 20 sekund tytuł, refren i okładkę Waszego wspólnego debiutanckiego singla muzycznego.
+W | [20s] {gracz}, udawaj spikera telewizyjnego ogłaszającego pilny komunikat o tym, że {cel} właśnie został ogłoszony najfajniejszą osobą w mieście.
+W | {gracz}, spróbuj odpowiedzieć na kolejne pytanie {cel}, mówiąc wyłącznie w rymach przez minimum cztery zdania.
+W | [30s] {gracz}, odegrajcie wspólnie niemą scenkę w restauracji, w której jedzenie jest obrzydliwe, ale nie chcecie urazić kucharza.
+W | {gracz}, przyjmij pozę filozofa i wygłoś w 15 sekund głęboką, ale kompletnie bezsensowną mądrość życiową dla {cel}.
+W | [20s] {gracz}, udawaj przez 20 sekund, że grawitacja w pokoju zniknęła i próbujesz podać {cel} szklankę w kosmosie.
+W | {gracz}, opowiedz w trzech zdaniach, jak wyglądałby dzień z życia {cel} jako superbohatera o kompletnie bezużytecznej mocy.
+W | [30s] {gracz}, odegraj z {cel} scenę kłótni dwóch sąsiadów, którzy tak naprawdę uwielbiają ze sobą plotkować.
+W | {gracz}, przez dwie kolejne karty musisz reagować na każde zdanie {cel} przesadnym zachwytem i słowami „Niesamowite, opowiedz więcej!”.
+W | [20s] {gracz}, zrób bez słów szybką imitację trzech różnych emocji wskazanych przez {cel}, a potem przejdź płynnie od płaczu do śmiechu.
+W | {gracz}, wciel się w przewodnika turystycznego i oprowadź {cel} w 20 sekund po tym pokoju, wymyślając zmyśloną historię każdego mebla.
+W | [30s] {gracz}, odegrajcie scenę, w której po raz pierwszy się poznajecie, ale tym razem w wersji z roku 1850.
+W | {gracz}, wymień jednym tchem dziesięć cech, które sprawiają, że {cel} jest świetnym człowiekiem – bez zająknięcia i bez powtórzeń.
+W | [20s] {gracz}, naśladuj sposób, w jaki {cel} śmieje się, kiedy coś jest naprawdę zabawne, a potem kiedy śmieje się tylko z grzeczności.
+W | {gracz}, wyrecytuj krótką „instrukcję obsługi” samego siebie w pięciu punktach, którą każdy powinien znać przed spotkaniem z Tobą.
+W | [30s] {gracz}, odegrajcie razem z {cel} reklamę wymyślonego na poczekaniu produktu „Spray na zły humor”.
+W | {gracz}, powiedz {cel} z pełną powagą najbardziej bezsensowną teorię spiskową, jaką potrafisz wymyślić na poczekaniu.
+W | [20s] {gracz}, zaśpiewaj pierwszą zwrotkę znanej piosenki, zastępując wszystkie słowa imieniem {cel}.
+W | {gracz}, zakończ tę serię aktorską, dając {cel} głośne brawa na stojąco za to, że wytrzymuje z Tobą na co dzień.
+W | [30s] {gracz}, zrób z {cel} pojedynek na deskę (plank) – kto dłużej utrzyma pozycję bez upadku, wygrywa prawo do wymyślenia pytania poza kartami.
+W | {gracz}, zagraj z {cel} w „papier, kamień, nożyce” do trzech wygranych – przegrany robi 15 przysiadów albo przynosi wygranemu coś do picia.
+W | [30s] {gracz}, narysuj na kartce (lub w notatniku na telefonie) portret {cel} bez odrywania palca/długopisu i bez patrzenia na kartkę.
+W | [20s] {gracz}, nabierz mały łyk wody do ust i nie połykaj jej – {cel} ma 20 sekund, żeby Cię rozśmieszyć wszelkimi sposobami.
+W | {gracz}, zrób z {cel} wyścig w staniu na jednej nodze z zamkniętymi oczami – kto pierwszy straci równowagę, przegrywa.
+W | [30s] {gracz}, spróbuj przeliterować od tyłu imię oraz ulubione miasto {cel} – za każdy błąd robisz 3 przysiady.
+W | {gracz}, zakręć się w miejscu 7 razy, a potem spróbuj w linii prostej podejść do {cel} i bezbłędnie przybić mu piątkę.
+W | [20s] {gracz}, zrób wyścig z {cel}, kto szybciej wymieni 10 słów zaczynających się na pierwszą literę imienia drugiego gracza.
+W | {gracz}, spróbuj utrzymać książkę lub poduszkę na głowie i zrobić 5 przysiadów, podczas gdy {cel} próbuje Cię rozproszyć żartami.
+W | [30s] {gracz}, zagraj z {cel} w szybkie skojarzenia bez powtórzeń i zawahania powyżej 2 sekund – pierwsza osoba, która się zatnie, przegrywa.
+W | {gracz}, weź długopis i spróbuj napisać wyraźnie swoje imię i imię {cel} używając wyłącznie słabszej, niedominującej ręki.
+W | [25s] {gracz}, zróbcie pojedynek w „krzesełku przy ścianie” (wall sit) – przegrany musi przez dwie rundy zwracać się do wygranego per „Mistrzu”.
+W | {gracz}, spróbuj podrzucić małą przekąskę (np. żelka, chrupka albo orzeszka) w powietrze i złapać ją ustami – masz 5 prób, a {cel} liczy na głos.
+W | [20s] {gracz}, rzuć {cel} wyzwanie w siłowaniu na rękę (albo na jeden palec dla równych szans) – najpierw prawa, potem lewa ręka.
+W | {gracz}, spróbuj zjeść suchego krakersa lub herbatnika i od razu zagwizdać melodię wybraną przez {cel}.
+W | [30s] {gracz}, zróbcie zawody na najbardziej kreatywny papierowy samolot – czyj poleci dalej w pokoju, ten wygrywa.
+W | {gracz}, spróbuj utrzymać długopis między górną wargą a nosem przez pełne 15 sekund bez pomocy rąk.
+W | [20s] {gracz}, zrób 15 pajacyków w tempie narzucanym przez klaskanie {cel} – im szybciej klaszcze, tym szybciej skaczesz.
+W | {gracz}, zagraj z {cel} w „kółko i krzyżyk” na kartce lub w powietrzu z pamięci – przegrany mówi jedną wstydliwą historyjkę.
+W | [30s] {gracz}, ułóż wieżę z minimum pięciu losowych, bezpiecznych przedmiotów dostępnych w zasięgu ręki, zanim skończy się czas.
+W | {gracz}, spróbuj rozwiązać prostą zagadkę matematyczną lub słowną wymyśloną na poczekaniu przez {cel}, stojąc w pozycji jaskółki na jednej nodze.
+W | [20s] {gracz}, zagrajcie w „nie mów na głos, tylko ruszaj ustami”: mówisz bezgłośnie trzy zdania, a {cel} musi je odczytać z ruchu warg.
+W | {gracz}, spróbuj trafić zwiniętą kulką papieru do kubka lub kosza ustawionego przez {cel} z odległości trzech kroków – masz trzy rzuty.
+W | [30s] {gracz}, wymieńcie na zmianę jak najwięcej marek samochodów, filmów albo krajów na literę wybraną przez {cel} – kto pierwszy się zatnie, robi 10 przysiadów.
+W | {gracz}, spróbuj zawiązać sznurówkę albo zapiąć guzik z zamkniętymi oczami w czasie krótszym niż 20 sekund.
+W | [20s] {gracz}, trzymaj obie ręce wyprostowane w bok z pełną szklanką lub butelką w jednej dłoni aż do końca odliczania.
+W | {gracz}, zrób z {cel} wyścig w jak najszybszym napisaniu w notatniku telefonu zdania „Jesteśmy najlepszym duetem świata” bez ani jednej literówki.
+W | [30s] {gracz}, spróbuj narysować z zamkniętymi oczami wymarzony dom Waszej dwójki, a {cel} ma zgadnąć, co jest na rysunku.
+W | {gracz}, połóż kostkę lodu na swoim przedramieniu i wytrzymaj 15 sekund bez drgnięcia, patrząc dumnie w oczy {cel}.
+W | [20s] {gracz}, zagraj z {cel} w błyskawiczne „20 pytań” – {cel} myśli o jednej znanej osobie, a Ty masz pół minuty szybkich pytań tak/nie, żeby zgadnąć.
+W | {gracz}, przejdź z jednego końca pokoju na drugi, stawiając stopę idealnie przed stopą (pięta do palców) z zamkniętymi oczami.
+W | [30s] {gracz}, zrób tyle pompek lub przysiadów, ile dasz radę – za każde pięć powtórzeń {cel} musi powiedzieć Ci jeden szczery komplement.
+W | {gracz}, spróbuj wyrecytować alfabet od tyłu (Z, Y, X...) najszybciej jak potrafisz – {cel} liczy Twoje potknięcia.
+W | [20s] {gracz}, zróbcie test refleksu: {cel} trzyma w górze kartkę papieru lub długopis i puszcza bez ostrzeżenia, a Ty musisz złapać w locie.
+W | {gracz}, spróbuj przejść przez pokój, trzymając między kolanami poduszkę tak, żeby nie wypadła, i wróć na miejsce.
+W | [30s] {gracz}, zagrajcie w „ostatnie słowo”: rozmawiacie o losowym temacie, ale każde nowe zdanie musi zaczynać się od ostatniego słowa poprzedniego zdania.
+W | {gracz}, spróbuj dotknąć palcami dłoni podłogi bez uginania kolan i przytrzymaj tak przez 10 sekund, podczas gdy {cel} odlicza bardzo wolno.
+W | [20s] {gracz}, zrób wyścig z {cel}, kto szybciej wypije pół szklanki wody bez używania słomki (ale bez krztuszenia się!).
+W | {gracz}, załóż na dłonie skarpetki jak rękawiczki i spróbuj w nich otworzyć butelkę albo odblokować telefon.
+W | [30s] {gracz}, zagraj z {cel} w kalambury dźwiękowe: wydajesz tylko efekty dźwiękowe wybranej sceny (np. burza, lotnisko, kuchnia), a {cel} zgaduje.
+W | {gracz}, spróbuj przejść przez pokój tyłem z zamkniętymi oczami, słuchając wyłącznie komend głosowych „lewo, prawo, stop” wydawanych przez {cel}.
+W | [20s] {gracz}, zróbcie szybki pojedynek na najdłuższy dźwięk „Aaaaaa” na jednym wydechu – kto dłużej wytrzyma, wygrywa rundę.
+W | {gracz}, spróbuj złożyć chusteczkę lub kartkę papieru w najbardziej skomplikowaną figurę, jaką pamiętasz, w 30 sekund.
+W | [30s] {gracz}, zróbcie wspólny łańcuch pamięciowy: na zmianę dodajecie po jednej rzeczy, którą zabieracie na bezludną wyspę, powtarzając za każdym razem całą listę od początku.
+W | {gracz}, stań na palcach stóp i utrzymaj pozycję przez pełne 20 sekund bez opuszczania pięt na ziemię.
+W | [20s] {gracz}, zagraj z {cel} w szybkie „kategoria”: wybieracie temat (np. seriale, owoce, stolice) i rzucacie po jednym haśle co sekundę aż do pierwszej pomyłki.
+W | {gracz}, spróbuj odbijać małą zwiniętą skarpetkę lub poduszkę rękami jak piłkę, nie pozwalając jej spaść na podłogę przez 10 odbić razem z {cel}.
+W | [30s] {gracz}, narysujcie wspólnie jeden rysunek na jednej kartce – na zmianę dorysowujecie po jednej kresce bez ustalania wcześniej, co rysujecie.
+W | {gracz}, wymyśl i wręcz {cel} symboliczny „kupon na jedno życzenie” (np. zrobienie herbaty, wybór filmu, mała przysługa) do wykorzystania przy najbliższej okazji.
+W | {gracz}, zakończcie tę rundę po mistrzowsku: wymyślcie wspólnie jedną nową rzecz, którą obiecujecie sobie zrobić razem jeszcze przed końcem tego miesiąca.
