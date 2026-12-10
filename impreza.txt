@@ -236,7 +236,7 @@ W | [20s] {gracz}, udawaj osobę po Twojej lewej podczas zamawiania kebaba o 2 w
 W | [30s] {gracz}, wciel się w {cel} odpowiadającego na trudne pytania na konferencji prasowej po wielkiej aferze.
 W | [20s] {gracz}, odegraj z przesadą, jak według Ciebie tańczy {cel}, kiedy nikt nie patrzy.
 W | [20s] {gracz}, powiedz trzy zdania tonem i z ulubionymi powiedzonkami osoby siedzącej naprzeciwko Ciebie.
-W | [30s] {gracz}, pokaż bez słów, jak każdy z obecnych przy stole (minimum 3 osoby) reaguje, kiedy widzi pająka.
+W | [tajne] [30s] {gracz}, pokaż bez słów, jak każdy z obecnych przy stole (minimum 3 osoby) reaguje, kiedy widzi pająka.
 W | [20s] {gracz}, wciel się w przesadnego DJ-a weselnego i zapowiedz następną kartę dla {cel}.
 W | [20s] {gracz}, zatańcz 20 sekund bez żadnej muzyki — pełne zaangażowanie, jakby klub pękał w szwach.
 W | [20s] {gracz}, zaśpiewaj głośno refren dowolnej piosenki disco polo albo hitu z radia z pełną dramą i gestykulacją.
@@ -268,11 +268,11 @@ W | [30s] {gracz}, wymyśl i wygłoś krótką laudację wręczając {cel} wyima
 W | [20s] {gracz}, wyjaśnij grupie z powagą, dlaczego {cel} ma zadatki na głównego złoczyńcę w filmie o Bondzie.
 W | [20s] {gracz}, pochwal osobę po Twojej prawej tak przesadnie i teatralnie, aż sama zacznie się śmiać.
 W | [30s] {gracz}, przygotuj krótką reklamę matrymonialną dla {cel} — same zalety plus jeden zabawny haczyk drobnym druczkiem.
-W | [30s] {gracz}, odegraj bez słów scenkę, w której próbujesz wyjaśnić policjantowi, dlaczego masz w bagażniku żywą lamę.
+W | [tajne] [30s] {gracz}, odegraj bez słów scenkę, w której próbujesz wyjaśnić policjantowi, dlaczego masz w bagażniku żywą lamę.
 W | [30s] {gracz}, odegraj w locie dramatyczną scenę zerwania z… własnym telefonem, który za dużo razy się rozładował.
 W | [20s] {gracz}, zagraj człowieka, który wchodzi na elegancki bankiet i nagle orientuje się, że ma na sobie różne buty.
 W | [30s] {gracz}, odegraj rozmowę z infolinią, na której próbujesz złożyć reklamację na dzisiejszą pogodę.
-W | [20s] {gracz}, pokaż bez słów, jak wracasz po cichu do domu o 4 rano i nagle wdeptujesz w klocek Lego.
+W | [tajne] [20s] {gracz}, pokaż bez słów, jak wracasz po cichu do domu o 4 rano i nagle wdeptujesz w klocek Lego.
 W | [30s] {gracz}, odegraj dramatyczną scenę z telenoweli, w której oskarżasz {cel} o zjedzenie ostatniego kawałka pizzy.
 W | [20s] {gracz}, wciel się w bramkarza w ekskluzywnym klubie i wpuść (lub odrzuć) osobę {cel} z absurdalnego powodu.
 W | [30s] {gracz}, odegraj osobę, która przyszła na rozmowę o pracę w banku, ale pomyliła pomieszczenia z castingiem do cyrku.
