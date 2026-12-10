@@ -201,3 +201,199 @@ P | {gracz}, jaki jest Twój najbardziej ulubiony sposób na świętowanie mały
 P | Kto przy stole ma największy luz?
 P | {gracz}, co jest najbardziej zabawnym wspomnieniem z ostatnich spotkań?
 P | {gracz}, gdybyś miał podsumować ten moment jednym uśmiechem, co byś powiedział?
+W | [20s] {gracz}, mów głosem spikera sportowego i komentuj każdy ruch {cel}.
+W | {gracz}, zamień się miejscem z {cel} i udawaj, że jesteś nim do swojej następnej tury.
+W | [15s] {gracz}, patrz w oczy {cel} i spróbuj nie mrugnąć ani nie parsknąć śmiechem.
+W | {gracz}, wygłoś 15-sekundowe przemówienie, jakbyś kandydował na króla domówki.
+W | [20s] {gracz}, opowiadaj o swoim ostatnim posiłku tak, jakby to był dramat sensacyjny.
+W | {gracz}, wymyśl na poczekaniu nową, absurdalną zasadę gry na najbliższe 3 rundy.
+W | [15s] {gracz}, zrób najbardziej dramatyczną minę świata, jakby właśnie spadł meteor.
+W | {gracz}, udawaj robota, który właśnie dostał zadanie podania szklanki wody albo zrobienia herbaty.
+W | [20s] {gracz}, rozmawiaj z {cel} wyłącznie za pomocą pytań.
+W | {gracz}, przybij „żółwika” każdej osobie przy stole i wymyśl jej śmieszny tytuł.
+W | [15s] {gracz}, udawaj, że prowadzisz program kulinarny i oceniasz to, co stoi na stole.
+W | {gracz}, powiedz komplement {cel}, ale w stylu surowego krytyka filmowego.
+W | [20s] {gracz}, mów tak, jakbyś był na samym dnie głębokiego oceanu i brakowało Ci powietrza.
+W | {gracz}, zrób minę „zdziwionego kota” i utrzymaj ją przez 10 sekund.
+W | [15s] {gracz}, spróbuj wyrecytować alfabet od tyłu albo wymienić 5 rzeczy na literę K.
+W | {gracz}, udawaj, że właśnie wygrałeś główną nagrodę w loterii i nie wiesz, co ze sobą zrobić.
+W | [20s] {gracz}, opisz {cel} bez używania żadnych przymiotników.
+W | {gracz}, zrób sobie i {cel} śmieszny wspólny gest powitalny.
+W | [15s] {gracz}, mów szeptem z ogromnym napięciem, jakby wszyscy wokół podsłuchiwali.
+W | {gracz}, wymyśl w 10 sekund nazwę dla fikcyjnego zespołu muzycznego z {cel}.
+W | [20s] {gracz}, udawaj, że jesteś przewodnikiem wycieczki po tym pokoju.
+W | {gracz}, zamień się z {cel} jakimś drobnym przedmiotem (np. długopisem, opaską, kubkiem) na 2 rundy.
+W | [15s] {gracz}, zrób „twarz pokerzysty”, podczas gdy reszta próbuje Cię rozśmieszyć.
+W | {gracz}, wygłoś prognozę pogody na jutro, ale w stylu pirata.
+W | [20s] {gracz}, mów bardzo powoli, jakbyś miał rozładowaną baterię.
+W | {gracz}, ułóż na głos 4-wersowy rym o {cel}.
+W | [15s] {gracz}, udawaj, że właśnie odkryłeś tajne przejście pod stołem.
+W | {gracz}, zrób gest „szefa” i wydaj jedno absurdalne polecenie.
+W | [20s] {gracz}, rozmawiaj z grupą tak, jakbyś był bohaterem filmu przyrodniczego.
+W | {gracz}, wybierz jedną osobę, której oddasz swój punkt, jeśli zdobędziesz go w tej rundzie.
+W | [15s] {gracz}, naśladuj dźwięk startującego samolotu albo starego modemu.
+W | {gracz}, wymyśl hasło reklamowe dla zwykłej łyżeczki albo kubka.
+W | [20s] {gracz}, mów z przesadną powagą o zupełnie błahej rzeczy.
+W | {gracz}, zrób ukłon jak artysta po wyprzedanym koncercie.
+W | [15s] {gracz}, udawaj, że próbujesz złapać niewidzialną muchę.
+W | {gracz}, wymyśl dla {cel} śmieszny okrzyk bojowy na kolejną turę.
+W | [20s] {gracz}, mów tak, jakbyś tłumaczył coś komuś, kto pierwszy raz widzi telefon.
+W | {gracz}, zrób minę „właśnie przypomniałem sobie, że coś zostawiłem w piekarniku”.
+W | [15s] {gracz}, przybij piątkę w zwolnionym tempie z {cel}.
+W | {gracz}, ułóż w 10 sekund plan ucieczki z nudnego spotkania.
+W | [20s] {gracz}, udawaj, że jesteś reporterem na czerwonym dywanie i zadaj {cel} jedno śmieszne pytanie.
+W | {gracz}, powiedz coś bardzo miłego {cel} z kamienną twarzą.
+W | [15s] {gracz}, zrób gest „nie słyszę cię” i udawaj, że nic nie dociera.
+W | {gracz}, wymyśl tytuł filmu, w którym {gracz} i {cel} grają główne role.
+W | [20s] {gracz}, mów tak, jakbyś był na szczycie wysokiej góry i wołał do reszty.
+W | {gracz}, zrób minę „pełen profesjonalizm”, nawet jeśli właśnie coś Ci nie wyszło.
+W | [15s] {gracz}, wymień 6 rzeczy, które możesz zjeść łyżką.
+W | {gracz}, udawaj, że jesteś ochroniarzem pilnującym wejścia do kuchni.
+W | [20s] {gracz}, rozmawiaj wyłącznie używając krótkich, urywanych zdań.
+W | {gracz}, ułóż hasło na koszulkę dla dzisiejszego spotkania.
+W | [15s] {gracz}, zrób gest „wszystko gra” i uśmiechnij się szeroko.
+W | {gracz}, udawaj, że właśnie czytasz tajne akta wywiadu.
+W | [20s] {gracz}, opowiadaj o pogodzie za oknem, jakby to była największa sensacja roku.
+W | {gracz}, wymyśl śmieszną wymówkę na spóźnienie o 45 minut.
+W | [15s] {gracz}, zrób minę „czysty luz” i oprzyj się wygodnie.
+W | {gracz}, udawaj, że jesteś nauczycielem sprawdzającym obecność na domówce.
+W | [20s] {gracz}, mów tak, jakbyś właśnie brał udział w emocjonującym finale.
+W | {gracz}, wybierz jedną osobę, z którą zatańczysz w miejscu albo zrobisz układ rąk.
+W | [15s] {gracz}, naśladuj dźwięk budzika o 6:00 rano w poniedziałek.
+W | {gracz}, wymyśl nazwę dla swojego wymyślonego superbohatera.
+W | [20s] {gracz}, udawaj, że jesteś sprzedawcą w telezakupach i zachwalasz zwykły przedmiot.
+W | {gracz}, zrób minę „zaskoczony jak nigdy” na dźwięk swojego imienia.
+W | [15s] {gracz}, wymień 5 rzeczy, których nie należy robić przed snem.
+W | {gracz}, ułóż razem z {cel} jedno wspólne zdanie, mówiąc na zmianę po jednym słowie.
+W | [20s] {gracz}, mów tak, jakbyś był w bibliotece i nie wolno Ci głośno oddychać.
+W | {gracz}, zrób gest „koniec tematu” i machnij ręką jak szef.
+W | [15s] {gracz}, udawaj, że właśnie piszesz wiadomość z zamkniętymi oczami (w powietrzu).
+W | {gracz}, wymyśl śmieszny slogan dla {gracz}.
+W | [20s] {gracz}, rozmawiaj tak, jakbyś był bohaterem bajki dla dzieci.
+W | {gracz}, zrób minę „nie mam pojęcia, o co chodzi”, gdy {cel} coś mówi.
+W | [15s] {gracz}, przybij „żółwika” {cel} z zamkniętymi oczami.
+W | {gracz}, wymyśl w 10 sekund nazwę dla swojego tajnego klubu.
+W | [20s] {gracz}, udawaj, że jesteś na konferencji prasowej po wielkim zwycięstwie.
+W | {gracz}, powiedz jedną rzecz, którą najbardziej lubisz w tym towarzystwie, w formie rymu.
+W | [15s] {gracz}, zrób gest „spokojnie, damy radę” i poklep się po ramieniu.
+W | {gracz}, udawaj, że jesteś detektywem badającym tajemnicę zaginionej przekąski.
+W | [20s] {gracz}, mów tak, jakbyś był w środku burzy i przekrzykiwał wiatr.
+W | {gracz}, wymyśl dla {cel} śmieszny tytuł szlachecki.
+W | [15s] {gracz}, zrób minę „właśnie wpadłem na genialny pomysł”.
+W | {gracz}, udawaj, że jesteś na gali rozdania nagród i dziękujesz za wyróżnienie.
+W | [20s] {gracz}, mów z przesadnym entuzjazmem, jakby każda sekunda była wielkim świętem.
+W | {gracz}, wymyśl nazwę dla swojego wymyślonego drinka bezalkoholowego.
+W | [15s] {gracz}, zrób gest „jeszcze chwilka” i trzymaj ten sam wyraz twarzy.
+W | {gracz}, udawaj, że jesteś spikerem radiowym z lat 90.
+W | {gracz}, powiedz komplement każdemu, kto siedzi po Twojej prawej stronie.
+W | [20s] {gracz}, mów tak, jakbyś był na treningu przed najważniejszym meczem.
+W | {gracz}, zrób minę „to było zbyt łatwe” po zakończeniu zadania.
+W | {gracz}, wymyśl wspólny plan na najszybszą przekąskę o północy.
+W | [15s] {gracz}, udawaj, że jesteś w windzie i właśnie zgasło światło.
+W | {gracz}, ułóż jedno zdanie, które brzmi jak cytat wielkiego filozofa.
+W | {gracz}, zrób gest „witamy w drużynie” w stronę {cel}.
+W | [20s] {gracz}, mów tak, jakbyś właśnie otwierał wielką wystawę sztuki.
+W | {gracz}, wymyśl śmieszną nazwę dla swojej spółki.
+W | [15s] {gracz}, zrób minę „coś tu nie gra” i rozejrzyj się dookoła.
+W | {gracz}, udawaj, że jesteś komentatorem e-sportowym tej gry.
+W | [20s] {gracz}, opisz swój ulubiony film bez używania tytułu ani imion bohaterów.
+W | {gracz}, przybij piątkę {cel} i zróbcie po jednym geście zwycięstwa.
+W | [15s] {gracz}, udawaj, że próbujesz złapać uciekającą skarpetkę.
+W | {gracz}, wymyśl hasło ostrzegawcze przed {gracz} na dzisiejszy wieczór.
+W | [20s] {gracz}, mów tak, jakbyś był na przesłuchaniu w filmie sensacyjnym.
+W | {gracz}, zrób gest „następny poziom” i pstryknij palcami.
+W | [15s] {gracz}, udawaj, że właśnie wybudzasz się z głębokiego snu.
+W | {gracz}, wymyśl nazwę dla swojego wymyślonego statku kosmicznego.
+W | [20s] {gracz}, mów tak, jakbyś był na aukcji sztuki i licytował ten pokój.
+W | {gracz}, zrób minę „nowy rekord odblokowany”.
+W | [15s] {gracz}, wymień 5 rzeczy, które zawsze warto mieć w kieszeni.
+W | {gracz}, udawaj, że jesteś pilotem samolotu i właśnie wlatujecie w turbulencje.
+W | [20s] {gracz}, rozmawiaj z {cel}, jakbyście nie widzieli się od dziesięciu lat.
+W | {gracz}, ułóż krótki okrzyk na cześć reszty graczy.
+W | [15s] {gracz}, zrób gest „działa jak należy” i skinieniem głowy potwierdź to wszystkim.
+W | {gracz}, udawaj, że jesteś szefem kuchni tłumaczącym przepis z pasją.
+W | [20s] {gracz}, mów tak, jakbyś był na scenie podczas bisu.
+W | {gracz}, wymyśl nazwę dla swojego wymyślonego festiwalu.
+W | [15s] {gracz}, zrób minę „pełen sukces” i trzymaj ją przez kilka sekund.
+W | {gracz}, udawaj, że próbujesz odczytać bardzo niewyraźny napis w powietrzu.
+W | {gracz}, ułóż jedno zabawne podsumowanie tej rundy.
+W | [20s] {gracz}, mów tak, jakbyś był na tajnej misji i przekazywał meldunek.
+W | {gracz}, zrób gest „na luzie” i uśmiechnij się do {cel}.
+W | [15s] {gracz}, naśladuj dźwięk dzwonka w szkole albo odgłos przeładowania.
+W | {gracz}, wymyśl śmieszną nazwę dla swojego wymyślonego programu telewizyjnego.
+W | [20s] {gracz}, udawaj, że jesteś sędzią sportowym i ogłaszasz wynik meczu.
+W | {gracz}, powiedz jedną rzecz, za którą najbardziej lubisz {cel}.
+W | [15s] {gracz}, zrób minę „zaskoczony, ale zadowolony”.
+W | {gracz}, ułóż krótki rym na zakończenie swojego wyzwania.
+W | [20s] {gracz}, mów tak, jakbyś był na prezentacji nowego, genialnego wynalazku.
+W | {gracz}, wymyśl hasło na koniec dzisiejszej gry.
+W | [15s] {gracz}, zrób gest „dobry ruch” i przybij piątkę najbliższej osobie.
+W | {gracz}, udawaj, że właśnie szukasz kluczy w ciemnym pokoju.
+W | [20s] {gracz}, mów tak, jakbyś był bohaterem westernu o południu.
+W | {gracz}, zrób minę „wszystko pod kontrolą” w najbardziej absurdalnej sytuacji.
+W | [15s] {gracz}, wymień 5 rzeczy, które kojarzą Ci się z udanym wieczorem.
+W | {gracz}, udawaj, że jesteś prezenterem wiadomości ze świata.
+W | [20s] {gracz}, rozmawiaj tak, jakbyś miał tylko 10 sekund na przekazanie najważniejszej rzeczy.
+W | {gracz}, wymyśl śmieszny tytuł dla {gracz} na resztę gry.
+W | [15s] {gracz}, zrób gest „brawo” w stronę {cel}.
+W | {gracz}, udawaj, że próbujesz otworzyć bardzo oporny słoik.
+W | [20s] {gracz}, mów tak, jakbyś był w środku wielkiego odliczania.
+W | {gracz}, ułóż jedno zdanie, które rozśmieszy resztę graczy.
+W | [15s] {gracz}, zrób minę „czysty profesjonalizm”.
+W | {gracz}, wymyśl nazwę dla swojego wymyślonego duetu z {cel}.
+W | [20s] {gracz}, udawaj, że jesteś narrator w filmie przyrodniczym o graczach.
+W | {gracz}, zrób gest „koniec tury” i przejdź dalej z uśmiechem.
+W | [15s] {gracz}, naśladuj odgłos wiatru albo syreny.
+W | {gracz}, wymyśl śmieszną wymówkę na to, że zapomniałeś słów.
+W | [20s] {gracz}, mów tak, jakbyś był na gali rozdania nagród za najlepszą minę.
+W | {gracz}, zrób minę „właśnie tak” po zakończeniu zdania.
+W | [15s] {gracz}, wymień 5 rzeczy, które najlepiej smakują na zimno.
+W | {gracz}, udawaj, że jesteś przewodnikiem po nieznanej planecie.
+W | [20s] {gracz}, mów z przesadnym, teatralnym patosem o zwykłej łyżce.
+W | {gracz}, przybij „żółwika” {cel} i wymyślcie wspólny okrzyk.
+W | [15s] {gracz}, zrób gest „nie ma sprawy” i uśmiechnij się szeroko.
+W | {gracz}, udawaj, że jesteś komentatorem mody i oceniasz czyjś strój.
+W | [20s] {gracz}, mów tak, jakbyś właśnie uciekał przed wielką lawiną.
+W | {gracz}, wymyśl hasło, które najlepiej opisuje dzisiejszą ekipę.
+W | [15s] {gracz}, zrób minę „pełen luz” i opowiedz jeden krótki żart.
+W | {gracz}, udawaj, że jesteś kapitanem statku podczas sztormu.
+W | [20s] {gracz}, mów tak, jakbyś był na wywiadzie po pobiciu rekordu.
+W | {gracz}, zrób gest „super pomysł” w stronę {cel}.
+W | [15s] {gracz}, wymień 5 rzeczy, które zawsze poprawiają Ci humor.
+W | {gracz}, udawaj, że właśnie odkryłeś, że zegarek śpieszy się o godzinę.
+W | [20s] {gracz}, mów tak, jakbyś był w środku tajnej narady.
+W | {gracz}, ułóż krótkie hasło na pożegnanie tej karty.
+W | [15s] {gracz}, zrób minę „nie wierzę, że to mówię”.
+W | {gracz}, przybij piątkę {cel} i zróbcie po jednym zabawnym geście.
+W | {gracz}, udawaj, że jesteś spikerem na lotnisku i ogłaszasz odlot.
+W | [20s] {gracz}, mów tak, jakbyś był w środku bardzo ważnego ogłoszenia.
+W | {gracz}, wymyśl śmieszną nazwę dla swojego wymyślonego klubu.
+W | [15s] {gracz}, zrób gest „wszystko gra” na koniec wyzwania.
+W | {gracz}, udawaj, że właśnie sprawdzasz, czy nie ma nikogo za plecami.
+W | [20s] {gracz}, mów tak, jakbyś był na scenie podczas wielkiego finału.
+W | {gracz}, ułóż jedno zdanie, które brzmi jak hasło z reklamy.
+W | [15s] {gracz}, zrób minę „czysty sukces” i wróć do gry.
+W | {gracz}, przybij piątkę {cel} na zakończenie tej serii.
+W | [20s] {gracz}, mów tak, jakbyś był w środku niesamowitej przygody.
+W | {gracz}, wymyśl śmieszną nazwę dla swojego wymyślonego projektu.
+W | [15s] {gracz}, zrób gest „następna karta” i uśmiechnij się.
+W | {gracz}, udawaj, że jesteś prezenterem pogody na Marsie.
+W | [20s] {gracz}, mów tak, jakbyś był na wywiadzie po wygranym finale.
+W | {gracz}, ułóż krótkie podsumowanie dzisiejszego wieczoru.
+W | [15s] {gracz}, zrób minę „pełen luz” i daj znać, że jesteś gotowy dalej.
+W | {gracz}, przybij „żółwika” osobie naprzeciwko.
+W | [20s] {gracz}, mów tak, jakbyś był bohaterem filmu przygodowego.
+W | {gracz}, wymyśl hasło na koniec tej tury.
+W | [15s] {gracz}, zrób gest „świetnie” i przejdź dalej.
+W | {gracz}, udawaj, że właśnie prowadzisz bardzo ważną rozmowę telefoniczną.
+W | [20s] {gracz}, mów tak, jakbyś był w środku wielkiego finału.
+W | {gracz}, ułóż jedno zabawne zdanie o {cel}.
+W | [15s] {gracz}, zrób minę „wszystko pod kontrolą”.
+W | {gracz}, przybij piątkę {cel} i uśmiechnij się do reszty.
+W | [20s] {gracz}, mów tak, jakbyś był na scenie po bisie.
+W | {gracz}, wymyśl śmieszną nazwę dla swojego wymyślonego zespołu.
+W | [15s] {gracz}, zrób gest „koniec” i wróć do gry.
+W | {gracz}, udawaj, że jesteś spikerem sportowym na finiszu wyścigu.
+W | [20s] {gracz}, mów tak, jakbyś był w środku wielkiego odkrycia.
+W | {gracz}, ułóż krótkie hasło na zakończenie wyzwania.
+W | {gracz}, zrób minę „czysty luz” i przekaż turę dalej.
