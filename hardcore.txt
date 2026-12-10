@@ -498,3 +498,116 @@ W | [25s] {gracz}, połóż kostkę lodu na swoim przedramieniu i nie strząsaj 
 W | {gracz}, zrób 5 głębokich wykroków przez pokój, trzymając nad głową pełną szklankę wody tak, by nie uronić ani jednej kropli.
 W | [30s] {gracz}, usiądź na podłodze, złap się za kostki nóg i spróbuj dotrzeć z jednego rogu pokoju do drugiego wyłącznie „chodząc” na pośladkach.
 W | {gracz}, na koniec rundy zrób 10 burpees (padnij-powstań) albo wybierz dwie inne osoby ze stołu, które zrobią po 15 przysiadów razem z Tobą.
+P | Kto przy tym stole najczęściej udaje kogoś, kim kompletnie nie jest?
+P | {gracz}, jaka jest najgorsza rzecz, którą zrobiłeś komuś, kto naprawdę Ci ufał?
+P | Kto z obecnych najwięcej gada, a najmniej robi?
+P | {gracz}, komu z tego pokoju najchętniej powiedziałbyś w końcu wszystko prosto w twarz?
+P | Kto przy stole ma największą skłonność do wykorzystywania innych dla własnej wygody?
+P | {gracz}, kiedy ostatnio zachowałeś się jak kompletny tchórz i nie miałeś odwagi się do tego przyznać?
+P | Kto z obecnych najczęściej robi z siebie ofiarę, żeby uniknąć odpowiedzialności?
+P | {gracz}, jaką najgorszą plotkę puściłeś kiedyś o kimś i czy poniosłeś za to konsekwencje?
+P | Kto przy stole najłatwiej dałby się przekupić za pieniądze?
+P | {gracz}, z kim z obecnych nie chciałbyś pracować w jednym zespole i dlaczego?
+P | Kto z obecnych ma największy problem z przyznaniem się do błędu?
+P | {gracz}, czy kiedykolwiek celowo zniszczyłeś komuś opinię, żeby samemu wypaść lepiej?
+P | Kto przy stole jest najbardziej fałszywy wobec osób, których nie lubi?
+P | {gracz}, jaka jest jedna rzecz, której nigdy nie wybaczyłbyś sobie, gdyby wyszła na jaw?
+P | Kto z obecnych najczęściej krytykuje innych, chociaż sam ma znacznie więcej za uszami?
+P | {gracz}, komu ostatnio skłamałeś prosto w oczy i czego dotyczyło to kłamstwo?
+P | Kto przy stole najprędzej zostawiłby przyjaciela w potrzebie, gdyby zrobiło się naprawdę niewygodnie?
+P | {gracz}, jaka jest najbardziej egoistyczna decyzja, jaką podjąłeś w ostatnim czasie?
+P | Kto z obecnych ma największe ego i najmniejszy dystans do siebie?
+P | {gracz}, czy jest ktoś tutaj, komu zazdrościsz życia, wyglądu albo osiągnięć?
+P | Kto przy stole najczęściej obiecuje złote góry, a potem nie dotrzymuje słowa?
+P | {gracz}, jaką prawdę o sobie ukrywasz, bo boisz się, że ludzie zaczną Cię inaczej traktować?
+P | Kto z obecnych najłatwiej wpada w panikę, kiedy traci kontrolę nad sytuacją?
+P | {gracz}, czy kiedykolwiek wykorzystałeś czyjąś słabość przeciwko tej osobie?
+P | Kto przy stole najbardziej potrzebuje zejść na ziemię?
+P | {gracz}, jaka była najbardziej podła rzecz, którą zrobiłeś z czystej zazdrości?
+P | Kto z obecnych najczęściej zmienia zdanie zależnie od tego, z kim akurat rozmawia?
+P | {gracz}, komu ostatnio nie pomogłeś, chociaż mogłeś, i dlaczego?
+P | Kto przy stole najgorzej zniósłby sytuację, w której wszyscy zaczęliby go krytykować?
+P | {gracz}, jaka jest Twoja największa hipokryzja, której nie potrafisz usprawiedliwić?
+P | Kto z obecnych najczęściej próbuje przejąć kontrolę nad grupą?
+P | {gracz}, czy kiedykolwiek udawałeś przyjaźń z kimś tylko dlatego, że coś Ci się opłacało?
+P | Kto przy stole ma największe szanse zawalić ważną sprawę przez własną dumę?
+P | {gracz}, co jest najbardziej żenującą rzeczą, którą zrobiłeś, żeby uniknąć kary?
+P | Kto z obecnych najczęściej zachowuje się odważnie tylko wtedy, gdy ma za sobą grupę?
+P | {gracz}, gdyby wszyscy tutaj poznali Twoje prawdziwe zdanie na ich temat, kto byłby najbardziej zaskoczony?
+P | Kto przy stole najłatwiej daje sobą manipulować?
+P | {gracz}, czy kiedykolwiek zdradziłeś czyjeś zaufanie, żeby zdobyć sympatię innej osoby?
+P | Kto z obecnych najczęściej wyolbrzymia swoje osiągnięcia?
+P | {gracz}, jaka jest najgorsza wymówka, której użyłeś, żeby nie wziąć odpowiedzialności za swoje zachowanie?
+P | Kto przy stole najprędzej pokłóciłby się z własnym cieniem?
+P | {gracz}, co jest jedną rzeczą, którą powinieneś w sobie zmienić, ale ciągle udajesz, że problem nie istnieje?
+P | Kto z obecnych najbardziej boi się opinii innych ludzi?
+P | {gracz}, czy kiedykolwiek śmiałeś się z kogoś tylko po to, żeby nie stać się kolejnym celem żartów?
+P | Kto przy stole najgorzej radzi sobie z porażką?
+P | {gracz}, jaka jest najbardziej nieuczciwa rzecz, którą zrobiłeś, żeby wygrać lub osiągnąć swój cel?
+P | Kto z obecnych najczęściej mówi o lojalności, ale sam nie potrafi jej okazać?
+P | {gracz}, gdybyś musiał publicznie przeprosić jedną osobę za coś z przeszłości, kogo byś wybrał?
+P | Kto przy stole ma największą tendencję do robienia dramatu z własnej winy?
+P | {gracz}, jaką jedną rzecz chciałbyś usłyszeć od osób siedzących przy tym stole, ale wiesz, że raczej nigdy jej nie powiedzą?
+P | Kto z obecnych najgorzej poradziłby sobie, gdyby przez tydzień nikt nie zwracał na niego uwagi?
+P | {gracz}, jaka jest najtrudniejsza prawda o Tobie, którą powinieneś wreszcie zaakceptować?
+W | {gracz}, przez 30 sekund wygłaszaj przemówienie, w którym bronisz swojej najbardziej kompromitującej decyzji życiowej. Nie możesz się wycofać ani żartować.
+W | {gracz}, wybierz osobę przy stole i przez 20 sekund wymień jej trzy konkretne wady. Bez obrażania wyglądu i cech, na które nie ma wpływu.
+W | [30s] {gracz}, wykonaj 20 przysiadów, a po każdym głośno powiedz jedną rzecz, której nie znosisz w sobie.
+W | {gracz}, odegraj scenę przesłuchania, w której jesteś podejrzanym i musisz przekonać całą grupę, że jesteś niewinny.
+W | {gracz}, pozwól grupie wybrać Ci trzy słowa. Ułóż z nimi natychmiastową, absurdalną przemowę motywacyjną.
+W | [30s] {gracz}, utrzymaj pozycję deski tak długo, jak potrafisz, ale nie dłużej niż 60 sekund. Grupa odlicza na głos.
+W | {gracz}, stań na środku i przez 30 sekund naśladuj sposób zachowania osoby wybranej przez grupę. Bez wyśmiewania jej wyglądu.
+W | {gracz}, opowiedz całej grupie o swoim największym przypale tak szczegółowo, jakbyś relacjonował go w wiadomościach.
+W | [20s] {gracz}, patrz każdej osobie przy stole prosto w oczy i powiedz jej jedno zdanie, które naprawdę chciałbyś jej powiedzieć.
+W | {gracz}, przez następną rundę nie możesz używać słów „nie”, „tak” ani „może”. Każda pomyłka oznacza 5 przysiadów.
+W | {gracz}, wybierz dwie osoby. Odegraj z nimi kłótnię o kompletnie absurdalną rzecz, a następnie doprowadź do dramatycznego pojednania.
+W | [30s] {gracz}, zrób 15 pajacyków, a potem bez przerwy wyrecytuj alfabet od końca.
+W | {gracz}, przez jedną rundę zachowuj się jak najbardziej arogancki szef, który właśnie zwolnił cały zarząd.
+W | {gracz}, wybierz osobę i przeprowadź z nią 30-sekundową debatę na temat tego, dlaczego to właśnie ona jest największym problemem tej ekipy.
+W | [20s] {gracz}, stań na jednej nodze i wymień pięć rzeczy, które doprowadzają Cię do szału. Nie możesz się podeprzeć.
+W | {gracz}, wygłoś mowę obronną, jakby cała grupa oskarżała Cię o najgorszą rzecz, jaką można zrobić podczas wspólnego wyjazdu.
+W | {gracz}, pozwól grupie wybrać Ci pseudonim. Przez trzy następne rundy reaguj wyłącznie na niego.
+W | [30s] {gracz}, zrób 10 wykroków na każdą nogę, licząc głośno i nie przerywając nawet wtedy, gdy ktoś próbuje Cię rozśmieszyć.
+W | {gracz}, przez całą następną rundę musisz odpowiadać na każde pytanie głosem śmiertelnie poważnego złoczyńcy.
+W | {gracz}, wybierz osobę przy stole i spróbuj przekonać ją, że powinna oddać Ci koronę władcy tej grupy.
+W | [30s] {gracz}, wykonaj 10 pompek lub 20 przysiadów, a następnie wygłoś krótką mowę zwycięzcy zawodów.
+W | {gracz}, odegraj scenę, w której przyłapano Cię na największym kłamstwie życia. Grupa decyduje, czy Twoja obrona jest przekonująca.
+W | {gracz}, przez następną rundę każdą swoją wypowiedź zaczynaj od słów „Przyznaję się do winy”.
+W | [20s] {gracz}, zrób najbardziej przekonującą imitację osoby, która próbuje ukryć, że właśnie coś zepsuła.
+W | {gracz}, pozwól każdemu przy stole zadać Ci po jednym krótkim pytaniu. Musisz odpowiedzieć bez zmieniania tematu.
+W | {gracz}, stań przed grupą i przeprowadź własną konferencję prasową po największej kompromitacji swojego życia.
+W | [30s] {gracz}, utrzymaj przysiad przy ścianie tak długo, jak potrafisz, maksymalnie 60 sekund.
+W | {gracz}, przez jedną rundę nie możesz się bronić ani usprawiedliwiać. Na każdą krytykę odpowiadaj wyłącznie: „Przyjmuję to na klatę”.
+W | {gracz}, wybierz osobę i odegrajcie scenę, w której oboje próbujecie udowodnić, że jesteście najgorszymi współlokatorami świata.
+W | [20s] {gracz}, zrób 10 przysiadów, a przy każdym nazwij jedną rzecz, którą odkładasz na później.
+W | {gracz}, przez 30 sekund reklamuj siebie jako najgorszego kandydata do pracy, jednocześnie próbując przekonać grupę, że jesteś idealny.
+W | {gracz}, wybierz osobę i wygłoś jej bezlitosną, ale zabawną recenzję jako członka tej ekipy.
+W | [30s] {gracz}, wykonaj 20 pajacyków, a następnie bez chwili przerwy zaśpiewaj refren dowolnej piosenki.
+W | {gracz}, przez dwie rundy musisz mówić wyłącznie prawdę o swoich własnych decyzjach. Żadnego zrzucania winy na innych.
+W | {gracz}, zrób improwizowany roast samego siebie. Masz 30 sekund i minimum pięć konkretnych powodów do śmiechu.
+W | [20s] {gracz}, stań na środku i wykonaj najbardziej przesadzony pokaz triumfu po wygraniu czegoś, czego wcale nie wygrałeś.
+W | {gracz}, odegraj scenę, w której próbujesz przekonać policjanta, że nie zrobiłeś nic złego, mimo że wszystkie dowody wskazują na Ciebie.
+W | {gracz}, wybierz osobę i przez 30 sekund próbuj ją rozśmieszyć bez używania słów. Jeśli się zaśmieje, wygrywasz.
+W | [30s] {gracz}, zrób 15 przysiadów, a potem stań nieruchomo i przez 10 sekund udawaj, że jesteś posągiem.
+W | {gracz}, przez następną rundę zachowuj się jak surowy nauczyciel, który właśnie przyłapał całą klasę na oszukiwaniu.
+W | {gracz}, wymyśl najbardziej absurdalną teorię spiskową dotyczącą osób siedzących przy stole i przedstaw ją z pełną powagą.
+W | [20s] {gracz}, utrzymaj książkę na wyprostowanej dłoni i przejdź z nią przez pokój bez upuszczenia.
+W | {gracz}, wybierz jedną osobę i spróbuj sprzedać jej losowy przedmiot z pokoju, jakby kosztował 100 tysięcy złotych.
+W | {gracz}, przez jedną rundę musisz kończyć każdą wypowiedź słowami „i to jest moja ostateczna decyzja”.
+W | [30s] {gracz}, wykonaj 10 wykroków i 10 przysiadów, a potem powiedz bez zająknięcia trzy razy: „Król chaosu kontroluje chaos”.
+W | {gracz}, odegraj własną wersję sceny, w której dowiadujesz się, że wszyscy przy stole znają Twój największy sekret.
+W | {gracz}, pozwól grupie wybrać temat. Masz 30 sekund, żeby wygłosić o nim przemówienie bez używania słowa „yyy”.
+W | [20s] {gracz}, zrób 10 pompek przy ścianie albo 15 przysiadów, cały czas utrzymując poważny wyraz twarzy.
+W | {gracz}, wybierz osobę i przeprowadź z nią pojedynek na najgorsze możliwe wymówki. Grupa wybiera zwycięzcę.
+W | {gracz}, przez kolejne dwie rundy reaguj na każdą swoją pomyłkę teatralnym: „To był element planu”.
+W | [30s] {gracz}, stań na środku i odegraj dramatyczną scenę porażki sportowca, który właśnie przegrał najważniejszy mecz życia.
+W | {gracz}, wygłoś krótkie przemówienie, w którym przepraszasz grupę za wszystkie swoje najbardziej irytujące nawyki.
+W | [20s] {gracz}, spróbuj przez 20 sekund utrzymać równowagę na jednej nodze z zamkniętymi oczami, stojąc w bezpiecznym miejscu.
+W | {gracz}, wybierz dwie osoby i zorganizuj im błyskawiczny pojedynek na argumenty. Temat: dlaczego jedna z nich powinna zostać szefem grupy.
+W | {gracz}, przez następną rundę musisz mówić o sobie w trzeciej osobie i traktować każdą swoją wypowiedź jak oficjalny komunikat prasowy.
+W | [30s] {gracz}, wykonaj 15 pajacyków, a następnie wyrecytuj swoje imię i nazwisko od końca.
+W | {gracz}, przedstaw grupie pięć powodów, dla których nie powinno się nigdy powierzać Ci żadnej tajnej misji.
+W | {gracz}, przez 30 sekund udawaj, że jesteś na przesłuchaniu w sprawie zniknięcia ostatniego kawałka jedzenia ze stołu.
+W | [20s] {gracz}, wykonaj 10 przysiadów, a po każdym powiedz głośno: „Biorę odpowiedzialność”.
+W | {gracz}, wybierz osobę i powiedz jej jedną szczerą rzecz, którą w niej cenisz, oraz jedną rzecz, która naprawdę Cię irytuje.
+W | {gracz}, zakończ swoją turę pięcioma sekundami absolutnej ciszy, patrząc na grupę jak osoba, która właśnie wygrała najważniejszą kłótnię życia.
