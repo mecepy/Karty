@@ -74,7 +74,6 @@
       transition: background 0.55s var(--ease);
     }
 
-    /* Dramatyczna winieta dla mocnych kart (16+ / 18+) */
     .drama-vignette {
       position: fixed;
       inset: 0;
@@ -92,6 +91,11 @@
     .drama-vignette.fx-dorosli {
       opacity: 1;
       background: radial-gradient(circle at 50% 50%, transparent 40%, rgba(225, 29, 72, 0.34) 100%);
+    }
+
+    .drama-vignette.fx-event {
+      opacity: 1;
+      background: radial-gradient(circle at 50% 50%, transparent 46%, rgba(251, 191, 36, 0.2) 100%);
     }
 
     .app {
@@ -168,9 +172,7 @@
       color: var(--text);
     }
 
-    .icon-btn:active {
-      transform: scale(0.96);
-    }
+    .icon-btn:active { transform: scale(0.96); }
 
     .icon-btn svg {
       width: 16px;
@@ -273,9 +275,7 @@
       transition: border-color 0.2s var(--ease);
     }
 
-    .text-input:focus {
-      border-color: var(--border-hover);
-    }
+    .text-input:focus { border-color: var(--border-hover); }
 
     .btn-small {
       background: var(--text);
@@ -290,19 +290,10 @@
       transition: transform 0.15s var(--ease), opacity 0.2s var(--ease);
     }
 
-    .btn-small:hover {
-      opacity: 0.9;
-    }
+    .btn-small:hover { opacity: 0.9; }
+    .btn-small:active { transform: scale(0.96); }
 
-    .btn-small:active {
-      transform: scale(0.96);
-    }
-
-    .chips {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; }
 
     .chip {
       background: rgba(255, 255, 255, 0.04);
@@ -326,9 +317,7 @@
       line-height: 1;
     }
 
-    .chip button:hover {
-      color: var(--danger);
-    }
+    .chip button:hover { color: var(--danger); }
 
     .decks-grid {
       display: grid;
@@ -355,9 +344,7 @@
       transform: translateY(-2px);
     }
 
-    .deck-card:active {
-      transform: scale(0.98);
-    }
+    .deck-card:active { transform: scale(0.98); }
 
     .deck-card.selected {
       border-color: var(--d-color);
@@ -372,10 +359,7 @@
       margin-bottom: 10px;
     }
 
-    .deck-icon {
-      font-size: 1.35rem;
-      line-height: 1;
-    }
+    .deck-icon { font-size: 1.35rem; line-height: 1; }
 
     .deck-check {
       width: 20px;
@@ -395,28 +379,10 @@
       color: #08090c;
     }
 
-    .deck-name {
-      font-weight: 600;
-      font-size: 0.98rem;
-      margin-bottom: 3px;
-      color: var(--text);
-    }
+    .deck-name { font-weight: 600; font-size: 0.98rem; margin-bottom: 3px; color: var(--text); }
+    .deck-desc { font-size: 0.78rem; color: var(--text-secondary); line-height: 1.35; margin-bottom: 10px; flex: 1; }
 
-    .deck-desc {
-      font-size: 0.78rem;
-      color: var(--text-secondary);
-      line-height: 1.35;
-      margin-bottom: 10px;
-      flex: 1;
-    }
-
-    .deck-badges {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      flex-wrap: wrap;
-      margin-top: 2px;
-    }
+    .deck-badges { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-top: 2px; }
 
     .deck-count {
       display: inline-block;
@@ -438,17 +404,9 @@
       border: 1px solid transparent;
     }
 
-    .deck-age-16 {
-      background: rgba(251, 146, 60, 0.14);
-      border-color: rgba(251, 146, 60, 0.45);
-      color: #fdba74;
-    }
-
-    .deck-age-18 {
-      background: rgba(239, 68, 68, 0.18);
-      border-color: rgba(239, 68, 68, 0.55);
-      color: #fca5a5;
-    }
+    .deck-age-16 { background: rgba(251, 146, 60, 0.14); border-color: rgba(251, 146, 60, 0.45); color: #fdba74; }
+    .deck-age-18 { background: rgba(239, 68, 68, 0.18); border-color: rgba(239, 68, 68, 0.55); color: #fca5a5; }
+    .deck-age-ev { background: rgba(251, 191, 36, 0.16); border-color: rgba(251, 191, 36, 0.5); color: #fde68a; }
 
     .setting-row {
       display: flex;
@@ -459,25 +417,10 @@
       border-bottom: 1px solid var(--border);
     }
 
-    .setting-row:last-child {
-      border-bottom: none;
-      padding-bottom: 0;
-    }
-
-    .setting-row:first-of-type {
-      padding-top: 0;
-    }
-
-    .setting-label {
-      font-size: 0.9rem;
-      font-weight: 500;
-      color: var(--text);
-    }
-
-    .setting-sub {
-      font-size: 0.76rem;
-      color: var(--text-muted);
-    }
+    .setting-row:last-child { border-bottom: none; padding-bottom: 0; }
+    .setting-row:first-of-type { padding-top: 0; }
+    .setting-label { font-size: 0.9rem; font-weight: 500; color: var(--text); }
+    .setting-sub { font-size: 0.76rem; color: var(--text-muted); }
 
     .seg-control {
       display: flex;
@@ -493,19 +436,16 @@
       background: transparent;
       border: none;
       color: var(--text-muted);
-      padding: 6px 11px;
+      padding: 6px 10px;
       border-radius: 6px;
       font-family: inherit;
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 500;
       cursor: pointer;
       transition: all 0.2s var(--ease);
     }
 
-    .seg-btn.active {
-      background: rgba(255, 255, 255, 0.1);
-      color: var(--text);
-    }
+    .seg-btn.active { background: rgba(255, 255, 255, 0.1); color: var(--text); }
 
     .btn-primary {
       width: 100%;
@@ -523,21 +463,11 @@
       transition: transform 0.15s var(--ease), background 0.2s var(--ease), opacity 0.2s var(--ease);
     }
 
-    .btn-primary:hover:not(:disabled) {
-      background: #ffffff;
-      transform: translateY(-1px);
-    }
+    .btn-primary:hover:not(:disabled) { background: #ffffff; transform: translateY(-1px); }
+    .btn-primary:active:not(:disabled) { transform: scale(0.98); }
+    .btn-primary:disabled { opacity: 0.35; cursor: not-allowed; }
 
-    .btn-primary:active:not(:disabled) {
-      transform: scale(0.98);
-    }
-
-    .btn-primary:disabled {
-      opacity: 0.35;
-      cursor: not-allowed;
-    }
-
-    /* === EKRAN ROZGRYWKI + DODATKI === */
+    /* === EKRAN ROZGRYWKI === */
     .game-container {
       width: 100%;
       max-width: 540px;
@@ -562,33 +492,10 @@
       overflow: hidden;
     }
 
-    .game-status-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .turn-label {
-      font-size: 0.7rem;
-      color: var(--text-muted);
-      text-transform: uppercase;
-      letter-spacing: 0.12em;
-    }
-
-    .turn-player {
-      font-size: 1.25rem;
-      font-weight: 700;
-      color: var(--text);
-      line-height: 1.2;
-    }
-
-    .deck-progress {
-      text-align: right;
-      font-size: 0.82rem;
-      font-weight: 500;
-      color: var(--text-secondary);
-    }
+    .game-status-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+    .turn-label { font-size: 0.7rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.12em; }
+    .turn-player { font-size: 1.25rem; font-weight: 700; color: var(--text); line-height: 1.2; }
+    .deck-progress { text-align: right; font-size: 0.82rem; font-weight: 500; color: var(--text-secondary); }
 
     .game-meta-bar {
       display: flex;
@@ -613,51 +520,44 @@
       font-variant-numeric: tabular-nums;
     }
 
-    .meta-pill.streak-hot {
-      background: rgba(251, 146, 60, 0.14);
-      border-color: rgba(251, 146, 60, 0.42);
-      color: #fdba74;
-    }
+    .meta-pill.streak-hot { background: rgba(251, 146, 60, 0.14); border-color: rgba(251, 146, 60, 0.42); color: #fdba74; }
+    .meta-pill.leader-pill { background: rgba(251, 191, 36, 0.12); border-color: rgba(251, 191, 36, 0.35); color: #fde68a; margin-left: auto; }
 
-    .meta-pill.leader-pill {
-      background: rgba(251, 191, 36, 0.12);
-      border-color: rgba(251, 191, 36, 0.35);
-      color: #fde68a;
-      margin-left: auto;
-    }
+    .deck-progress-track { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: rgba(255, 255, 255, 0.05); }
+    .deck-progress-fill { height: 100%; width: 0%; background: linear-gradient(90deg, var(--accent), #ffffff); transition: width 0.45s var(--ease), background 0.35s var(--ease); }
 
-    .deck-progress-track {
-      position: absolute;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      height: 3px;
-      background: rgba(255, 255, 255, 0.05);
-    }
-
-    .deck-progress-fill {
-      height: 100%;
-      width: 0%;
-      background: linear-gradient(90deg, var(--accent), #ffffff);
-      transition: width 0.45s var(--ease), background 0.35s var(--ease);
-    }
-
-    .choice-panel {
-      flex: 1;
-      display: flex;
+    /* Pasek aktywnych zasad globalnych */
+    .active-rules-bar {
+      display: none;
       flex-direction: column;
-      justify-content: center;
-      gap: 12px;
-      padding: 8px 0;
+      gap: 6px;
     }
 
-    .choice-heading {
-      text-align: center;
-      font-size: 1rem;
-      font-weight: 500;
-      color: var(--text-secondary);
-      margin-bottom: 4px;
+    .active-rule-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 9px 12px;
+      border-radius: var(--radius-sm);
+      background: rgba(251, 191, 36, 0.1);
+      border: 1px solid rgba(251, 191, 36, 0.35);
+      font-size: 0.8rem;
+      color: #fef3c7;
     }
+
+    .active-rule-rounds {
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: rgba(251, 191, 36, 0.22);
+      color: #fde68a;
+      white-space: nowrap;
+    }
+
+    .choice-panel { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 12px; padding: 8px 0; }
+    .choice-heading { text-align: center; font-size: 1rem; font-weight: 500; color: var(--text-secondary); margin-bottom: 4px; }
 
     .choice-btn {
       padding: 20px;
@@ -674,38 +574,14 @@
       transition: transform 0.2s var(--ease), border-color 0.2s var(--ease), background 0.2s var(--ease), box-shadow 0.2s var(--ease);
     }
 
-    .choice-btn:hover {
-      background: var(--surface-hover);
-      border-color: var(--border-hover);
-      transform: translateY(-2px);
-      box-shadow: 0 12px 26px -14px rgba(0, 0, 0, 0.8);
-    }
+    .choice-btn:hover { background: var(--surface-hover); border-color: var(--border-hover); transform: translateY(-2px); box-shadow: 0 12px 26px -14px rgba(0, 0, 0, 0.8); }
+    .choice-btn:active { transform: scale(0.98); }
+    .choice-left { text-align: left; }
+    .choice-title { font-size: 1.15rem; font-weight: 600; letter-spacing: 0.04em; }
+    .choice-sub { font-size: 0.8rem; color: var(--text-muted); margin-top: 2px; }
+    .choice-emoji { font-size: 1.75rem; }
 
-    .choice-btn:active {
-      transform: scale(0.98);
-    }
-
-    .choice-left {
-      text-align: left;
-    }
-
-    .choice-title {
-      font-size: 1.15rem;
-      font-weight: 600;
-      letter-spacing: 0.04em;
-    }
-
-    .choice-sub {
-      font-size: 0.8rem;
-      color: var(--text-muted);
-      margin-top: 2px;
-    }
-
-    .choice-emoji {
-      font-size: 1.75rem;
-    }
-
-    /* === NOWY WYGLĄD KARTY I ANIMACJE TRUDNOŚCI === */
+    /* === KARTA + EKRAN TAJNOŚCI + WIDŻETY ZDARZEŃ === */
     .card-stage {
       flex: 1;
       display: flex;
@@ -713,13 +589,14 @@
       justify-content: center;
       align-items: center;
       gap: 18px;
-      min-height: 430px;
+      min-height: 445px;
     }
 
     .card-scene {
       width: 100%;
-      max-width: 396px;
-      height: 430px;
+      max-width: 404px;
+      min-height: 445px;
+      height: 445px;
       perspective: 1400px;
       cursor: pointer;
       transform-style: preserve-3d;
@@ -740,9 +617,7 @@
       transform-style: preserve-3d;
     }
 
-    .card-inner.flipped {
-      transform: rotateY(180deg);
-    }
+    .card-inner.flipped { transform: rotateY(180deg); }
 
     .card-face {
       position: absolute;
@@ -760,7 +635,6 @@
       flex-direction: column;
     }
 
-    /* Subtelny połysk przechodzący po karcie */
     .card-face::after {
       content: '';
       position: absolute;
@@ -772,9 +646,7 @@
       transition: background-position 0.8s var(--ease);
     }
 
-    .card-scene:hover .card-face::after {
-      background-position: 0% 100%;
-    }
+    .card-scene:hover .card-face::after { background-position: 0% 100%; }
 
     .card-back {
       background:
@@ -797,16 +669,26 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      gap: 14px;
+      gap: 12px;
       padding: 20px;
       background: rgba(8, 9, 14, 0.32);
     }
 
-    .back-age-tag {
+    .back-age-tag { position: absolute; top: 12px; right: 12px; display: none; }
+
+    .back-secret-pill {
       position: absolute;
       top: 12px;
-      right: 12px;
+      left: 12px;
       display: none;
+      padding: 3px 8px;
+      border-radius: 999px;
+      font-size: 0.66rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      background: rgba(168, 85, 247, 0.2);
+      border: 1px solid rgba(192, 132, 252, 0.5);
+      color: #e9d5ff;
     }
 
     .back-emblem {
@@ -823,7 +705,7 @@
     }
 
     .back-deck-name {
-      font-size: 1.25rem;
+      font-size: 1.2rem;
       font-weight: 700;
       letter-spacing: 0.1em;
       text-transform: uppercase;
@@ -836,7 +718,7 @@
       border-radius: 999px;
       background: rgba(255, 255, 255, 0.07);
       border: 1px solid var(--border);
-      font-size: 0.76rem;
+      font-size: 0.74rem;
       font-weight: 600;
       letter-spacing: 0.12em;
       text-transform: uppercase;
@@ -844,7 +726,7 @@
     }
 
     .tap-hint {
-      margin-top: 8px;
+      margin-top: 6px;
       font-size: 0.8rem;
       color: var(--text-muted);
       animation: pulseHint 2.2s ease-in-out infinite;
@@ -855,11 +737,10 @@
       background:
         radial-gradient(circle at 50% 0%, var(--accent-soft), transparent 58%),
         linear-gradient(170deg, #161a26 0%, #0a0c12 100%);
-      padding: 22px;
+      padding: 20px;
       justify-content: space-between;
     }
 
-    /* Górny pasek akcentowy wewnątrz awersu */
     .card-front::before {
       content: '';
       position: absolute;
@@ -871,46 +752,22 @@
       opacity: 0.85;
     }
 
-    .card-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-
-    .card-header-left {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
+    .card-header { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .card-header-left { display: flex; align-items: center; gap: 6px; }
 
     .pill {
-      padding: 5px 12px;
+      padding: 5px 11px;
       border-radius: 999px;
-      font-size: 0.71rem;
+      font-size: 0.7rem;
       font-weight: 600;
       letter-spacing: 0.08em;
       text-transform: uppercase;
     }
 
-    .pill-deck {
-      background: var(--accent-soft);
-      color: var(--accent);
-      border: 1px solid var(--accent);
-    }
-
-    .pill-type-P {
-      background: rgba(59, 130, 246, 0.14);
-      color: #93c5fd;
-      border: 1px solid rgba(59, 130, 246, 0.35);
-    }
-
-    .pill-type-W {
-      background: rgba(244, 63, 94, 0.14);
-      color: #fda4af;
-      border: 1px solid rgba(244, 63, 94, 0.35);
-    }
+    .pill-deck { background: var(--accent-soft); color: var(--accent); border: 1px solid var(--accent); }
+    .pill-type-P { background: rgba(59, 130, 246, 0.14); color: #93c5fd; border: 1px solid rgba(59, 130, 246, 0.35); }
+    .pill-type-W { background: rgba(244, 63, 94, 0.14); color: #fda4af; border: 1px solid rgba(244, 63, 94, 0.35); }
+    .pill-type-E { background: rgba(251, 191, 36, 0.16); color: #fde68a; border: 1px solid rgba(251, 191, 36, 0.45); }
 
     .card-body {
       flex: 1;
@@ -919,16 +776,165 @@
       align-items: center;
       justify-content: center;
       text-align: center;
-      padding: 18px 6px;
-      gap: 16px;
+      padding: 12px 4px;
+      gap: 12px;
+      overflow-y: auto;
     }
 
     .card-text {
-      font-size: 1.26rem;
+      font-size: 1.18rem;
       font-weight: 500;
-      line-height: 1.48;
+      line-height: 1.44;
       color: var(--text);
     }
+
+    /* Ekran blokady prywatności dla tagu [tajne] */
+    .secret-shield {
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 10px;
+      padding: 14px;
+      border-radius: 14px;
+      background: rgba(168, 85, 247, 0.1);
+      border: 1px dashed rgba(192, 132, 252, 0.45);
+      width: 100%;
+    }
+
+    .secret-shield-icon { font-size: 2.2rem; line-height: 1; }
+    .secret-shield-title { font-size: 0.96rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #e9d5ff; }
+    .secret-shield-desc { font-size: 0.82rem; color: var(--text-secondary); line-height: 1.4; }
+
+    .secret-btn {
+      margin-top: 4px;
+      padding: 9px 18px;
+      border-radius: 999px;
+      background: #c084fc;
+      color: #08090c;
+      border: none;
+      font-family: inherit;
+      font-size: 0.84rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .secret-hide-btn {
+      display: none;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(192, 132, 252, 0.14);
+      border: 1px solid rgba(192, 132, 252, 0.35);
+      color: #e9d5ff;
+      font-family: inherit;
+      font-size: 0.74rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    /* Interaktywne widżety kart zdarzeń */
+    .event-widget {
+      width: 100%;
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .ev-options-grid {
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .ev-opt-btn {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      text-align: left;
+      padding: 9px 10px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.8rem;
+      cursor: pointer;
+      transition: all 0.2s var(--ease);
+    }
+
+    .ev-opt-btn:hover { border-color: var(--accent); background: rgba(255, 255, 255, 0.08); }
+    .ev-opt-btn.picked { background: var(--accent-soft); border-color: var(--accent); color: #ffffff; box-shadow: 0 0 16px -6px var(--accent-glow); }
+
+    .ev-opt-letter {
+      width: 22px;
+      height: 22px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 0.74rem;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .ev-vote-grid {
+      width: 100%;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 7px;
+    }
+
+    .ev-vote-btn {
+      padding: 7px 13px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s var(--ease);
+    }
+
+    .ev-vote-btn:hover { border-color: var(--accent); }
+    .ev-vote-btn.picked { background: var(--accent); color: #08090c; border-color: var(--accent); font-weight: 700; }
+
+    .ev-action-btn {
+      padding: 10px 18px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s var(--ease);
+    }
+
+    .ev-action-btn:hover:not(:disabled) { background: var(--accent); color: #08090c; }
+    .ev-action-btn.done { background: rgba(16, 185, 129, 0.2); border-color: #10b981; color: #6ee7b7; }
+    .ev-action-btn.ticking { background: #fb923c; color: #08090c; animation: pulseHint 0.55s ease-in-out infinite; }
+    .ev-action-btn.exploded { background: #ef4444; border-color: #ef4444; color: #ffffff; }
+
+    .ev-info-chip {
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 500;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+    }
+
+    .ev-info-danger { background: rgba(239, 68, 68, 0.14); border-color: rgba(239, 68, 68, 0.4); color: #fca5a5; }
+    .ev-info-gold { background: rgba(245, 158, 11, 0.14); border-color: rgba(245, 158, 11, 0.4); color: #fde68a; }
 
     .hl-player {
       display: inline-block;
@@ -957,7 +963,7 @@
       padding: 9px 18px;
       border-radius: 999px;
       font-family: inherit;
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       font-weight: 600;
       cursor: pointer;
       display: inline-flex;
@@ -966,16 +972,8 @@
       transition: transform 0.15s var(--ease), background 0.2s var(--ease);
     }
 
-    .timer-btn.running {
-      background: var(--accent);
-      color: #08090c;
-    }
-
-    .timer-btn.done {
-      background: var(--danger);
-      border-color: var(--danger);
-      color: #fff;
-    }
+    .timer-btn.running { background: var(--accent); color: #08090c; }
+    .timer-btn.done { background: var(--danger); border-color: var(--danger); color: #fff; }
 
     .card-footer-note {
       display: flex;
@@ -989,25 +987,21 @@
       border-top: 1px solid rgba(255, 255, 255, 0.06);
     }
 
-    /* Animacje wejścia kart dopasowane do trudności */
+    /* Animacje wejścia kart */
     .card-scene.enter-chill { animation: enterChill 0.55s var(--ease) both; }
     .card-scene.enter-impreza { animation: enterImpreza 0.55s cubic-bezier(0.34, 1.56, 0.64, 1) both; }
     .card-scene.enter-szczere { animation: enterSzczere 0.65s var(--ease) both; }
     .card-scene.enter-pary { animation: enterPary 0.55s var(--ease) both; }
     .card-scene.enter-hardcore { animation: enterHardcore 0.58s var(--ease) both; }
     .card-scene.enter-dorosli { animation: enterDorosli 0.65s var(--ease) both; }
+    .card-scene.enter-event { animation: enterEvent 0.62s cubic-bezier(0.34, 1.4, 0.64, 1) both; }
 
-    /* Pulsowanie po odkryciu dla mocnych poziomów */
-    .card-scene.reveal-hardcore .card-front {
-      animation: pulseHardcore 2.2s ease-in-out infinite;
-    }
-    .card-scene.reveal-dorosli .card-front {
-      animation: pulseDorosli 1.9s ease-in-out infinite;
-    }
+    .card-scene.reveal-hardcore .card-front { animation: pulseHardcore 2.2s ease-in-out infinite; }
+    .card-scene.reveal-dorosli .card-front { animation: pulseDorosli 1.9s ease-in-out infinite; }
 
     .action-bar {
       width: 100%;
-      max-width: 396px;
+      max-width: 404px;
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -1017,15 +1011,8 @@
       transition: all 0.3s var(--ease);
     }
 
-    .action-bar.visible {
-      opacity: 1;
-      pointer-events: auto;
-      transform: translateY(0);
-    }
-
-    .action-bar.single {
-      grid-template-columns: 1fr;
-    }
+    .action-bar.visible { opacity: 1; pointer-events: auto; transform: translateY(0); }
+    .action-bar.single { grid-template-columns: 1fr; }
 
     .act-btn {
       padding: 13px 14px;
@@ -1037,33 +1024,12 @@
       transition: transform 0.15s var(--ease), border-color 0.2s var(--ease), background 0.2s var(--ease);
     }
 
-    .act-btn:active {
-      transform: scale(0.97);
-    }
+    .act-btn:active { transform: scale(0.97); }
+    .act-done, .act-next { background: var(--text); color: #08090c; border: 1px solid var(--text); }
+    .act-skip { background: var(--surface); color: var(--text-secondary); border: 1px solid var(--border); }
+    .act-skip:hover { border-color: var(--border-hover); color: var(--text); }
 
-    .act-done {
-      background: var(--text);
-      color: #08090c;
-      border: 1px solid var(--text);
-    }
-
-    .act-skip {
-      background: var(--surface);
-      color: var(--text-secondary);
-      border: 1px solid var(--border);
-    }
-
-    .act-skip:hover {
-      border-color: var(--border-hover);
-      color: var(--text);
-    }
-
-    .act-next {
-      background: var(--text);
-      color: #08090c;
-      border: 1px solid var(--text);
-    }
-
+    /* MODALE */
     .modal-backdrop {
       position: fixed;
       inset: 0;
@@ -1076,14 +1042,11 @@
       padding: 16px;
     }
 
-    .modal-backdrop.open {
-      display: flex;
-      animation: fadeIn 0.2s ease;
-    }
+    .modal-backdrop.open { display: flex; animation: fadeIn 0.2s ease; }
 
     .modal {
       width: 100%;
-      max-width: 540px;
+      max-width: 580px;
       max-height: 90dvh;
       overflow-y: auto;
       background: var(--surface-solid);
@@ -1095,16 +1058,8 @@
       gap: 14px;
     }
 
-    .modal-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    .modal-title {
-      font-size: 1.05rem;
-      font-weight: 600;
-    }
+    .modal-head { display: flex; justify-content: space-between; align-items: center; }
+    .modal-title { font-size: 1.05rem; font-weight: 600; }
 
     .score-row {
       display: flex;
@@ -1116,37 +1071,25 @@
       border: 1px solid var(--border);
     }
 
-    .score-pts {
-      font-size: 1rem;
-      font-weight: 600;
-      color: var(--text);
-    }
+    .score-pts { font-size: 1rem; font-weight: 600; color: var(--text); }
 
-    .tabs {
-      display: flex;
-      gap: 6px;
-      flex-wrap: wrap;
-    }
+    .tabs { display: flex; gap: 6px; flex-wrap: wrap; }
 
     .tab-btn {
       flex: 1;
-      min-width: 90px;
+      min-width: 96px;
       padding: 8px;
       border-radius: var(--radius-sm);
       background: var(--bg);
       border: 1px solid var(--border);
       color: var(--text-muted);
       font-family: inherit;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       font-weight: 500;
       cursor: pointer;
     }
 
-    .tab-btn.active {
-      background: rgba(255, 255, 255, 0.08);
-      color: var(--text);
-      border-color: var(--border-hover);
-    }
+    .tab-btn.active { background: rgba(255, 255, 255, 0.08); color: var(--text); border-color: var(--border-hover); }
 
     .quick-add-box {
       background: var(--bg);
@@ -1158,11 +1101,7 @@
       gap: 8px;
     }
 
-    .quick-row {
-      display: flex;
-      gap: 6px;
-      flex-wrap: wrap;
-    }
+    .quick-row { display: flex; gap: 6px; flex-wrap: wrap; }
 
     .select-input {
       background: var(--surface-solid);
@@ -1171,7 +1110,7 @@
       border-radius: var(--radius-sm);
       padding: 7px 10px;
       font-family: inherit;
-      font-size: 0.82rem;
+      font-size: 0.8rem;
     }
 
     .tag-chip {
@@ -1179,16 +1118,14 @@
       border: 1px solid var(--border);
       color: var(--text-secondary);
       border-radius: var(--radius-sm);
-      padding: 6px 10px;
-      font-size: 0.78rem;
+      padding: 6px 9px;
+      font-size: 0.76rem;
       font-weight: 500;
       cursor: pointer;
     }
 
-    .tag-chip:hover {
-      color: var(--text);
-      border-color: var(--border-hover);
-    }
+    .tag-chip:hover { color: var(--text); border-color: var(--border-hover); }
+    .tag-chip.secret-chip { border-color: rgba(192, 132, 252, 0.4); color: #e9d5ff; }
 
     textarea.code-area {
       width: 100%;
@@ -1199,17 +1136,13 @@
       border-radius: var(--radius-sm);
       padding: 12px;
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       line-height: 1.5;
       resize: vertical;
       outline: none;
     }
 
-    .btn-row {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 8px;
-    }
+    .btn-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 
     .btn-outline {
       background: rgba(255, 255, 255, 0.03);
@@ -1223,19 +1156,16 @@
       cursor: pointer;
     }
 
-    .btn-outline:hover {
-      border-color: var(--border-hover);
-      color: var(--text);
-    }
+    .btn-outline:hover { border-color: var(--border-hover); color: var(--text); }
 
     .info-banner {
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       color: var(--text-secondary);
       background: rgba(255, 255, 255, 0.03);
       border: 1px solid var(--border);
       border-radius: var(--radius-sm);
       padding: 10px 12px;
-      line-height: 1.45;
+      line-height: 1.48;
     }
 
     .site-footer {
@@ -1248,14 +1178,7 @@
       margin-top: auto;
     }
 
-    .footer-inner {
-      max-width: 980px;
-      margin: 0 auto;
-      padding: 16px 24px;
-      text-align: center;
-      font-size: 0.78rem;
-      color: var(--text-muted);
-    }
+    .footer-inner { max-width: 980px; margin: 0 auto; padding: 16px 24px; text-align: center; font-size: 0.78rem; color: var(--text-muted); }
 
     .toast {
       position: fixed;
@@ -1273,55 +1196,25 @@
       opacity: 0;
       pointer-events: none;
       transition: transform 0.3s var(--ease), opacity 0.3s var(--ease);
-      white-space: nowrap;
+      max-width: 92vw;
+      text-align: center;
     }
 
-    .toast.show {
-      transform: translateX(-50%) translateY(0);
-      opacity: 1;
-    }
+    .toast.show { transform: translateX(-50%) translateY(0); opacity: 1; }
 
-    @keyframes fadeUp {
-      from { opacity: 0; transform: translateY(10px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes floatEmblem { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+    @keyframes pulseHint { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
 
-    @keyframes fadeIn {
-      from { opacity: 0; }
-      to { opacity: 1; }
-    }
-
-    @keyframes floatEmblem {
-      0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-6px); }
-    }
-
-    @keyframes pulseHint {
-      0%, 100% { opacity: 0.55; }
-      50% { opacity: 1; }
-    }
-
-    @keyframes enterChill {
-      from { opacity: 0; transform: translateY(24px) scale(0.95); }
-      to { opacity: 1; transform: translateY(0) scale(1); }
-    }
-
+    @keyframes enterChill { from { opacity: 0; transform: translateY(24px) scale(0.95); } to { opacity: 1; transform: translateY(0) scale(1); } }
     @keyframes enterImpreza {
       0% { opacity: 0; transform: translateY(34px) scale(0.86) rotate(-4deg); }
       70% { opacity: 1; transform: translateY(-5px) scale(1.03) rotate(1.2deg); }
       100% { opacity: 1; transform: translateY(0) scale(1) rotate(0); }
     }
-
-    @keyframes enterSzczere {
-      from { opacity: 0; transform: scale(0.92); filter: blur(6px); }
-      to { opacity: 1; transform: scale(1); filter: blur(0); }
-    }
-
-    @keyframes enterPary {
-      0% { opacity: 0; transform: translateX(-32px) rotate(-3deg) scale(0.94); }
-      100% { opacity: 1; transform: translateX(0) rotate(0) scale(1); }
-    }
-
+    @keyframes enterSzczere { from { opacity: 0; transform: scale(0.92); filter: blur(6px); } to { opacity: 1; transform: scale(1); filter: blur(0); } }
+    @keyframes enterPary { 0% { opacity: 0; transform: translateX(-32px) rotate(-3deg) scale(0.94); } 100% { opacity: 1; transform: translateX(0) rotate(0) scale(1); } }
     @keyframes enterHardcore {
       0% { opacity: 0; transform: scale(1.12); }
       35% { opacity: 1; transform: scale(0.98) translate(-5px, 2px); }
@@ -1329,7 +1222,6 @@
       75% { transform: translate(-3px, 1px); }
       100% { opacity: 1; transform: scale(1) translate(0, 0); }
     }
-
     @keyframes enterDorosli {
       0% { opacity: 0; transform: scale(1.16) rotate(-2deg); filter: brightness(1.4); }
       30% { opacity: 1; transform: scale(0.97) translate(6px, -3px) rotate(1deg); }
@@ -1337,54 +1229,30 @@
       72% { transform: translate(3px, -1px); }
       100% { opacity: 1; transform: scale(1) translate(0, 0) rotate(0); filter: brightness(1); }
     }
-
+    @keyframes enterEvent {
+      0% { opacity: 0; transform: scale(0.82) rotate(-5deg); filter: brightness(1.3); }
+      65% { opacity: 1; transform: scale(1.04) rotate(1.5deg); }
+      100% { opacity: 1; transform: scale(1) rotate(0); filter: brightness(1); }
+    }
     @keyframes pulseHardcore {
       0%, 100% { box-shadow: 0 24px 56px -18px rgba(0, 0, 0, 0.92), 0 0 28px -8px rgba(251, 146, 60, 0.35); }
       50% { box-shadow: 0 24px 56px -18px rgba(0, 0, 0, 0.92), 0 0 46px -4px rgba(251, 146, 60, 0.65); }
     }
-
     @keyframes pulseDorosli {
       0%, 100% { box-shadow: 0 24px 56px -18px rgba(0, 0, 0, 0.92), 0 0 32px -6px rgba(251, 113, 133, 0.42); }
       50% { box-shadow: 0 24px 56px -18px rgba(0, 0, 0, 0.92), 0 0 54px -2px rgba(225, 29, 72, 0.78); }
     }
 
-    @media (max-width: 820px) {
-      .lobby-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-
+    @media (max-width: 820px) { .lobby-grid { grid-template-columns: 1fr; } }
     @media (max-width: 560px) {
-      .app {
-        padding: 14px 16px 28px;
-        gap: 14px;
-      }
-
-      .page-header,
-      .panel-box {
-        padding: 16px;
-      }
-
-      .decks-grid {
-        grid-template-columns: 1fr;
-        gap: 10px;
-      }
-
-      .setting-row {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-
-      .meta-pill.leader-pill {
-        margin-left: 0;
-      }
+      .app { padding: 14px 16px 28px; gap: 14px; }
+      .page-header, .panel-box { padding: 16px; }
+      .decks-grid, .ev-options-grid { grid-template-columns: 1fr; gap: 10px; }
+      .setting-row { flex-direction: column; align-items: flex-start; }
+      .meta-pill.leader-pill { margin-left: 0; }
     }
-
     @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after {
-        animation-duration: 0.01ms !important;
-        transition-duration: 0.01ms !important;
-      }
+      *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
     }
   </style>
 </head>
@@ -1420,7 +1288,7 @@
 
     <div class="page-header">
       <h1 class="page-title">KARCIANKA</h1>
-      <p class="page-subtitle">Pytania i wyzwania — wybierz graczy, kategorie i zasady rozgrywki.</p>
+      <p class="page-subtitle">Pytania, wyzwania i losowe karty zdarzeń specjalnych — wybierz zasady i graj.</p>
     </div>
 
     <!-- EKRAN 1: MENU / USTAWIENIA -->
@@ -1487,6 +1355,18 @@
                 <button class="seg-btn" data-val="off">Wył.</button>
               </div>
             </div>
+
+            <div class="setting-row">
+              <div>
+                <div class="setting-label">Karty zdarzeń ⚡</div>
+                <div class="setting-sub" id="eventsSubLabel">Ankiety, zasady, bomba, zadania dla wszystkich</div>
+              </div>
+              <div class="seg-control" data-setting="eventsMode">
+                <button class="seg-btn" data-val="off">Wył.</button>
+                <button class="seg-btn active" data-val="normal">Czasem</button>
+                <button class="seg-btn" data-val="often">Często</button>
+              </div>
+            </div>
           </section>
 
           <button class="btn-primary" id="btnStart">Rozpocznij grę</button>
@@ -1520,6 +1400,9 @@
           </div>
         </div>
 
+        <!-- AKTYWNE GLOBALNE ZASADY -->
+        <div class="active-rules-bar" id="activeRulesBar"></div>
+
         <div id="choicePanel" class="choice-panel" style="display:none;">
           <div class="choice-heading">Co wybierasz?</div>
           <button class="choice-btn" id="btnPickP">
@@ -1551,11 +1434,12 @@
               <div class="card-inner" id="cardInner">
                 <div class="card-face card-back">
                   <div class="card-back-frame">
+                    <span class="back-secret-pill" id="backSecretPill">🤫 TAJNE</span>
                     <span class="deck-age back-age-tag" id="backAgeTag"></span>
                     <div class="back-emblem" id="backEmblem">🧊</div>
                     <div class="back-deck-name" id="backDeckName">Na rozgrzewkę</div>
                     <div class="back-type-pill" id="backTypePill">Wyzwanie</div>
-                    <div class="tap-hint">Dotknij kartę, aby odkryć</div>
+                    <div class="tap-hint" id="backTapHint">Dotknij kartę, aby odkryć</div>
                   </div>
                 </div>
                 <div class="card-face card-front">
@@ -1567,11 +1451,24 @@
                     <span class="pill pill-type-P" id="frontTypePill">Pytanie</span>
                   </div>
                   <div class="card-body">
+                    <!-- BLOKADA TAJNEJ KARTY [tajne] -->
+                    <div class="secret-shield" id="secretShield">
+                      <div class="secret-shield-icon">🤫</div>
+                      <div class="secret-shield-title">Tajna karta</div>
+                      <div class="secret-shield-desc" id="secretShieldDesc">
+                        Nie pokazuj ekranu innym i nie czytaj na głos! Tylko gracz bierze telefon.
+                      </div>
+                      <button type="button" class="secret-btn" id="btnRevealSecret">👁️ Pokaż mi treść</button>
+                    </div>
+
+                    <!-- TREŚĆ KARTY -->
                     <div class="card-text" id="frontCardText">Treść karty...</div>
+                    <div class="event-widget" id="eventWidget"></div>
                     <button class="timer-btn" id="cardTimerBtn" style="display:none;">⏱️ 30s — Start</button>
+                    <button type="button" class="secret-hide-btn" id="btnHideSecret">🙈 Ukryj treść ponownie</button>
                   </div>
                   <div class="card-footer-note">
-                    <span>Karcianka • Poziom <span id="frontLevelNum">1</span></span>
+                    <span id="frontFooterLeft">Karcianka • Poziom 1</span>
                     <span id="frontRoundTag">#1</span>
                   </div>
                 </div>
@@ -1613,9 +1510,9 @@
         <button class="icon-btn" onclick="closeModal('modalPanel')">✕</button>
       </div>
 
-      <div class="info-banner">
+      <div class="info-banner" id="panelInfoBanner">
         Jedna linijka = jedna karta. Zacznij od <b>P |</b> (Pytanie) lub <b>W |</b> (Wyzwanie).<br>
-        Znaczniki: <b>{gracz}</b> (aktualna osoba), <b>{cel}</b> (inna losowa osoba) oraz <b>[30s]</b> (stoper).
+        Znaczniki: <b>{gracz}</b>, <b>{cel}</b>, <b>[30s]</b> (stoper) oraz <b>[tajne]</b> (ukrywa ekran przed resztą graczy, np. do kalamburów).
       </div>
 
       <div class="tabs" id="panelTabs"></div>
@@ -1634,6 +1531,7 @@
           </select>
           <button type="button" class="tag-chip" onclick="insertTag('{gracz}')">+ {gracz}</button>
           <button type="button" class="tag-chip" onclick="insertTag('{cel}')">+ {cel}</button>
+          <button type="button" class="tag-chip secret-chip" onclick="insertTag('[tajne]')">+ [tajne]</button>
         </div>
         <div class="player-input-row" style="margin-bottom:0;">
           <input type="text" id="qaText" class="text-input" placeholder="Wpisz treść nowej karty..." />
@@ -1660,6 +1558,7 @@
 
   <div class="toast" id="toast"></div>
 
+  <script src="zdarzenia.js"></script>
   <script>
     const DECKS = [
       {
@@ -1673,7 +1572,7 @@
         color: '#2dd4bf',
         glow: 'rgba(45, 212, 191, 0.25)',
         soft: 'rgba(45, 212, 191, 0.1)',
-        fallback: `P | Jaki był najbardziej absurdalny zakup w Twoim życiu?\nW | [30s] {gracz}, wymień 8 rzeczy, które zabrałbyś na bezludną wyspę.`
+        fallback: `P | Jaki był najbardziej absurdalny zakup w Twoim życiu?\nW | [30s] {gracz}, wymień 8 rzeczy, które zabrałbyś na bezludną wyspę.\nW | [tajne] [30s] {gracz}, pokaż bez słów, że próbujesz otworzyć bardzo oporny słoik!`
       },
       {
         id: 'impreza',
@@ -1745,26 +1644,34 @@
     const state = {
       players: JSON.parse(localStorage.getItem('karcianka_players') || '[]'),
       selectedDecks: new Set(['chill', 'impreza']),
-      settings: { cardMode: 'choose', turnMode: 'order', scoring: 'on' },
+      settings: { cardMode: 'choose', turnMode: 'order', scoring: 'on', eventsMode: 'normal' },
       sound: true,
       rawDecks: {},
       parsedDecks: {},
+      rawEvents: '',
+      parsedEvents: [],
       pool: [],
+      eventPool: [],
       initialPoolSize: 0,
       scores: {},
+      pausedPlayers: {},
+      activeRules: [],
+      lastTurnWasEvent: false,
       currentPlayerIndex: 0,
       round: 1,
       streak: 0,
       bestStreak: 0,
       currentCard: null,
+      currentTarget: null,
       isFlipped: false,
+      secretRevealed: false,
       activePanelDeck: 'chill',
-      timerInterval: null,
+      timerIntervals: [],
       sessionStart: null,
       sessionInterval: null
     };
 
-    /* === NOWY PAKIET DŹWIĘKÓW (WEB AUDIO API) === */
+    /* === PAKIET DŹWIĘKÓW (WEB AUDIO API) === */
     let audioCtx = null;
     function getAudio() {
       if (!state.sound) return null;
@@ -1772,9 +1679,7 @@
         if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
         if (audioCtx.state === 'suspended') audioCtx.resume();
         return audioCtx;
-      } catch (e) {
-        return null;
-      }
+      } catch (e) { return null; }
     }
 
     function playNote(freq, delay = 0, duration = 0.18, type = 'sine', vol = 0.08, endFreq = null, cutoff = null) {
@@ -1805,57 +1710,44 @@
       osc.stop(t + duration + 0.02);
     }
 
-    function sfxClick() {
-      playNote(480, 0, 0.055, 'sine', 0.045, 540);
-    }
-
-    function sfxDrawWhoosh() {
-      playNote(240, 0, 0.09, 'triangle', 0.045, 420);
-    }
-
+    function sfxClick() { playNote(480, 0, 0.055, 'sine', 0.045, 540); }
+    function sfxDrawWhoosh() { playNote(240, 0, 0.09, 'triangle', 0.045, 420); }
     function sfxStartGame() {
       playNote(392, 0, 0.12, 'triangle', 0.06);
       playNote(523.25, 0.09, 0.14, 'triangle', 0.065);
       playNote(659.25, 0.18, 0.22, 'sine', 0.07);
     }
 
-    /* Dźwięk odkrycia karty dopasowany do poziomu trudności */
     function sfxRevealByDeck(deckId) {
       switch (deckId) {
         case 'chill':
-          // Miękki, relaksujący dzwonek
           playNote(523.25, 0, 0.26, 'sine', 0.065);
           playNote(659.25, 0.08, 0.3, 'sine', 0.055);
           playNote(783.99, 0.16, 0.36, 'sine', 0.045);
           break;
         case 'impreza':
-          // Żywe, skoczne arpeggio
           playNote(440, 0, 0.09, 'triangle', 0.07);
           playNote(554.37, 0.06, 0.09, 'triangle', 0.07);
           playNote(659.25, 0.12, 0.12, 'triangle', 0.075);
           playNote(880, 0.18, 0.2, 'sine', 0.065);
           break;
         case 'szczere':
-          // Głęboki, nastrojowy akord
           playNote(293.66, 0, 0.42, 'sine', 0.07);
           playNote(440, 0.09, 0.38, 'triangle', 0.045);
           playNote(523.25, 0.18, 0.45, 'sine', 0.04);
           break;
         case 'pary':
-          // Podwójny zgrany duet harmoniczny
           playNote(392, 0, 0.2, 'triangle', 0.06);
           playNote(493.88, 0.02, 0.2, 'sine', 0.06);
           playNote(587.33, 0.13, 0.24, 'triangle', 0.065);
           playNote(783.99, 0.15, 0.28, 'sine', 0.055);
           break;
         case 'hardcore':
-          // Mocne, napięte wejście z basem (16+)
           playNote(130.81, 0, 0.32, 'sawtooth', 0.08, 92, 620);
           playNote(261.63, 0.05, 0.18, 'square', 0.045, 246, 900);
           playNote(311.13, 0.14, 0.28, 'sawtooth', 0.06, null, 1100);
           break;
         case 'dorosli':
-          // Dramatyczny sub-bass + intensywny mroczny akord (18+)
           playNote(98, 0, 0.48, 'sawtooth', 0.095, 65, 420);
           playNote(146.83, 0.06, 0.4, 'sawtooth', 0.06, 138, 650);
           playNote(233.08, 0.16, 0.44, 'triangle', 0.065, 220);
@@ -1866,28 +1758,23 @@
       }
     }
 
-    /* Dźwięk wyniku tury (Pytanie vs Wyzwanie, Udane vs Nieudane) */
     function sfxOutcome(cardType, success) {
-      if (cardType === 'W') {
+      if (cardType === 'W' || cardType === 'E') {
         if (success) {
-          // Udane wyzwanie: mocna fanfara
           playNote(523.25, 0, 0.1, 'triangle', 0.075);
           playNote(659.25, 0.08, 0.1, 'triangle', 0.075);
           playNote(783.99, 0.16, 0.12, 'triangle', 0.08);
           playNote(1046.5, 0.24, 0.28, 'sine', 0.08);
         } else {
-          // Nieudane wyzwanie: klasyczne opadające "wah-wah"
           playNote(293.66, 0, 0.16, 'sawtooth', 0.055, 260, 750);
           playNote(246.94, 0.16, 0.16, 'sawtooth', 0.055, 215, 650);
           playNote(196, 0.32, 0.34, 'sawtooth', 0.06, 145, 520);
         }
       } else {
         if (success) {
-          // Udane pytanie: lekki, przyjemny dwudźwięk
           playNote(587.33, 0, 0.11, 'sine', 0.065);
           playNote(880, 0.09, 0.18, 'sine', 0.065);
         } else {
-          // Odrzucone pytanie: cichsze opadające "nope"
           playNote(340, 0, 0.11, 'triangle', 0.05, 270);
           playNote(250, 0.11, 0.16, 'triangle', 0.05, 195);
         }
@@ -1905,7 +1792,7 @@
       el.textContent = msg;
       el.classList.add('show');
       clearTimeout(el._t);
-      el._t = setTimeout(() => el.classList.remove('show'), 2500);
+      el._t = setTimeout(() => el.classList.remove('show'), 2800);
     }
 
     function escapeHtml(str) {
@@ -1925,13 +1812,18 @@
           type = match[1].toUpperCase();
           content = match[2].trim();
         }
+        let secret = false;
+        if (/\[tajne\]/i.test(content)) {
+          secret = true;
+          content = content.replace(/\[tajne\]/gi, '').trim();
+        }
         let timer = 0;
         const tMatch = content.match(/\[(\d+)s\]/i);
         if (tMatch) {
           timer = parseInt(tMatch[1], 10);
           content = content.replace(tMatch[0], '').trim();
         }
-        if (content) cards.push({ deckId, type, text: content, timer });
+        if (content) cards.push({ deckId, type, text: content, timer, secret, isEvent: false });
       }
       return cards;
     }
@@ -1953,6 +1845,24 @@
         }
         state.parsedDecks[deck.id] = parseDeckText(state.rawDecks[deck.id], deck.id);
       }));
+
+      // Ładowanie zdarzenia.txt
+      const evLocal = !ignoreLocal ? localStorage.getItem('karcianka_deck_zdarzenia') : null;
+      if (evLocal !== null) {
+        state.rawEvents = evLocal;
+      } else {
+        try {
+          const res = await fetch('zdarzenia.txt?v=' + Date.now());
+          if (!res.ok) throw new Error('Brak zdarzenia.txt');
+          state.rawEvents = await res.text();
+        } catch (e) {
+          state.rawEvents = window.KarciankaEvents ? window.KarciankaEvents.FALLBACK_EVENTS : '';
+        }
+      }
+      state.parsedEvents = window.KarciankaEvents ? window.KarciankaEvents.parseEventsText(state.rawEvents) : [];
+      document.getElementById('eventsSubLabel').textContent =
+        `Ankiety, zasady, bomba, akcje dla wszystkich (${state.parsedEvents.length} kart)`;
+
       renderDecksGrid();
     }
 
@@ -1988,9 +1898,7 @@
         if (selected) totalSelected += count;
 
         const ageClass = deck.age === '18+' ? 'deck-age-18' : 'deck-age-16';
-        const ageBadge = deck.age
-          ? `<span class="deck-age ${ageClass}">${escapeHtml(deck.age)}</span>`
-          : '';
+        const ageBadge = deck.age ? `<span class="deck-age ${ageClass}">${escapeHtml(deck.age)}</span>` : '';
 
         const el = document.createElement('div');
         el.className = 'deck-card' + (selected ? ' selected' : '');
@@ -2030,26 +1938,23 @@
       return arr;
     }
 
-    function setTheme(deck) {
+    function setTheme(themeObj, vignetteClass = '') {
       const r = document.documentElement.style;
       const vig = document.getElementById('dramaVignette');
       vig.className = 'drama-vignette';
 
-      if (!deck) {
+      if (!themeObj) {
         r.setProperty('--accent', '#e5e7eb');
         r.setProperty('--accent-glow', 'rgba(229, 231, 235, 0.14)');
         r.setProperty('--accent-soft', 'rgba(255, 255, 255, 0.06)');
         return;
       }
-      r.setProperty('--accent', deck.color);
-      r.setProperty('--accent-glow', deck.glow);
-      r.setProperty('--accent-soft', deck.soft);
-
-      if (deck.id === 'hardcore') vig.classList.add('fx-hardcore');
-      if (deck.id === 'dorosli') vig.classList.add('fx-dorosli');
+      r.setProperty('--accent', themeObj.color);
+      r.setProperty('--accent-glow', themeObj.glow);
+      r.setProperty('--accent-soft', themeObj.soft);
+      if (vignetteClass) vig.classList.add(vignetteClass);
     }
 
-    /* === LICZNIK CZASU PARTII, PASEK POSTĘPU, SERIA I LIDER === */
     function formatElapsed(ms) {
       const totalSec = Math.floor(ms / 1000);
       const hrs = Math.floor(totalSec / 3600);
@@ -2073,6 +1978,22 @@
         clearInterval(state.sessionInterval);
         state.sessionInterval = null;
       }
+    }
+
+    function renderActiveRules() {
+      const bar = document.getElementById('activeRulesBar');
+      if (state.activeRules.length === 0) {
+        bar.style.display = 'none';
+        bar.innerHTML = '';
+        return;
+      }
+      bar.style.display = 'flex';
+      bar.innerHTML = state.activeRules.map(r => `
+        <div class="active-rule-item">
+          <span>📜 ${escapeHtml(r.text)}</span>
+          <span class="active-rule-rounds">${r.left} r.</span>
+        </div>
+      `).join('');
     }
 
     function updateMetaBar() {
@@ -2103,12 +2024,16 @@
       });
       state.pool = shuffle(list);
       state.initialPoolSize = state.pool.length;
+      state.eventPool = shuffle(state.parsedEvents.map(e => ({ ...e })));
     }
 
     function startGame() {
       sfxStartGame();
       buildPool();
       state.scores = {};
+      state.pausedPlayers = {};
+      state.activeRules = [];
+      state.lastTurnWasEvent = false;
       state.players.forEach(p => state.scores[p] = 0);
       state.currentPlayerIndex = 0;
       state.round = 1;
@@ -2120,6 +2045,7 @@
       document.getElementById('btnExit').style.display = 'inline-flex';
       document.getElementById('btnScore').style.display = (state.settings.scoring === 'on' && state.players.length > 0) ? 'inline-flex' : 'none';
 
+      renderActiveRules();
       startSessionClock();
       nextTurn(true);
     }
@@ -2135,30 +2061,56 @@
       return others[Math.floor(Math.random() * others.length)];
     }
 
-    function stopCardTimer() {
-      if (state.timerInterval) {
-        clearInterval(state.timerInterval);
-        state.timerInterval = null;
+    function stopCardTimers() {
+      state.timerIntervals.forEach(id => clearInterval(id));
+      state.timerIntervals = [];
+    }
+
+    function advancePlayerIndex() {
+      if (state.players.length === 0) return;
+      if (state.settings.turnMode === 'random') {
+        let nextIdx = Math.floor(Math.random() * state.players.length);
+        if (state.players.length > 1 && nextIdx === state.currentPlayerIndex) {
+          nextIdx = (nextIdx + 1) % state.players.length;
+        }
+        state.currentPlayerIndex = nextIdx;
+      } else {
+        state.currentPlayerIndex = (state.currentPlayerIndex + 1) % state.players.length;
       }
     }
 
     function nextTurn(isFirst = false) {
-      stopCardTimer();
+      stopCardTimers();
       state.isFlipped = false;
+      state.secretRevealed = false;
 
-      if (!isFirst && state.players.length > 0) {
-        if (state.settings.turnMode === 'random') {
-          let nextIdx = Math.floor(Math.random() * state.players.length);
-          if (state.players.length > 1 && nextIdx === state.currentPlayerIndex) {
-            nextIdx = (nextIdx + 1) % state.players.length;
+      if (!isFirst) {
+        // Odliczanie globalnych zasad
+        state.activeRules.forEach(r => r.left--);
+        const expired = state.activeRules.filter(r => r.left <= 0);
+        state.activeRules = state.activeRules.filter(r => r.left > 0);
+        if (expired.length > 0) showToast('📜 Jedna z globalnych zasad właśnie wygasła!');
+        renderActiveRules();
+
+        advancePlayerIndex();
+        state.round++;
+
+        // Obsługa pauzowanych graczy (z zabezpieczeniem przed zapętleniem)
+        if (state.players.length > 1) {
+          let guard = 0;
+          while (guard < state.players.length) {
+            const pName = getActivePlayer();
+            if (state.pausedPlayers[pName] > 0) {
+              state.pausedPlayers[pName]--;
+              showToast(`⏸️ ${pName} pauzuje tę turę!`);
+              advancePlayerIndex();
+              guard++;
+            } else {
+              break;
+            }
           }
-          state.currentPlayerIndex = nextIdx;
-        } else {
-          state.currentPlayerIndex = (state.currentPlayerIndex + 1) % state.players.length;
+          if (guard >= state.players.length) state.pausedPlayers = {};
         }
-        state.round++;
-      } else if (!isFirst) {
-        state.round++;
       }
 
       document.getElementById('activePlayerName').textContent = getActivePlayer();
@@ -2179,6 +2131,20 @@
 
       document.getElementById('emptyDeckPanel').style.display = 'none';
 
+      // Losowanie Karty Zdarzenia Specjalnego
+      const evMode = state.settings.eventsMode;
+      const chance = evMode === 'often' ? 0.42 : (evMode === 'normal' ? 0.24 : 0);
+      if (!isFirst && chance > 0 && !state.lastTurnWasEvent && state.parsedEvents.length > 0 && Math.random() < chance) {
+        if (state.eventPool.length === 0) {
+          state.eventPool = shuffle(state.parsedEvents.map(e => ({ ...e })));
+        }
+        state.lastTurnWasEvent = true;
+        drawEventCard();
+        return;
+      }
+
+      state.lastTurnWasEvent = false;
+
       if (state.settings.cardMode === 'choose') {
         const pCount = state.pool.filter(c => c.type === 'P').length;
         const wCount = state.pool.filter(c => c.type === 'W').length;
@@ -2197,16 +2163,37 @@
       }
     }
 
-    function drawCard(wantedType) {
-      let idx = -1;
-      if (wantedType === 'ANY') idx = 0;
-      else idx = state.pool.findIndex(c => c.type === wantedType);
-      if (idx === -1) return;
+    function applySecretState(card, player) {
+      const shield = document.getElementById('secretShield');
+      const textEl = document.getElementById('frontCardText');
+      const evWidget = document.getElementById('eventWidget');
+      const timerBtn = document.getElementById('cardTimerBtn');
+      const hideBtn = document.getElementById('btnHideSecret');
 
-      const card = state.pool.splice(idx, 1)[0];
+      if (card.secret && !state.secretRevealed) {
+        document.getElementById('secretShieldDesc').textContent =
+          `Nie pokazuj ekranu innym i nie czytaj na głos! Tylko ${player} patrzy na treść.`;
+        shield.style.display = 'flex';
+        textEl.style.display = 'none';
+        evWidget.style.display = 'none';
+        timerBtn.style.display = 'none';
+        hideBtn.style.display = 'none';
+      } else {
+        shield.style.display = 'none';
+        textEl.style.display = 'block';
+        if (card.isEvent && evWidget.children.length > 0) evWidget.style.display = 'flex';
+        if (card.timer > 0 && card.eventType !== 'BOMB') timerBtn.style.display = 'inline-flex';
+        hideBtn.style.display = card.secret ? 'inline-block' : 'none';
+      }
+    }
+
+    function prepareCardView(card, themeObj, meta) {
       state.currentCard = card;
-      const deck = DECKS.find(d => d.id === card.deckId) || DECKS[0];
-      setTheme(deck);
+      const player = getActivePlayer();
+      const target = getRandomTarget(player);
+      state.currentTarget = target;
+
+      setTheme(themeObj, meta.vignette);
       sfxDrawWhoosh();
 
       document.getElementById('cardsLeftLabel').textContent = 'Pozostało: ' + state.pool.length;
@@ -2218,48 +2205,69 @@
       const scene = document.getElementById('cardScene');
       scene.className = 'card-scene';
       void scene.offsetWidth;
-      scene.classList.add('enter-' + deck.id);
+      scene.classList.add(meta.enterClass);
 
-      const cardInner = document.getElementById('cardInner');
-      cardInner.classList.remove('flipped');
+      document.getElementById('cardInner').classList.remove('flipped');
       document.getElementById('actionBar').classList.remove('visible');
 
-      document.getElementById('backEmblem').textContent = deck.icon;
-      document.getElementById('backDeckName').textContent = deck.name;
-      document.getElementById('backTypePill').textContent = card.type === 'P' ? 'Pytanie' : 'Wyzwanie';
+      document.getElementById('backSecretPill').style.display = card.secret ? 'inline-block' : 'none';
+      document.getElementById('backEmblem').textContent = meta.icon;
+      document.getElementById('backDeckName').textContent = meta.backTitle;
+      document.getElementById('backTypePill').textContent = meta.typeLabel;
+      document.getElementById('backTapHint').textContent = card.secret
+        ? `Podaj telefon: ${player} — dotknij, aby otworzyć`
+        : 'Dotknij kartę, aby odkryć';
 
       const backAge = document.getElementById('backAgeTag');
       const frontAge = document.getElementById('frontAgeTag');
-      if (deck.age) {
-        const cls = deck.age === '18+' ? 'deck-age deck-age-18' : 'deck-age deck-age-16';
-        backAge.className = cls + ' back-age-tag';
-        backAge.textContent = deck.age;
+      if (meta.badgeText) {
+        backAge.className = `deck-age ${meta.badgeClass} back-age-tag`;
+        backAge.textContent = meta.badgeText;
         backAge.style.display = 'inline-block';
-        frontAge.className = cls;
-        frontAge.textContent = deck.age;
+        frontAge.className = `deck-age ${meta.badgeClass}`;
+        frontAge.textContent = meta.badgeText;
         frontAge.style.display = 'inline-block';
       } else {
         backAge.style.display = 'none';
         frontAge.style.display = 'none';
       }
 
-      document.getElementById('frontDeckPill').textContent = deck.icon + ' ' + deck.name;
+      document.getElementById('frontDeckPill').textContent = meta.icon + ' ' + meta.frontDeckLabel;
       const typePill = document.getElementById('frontTypePill');
-      typePill.textContent = card.type === 'P' ? 'Pytanie' : 'Wyzwanie';
+      typePill.textContent = meta.typeLabel;
       typePill.className = 'pill pill-type-' + card.type;
-      document.getElementById('frontLevelNum').textContent = deck.level;
+      document.getElementById('frontFooterLeft').textContent = meta.footerLeft;
       document.getElementById('frontRoundTag').textContent = '#' + state.round;
 
-      const player = getActivePlayer();
-      const target = getRandomTarget(player);
       const formatted = escapeHtml(card.text)
         .replace(/\{gracz\}/gi, `<span class="hl-player">${escapeHtml(player)}</span>`)
         .replace(/\{cel\}/gi, `<span class="hl-target">${escapeHtml(target)}</span>`);
       document.getElementById('frontCardText').innerHTML = formatted;
 
+      // Widżet zdarzeń specjalnych
+      const evWidget = document.getElementById('eventWidget');
+      if (card.isEvent && window.KarciankaEvents) {
+        window.KarciankaEvents.renderEventWidget(card, evWidget, {
+          players: state.players,
+          activePlayer: player,
+          targetPlayer: target,
+          scores: state.scores,
+          scoringOn: state.settings.scoring === 'on',
+          playNote,
+          showToast,
+          escapeHtml,
+          registerTimer: (id) => state.timerIntervals.push(id),
+          onScoresChanged: updateMetaBar
+        });
+      } else {
+        evWidget.innerHTML = '';
+        evWidget.style.display = 'none';
+      }
+
+      // Stoper (dla zwykłych kart oraz zdarzeń innych niż BOMB)
       const timerBtn = document.getElementById('cardTimerBtn');
       timerBtn.className = 'timer-btn';
-      if (card.timer > 0) {
+      if (card.timer > 0 && card.eventType !== 'BOMB') {
         timerBtn.style.display = 'inline-flex';
         timerBtn.textContent = `⏱️ ${card.timer}s — Start`;
         timerBtn.dataset.sec = card.timer;
@@ -2268,28 +2276,92 @@
         timerBtn.style.display = 'none';
       }
 
+      // Przyciski akcji pod kartą
       const actionBar = document.getElementById('actionBar');
-      if (state.settings.scoring === 'on' && state.players.length > 0) {
+      const btnSkip = document.getElementById('btnSkip');
+      const btnDone = document.getElementById('btnDone');
+      const scoringActive = state.settings.scoring === 'on' && state.players.length > 0;
+
+      if (card.isEvent) {
+        if (card.eventType === 'LOCK') {
+          actionBar.classList.add('single');
+          btnSkip.style.display = 'none';
+          btnDone.textContent = scoringActive ? 'Wykonane +1' : 'Wykonane →';
+        } else if (card.eventType === 'DOUBLE' && scoringActive) {
+          actionBar.classList.remove('single');
+          btnSkip.style.display = 'block';
+          btnSkip.textContent = 'Odrzucam (-1 pkt)';
+          btnDone.textContent = 'Wykonane (+2 pkt)';
+        } else if (card.eventType === 'RULE') {
+          actionBar.classList.add('single');
+          btnSkip.style.display = 'none';
+          btnDone.textContent = `Aktywuj zasadę (${card.rounds} r.) →`;
+        } else if (card.eventType === 'PAUSE') {
+          actionBar.classList.add('single');
+          btnSkip.style.display = 'none';
+          btnDone.textContent = `Pauzuj gracza (${card.rounds} tury) →`;
+        } else {
+          actionBar.classList.add('single');
+          btnSkip.style.display = 'none';
+          btnDone.textContent = 'Gotowe — następna karta →';
+        }
+      } else if (scoringActive) {
         actionBar.classList.remove('single');
-        document.getElementById('btnSkip').style.display = 'block';
-        document.getElementById('btnDone').textContent = card.type === 'W' ? 'Wykonane +1' : 'Odpowiedziane +1';
-        document.getElementById('btnDone').className = 'act-btn act-done';
+        btnSkip.style.display = 'block';
+        btnSkip.textContent = 'Odrzucam';
+        btnDone.textContent = card.type === 'W' ? 'Wykonane +1' : 'Odpowiedziane +1';
       } else {
         actionBar.classList.add('single');
-        document.getElementById('btnSkip').style.display = 'none';
-        document.getElementById('btnDone').textContent = 'Następna karta →';
-        document.getElementById('btnDone').className = 'act-btn act-next';
+        btnSkip.style.display = 'none';
+        btnDone.textContent = 'Następna karta →';
       }
+
+      applySecretState(card, player);
     }
 
-    /* Delikatny efekt 3D tilt przy ruchu myszką nad kartą */
+    function drawCard(wantedType) {
+      let idx = wantedType === 'ANY' ? 0 : state.pool.findIndex(c => c.type === wantedType);
+      if (idx === -1) return;
+      const card = state.pool.splice(idx, 1)[0];
+      const deck = DECKS.find(d => d.id === card.deckId) || DECKS[0];
+
+      prepareCardView(card, deck, {
+        icon: deck.icon,
+        backTitle: deck.name,
+        frontDeckLabel: deck.name,
+        typeLabel: card.type === 'P' ? 'Pytanie' : 'Wyzwanie',
+        badgeText: deck.age || '',
+        badgeClass: deck.age === '18+' ? 'deck-age-18' : 'deck-age-16',
+        enterClass: 'enter-' + deck.id,
+        vignette: deck.id === 'hardcore' ? 'fx-hardcore' : (deck.id === 'dorosli' ? 'fx-dorosli' : ''),
+        footerLeft: `Karcianka • Poziom ${deck.level}`
+      });
+    }
+
+    function drawEventCard() {
+      const card = state.eventPool.shift();
+      const evMeta = window.KarciankaEvents.EVENT_TYPES[card.eventType];
+      prepareCardView(card, evMeta, {
+        icon: evMeta.icon,
+        backTitle: 'Karta Zdarzenia',
+        frontDeckLabel: evMeta.name,
+        typeLabel: evMeta.badge,
+        badgeText: 'SPECJALNA',
+        badgeClass: 'deck-age-ev',
+        enterClass: 'enter-event',
+        vignette: 'fx-event',
+        footerLeft: `Zdarzenie • ${evMeta.name}`
+      });
+    }
+
+    /* 3D tilt przy ruchu myszką */
     const cardSceneEl = document.getElementById('cardScene');
     const cardTiltEl = document.getElementById('cardTiltWrap');
     cardSceneEl.addEventListener('mousemove', (e) => {
       const rect = cardSceneEl.getBoundingClientRect();
       const x = (e.clientX - rect.left) / rect.width - 0.5;
       const y = (e.clientY - rect.top) / rect.height - 0.5;
-      cardTiltEl.style.transform = `rotateX(${(-y * 9).toFixed(2)}deg) rotateY(${(x * 9).toFixed(2)}deg)`;
+      cardTiltEl.style.transform = `rotateX(${(-y * 8).toFixed(2)}deg) rotateY(${(x * 8).toFixed(2)}deg)`;
     });
     cardSceneEl.addEventListener('mouseleave', () => {
       cardTiltEl.style.transform = 'rotateX(0deg) rotateY(0deg)';
@@ -2298,20 +2370,42 @@
     cardSceneEl.addEventListener('click', () => {
       if (state.isFlipped) return;
       state.isFlipped = true;
-      const deckId = state.currentCard ? state.currentCard.deckId : 'chill';
-      sfxRevealByDeck(deckId);
+      const card = state.currentCard;
+
+      if (card && card.isEvent && window.KarciankaEvents) {
+        window.KarciankaEvents.playEventRevealSound(card.eventType, playNote);
+      } else {
+        sfxRevealByDeck(card ? card.deckId : 'chill');
+      }
 
       if (navigator.vibrate) {
-        if (deckId === 'dorosli') navigator.vibrate([40, 35, 65]);
-        else if (deckId === 'hardcore') navigator.vibrate([35, 25, 45]);
+        if (card && (card.deckId === 'dorosli' || card.isEvent)) navigator.vibrate([40, 35, 65]);
+        else if (card && card.deckId === 'hardcore') navigator.vibrate([35, 25, 45]);
         else navigator.vibrate(20);
       }
 
       document.getElementById('cardInner').classList.add('flipped');
-      if (deckId === 'hardcore') cardSceneEl.classList.add('reveal-hardcore');
-      if (deckId === 'dorosli') cardSceneEl.classList.add('reveal-dorosli');
+      if (card && card.deckId === 'hardcore') cardSceneEl.classList.add('reveal-hardcore');
+      if (card && card.deckId === 'dorosli') cardSceneEl.classList.add('reveal-dorosli');
 
-      setTimeout(() => document.getElementById('actionBar').classList.add('visible'), 260);
+      if (!card || !card.secret) {
+        setTimeout(() => document.getElementById('actionBar').classList.add('visible'), 260);
+      }
+    });
+
+    document.getElementById('btnRevealSecret').addEventListener('click', (e) => {
+      e.stopPropagation();
+      state.secretRevealed = true;
+      sfxClick();
+      applySecretState(state.currentCard, getActivePlayer());
+      document.getElementById('actionBar').classList.add('visible');
+    });
+
+    document.getElementById('btnHideSecret').addEventListener('click', (e) => {
+      e.stopPropagation();
+      state.secretRevealed = false;
+      sfxClick();
+      applySecretState(state.currentCard, getActivePlayer());
     });
 
     document.getElementById('cardTimerBtn').addEventListener('click', (e) => {
@@ -2324,13 +2418,13 @@
       btn.textContent = `⏱️ ${left}s`;
       sfxClick();
 
-      state.timerInterval = setInterval(() => {
+      const iv = setInterval(() => {
         left--;
         if (left > 0) {
           btn.textContent = `⏱️ ${left}s`;
           if (left <= 3) playNote(640, 0, 0.06, 'sine', 0.055);
         } else {
-          stopCardTimer();
+          clearInterval(iv);
           btn.classList.remove('running');
           btn.classList.add('done');
           btn.textContent = 'Koniec czasu';
@@ -2338,31 +2432,57 @@
           if (navigator.vibrate) navigator.vibrate([120, 60, 120]);
         }
       }, 1000);
+      state.timerIntervals.push(iv);
     });
 
     document.getElementById('btnDone').onclick = () => {
       const card = state.currentCard;
-      const deck = card ? DECKS.find(d => d.id === card.deckId) : null;
+      const p = getActivePlayer();
+      const scoringActive = state.settings.scoring === 'on' && state.players.length > 0;
+      let burstColor = '#f3f4f6';
+
       state.streak++;
       if (state.streak > state.bestStreak) state.bestStreak = state.streak;
 
-      if (state.settings.scoring === 'on' && state.players.length > 0) {
-        const p = getActivePlayer();
-        state.scores[p] = (state.scores[p] || 0) + 1;
-        sfxOutcome(card ? card.type : 'P', true);
+      if (card && card.isEvent) {
+        const evMeta = window.KarciankaEvents.EVENT_TYPES[card.eventType];
+        burstColor = evMeta ? evMeta.color : '#fbbf24';
+
+        if (card.eventType === 'RULE') {
+          state.activeRules.push({ text: card.text, left: card.rounds });
+          renderActiveRules();
+          showToast(`📜 Globalna zasada aktywna przez ${card.rounds} rundy!`);
+        } else if (card.eventType === 'PAUSE' && state.players.length > 1) {
+          state.pausedPlayers[p] = (state.pausedPlayers[p] || 0) + card.rounds;
+          showToast(`⏸️ ${p} pauzuje przez ${card.rounds} tury!`);
+        } else if (card.eventType === 'DOUBLE' && scoringActive) {
+          state.scores[p] = (state.scores[p] || 0) + 2;
+        } else if (card.eventType === 'LOCK' && scoringActive) {
+          state.scores[p] = (state.scores[p] || 0) + 1;
+        }
+        sfxOutcome('E', true);
       } else {
+        const deck = card ? DECKS.find(d => d.id === card.deckId) : null;
+        burstColor = deck ? deck.color : '#f3f4f6';
+        if (scoringActive) state.scores[p] = (state.scores[p] || 0) + 1;
         sfxOutcome(card ? card.type : 'P', true);
       }
 
       if (window.spawnCardBurst) {
-        window.spawnCardBurst(deck ? deck.color : '#f3f4f6', card && card.type === 'W' ? 32 : 18);
+        window.spawnCardBurst(burstColor, card && (card.type === 'W' || card.isEvent) ? 32 : 18);
       }
       nextTurn();
     };
 
     document.getElementById('btnSkip').onclick = () => {
       const card = state.currentCard;
+      const p = getActivePlayer();
       state.streak = 0;
+
+      if (card && card.isEvent && card.eventType === 'DOUBLE' && state.settings.scoring === 'on' && state.players.length > 0) {
+        state.scores[p] = Math.max(0, (state.scores[p] || 0) - 1);
+        showToast(`${p} traci 1 punkt za odrzucenie podwójnej stawki!`);
+      }
       sfxOutcome(card ? card.type : 'P', false);
       nextTurn();
     };
@@ -2378,7 +2498,7 @@
     };
 
     document.getElementById('btnExit').onclick = () => {
-      stopCardTimer();
+      stopCardTimers();
       stopSessionClock();
       setTheme(null);
       document.getElementById('screenGame').classList.remove('active');
@@ -2398,23 +2518,58 @@
         const row = document.createElement('div');
         row.className = 'score-row';
         const medal = i === 0 && (state.scores[p] || 0) > 0 ? '👑 ' : `${i + 1}. `;
-        row.innerHTML = `<span>${medal}<b>${escapeHtml(p)}</b></span><span class="score-pts">${state.scores[p] || 0} pkt</span>`;
+        const pausedTag = state.pausedPlayers[p] > 0 ? ` <small style="color:var(--text-muted);">(pauza: ${state.pausedPlayers[p]}r)</small>` : '';
+        row.innerHTML = `<span>${medal}<b>${escapeHtml(p)}</b>${pausedTag}</span><span class="score-pts">${state.scores[p] || 0} pkt</span>`;
         list.appendChild(row);
       });
       openModal('modalScore');
     };
 
+    /* === PANEL KART (.txt) Z OBSŁUGĄ ZDARZEŃ I [tajne] === */
+    function updatePanelEditorUI() {
+      const isEv = state.activePanelDeck === 'zdarzenia';
+      const qaType = document.getElementById('qaType');
+      const banner = document.getElementById('panelInfoBanner');
+
+      if (isEv) {
+        qaType.innerHTML = `
+          <option value="ALL">ALL | Dla wszystkich</option>
+          <option value="LOCK">LOCK | Bez odrzucenia</option>
+          <option value="ABCD">ABCD | Ankieta (|| A ; B ; C)</option>
+          <option value="VOTE">VOTE | Głosowanie</option>
+          <option value="RULE">RULE | Zasada ([3r])</option>
+          <option value="PAUSE">PAUSE | Pauza ([2r])</option>
+          <option value="STEAL">STEAL | Kradzież pkt</option>
+          <option value="DOUBLE">DOUBLE | Podwójna stawka</option>
+          <option value="BOMB">BOMB | Bomba ([18s])</option>
+        `;
+        banner.innerHTML = `Format <b>zdarzenia.txt</b>: <b>TYP | Treść</b> (np. <b>RULE | [3r] ...</b> albo <b>ABCD | Pytanie || A ; B ; C ; D</b>). Działają też znaczniki <b>{gracz}</b>, <b>{cel}</b>, <b>[20s]</b> i <b>[tajne]</b>.`;
+        document.getElementById('panelTextarea').value = state.rawEvents || '';
+      } else {
+        qaType.innerHTML = `
+          <option value="P">P | Pytanie</option>
+          <option value="W">W | Wyzwanie</option>
+        `;
+        banner.innerHTML = `Jedna linijka = jedna karta. Zacznij od <b>P |</b> (Pytanie) lub <b>W |</b> (Wyzwanie).<br>Znaczniki: <b>{gracz}</b>, <b>{cel}</b>, <b>[30s]</b> (stoper) oraz <b>[tajne]</b> (ukrywa treść przed resztą graczy, np. do kalamburów).`;
+        document.getElementById('panelTextarea').value = state.rawDecks[state.activePanelDeck] || '';
+      }
+    }
+
     function renderPanelTabs() {
       const tabs = document.getElementById('panelTabs');
       tabs.innerHTML = '';
-      DECKS.forEach(d => {
+      const allTabs = [
+        ...DECKS.map(d => ({ id: d.id, label: `${d.icon} ${d.name}` })),
+        { id: 'zdarzenia', label: '⚡ Zdarzenia' }
+      ];
+      allTabs.forEach(t => {
         const btn = document.createElement('button');
-        btn.className = 'tab-btn' + (state.activePanelDeck === d.id ? ' active' : '');
-        btn.textContent = `${d.icon} ${d.name}`;
+        btn.className = 'tab-btn' + (state.activePanelDeck === t.id ? ' active' : '');
+        btn.textContent = t.label;
         btn.onclick = () => {
-          state.activePanelDeck = d.id;
+          state.activePanelDeck = t.id;
           renderPanelTabs();
-          document.getElementById('panelTextarea').value = state.rawDecks[d.id] || '';
+          updatePanelEditorUI();
         };
         tabs.appendChild(btn);
       });
@@ -2428,7 +2583,7 @@
 
     document.getElementById('btnPanel').onclick = () => {
       renderPanelTabs();
-      document.getElementById('panelTextarea').value = state.rawDecks[state.activePanelDeck] || '';
+      updatePanelEditorUI();
       openModal('modalPanel');
     };
 
@@ -2449,33 +2604,45 @@
     document.getElementById('btnSaveLocal').onclick = () => {
       const id = state.activePanelDeck;
       const content = document.getElementById('panelTextarea').value;
-      state.rawDecks[id] = content;
-      state.parsedDecks[id] = parseDeckText(content, id);
-      localStorage.setItem('karcianka_deck_' + id, content);
-      renderDecksGrid();
+      if (id === 'zdarzenia') {
+        state.rawEvents = content;
+        state.parsedEvents = window.KarciankaEvents ? window.KarciankaEvents.parseEventsText(content) : [];
+        localStorage.setItem('karcianka_deck_zdarzenia', content);
+        document.getElementById('eventsSubLabel').textContent =
+          `Ankiety, zasady, bomba, akcje dla wszystkich (${state.parsedEvents.length} kart)`;
+      } else {
+        state.rawDecks[id] = content;
+        state.parsedDecks[id] = parseDeckText(content, id);
+        localStorage.setItem('karcianka_deck_' + id, content);
+        renderDecksGrid();
+      }
       sfxOutcome('P', true);
       showToast('Zapisano — nowe karty działają od razu.');
     };
 
     document.getElementById('btnCopyTxt').onclick = async () => {
       const content = document.getElementById('panelTextarea').value;
-      const deck = DECKS.find(d => d.id === state.activePanelDeck);
+      const fileName = state.activePanelDeck === 'zdarzenia'
+        ? 'zdarzenia.txt'
+        : (DECKS.find(d => d.id === state.activePanelDeck)?.file || 'karty.txt');
       try {
         await navigator.clipboard.writeText(content);
-        showToast(`Skopiowano zawartość pliku ${deck.file}.`);
+        showToast(`Skopiowano zawartość pliku ${fileName}.`);
       } catch (e) {
         document.getElementById('panelTextarea').select();
         document.execCommand('copy');
-        showToast(`Skopiowano zawartość pliku ${deck.file}.`);
+        showToast(`Skopiowano zawartość pliku ${fileName}.`);
       }
     };
 
     document.getElementById('btnDownloadTxt').onclick = () => {
-      const deck = DECKS.find(d => d.id === state.activePanelDeck);
+      const fileName = state.activePanelDeck === 'zdarzenia'
+        ? 'zdarzenia.txt'
+        : (DECKS.find(d => d.id === state.activePanelDeck)?.file || 'karty.txt');
       const blob = new Blob([document.getElementById('panelTextarea').value], { type: 'text/plain;charset=utf-8' });
       const a = document.createElement('a');
       a.href = URL.createObjectURL(blob);
-      a.download = deck.file;
+      a.download = fileName;
       a.click();
       URL.revokeObjectURL(a.href);
     };
@@ -2484,7 +2651,7 @@
       const id = state.activePanelDeck;
       localStorage.removeItem('karcianka_deck_' + id);
       await loadAllDecks(false);
-      document.getElementById('panelTextarea').value = state.rawDecks[id] || '';
+      updatePanelEditorUI();
       showToast('Przywrócono oryginalny plik z serwera.');
     };
 
@@ -2529,7 +2696,7 @@
       bg.addEventListener('click', e => { if (e.target === bg) bg.classList.remove('open'); });
     });
 
-    /* Tło kosmosu + wystrzały iskier po zaliczeniu karty */
+    /* Tło kosmosu + wystrzały iskier */
     (function initSpace() {
       const canvas = document.getElementById('spaceCanvas');
       if (!canvas) return;
@@ -2539,20 +2706,11 @@
 
       window.spawnCardBurst = function (color, count = 24) {
         if (reduced) return;
-        const cx = w / 2;
-        const cy = h * 0.48;
+        const cx = w / 2, cy = h * 0.48;
         for (let i = 0; i < count; i++) {
           const ang = Math.random() * Math.PI * 2;
           const spd = 2.2 + Math.random() * 5.2;
-          bursts.push({
-            x: cx,
-            y: cy,
-            vx: Math.cos(ang) * spd,
-            vy: Math.sin(ang) * spd - 1.5,
-            r: 2 + Math.random() * 2.5,
-            life: 1,
-            color
-          });
+          bursts.push({ x: cx, y: cy, vx: Math.cos(ang) * spd, vy: Math.sin(ang) * spd - 1.5, r: 2 + Math.random() * 2.5, life: 1, color });
         }
       };
 
@@ -2565,12 +2723,9 @@
         ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
         const count = Math.min(150, Math.max(60, Math.floor((w * h) / 11000)));
         stars = Array.from({ length: count }, () => ({
-          x: Math.random() * w,
-          y: Math.random() * h,
-          r: Math.random() * 1.1 + 0.35,
-          base: Math.random() * 0.5 + 0.14,
-          phase: Math.random() * Math.PI * 2,
-          speed: Math.random() * 0.007 + 0.003,
+          x: Math.random() * w, y: Math.random() * h,
+          r: Math.random() * 1.1 + 0.35, base: Math.random() * 0.5 + 0.14,
+          phase: Math.random() * Math.PI * 2, speed: Math.random() * 0.007 + 0.003,
           dy: -(Math.random() * 0.07 + 0.02)
         }));
       }
@@ -2580,33 +2735,21 @@
         ctx.clearRect(0, 0, w, h);
         for (const s of stars) {
           if (!reduced) {
-            s.phase += s.speed;
-            s.y += s.dy;
+            s.phase += s.speed; s.y += s.dy;
             if (s.y < -5) { s.y = h + 5; s.x = Math.random() * w; }
           }
           const a = Math.max(0.08, Math.min(0.8, s.base + Math.sin(s.phase) * 0.2));
           ctx.fillStyle = `rgba(226, 232, 245, ${a})`;
-          ctx.beginPath();
-          ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
-          ctx.fill();
+          ctx.beginPath(); ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2); ctx.fill();
         }
-
         for (let i = bursts.length - 1; i >= 0; i--) {
           const b = bursts[i];
-          b.x += b.vx;
-          b.y += b.vy;
-          b.vy += 0.11;
-          b.vx *= 0.98;
-          b.life -= 0.02;
+          b.x += b.vx; b.y += b.vy; b.vy += 0.11; b.vx *= 0.98; b.life -= 0.02;
           if (b.life <= 0) { bursts.splice(i, 1); continue; }
-          ctx.globalAlpha = b.life;
-          ctx.fillStyle = b.color;
-          ctx.beginPath();
-          ctx.arc(b.x, b.y, b.r, 0, Math.PI * 2);
-          ctx.fill();
+          ctx.globalAlpha = b.life; ctx.fillStyle = b.color;
+          ctx.beginPath(); ctx.arc(b.x, b.y, b.r, 0, Math.PI * 2); ctx.fill();
           ctx.globalAlpha = 1;
         }
-
         if (!reduced) requestAnimationFrame(draw);
       }
       resize();
