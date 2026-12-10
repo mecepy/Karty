@@ -416,7 +416,7 @@ W | [30s] {gracz}, odegrajcie scenę, w której {cel} jest kosmitą pierwszy raz
 W | {gracz}, spróbuj przekonać {cel} w 20 sekund jak najlepszy sprzedawca świata, żeby kupił od Ciebie pustą szklankę lub poduszkę za 1000 zł.
 W | [20s] {gracz}, zaśpiewaj fragment ulubionej piosenki {cel} w wersji operowej albo bardzo powolnej ballady.
 W | {gracz}, wymyśl na poczekaniu nową, oficjalną ksywkę dla {cel} na resztę tej gry i uzasadnij ją w dwóch zdaniach.
-W | [30s] {gracz}, odegraj bez użycia słów (kalambury) jakieś Wasze słynne wspólne wspomnienie – {cel} musi zgadnąć, o który dzień chodzi.
+W | [tajne] [30s] {gracz}, odegraj bez użycia słów (kalambury) jakieś Wasze słynne wspólne wspomnienie – {cel} musi zgadnąć, o który dzień chodzi.
 W | {gracz}, stań na środku i wygłoś krótką, przesadnie dramatyczną mowę pożegnalną do swojej ulubionej rzeczy w pokoju.
 W | [20s] {gracz}, udawaj, że prowadzisz wywiad na czerwonym dywanie z wielką gwiazdą światowego formatu, którą jest dzisiaj {cel}.
 W | {gracz}, opowiedz {cel} krótką bajkę na dobranoc wymyśloną na poczekaniu, w której głównymi bohaterami jesteście Wy dwoje jako zwierzęta.
@@ -425,7 +425,7 @@ W | {gracz}, przez dwie kolejne karty nie wolno Ci używać słów „tak”, �
 W | [20s] {gracz}, przeczytaj etykietę najbliższego przedmiotu albo losowy akapit z internetu tak, jakby to był najbardziej wzruszający list miłosny/przyjacielski.
 W | {gracz}, wciel się w trenera personalnego i przez 20 sekund krzycz do {cel} najbardziej absurdalne hasła motywacyjne.
 W | [30s] {gracz}, odegrajcie razem scenę z horroru, w której słyszycie dziwny dźwięk w pokoju obok i kłócicie się, kto ma pójść sprawdzić.
-W | {gracz}, powiedz {cel} trzy absolutnie zmyślone, absurdalne fakty o swojej rodzinie lub przeszłości z całkowicie kamienną twarzą – sprawdź, czy uwierzy.
+W | [tajne] {gracz}, powiedz {cel} trzy absolutnie zmyślone, absurdalne fakty o swojej rodzinie lub przeszłości z całkowicie kamienną twarzą – sprawdź, czy uwierzy.
 W | [20s] {gracz}, zrób pokaz tego, jak według Ciebie {cel} zachowuje się, kiedy spóźnia się rano i szuka kluczy po całym mieszkaniu.
 W | {gracz}, przez jedną pełną rundę kończ każde swoje zdanie słowami „...i tego właśnie nauczył mnie {cel}”.
 W | [30s] {gracz}, wciel się w psychologa i przeprowadź z {cel} błyskawiczną sesję analizy jego najbardziej dziwacznego nawyku.
@@ -475,7 +475,7 @@ W | [30s] {gracz}, wymieńcie na zmianę jak najwięcej marek samochodów, film�
 W | {gracz}, spróbuj zawiązać sznurówkę albo zapiąć guzik z zamkniętymi oczami w czasie krótszym niż 20 sekund.
 W | [20s] {gracz}, trzymaj obie ręce wyprostowane w bok z pełną szklanką lub butelką w jednej dłoni aż do końca odliczania.
 W | {gracz}, zrób z {cel} wyścig w jak najszybszym napisaniu w notatniku telefonu zdania „Jesteśmy najlepszym duetem świata” bez ani jednej literówki.
-W | [30s] {gracz}, spróbuj narysować z zamkniętymi oczami wymarzony dom Waszej dwójki, a {cel} ma zgadnąć, co jest na rysunku.
+W | [tajne] [30s] {gracz}, spróbuj narysować z zamkniętymi oczami wymarzony dom Waszej dwójki, a {cel} ma zgadnąć, co jest na rysunku.
 W | {gracz}, połóż kostkę lodu na swoim przedramieniu i wytrzymaj 15 sekund bez drgnięcia, patrząc dumnie w oczy {cel}.
 W | [20s] {gracz}, zagraj z {cel} w błyskawiczne „20 pytań” – {cel} myśli o jednej znanej osobie, a Ty masz pół minuty szybkich pytań tak/nie, żeby zgadnąć.
 W | {gracz}, przejdź z jednego końca pokoju na drugi, stawiając stopę idealnie przed stopą (pięta do palców) z zamkniętymi oczami.
@@ -487,7 +487,7 @@ W | [30s] {gracz}, zagrajcie w „ostatnie słowo”: rozmawiacie o losowym tema
 W | {gracz}, spróbuj dotknąć palcami dłoni podłogi bez uginania kolan i przytrzymaj tak przez 10 sekund, podczas gdy {cel} odlicza bardzo wolno.
 W | [20s] {gracz}, zrób wyścig z {cel}, kto szybciej wypije pół szklanki wody bez używania słomki (ale bez krztuszenia się!).
 W | {gracz}, załóż na dłonie skarpetki jak rękawiczki i spróbuj w nich otworzyć butelkę albo odblokować telefon.
-W | [30s] {gracz}, zagraj z {cel} w kalambury dźwiękowe: wydajesz tylko efekty dźwiękowe wybranej sceny (np. burza, lotnisko, kuchnia), a {cel} zgaduje.
+W | [tajne] [30s] {gracz}, zagraj z {cel} w kalambury dźwiękowe: wydajesz tylko efekty dźwiękowe wybranej sceny (np. burza, lotnisko, kuchnia), a {cel} zgaduje.
 W | {gracz}, spróbuj przejść przez pokój tyłem z zamkniętymi oczami, słuchając wyłącznie komend głosowych „lewo, prawo, stop” wydawanych przez {cel}.
 W | [20s] {gracz}, zróbcie szybki pojedynek na najdłuższy dźwięk „Aaaaaa” na jednym wydechu – kto dłużej wytrzyma, wygrywa rundę.
 W | {gracz}, spróbuj złożyć chusteczkę lub kartkę papieru w najbardziej skomplikowaną figurę, jaką pamiętasz, w 30 sekund.
