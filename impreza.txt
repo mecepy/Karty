@@ -398,3 +398,503 @@ W | {gracz}, poproś każdą osobę przy stole o rzucenie jednego słowa, a pote
 W | {gracz}, ogłoś głosowanie na „MVP dzisiejszego wieczoru” — zwycięzca dostaje owacje na stojąco od całej grupy.
 W | {gracz}, wykonaj wspólnie z całym stołem zsynchronizowaną „meksykańską falę” od lewej do prawej.
 W | {gracz}, masz kartę „Dzika Karta Imprezy” — wymyśl dowolne śmieszne, bezpieczne wyzwanie dla {cel} do zrobienia tu i teraz!
+P | {gracz}, ile najdłużej udało Ci się stać w kolejce do klubu, na koncert albo po jedzenie o 2 w nocy i czy było warto?
+P | {gracz}, jaki był najdziwniejszy przedmiot, który ktoś kiedyś przyniósł na domówkę zamiast przekąsek lub picia?
+P | {gracz}, czy zdarzyło Ci się kiedyś trafić na imprezę tematyczną, na której tylko Ty potraktowałeś przebranie na poważnie?
+P | {gracz}, jaka była najbardziej absurdalna przygoda w nocnym autobusie albo taksówce w drodze powrotnej ze spotkania?
+P | {gracz}, co najbardziej przeraża Cię w organizowaniu domówki u siebie — sprzątanie rano, sąsiedzi czy nieproszeni goście?
+P | {gracz}, jaki był najbardziej przypadkowy sposób, w jaki kiedykolwiek wylądowałeś na świetnej imprezie bez wcześniejszego planu?
+P | {gracz}, czy zdarzyło Ci się kiedyś zgubić swoją ekipę na festiwalu lub w klubie i przez godzinę bawić się z zupełnie obcymi ludźmi?
+P | {gracz}, jaka rzecz w Twoim pokoju lub mieszkaniu ucierpiała kiedyś najbardziej podczas wizyty znajomych?
+P | {gracz}, po jakim sygnale od razu wiesz, że gospodarz spotkania ma już dość i chce, żeby wszyscy wyszli?
+P | {gracz}, jaki był najbardziej nieudany „beforek”, po którym nikomu nie chciało się już wychodzić na miasto?
+P | {gracz}, czy zdarzyło Ci się kiedyś obudzić po imprezie z jakimś dziwnym przedmiotem w kieszeni, którego pochodzenia nie potrafiłeś wyjaśnić?
+P | {gracz}, jak długo zwykle zbierasz się do wyjścia na spotkanie — pięć minut z marszu czy godzina z narzekaniem, że nie masz w co się ubrać?
+P | {gracz}, jaka była najdziwniejsza lokalizacja, w jakiej kiedykolwiek odbyła się pamiętna posiadówka ze znajomymi?
+P | {gracz}, czy kiedykolwiek musiałeś ratować znajomego z absolutnie komicznej opresji na mieście o późnej porze?
+P | {gracz}, jaki jest Twój sprawdzony, niezawodny patent na szybkie ogarnięcie bałaganu po domówce w piętnaście minut?
+P | {gracz}, czy zdarzyło Ci się kiedyś pomylić piętro, klatkę albo mieszkanie, wchodząc z pełnym impetem na cudzą imprezę?
+P | {gracz}, jaka była najbardziej komiczna rozmowa z ochroniarzem albo bramkarzem, jaką widziałeś lub sam odbyłeś?
+P | {gracz}, co zawsze znika ze stołu na spotkaniach w ciągu pierwszych dziesięciu minut, choć nikt się nie przyznaje, że to zjadł?
+P | {gracz}, czy zdarzyło Ci się kiedyś wyjść na „szybkie pół godzinki na jedno wyjście” i wrócić dopiero o świcie?
+P | {gracz}, jaki był najbardziej nietypowy środek transportu, jakim wracałeś kiedykolwiek ze spotkania ze znajomymi?
+P | {gracz}, czy masz w pamięci Sylwestra albo urodziny, które poszły totalnie nie po myśli organizatorów, a i tak wyszły genialnie?
+P | {gracz}, jaka jedna rzecz w plecaku albo kieszeni na imprezie okazała się kiedyś absolutnym wybawieniem?
+P | {gracz}, czy zdarzyło Ci się kiedyś przejąć obowiązki gospodarza na cudzej imprezie, bo sam właściciel kompletnie zniknął?
+P | {gracz}, jak wygląda u Ciebie poranek po naprawdę długiej nocy — wczesna pobudka z energią czy tryb mumii do 15:00?
+P | {gracz}, jaka była najbardziej losowa osoba (np. sąsiad, kurier, taksówkarz), która na chwilę stała się gwiazdą Waszego spotkania?
+P | Kto przy tym stole pierwszy zostałby aresztowany za próbę zaprzyjaźnienia się z egzotycznym zwierzakiem na wyjeździe za granicę?
+P | Gdyby nasza ekipa utknęła na zamkniętym lotnisku na 24 godziny, kto pierwszy załatwiłby nam wejście do strefy VIP?
+P | Kto z tego pokoju najlepiej poprowadziłby własny festiwal muzyczny, a kto zapomniałby wynająć scenę i głośniki?
+P | Gdybyśmy wszyscy razem zamknęli się na noc w ogromnym sklepie IKEA, kto zbudowałby twierdzę z materacy, a kto zgubiłby się w dziale kuchni?
+P | Kto przy tym stole jako pierwszy podjąłby się negocjacji z piratami, gdyby nasz statek wycieczkowy został porwany?
+P | Gdybyśmy założyli razem zespół rockowy, kto pisałby hity, a kto rzucałby sprzętem po pierwszej próbie?
+P | Kto z obecnych tutaj osób najprędzej wygrałby program typu „Azja Express” bez grosza przy duszy?
+P | Gdyby nasz pokój miał reprezentować Polskę na Eurowizji, kto śpiewałby główny wokal, a kto robiłby szalone tło taneczne?
+P | Kto przy tym stole najgorzej sprawdziłby się jako świadek w sądzie, bo ze stresu zacząłby się śmiać i mieszać zeznania?
+P | Gdybyśmy dostali darmową działkę na środku lasu na budowę wspólnej bazy, kto naprawdę by budował, a kto tylko pilnował grilla?
+P | Kto z tej ekipy jako pierwszy zapomniałby bezpiecznego hasła, gdybyśmy otwierali wspólną tajną kryjówkę?
+P | Gdyby ktoś zamienił nas wszystkich w ekipę piratów z XVII wieku, kto zostałby kapitanem, a kto pierwszy wypadłby za burtę?
+P | Kto przy tym stole miałby największe szanse przetrwać tydzień w Tokio wyłącznie na migi bez tłumacza w telefonie?
+P | Gdybyśmy wspólnie otworzyli nocny lokal z jedzeniem, za co dokładnie sanepid zamknąłby nas po pierwszym tygodniu?
+P | Kto z obecnych osób najszybciej zyskałby szacunek lokalnego gangu gołębi w centrum miasta?
+P | Gdyby nasza ekipa wystąpiła w reklamie telewizyjnej proszku do prania, kto zagrałby najlepiej, a kto zepsułby dwadzieścia dubli?
+P | Kto przy tym stole pierwszy kliknąłby wielki czerwony przycisk z napisem „Nie dotykać pod żadnym pozorem”?
+P | Gdybyśmy razem trafili do escape roomu na poziomie mistrzowskim, kto rozwiązałby zagadki, a kto próbowałby wyłamać kłódkę siłą?
+P | Kto z tej grupy najprędzej kupiłby przez przypadek bilety na zły dzień albo do złego miasta o podobnej nazwie?
+P | Gdyby nasza paczka miała nagrywać własny podcast raz w tygodniu, o czym byłby odcinek, który zyskałby milion wyświetleń?
+P | Kto przy tym stole jako pierwszy zaprzyjaźniłby się z ochroną na festiwalu i wszedł za darmo na zaplecze?
+P | Gdybyśmy mieli wspólnie wystąpić w wyścigu wraków na torze błotnym, kto za kierownicą byłby najgroźniejszy dla pozostałych?
+P | Kto z obecnych tutaj osób najprędzej rozdałby wszystkie nasze wspólne zapasy obcym ludziom, bo „wyglądali na miłych”?
+P | Gdyby nagle cały świat stracił elektryczność na tydzień, kto z tego pokoju najszybciej zorganizowałby nam prąd z ziemniaka albo agregatu?
+P | Kto przy tym stole byłby najlepszym menedżerem naszej ekipy, gdybyśmy jutro stali się sławni w całym kraju?
+P | {gracz}, jaka była najdziwniejsza rzecz, za którą kiedykolwiek zapłaciłeś na festynie, jarmarku albo wakacyjnym straganie?
+P | {gracz}, czy zdarzyło Ci się kiedyś wziąć udział w losowym zakładzie o pieniądze albo jedzenie i wygrać w absolutnie niewiarygodny sposób?
+P | {gracz}, jaka była Twoja najbardziej spektakularna wpadka z zakupami przez internet, kiedy paczka wyglądała zupełnie inaczej niż na zdjęciu?
+P | {gracz}, czy umiesz się targować na bazarze lub OLX, czy zawsze płacisz pierwszą podaną cenę bez dyskusji?
+P | {gracz}, jaki był najdziwniejszy sposób, w jaki kiedykolwiek zarobiłeś własne pieniądze (nawet drobną kwotę)?
+P | {gracz}, co w restauracji albo sklepie zawsze wydaje Ci się absurdalnie przepłacone, ale i tak czasem to kupujesz?
+P | {gracz}, czy zdarzyło Ci się kiedyś stracić kaucję, zaliczkę albo bilet z powodu zwykłego gapiostwa?
+P | {gracz}, jak reagujesz, kiedy przy dzieleniu rachunku w dużej grupie nagle „brakuje” 40 złotych i wszyscy patrzą w sufit?
+P | {gracz}, gdybyś dostał dzisiaj 2000 zł z obowiązkiem wydania wszystkiego przed północą wyłącznie na rozrywkę dla tego stołu, co kupujesz?
+P | {gracz}, jaka była najbardziej komiczna próba oszczędzania, jakiej się kiedyś podjąłeś, a ostatecznie wyszło drożej?
+P | {gracz}, czy kiedykolwiek kupiłeś bilet na jakieś wydarzenie, koncert albo atrakcję i kompletnie zapomniałeś na nie pójść?
+P | {gracz}, jaki był najlepszy interes lub okazja cenowa życia, z której do dziś jesteś piekielnie dumny?
+P | {gracz}, czy zdarzyło Ci się kiedyś zapłacić za coś bardzo drogiego tylko dlatego, że było Ci głupio powiedzieć „o, to jednak nie biorę”?
+P | {gracz}, jaka promocja w sklepie (np. „3 w cenie 2”) zawsze działa na Ciebie jak hipnoza, nawet jeśli tego nie potrzebujesz?
+P | {gracz}, gdybyś mógł odzyskać w gotówce wszystkie pieniądze, które w życiu wydałeś na jedną kategorię (np. fast food, gry, napoje), co wybierasz?
+P | {gracz}, czy kiedykolwiek sprzedawałeś coś w internecie i trafiłeś na absolutnie szalonego kupującego z dziwną propozycją zamiany?
+P | {gracz}, jaka jest najwyższa kwota, jaką kiedykolwiek znalazłeś przypadkiem na ulicy, w starej kurtce albo za kanapą?
+P | {gracz}, czy zdarzyło Ci się kiedyś złożyć z ekipą na jakiś absurdalny prezent, z którego solenizant śmiał się przez pół godziny?
+P | {gracz}, jaki był najgłupszy zakup zrobiony pod wpływem nocnej reklamy albo polecenia z TikToka?
+P | {gracz}, czy potrafisz wyjść z dyskontu z samą jedną rzeczą, po którą przyszedłeś, czy zawsze kończysz z pełną torbą?
+P | {gracz}, gdyby ktoś zapłacił Ci 500 zł za zjedzenie całej surowej cebuli jak jabłka tu i teraz — wchodzisz w to czy odpuszczasz?
+P | {gracz}, jaki prezent urodzinowy, który sam wymyśliłeś dla kogoś, uważasz za swój absolutny majstersztyk?
+P | {gracz}, czy zdarzyło Ci się kiedyś zgubić paragon albo kartę płatniczą w najmniej odpowiednim momencie wyjazdu?
+P | {gracz}, na jaką jedną kompletnie zbędną zachciankę wydałbyś pieniądze bez mrugnięcia okiem, gdybyś wygrał w zdrapce 10 tysięcy?
+P | {gracz}, czy wolisz, żeby na imprezie każdy przynosił własne rzeczy, czy robicie jedną wspólną zrzutkę i wielkie zakupy?
+P | {gracz}, jaki był najbardziej szalony, dziwaczny miks napojów, jaki kiedykolwiek stworzyłeś lub wypiłeś ze znajomymi?
+P | {gracz}, jaka była największa katastrofa podczas robienia grilla albo ogniska, w jakiej kiedykolwiek uczestniczyłeś?
+P | {gracz}, co jest absolutnym królem stołu przekąskowego na domówce, a co zawsze zostaje nietknięte do rana?
+P | {gracz}, czy zdarzyło Ci się kiedyś zamówić jedzenie z dowozem na zły adres albo czekać na pizzę dwie godziny w pełnym napięciu?
+P | {gracz}, jaka była Twoja najbardziej desperacka improwizacja kulinarna ze składników, które zostały w pustej lodówce po północy?
+P | {gracz}, czy masz za sobą jakieś wyzwanie jedzenia ekstremalnie ostrego sosu albo papryczki i jak dokładnie się skończyło?
+P | {gracz}, co bardziej sprawdza się na nocny głód po imprezie: porządny kebab, zapiekanka, domowe tosty czy mrożona pizza?
+P | {gracz}, jaka dziwna przekąska lub napój z innego kraju albo z małego sklepiku totalnie Cię zaskoczyła smakiem?
+P | {gracz}, czy zdarzyło Ci się kiedyś pomylić sól z cukrem, ostrą paprykę ze słodką albo napój z czyimś innym kubkiem?
+P | {gracz}, jaki rodzaj jedzenia absolutnie nie nadaje się na imprezę, bo kończy się plamami na wszystkich ubraniach?
+P | {gracz}, czy jesteś osobą, która na grillu kręci się przy ruszcie i doradza kucharzowi, czy grzecznie czekasz z talerzykiem?
+P | {gracz}, jaka była najbardziej absurdalna ilość jedzenia, jaką udało Ci się pochłonąć na jednym posiedzeniu (np. liczba kawałków pizzy)?
+P | {gracz}, czy kiedykolwiek poszedłeś ze znajomymi do lokalu, w którym porcje były mikroskopijne, a rachunek zwalił z nóg?
+P | {gracz}, jaki smak chipsów albo żelków potrafi wywołać przy stole prawdziwą walkę o ostatnią sztukę?
+P | {gracz}, czy zdarzyło Ci się kiedyś ugotować coś dla gości i w ostatniej sekundzie wszystko przypalić lub upuścić na podłogę?
+P | {gracz}, jak podchodzisz do picia z cudzego kubka albo gryza z cudzej kanapki — zero problemu czy absolutna strefa zakazana?
+P | {gracz}, jaki napój bezalkoholowy albo koktajl z pamięci poleciłbyś komuś, kto chce spróbować czegoś nowego?
+P | {gracz}, czy zdarzyło Ci się kiedyś wejść do restauracji, spojrzeć na ceny w karcie i wyjść pod zmyślonym pretekstem?
+P | {gracz}, co na stole biesiadnym (np. na weselu lub rodzinnej imprezie) zawsze znika w Twoim kierunku jako pierwsze?
+P | {gracz}, jaka kombinacja jedzenia i picia wydaje Ci się genialna, mimo że znajomi patrzą na Ciebie z przerażeniem?
+P | {gracz}, czy kiedykolwiek robiłeś w domu własny popcorn, watę cukrową, burgery albo pizzę z ekipą i wyszedł totalny chaos w kuchni?
+P | {gracz}, jak reagujesz, kiedy zamawiasz jedzenie z dostawą i w torbie brakuje najważniejszej rzeczy albo sosu?
+P | {gracz}, czy wolisz słony stół (chipsy, paluszki, orzeszki, nachosy) czy słodki stół (ciasta, żelki, czekolada)?
+P | {gracz}, jaka jest najbardziej szalona rzecz, którą zjadłeś kiedyś wyłącznie na zakład ze znajomymi?
+P | {gracz}, gdybyś miał skomponować oficjalny zestaw imprezowy tego stołu (1 danie główne, 1 przekąska, 1 napój), co by w nim było?
+P | {gracz}, jaka jest jedna piosenka, którą znasz słowo w słowo od początku do końca, mimo że w ogóle nie słuchasz jej na co dzień?
+P | {gracz}, w jakiej grze planszowej albo komputerowej najłatwiej zniszczyć wieloletnią przyjaźń w dwadzieścia minut?
+P | {gracz}, jaka była najbardziej absurdalna akcja, jaka wydarzyła się podczas wspólnego grania na podzielonym ekranie albo online z ekipą?
+P | {gracz}, jaki utwór muzyczny z reklamy, mema albo gry wideo mógłbyś zaśpiewać obudzony o trzeciej nad ranem?
+P | {gracz}, czy zdarzyło Ci się kiedyś pójść do kina na film, z którego miałeś ochotę wyjść w połowie seansu — i co to było?
+P | {gracz}, jaka jest najbardziej żenująca piosenka z czasów gimnazjum lub podstawówki, do której dziś i tak bawisz się najlepiej?
+P | {gracz}, gdybyś musiał wybrać jeden utwór do wykonania solo na weselu przed dwustoma gośćmi, co śpiewasz?
+P | {gracz}, jaki film akcji albo horror jest według Ciebie tak absurdalnie zły, że aż genialnie ogląda się go z paczką dla śmiechu?
+P | {gracz}, czy kiedykolwiek oglądałeś transmisję na żywo, mecz albo galę z ekipą i ktoś tak się wkręcił, że prawie rozwalił pokój?
+P | {gracz}, jaka gra imprezowa (np. Mafia, Tajniacy, Uno, Monopoly, Kalambury) wyciąga z Ciebie największą żyłkę rywalizacji?
+P | {gracz}, czy zdarzyło Ci się kiedyś udawać, że widziałeś kultowy film, o którym wszyscy mówili, i brnąć w rozmowę o jego fabule?
+P | {gracz}, jaki teledysk albo viral z internetu pamiętasz tak dobrze, że potrafisz odtworzyć jego słynną scenę?
+P | {gracz}, wolisz na imprezie muzykę polską do wspólnego śpiewania, zagraniczne klasyki czy mocne klubowe bity?
+P | {gracz}, jaka była najbardziej zacięta runda w dowolnej grze karcianej lub konsolowej, jaką kiedykolwiek wygrałeś?
+P | {gracz}, czy zdarzyło Ci się kiedyś zepsuć komuś niechcący fabułę ważnego filmu lub serialu wielkim spoilerem?
+P | {gracz}, jaki kanał, streamer albo twórca rozrywkowy ma według Ciebie humor najbardziej zbliżony do klimatu tego stołu?
+P | {gracz}, gdybyś musiał puścić jedną piosenkę na wielkim nagłośnieniu w centrum miasta, żeby wszyscy zaczęli się uśmiechać, co leci?
+P | {gracz}, jaka postać z polskiego kina, serialu albo komedii ma teksty, które cytujesz najczęściej?
+P | {gracz}, czy zdarzyło Ci się kiedyś spędzić z ekipą całą noc grając w jedną grę z hasłem „dobra, jeszcze tylko jedna rundka”?
+P | {gracz}, jaki gatunek gier albo filmów kompletnie Cię nie rusza, mimo że niemal wszyscy Twoi znajomi się nim zachwycają?
+P | {gracz}, jaki był najśmieszniejszy moment, kiedy ktoś na imprezie przejął DJ-kę i puścił utwór kompletnie niepasujący do klimatu?
+P | {gracz}, gdybyś miał nagrać krótki filmik na TikToka albo Reelsa razem z całą tą ekipą, jaki trend albo pomysł wybierasz?
+P | {gracz}, czy zdarzyło Ci się kiedyś kibicować komuś w grze lub sporcie wyłącznie dlatego, że wszyscy inni kibicowali przeciwnikowi?
+P | {gracz}, jaki dźwięk z gier wideo albo z telefonów rozpoznasz w ułamku sekundy nawet na głośnej imprezie?
+P | {gracz}, gdyby dzisiejsze spotkanie było poziomem w grze komputerowej, kto byłby finałowym bossem i jaką miałby muzykę w tle?
+P | {gracz}, jaka była najdziwniejsza rozmowa, jaką odbyłeś kiedykolwiek z kierowcą Ubera, Bolta albo taksówki?
+P | {gracz}, czy zdarzyło Ci się kiedyś podczas kontroli biletów w autobusie lub pociągu wpaść w panikę, choć miałeś ważny bilet?
+P | {gracz}, jaka była najbardziej komiczna sytuacja, jaka przydarzyła Ci się w windzie pełnej nieznajomych ludzi?
+P | {gracz}, czy kiedykolwiek musiałeś biec sprintem za odjeżdżającym pociągiem albo autobusem i kierowca zamknął drzwi tuż przed nosem?
+P | {gracz}, jaka była najdziwniejsza rzecz, jaką widziałeś przez okno pociągu, w poczekalni dworca albo na przystanku nocnym?
+P | {gracz}, czy zdarzyło Ci się kiedyś na wakacjach albo w hotelu pomylić pokój i próbować otworzyć cudze drzwi swoją kartą?
+P | {gracz}, jaka była Twoja najbardziej niezręczna sytuacja w sklepie z ubraniami, na siłowni albo u fryzjera?
+P | {gracz}, czy kiedykolwiek utknąłeś z ekipą w trasie (np. zepsute auto, odwołany pociąg, ulewa) i trzeba było improwizować?
+P | {gracz}, jaka była najśmieszniejsza pomyłka podczas zamawiania czegoś w restauracji, kawiarni albo drive-thru?
+P | {gracz}, czy zdarzyło Ci się kiedyś na lotnisku albo bramce bezpieczeństwa wzbudzić alarm przez coś kompletnie głupiego w plecaku?
+P | {gracz}, jak zazwyczaj reagujesz, kiedy obca osoba w autobusie albo kolejce zaczyna Ci opowiadać całe swoje życie?
+P | {gracz}, jaka była najbardziej absurdalna przygoda ze zgubionym bagażem, kurtką w szatni albo numerkiem w klubie?
+P | {gracz}, czy kiedykolwiek pojechałeś ze znajomymi gdzieś „na spontanie” bez sprawdzenia godzin otwarcia i pocałowaliście klamkę?
+P | {gracz}, jaka sytuacja w kinie, galerii handlowej albo na koncercie sprawiła, że nie mogłeś przestać się śmiać?
+P | {gracz}, czy zdarzyło Ci się kiedyś przez przypadek włączyć głośno muzykę albo dziwny filmik w cichym przedziale pociągu bez słuchawek?
+P | {gracz}, jaki był najdłuższy czas, jaki spędziłeś kiedykolwiek w trasie (pociąg, autokar, auto), i jak nie zwariowałeś z nudów?
+P | {gracz}, czy zdarzyło Ci się kiedyś na wyjeździe ze znajomymi wpaść na kogoś znajomego setki kilometrów od własnego miasta?
+P | {gracz}, jaka była najzabawniejsza bariera językowa, z jaką musiałeś sobie poradzić podczas podróży lub rozmowy z obcokrajowcem?
+P | {gracz}, czy kiedykolwiek przewróciłeś się na schodach, lodzie albo hulajnodze na oczach dużej grupy ludzi i udawałeś, że „tak miało być”?
+P | {gracz}, co najbardziej zapadło Ci w pamięć z jakiegoś wesela, studniówki albo dużej rodzinnej imprezy?
+P | {gracz}, czy zdarzyło Ci się kiedyś zapomnieć portfela albo rozładować telefon dokładnie w momencie płacenia przy kasie?
+P | {gracz}, jaka była najbardziej szalona pogoda (np. nagłe oberwanie chmury, grad), która dopadła Cię daleko od domu?
+P | {gracz}, czy kiedykolwiek próbowałeś wejść gdzieś w grupie z miną „my tu pracujemy / my jesteśmy z obsługi” — i jak poszło?
+P | {gracz}, jaka drobna rzecz w zachowaniu ludzi na koncertach lub w tłumie doprowadza Cię do śmiechu albo do szału?
+P | {gracz}, gdybyś miał wskazać jedną przygodę „z miasta”, którą będziesz opowiadać jeszcze za dwadzieścia lat, co to za historia?
+P | {gracz}, wolałbyś, żeby każda Twoja impreza przez najbliższy rok była transmitowana na żywo dla 50 losowych ludzi, czy musieć wracać z każdej o 21:30?
+P | {gracz}, wolałbyś zamienić się na jeden wieczór głosem z {cel} czy musieć powtarzać po nim każde jego zdanie jak echo przez dwie godziny?
+P | {gracz}, gdybyś dostał supermoc działającą wyłącznie w piątki i soboty po 20:00 — wolisz darmowy transport wszędzie czy brak zmęczenia przez całą noc?
+P | {gracz}, wolałbyś na każdej przyszłej domówce odpowiadać za grill i jedzenie czy zawsze musieć zaczynać tańce na pustym parkiecie?
+P | {gracz}, wolałbyś przez rok pić wyłącznie zimną wodę niegazowaną na wszystkich wyjściach czy jeść wyłącznie suchy chleb z masłem jako przekąskę?
+P | {gracz}, wolałbyś, żeby przy każdym Twoim wejściu do pokoju z głośników grał głośny fanfar trąbek, czy żeby każdy słyszał Twoje głośne ziewanie?
+P | {gracz}, wolałbyś wygrać darmowe wejściówki na wszystkie koncerty w Polsce przez 5 lat czy darmowe jedzenie w każdym lokalu po 22:00?
+P | {gracz}, wolałbyś przez całą imprezę mówić wyłącznie pytaniami czy nie móc usiąść na żadnym krześle ani kanapie?
+P | {gracz}, wolałbyś przypadkiem wysłać na główną grupę ekipy swoją kompromitującą głosówkę śpiewania pod prysznicem czy 10-minutowy monolog do samego siebie?
+P | {gracz}, wolałbyś na każdym wyjeździe spać na najmniejszej, skrzypiącej polówce czy zawsze wstawać o 6 rano, żeby robić wszystkim śniadanie?
+P | {gracz}, gdybyś musiał wybrać jedną klątwę na najbliższe trzy imprezy: zawsze trafiasz na puste krzesło z kiwającą nogą czy zawsze rozlewasz pierwszą szklankę?
+P | {gracz}, wolałbyś spędzić całą noc w klubie, gdzie gra wyłącznie jedna piosenka w pętli, czy na domówce, gdzie nikt nie może puścić żadnej muzyki?
+P | {gracz}, wolałbyś mieć gwarantowane wejście na każdą imprezę VIP na świecie czy móc zaprosić jedną dowolną gwiazdę na naszą następną domówkę?
+P | {gracz}, wolałbyś przez rok chodzić na wszystkie wyjścia w za dużym eleganckim garniturze czy w śmiesznych kapciach z uszami królika?
+P | {gracz}, wolałbyś zawsze przegrywać wszystkie zakłady o drobne przysługi czy zawsze być osobą, która musi dzwonić i zamawiać pizzę?
+P | {gracz}, wolałbyś mieć absolutną pamięć do każdej żenującej historii znajomych czy nigdy nie pamiętać własnych wpadek?
+P | {gracz}, wolałbyś na weselu zostać wywołanym do prowadzenia wszystkich oczepin czy musieć wygłosić 5-minutową improwizowaną mowę o parze młodej?
+P | {gracz}, wolałbyś, żeby Twój telefon automatycznie wysyłał co godzinę losowe zdjęcie z galerii na grupę, czy żebyś przez miesiąc używał telefonu z klapką?
+P | {gracz}, wolałbyś przez tydzień rozmawiać z ludźmi wyłącznie za pomocą rymów czy wyłącznie za pomocą gestów bez słów?
+P | {gracz}, wolałbyś trafić z ekipą na ekskluzywny jacht, na którym nie ma ani kropli muzyki, czy do starego garażu z najlepszym nagłośnieniem świata?
+P | {gracz}, wolałbyś nigdy więcej nie móc grać w gry towarzyskie czy nigdy więcej nie móc pójść na koncert na żywo?
+P | {gracz}, wolałbyś zawsze trafiać w grze na najtrudniejsze wyzwania ruchowe czy na najbardziej podchwytliwe pytania o sekrety?
+P | {gracz}, wolałbyś podczas każdej rozmowy po północy mówić trzy razy szybciej niż zwykle czy dwa razy głośniej niż zwykle?
+P | {gracz}, wolałbyś wygrać darmowy weekend dla całej tej ekipy w górach bez internetu czy 1000 zł wyłącznie dla siebie?
+P | {gracz}, wolałbyś na zakończenie tej imprezy posprzątać cały pokój samemu czy wrócić do domu pieszo w deszczu bez parasola?
+P | {gracz}, jak zachowujesz się na zdjęciach grupowych — zawsze ta sama wyćwiczona poza, głupia mina czy uciekasz na sam tył?
+P | {gracz}, czy należysz do osób, które na każdej domówce w ciągu piętnastu minut zaprzyjaźniają się z psem lub kotem gospodarza?
+P | {gracz}, co robisz w pierwszej kolejności, kiedy na dużym spotkaniu na chwilę robi się nudno i nie znasz połowy ludzi?
+P | {gracz}, czy zdarza Ci się w łazience podczas imprezy spojrzeć w lustro i dać sobie krótką, cichą motywację przed powrotem do pokoju?
+P | {gracz}, jak zmienia się Twój sposób pisania wiadomości tekstowych po północy (literówki, wielkie litery, głosówki, same emotki)?
+P | {gracz}, czy jesteś osobą, która na imprezie krąży między wszystkimi grupkami, czy zajmujesz jedno wygodne miejsce na cały wieczór?
+P | {gracz}, jaki jest Twój sprawdzony sposób na dyskretne ewakuowanie się z rozmowy z kimś, kto kompletnie Cię zanudza?
+P | {gracz}, czy kiedykolwiek udawałeś w towarzystwie, że właśnie dostałeś ważny telefon, żeby wyjść na pięć minut odetchnąć?
+P | {gracz}, po jakim jednym szczególe w Twoim zachowaniu bliscy znajomi od razu wiedzą, że masz dzisiaj genialny humor?
+P | {gracz}, czy zdarzyło Ci się kiedyś rozpocząć rozmowę z zupełnie obcą osobą na imprezie w tak dziwny sposób, że oboje wybuchnęliście śmiechem?
+P | {gracz}, jak długo zazwyczaj trwa Twoje „dobra, ja już naprawdę muszę lecieć” stojąc w przedpokoju w butach?
+P | {gracz}, czy masz jakiś swój stały nawyk z kubkiem lub szklanką (np. zawsze gubisz swój, obrywasz etykietę z butelki, bawisz się słomką)?
+P | {gracz}, czy w grupie znajomych częściej to Ty rzucasz hasło „robimy coś dzisiaj”, czy czekasz, aż ktoś inny napisze pierwszy?
+P | {gracz}, jak reagujesz, kiedy ktoś w towarzystwie zaczyna opowiadać historię o Tobie i lekko ją podkoloryzowuje?
+P | {gracz}, czy zdarzyło Ci się kiedyś na spotkaniu udawać, że pamiętasz imię kogoś poznanego pół roku wcześniej, używając uników „ej, mordo / słuchaj”?
+P | {gracz}, jaki jest Twój najbardziej charakterystyczny tik lub gest, kiedy wygrywasz w jakąś grę towarzyską?
+P | {gracz}, czy lubisz, kiedy na imprezie dzieje się sto rzeczy naraz, czy wolisz jedną konkretną aktywność przy jednym stole?
+P | {gracz}, czy zdarza Ci się po powrocie z dobrej imprezy siedzieć jeszcze godzinę na łóżku w ubraniu i scrollować telefon zamiast iść spać?
+P | {gracz}, jak zachowujesz się jako pasażer w aucie znajomego — idealny pilot z mapą, DJ z auxem czy osoba śpiąca na przednim siedzeniu?
+P | {gracz}, czy masz tendencję do robienia na spotkaniach dziesiątek kompromitujących zdjęć znajomym z ukrycia „na czarną godzinę”?
+P | {gracz}, jaka jest Twoja pierwsza myśl, kiedy widzisz, że ktoś przyniósł na domówkę gitarę, głośnik albo mikrofon do karaoke?
+P | {gracz}, czy potrafisz rozkręcić rozmowę z zupełnie obcą ekipą w pięć minut, czy potrzebujesz trochę czasu na rozgrzewkę?
+P | {gracz}, jaki nawyk z codziennego życia (np. układanie rzeczy równo na stole, sprawdzanie godziny) włącza Ci się nawet na imprezach?
+P | {gracz}, czy zdarzyło Ci się kiedyś umówić na dwa różne wyjścia tego samego wieczoru i próbować pogodzić oba w jednym biegu?
+P | {gracz}, jaka jedna rzecz natychmiast sprawia, że uznajesz dane spotkanie za w 100% udane jeszcze zanim się skończy?
+P | {gracz}, gdyby {cel} został kierowcą nocnego Ubera w sobotę o 3 nad ranem, jaką miałby średnią ocen i za co dostawałby napiwki?
+P | {gracz}, co jako pierwsze zrobiłby {cel}, gdyby wygrał dzisiaj oficjalny tytuł burmistrza naszego miasta na 24 godziny?
+P | {gracz}, jak według Ciebie zachowywałby się {cel} na wielkim weselu u dalekiej rodziny, gdzie nikogo nie zna?
+P | {gracz}, gdyby {cel} miał otworzyć własny nocny klub, jak by się nazywał i jaką miałby najdziwniejszą zasadę wejścia?
+P | {gracz}, w jakiej dyscyplinie na wymyślonej „Olimpiadzie Imprezowej” {cel} zdobyłby bezkonkurencyjne złoto?
+P | {gracz}, jak myślisz — co by powiedział {cel}, gdyby nagle dostał mikrofon przed pięćdziesięcioma tysiącami ludzi na stadionie?
+P | {gracz}, gdyby {cel} prowadził popularny kanał kulinarny na żywo, w której minucie włączyłby się czujnik dymu?
+P | {gracz}, jaką jedną absurdalną rzecz {cel} na sto procent spakowałby na spontaniczny wyjazd pod namiot?
+P | {gracz}, gdyby {cel} miał wystąpić jako gość specjalny w teleturnieju „Familiada”, jaką legendarną wpadkę słowną by zaliczył?
+P | {gracz}, jak według Ciebie {cel} negocjowałby z wkurzonym bramkarzem, żeby wpuścił naszą ekipę bez stania w kolejce?
+P | {gracz}, gdyby {cel} założył własną markę napojów energetycznych, jaki miałaby smak i jakie hasło na puszce?
+P | {gracz}, w jakiej roli w klasycznym filmie komediowym o szalonym wieczorze w Las Vegas obsadziłbyś {cel}?
+P | {gracz}, co według Ciebie potrafi natychmiast zmotywować {cel} do wstania z kanapy w pięć sekund?
+P | {gracz}, gdyby {cel} został przewodnikiem po naszym mieście dla grupy zagranicznych turystów, gdzie zabrałby ich jako pierwsze?
+P | {gracz}, jak myślisz — jaką recenzję wystawiłby {cel} dzisiejszemu spotkaniu, gdyby oceniał je na Google Maps?
+P | {gracz}, gdyby {cel} miał stworzyć własną grę imprezową, jaka byłaby jej najbardziej szalona zasada?
+P | {gracz}, co według Ciebie zrobiłby {cel}, gdyby przypadkiem trafił na zamknięte przyjęcie dla celebrytów w zwykłej bluzie?
+P | {gracz}, jaką jedną piosenkę powinien obowiązkowo zaśpiewać {cel}, żeby rozgrzać cały ten pokój?
+P | {gracz}, gdyby {cel} prowadził nocną audycję w radiu dla bezsennych ludzi, o czym gadałby przez trzy godziny?
+P | {gracz}, w jakim momencie spotkania najłatwiej poznać, że {cel} właśnie wchodzi na swój najwyższy poziom energii?
+P | {gracz}, gdyby {cel} miał zostać komentatorem jakiegoś kompletnie nudnego sportu (np. szachów albo golfa), jak by go urozmaicił?
+P | {gracz}, jak myślisz — za jaką jedną spontaniczną akcję {cel} dostałby dzisiaj nagrodę „Człowieka Chaosu”?
+P | {gracz}, gdyby {cel} zaprojektował oficjalną koszulkę dla naszej ekipy, co by na niej napisał z tyłu?
+P | {gracz}, co według Ciebie jest najbardziej nieprzewidywalną rzeczą, jaką mógłby teraz zrobić {cel}?
+P | {gracz}, gdybyś miał w jednym krótkim zdaniu zapowiedzieć wejście {cel} na imprezę roku, jak by to zabrzmiało?
+P | {gracz}, nagrywanie całych koncertów telefonem z ręką w górze — świetna pamiątka czy plaga, której trzeba zakazać?
+P | {gracz}, czy na domówce gospodarz ma absolutne prawo dyktować muzykę, czy głośnik należy do ludu?
+P | {gracz}, przychodzenie na spotkanie równo co do minuty (albo 5 minut przed czasem) — super kultura czy stresowanie gospodarza?
+P | {gracz}, czy wysyłanie w grupowym czacie pięciu krótkich głosówek po dwie minuty zamiast jednego tekstu powinno być karane?
+P | {gracz}, czy zasada „kto zamówił, ten płaci za siebie” jest zawsze lepsza niż dzielenie rachunku po równo na cały stół?
+P | {gracz}, czy przyprowadzanie na kameralną domówkę obcej osoby bez wcześniejszego zapytania gospodarza to totalny brak klasy?
+P | {gracz}, czy prezenty urodzinowe w formie gotówki w kopercie są lepsze niż kupowanie na siłę rzeczy „bo wypada”?
+P | {gracz}, czy puszczanie głośnych filmików na telefonie przy wspólnym stole powinno kończyć się karną konfiskatą sprzętu?
+P | {gracz}, czy granie w gry imprezowe z wyznaczoną punktacją jest lepsze niż totalny luz bez liczenia punktów?
+P | {gracz}, czy zostawianie wiadomości z planem wyjścia bez odpowiedzi aż do ostatniej godziny powinno wykluczać z wyboru lokalu?
+P | {gracz}, czy na weselach tradycyjne oczepiny i zabawy to najlepszy punkt nocy, czy najbardziej krępujący moment wieczoru?
+P | {gracz}, czy lepiej wyjść z imprezy w jej najlepszym momencie z niedosytem, czy siedzieć do samego końca, aż wszyscy przysypiają?
+P | {gracz}, czy na wyjazdach ze znajomymi budzik o 8:00 rano dla „zwiedzania” to mądra organizacja czy zamach na urlop?
+P | {gracz}, czy dawanie napiwku w lokalu, w którym sam podchodzisz po zamówienie do lady, ma jakikolwiek sens?
+P | {gracz}, czy w grze towarzyskiej małe oszukiwanie dla śmiechu podkręca zabawę, czy zasady są absolutnie święte?
+P | {gracz}, czy w kawiarni albo restauracji wypada robić dziesięć zdjęć jedzeniu, podczas gdy znajomi muszą czekać, aż wystygnie?
+P | {gracz}, czy słuchanie muzyki na przenośnym głośniku w parku albo pociągu ma jakiekolwiek usprawiedliwienie?
+P | {gracz}, czy wyjście z ekipą w tygodniu (np. w środę wieczorem) ma lepszy klimat niż zatłoczona sobota?
+P | {gracz}, czy robienie zdjęć z zaskoczenia śpiącym znajomym na wyjazdach to tradycja ekipy czy złamanie świętego kodeksu?
+P | {gracz}, czy głośne śpiewanie w aucie podczas długiej trasy powinno być przywilejem kierowcy, czy każdego na pokładzie?
+P | {gracz}, czy lepiej zorganizować jedną wielką imprezę na 40 osób raz w roku, czy dziesięć małych spotkań w stałym składzie?
+P | {gracz}, czy na wyjściu do restauracji zamawianie dokładnie tego samego dania co osoba przed Tobą to zbrodnia czy świetny gust?
+P | {gracz}, czy w grupowym czacie istnieje limit memów dziennie, po którym można legalnie kogoś wyciszyć?
+P | {gracz}, czy prawdziwa domówka zaczyna się dopiero w kuchni przy lodówce, niezależnie od tego, jak duży jest salon?
+P | {gracz}, jaka jest jedna absolutnie najważniejsza zasada dobrej zabawy, pod którą podpisałby się każdy przy tym stole?
+W | [tajne] {gracz}, w ciągu dwóch kolejnych rund wpleć naturalnie w rozmowę słowo „korkociąg” tak, żeby nikt się nie zorientował, że masz tajne zadanie!
+W | [tajne] {gracz}, zanim minie następna runda, przemyć naturalnie w dowolnym zdaniu słowo „konferansjer”.
+W | [tajne] {gracz}, w ciągu dwóch kolejnych tur użyj naturalnie w rozmowie słowa „dyskoteka” z całkowicie poważną miną.
+W | [tajne] {gracz}, przed swoją kolejną turą wpleć dyskretnie w wypowiedź słowo „bilet” albo „bramkarz”.
+W | [tajne] {gracz}, w ciągu dwóch kolejnych rund przemyć w jakimkolwiek zdaniu słowo „taksometr” — bez zdradzania swojej misji!
+W | [tajne] {gracz}, do końca następnej kolejki wpleć naturalnie w rozmowę wyrażenie „na parkiecie”.
+W | [tajne] {gracz}, w ciągu dwóch najbliższych tur użyj naturalnie w rozmowie słowa „żyrant” albo „kaucja”.
+W | [tajne] {gracz}, zanim znowu nadejdzie Twoja kolej, przemyć w rozmowie słowo „mikrofon” tak, żeby nikt Cię nie rozgryzł.
+W | [tajne] {gracz}, w ciągu dwóch kolejnych rund wpleć naturalnie w wypowiedź słowo „fajerwerki”.
+W | [tajne] {gracz}, przed swoją następną turą przemyć w zdaniu wyrażenie „lista gości”.
+W | [tajne] {gracz}, w ciągu dwóch kolejnych rund spraw, żeby ktokolwiek przy stole powiedział słowo „muzyka” albo „piosenka” — ale sam nie możesz ich użyć!
+W | [tajne] {gracz}, do swojej następnej tury spraw, żeby {cel} przybił Ci piątkę albo żółwika z własnej inicjatywy, bez proszenia o to słowami!
+W | [tajne] {gracz}, przez dwie kolejne rundy za każdym razem, gdy {cel} coś powie, dyskretnie popraw swój rękaw, zegarek albo kołnierz.
+W | [tajne] {gracz}, w ciągu następnej rundy wstań na 5 sekund bez słowa wyjaśnienia, obejrzyj coś losowego w pokoju z miną eksperta i usiądź z powrotem.
+W | [tajne] {gracz}, przez najbliższą rundę za każdym razem, gdy bierzesz łyk napoju, lekko unieś szklankę w geście niewidzialnego toastu w stronę {cel}.
+W | [tajne] {gracz}, w ciągu dwóch kolejnych tur spróbuj dyskretnie przekonać jedną osobę przy stole, żeby podała Ci długopis, serwetkę lub telefon ze stołu, nie używając słowa „podaj”.
+W | [tajne] {gracz}, przed swoją następną turą rzuć w losowym momencie krótkie „Dokładnie tak to zaplanowałem” i nie wyjaśniaj nikomu, o co chodziło!
+W | [tajne] {gracz}, przez dwie kolejne rundy za każdym razem, gdy ktoś przy stole użyje słowa „impreza” albo „domówka”, delikatnie stuknij dwa razy w blat lub kolano.
+W | [tajne] {gracz}, w ciągu następnej rundy dyskretnie zamień swoje położenie krzesła lub poduszki na wyraźnie inne i sprawdź, kto pierwszy to zauważy.
+W | [tajne] {gracz}, przez najbliższą rundę odpowiadaj wyłącznie na pytania bez użycia litery „z” — nie zdradzaj grupie, że masz takie ograniczenie!
+W | [tajne] {gracz}, w ciągu dwóch kolejnych tur skopiuj jeden charakterystyczny gest dłoni osoby siedzącej po Twojej lewej — zrób to co najmniej dwa razy.
+W | [tajne] {gracz}, zanim minie następna kolejka, mrugnij porozumiewawczo do osoby naprzeciwko dokładnie w chwili, gdy ktoś inny będzie czytał kartę.
+W | [tajne] {gracz}, przez dwie kolejne rundy użyj w dowolnym zdaniu imienia {cel} aż trzy razy pod rząd w normalnej rozmowie, sprawdzając, czy to wyłapie.
+W | [tajne] {gracz}, w ciągu następnej rundy spójrz na podłogę pod stołem, zrób na dwie sekundy bardzo zdziwioną minę, po czym wróć do rozmowy, jakby nic się nie stało.
+W | [tajne] {gracz}, do swojej kolejnej tury spróbuj naturalnie sprawić, żeby przynajmniej jedna osoba przy stole zapytała, która jest godzina (sam o nią nie pytając!).
+W | [tajne] [30s] {gracz}, pokaż kalamburami bez dźwięku hasło „Przepychanie się pod samą scenę na zatłoczonym koncercie” — grupa zgaduje!
+W | [tajne] [30s] {gracz}, odegraj bez słów hasło „Próba zamówienia kebaba w głośnym lokalu, gdzie sprzedawca nic nie słyszy” — reszta stołu zgaduje!
+W | [tajne] [20s] {gracz}, pokaż bez dźwięku hasło „Otwieranie butelki napoju bez otwieracza i nagłe oblanie samego siebie” — grupa musi zgadnąć!
+W | [tajne] [30s] {gracz}, odegraj kalamburami hasło „Szukanie swojej kurtki w wielkiej stercie ubrań na łóżku pod koniec domówki” — reszta zgaduje!
+W | [tajne] [20s] {gracz}, pokaż bez słów hasło „Tańczenie na niesamowicie śliskiej podłodze i udawanie poślizgu jako elementu choreografii” — grupa zgaduje!
+W | [tajne] [30s] {gracz}, odegraj bez dźwięku hasło „Nadmuchiwanie wielkiego materaca na nocleg po imprezie bez pompki” — reszta odgaduje!
+W | [tajne] [20s] {gracz}, pokaż kalamburami hasło „Złapanie bukietu albo muchy na oczepinach podczas wesela” — grupa zgaduje!
+W | [tajne] [30s] {gracz}, odegraj bez słów hasło „Rozpalanie grilla, na który nagle zaczyna padać ulewny deszcz” — reszta stołu zgaduje!
+W | [tajne] [20s] {gracz}, pokaż bez dźwięku hasło „Śpiewanie na karaoke, kiedy tekst na ekranie leci zdecydowanie za szybko” — grupa musi zgadnąć!
+W | [tajne] [30s] {gracz}, odegraj kalamburami hasło „Niesienie czterech pełnych kubków z baru przez gęsty tłum bez rozlania” — reszta zgaduje!
+W | [tajne] [20s] {gracz}, pokaż bez słów hasło „Robienie zdjęcia grupowego z samowyzwalaczem i sprint na swoje miejsce w 3 sekundy” — grupa zgaduje!
+W | [tajne] [30s] {gracz}, odegraj bez dźwięku hasło „Wchodzenie cicho po schodach z ciężką paczką napojów, która nagle się rozrywa” — reszta zgaduje!
+W | [tajne] [20s] {gracz}, pokaż kalamburami hasło „Sprawdzanie w nocy zegarka i uświadomienie sobie, że uciekł ostatni nocny autobus” — grupa zgaduje!
+W | [tajne] [30s] {gracz}, odegraj bez słów hasło „Granie w kręgle kulą, która utknęła na palcach i poleciała do tyłu” — reszta stołu zgaduje!
+W | [tajne] [20s] {gracz}, pokaż bez dźwięku hasło „Krojenie ogromnego tortu urodzinowego, który właśnie zsuwa się z talerza” — grupa musi zgadnąć!
+W | [tajne] [30s] {gracz}, odegraj kalamburami hasło „Próba dogadania się z kierowcą Ubera, który zaparkował po drugiej stronie skrzyżowania” — reszta zgaduje!
+W | [tajne] [20s] {gracz}, pokaż bez słów hasło „Odkrywanie o 4 rano, że na stole została ostatnia zimna pizza” — grupa odgaduje!
+W | [tajne] [30s] {gracz}, odegraj bez dźwięku hasło „Walka z zacinającą się bramką na bilety przy wejściu na festiwal” — reszta zgaduje!
+W | [tajne] [20s] {gracz}, pokaż kalamburami hasło „Udawanie DJ-a na domówce, kiedy telefon nagle traci połączenie Bluetooth z głośnikiem” — grupa zgaduje!
+W | [tajne] [30s] {gracz}, odegraj bez słów hasło „Tłumaczenie sąsiadowi w progu drzwi, że wcale nie jest tak głośno” — reszta stołu zgaduje!
+W | [tajne] [20s] {gracz}, pokaż bez dźwięku hasło „Rzut papierową kulką do kosza z drugiego końca pokoju i wielka radość po pudle” — grupa zgaduje!
+W | [tajne] [30s] {gracz}, odegraj kalamburami hasło „Składanie z ekipą namiotu na polu festiwalowym podczas wichury” — reszta musi odgadnąć!
+W | [tajne] [20s] {gracz}, pokaż bez słów hasło „Jedzenie gigantycznego burgera, z którego wszystko wypada z drugiej strony” — grupa zgaduje!
+W | [tajne] [30s] {gracz}, odegraj bez dźwięku hasło „Granie w bilard i przypadkowe wybicie bili poza stół” — reszta stołu zgaduje!
+W | [tajne] [20s] {gracz}, pokaż kalamburami hasło „Powrót do domu i dziesięciominutowa walka z kluczem, który nie chce wejść w zamek” — grupa zgaduje!
+W | [20s] {gracz} i {cel}, pojedynek na bezgłośne czytanie z ruchu warg: mówisz bez dźwięku nazwę słynnego filmu lub miasta, a {cel} ma 20 sekund na odgadnięcie!
+W | [15s] {gracz} i {cel}, pojedynek na „kto szybciej wskaże”: grupa podaje kolor, a kto pierwszy dotknie w pokoju czegoś w tym kolorze, zgarnia rundę!
+W | [20s] {gracz} i {cel}, szybki pojedynek w rzucanie słów zaczynających się na „K” bez powtórzeń i pauzy dłuższej niż 2 sekundy — przegrany bije brawa wygranemu!
+W | {gracz} i {cel}, rozegrajcie rundę w „kamień, papier, nożyce”, ale wyłącznie za pomocą nóg i skoków (złączone = kamień, rozkrok = papier, wykrok = nożyce)!
+W | [20s] {gracz} i {cel}, pojedynek na najgorszy, najbardziej suchy żart świata — reszta stołu głosuje, kto wywołał większy jęk zawodu!
+W | [15s] {gracz} i {cel}, stańcie naprzeciwko siebie i na trzy-cztery zróbcie najbardziej epicką pozę wojownika — grupa wskazuje, kto wygrał walkę!
+W | [20s] {gracz} i {cel}, pojedynek blefu: {gracz} chowa w jednej z zaciśniętych dłoni monetę lub kapsel, a {cel} musi zgadnąć w której po 10-sekundowym patrzeniu w oczy!
+W | [20s] {gracz} i {cel}, wyścig w wymyśleniu najlepszej nazwy dla nowego nocnego klubu w naszym mieście — głosowanie stołu rozstrzyga!
+W | [15s] {gracz} i {cel}, test refleksu dłoni: kładziecie dłonie przed sobą, a na losowe klaśnięcie osoby trzeciej kto szybciej złapie długopis leżący między Wami, wygrywa!
+W | [20s] {gracz} i {cel}, pojedynek w naśladowanie dźwięku syreny policyjnej lub alarmu samochodowego — stół wybiera bardziej realistyczną wersję!
+W | [20s] {gracz} i {cel}, na zmianę wymieniajcie tytuły znanych piosenek, które nadają się na imprezę — kto pierwszy się zatnie na 3 sekundy, robi ukłon!
+W | [15s] {gracz} i {cel}, spróbujcie na trzy-cztery pokazać palcami dokładnie tę samą liczbę od 1 do 10 (macie trzy próby na zgranie)!
+W | [20s] {gracz} i {cel}, pojedynek na najbardziej dramatyczne powiedzenie zwykłego zdania „Znowu nie ma mleka” — grupa wybiera zdobywcę Oscara!
+W | [20s] {gracz} i {cel}, szybki wyścig: kto pierwszy wymyśli 5 zastosowań dla zwykłego papierowego kubka — bez powtarzania pomysłów rywala!
+W | [15s] {gracz} i {cel}, pojedynek równowagi: oboje stajecie na palcach z rękami na biodrach — kto pierwszy opuści pięty, oddaje honor wygranemu!
+W | [20s] {gracz} i {cel}, zagrajcie w „zakazane słowo”: rozmawiacie o weekendzie, ale żadne z Was nie może użyć słowa „ja” ani „my” — kto pierwszy wpadnie, przegrywa!
+W | [20s] {gracz} i {cel}, pojedynek na najzabawniejszą wymówkę, dlaczego nie odpisaliście na wiadomość przez tydzień — grupa głosuje!
+W | [15s] {gracz} i {cel}, zróbcie pojedynek na najszybsze przeliterowanie słowa „IMPREZOWICZ” — kto skończy pierwszy bez błędu, wygrywa!
+W | [20s] {gracz} i {cel}, szybka runda pytań „albo-albo”: rzucacie sobie po 3 pary wyborów bez czasu na myślenie — kto się zawaha powyżej sekundy, przegrywa!
+W | [20s] {gracz} i {cel}, pojedynek na najbardziej przekonujący śmiech złoczyńcy z filmu — grupa przyznaje punkty za klimat!
+W | [15s] {gracz} i {cel}, test synchroniczności: odwracacie się plecami i na trzy-cztery obracacie się z tą samą wybraną miną (radość, szok albo złość)!
+W | [20s] {gracz} i {cel}, wyścig w wymyśleniu 4 nowych słów rymujących się ze słowem „noc” lub „stół” na zmianę bez pauzy!
+W | [20s] {gracz} i {cel}, pojedynek komentatorów: każdy z Was ma po 10 sekund, żeby bardziej epicko opisać zwykły przedmiot leżący na środku stołu!
+W | [15s] {gracz} i {cel}, pojedynek w „kto szybciej wskaże w pokoju coś z plastiku, coś z materiału i coś szklanego” — start na znak grupy!
+W | [20s] {gracz} i {cel}, na koniec pojedynków zróbcie wspólnie w 20 sekund najbardziej zgrany, trzyczęściowy uścisk dłoni i pokażcie go grupie!
+W | [30s] {gracz}, wciel się w zmęczonego kierowcę Ubera o 3 nad ranem, który próbuje wytłumaczyć {cel}, że nie wolno jeść kebaba na tylnej kanapie!
+W | [30s] {gracz}, odegraj fotografa weselnego, który właśnie uświadomił sobie, że nie włożył karty pamięci do aparatu, i próbuje to ukryć przed {cel}!
+W | [25s] {gracz}, zagraj kucharza z budki z kebabem w szczycie sobotniej nocy — przyjmij skomplikowane zamówienie od {cel} z maksymalną energią!
+W | [30s] {gracz}, wciel się w nadgorliwego ochroniarza na festiwalu, który w plecaku {cel} znalazł wyłącznie kanapkę, ale robi z tego wielką aferę!
+W | [25s] {gracz}, odegraj organizatora wielkiej imprezy, któremu 5 minut przed startem odwołano zespół muzyczny, więc próbuje sprzedać {cel} jako gwiazdę wieczoru!
+W | [30s] {gracz}, zagraj bardzo eleganckiego sommeliera w luksusowej restauracji, który opisuje grupie bukiet smakowy zwykłej kranówki ze stołu!
+W | [25s] {gracz}, wciel się w zagubionego turystę z zagranicy, który łamanym polskim próbuje zapytać {cel} o drogę na najbliższą dyskotekę!
+W | [30s] {gracz}, odegraj osobę stojącą przy bramce w klubie VIP, która wymyśla trzy absolutnie absurdalne powody, dlaczego jej nazwisko na pewno jest na liście!
+W | [25s] {gracz}, zagraj sprzedawcę na wakacyjnym straganie nad morzem, który wciska {cel} plastikowego flaminga za 300 złotych!
+W | [30s] {gracz}, wciel się w bardzo dramatycznego komentatora wyścigu ślimaków — Twoim faworytem jest szklanka stojąca przed {cel}!
+W | [25s] {gracz}, odegraj szatniarza w klubie, który zgubił kurtkę {cel} i próbuje mu wmówić, że przyszedł dzisiaj w zupełnie innej bluzie!
+W | [30s] {gracz}, zagraj prezentera losowania Lotto, który czyta kolejne wylosowane liczby z tak wielkimi emocjami, jakby sam właśnie wygrał główną pulę!
+W | [25s] {gracz}, wciel się w instruktora nauki jazdy na pierwszej godzinie z {cel}, kiedy ten rzekomo pomylił gaz z hamulcem na parkingu!
+W | [30s] {gracz}, odegraj sąsiada z dołu w kapciach, który przyszedł o 23:00 złożyć skargę na hałas, ale po 10 sekundach sam chce dołączyć do imprezy!
+W | [25s] {gracz}, zagraj konferansjera na gali rozdania nagród „Złoty Przypał Roku” i ogłoś trzy zmyślone nominacje dla osób z pokoju!
+W | [30s] {gracz}, wciel się w barmana, który próbuje z pełną powagą stworzyć autorski drink dla {cel} wyłącznie z wyobrażonych, dziwacznych składników!
+W | [25s] {gracz}, odegraj osobę prowadzącą wieczorną licytację charytatywną, na której głównym fantem jest lewy but {cel}!
+W | [30s] {gracz}, zagraj pilota samolotu czarterowego na wakacje, który przez mikrofon informuje pasażerów, że lecą „gdzieś w stronę słońca, ale jeszcze sprawdzamy mapę”!
+W | [25s] {gracz}, wciel się w bardzo przejętego ochroniarza gwiazdy pop (którą jest {cel}) i odganiaj wyimaginowany tłum fanów od jego krzesła!
+W | [30s] {gracz}, odegraj pracownika infolinii technicznej, który tłumaczy {cel}, jak „zrestartować krzesło”, na którym siedzi!
+W | [25s] {gracz}, zagraj trenera personalnego w klubie nocnym, który próbuje nauczyć cały stół prawidłowej techniki podnoszenia szklanki!
+W | [30s] {gracz}, wciel się w detektywa prowadzącego śledztwo w sprawie zaginięcia ostatniego chipsa z miski — przesłuchaj krótko {cel}!
+W | [25s] {gracz}, odegraj kuriera z paczką niespodzianką, który za żadne skarby nie chce oddać {cel} wyimaginowanego pudła bez czterech podpisów i hasła!
+W | [30s] {gracz}, zagraj surowego krytyka z programu „Kuchenne Rewolucje”, który właśnie sprawdził jakość przekąsek lub napojów na tym stole!
+W | [25s] {gracz}, wciel się w gwiazdę rocka udzielającą bardzo zmęczonego, ale aroganckiego wywiadu dla {cel} tuż po koncercie na stadionie!
+W | [20s] {gracz}, mów jak niezwykle szybki licytator na aukcji dzieł sztuki, opisując wszystko, co obecnie znajduje się na tym stole!
+W | {gracz}, przez jedną pełną rundę po każdym zdaniu wypowiedzianym przez {cel} wcielaj się w jego „tłumacza na język szlachecki” (jedno krótkie zdanie)!
+W | [20s] {gracz}, opowiedz o swojej ulubionej imprezie albo filmie, robiąc dramatyczną pauzę i głęboki wdech przed każdym ostatnim słowem zdania!
+W | {gracz}, przez dwie kolejne kolejki każdą swoją wypowiedź zaczynaj jak oficjalny komunikat z megafonu: „Uwaga, uwaga, ogłaszam wszem i wobec...”.
+W | [20s] {gracz}, przeczytaj dowolny krótki tekst ze stołu albo z ekranu głosem spikera z bardzo starej kroniki filmowej z lat 50.!
+W | {gracz}, przez jedną pełną rundę nie możesz używać żadnych czasowników w czasie przeszłym — wszystko, o czym mówisz, dzieje się właśnie teraz!
+W | [20s] {gracz}, opowiedz krótko, jak dojechałeś dzisiaj na to spotkanie, ale mówiąc tak, jakbyś zdradzał plan wielkiego napadu na skarbiec!
+W | {gracz}, przez dwie kolejne tury każdą swoją wypowiedź kończ głośnym, radiowym „...i wracamy po krótkiej przerwie na reklamy!”.
+W | [20s] {gracz}, wypowiedz trzy zupełnie zwyczajne zdania o tym pokoju głosem bardzo podekscytowanego komentatora walk zapaśniczych!
+W | {gracz}, przez jedną pełną rundę zastępuj imiona wszystkich obecnych przy stole nazwami różnych owoców lub warzyw!
+W | [15s] {gracz}, spróbuj powiedzieć płynnie trzy razy pod rząd „Chrząszcz brzmi w trzcinie w Szczebrzeszynie” z kompletnie poważną miną!
+W | {gracz}, przez dwie kolejne kolejki reaguj na każdą ciekawostkę lub odpowiedź przy stole przesadnie teatralnym „NIE MOŻE BYĆ, PROSZĘ PAŃSTWA!”.
+W | [20s] {gracz}, opowiedz w trzech zdaniach, co robiłeś w ostatni weekend, ale bez używania ani razu litery „o”!
+W | {gracz}, przez jedną pełną rundę mów wyłącznie w rymujących się dwuwersach (nawet jeśli rymy będą absolutnie absurdalne)!
+W | [20s] {gracz}, udawaj spikera zapowiadającego start rakiety kosmicznej — opisz w ten sposób moment, w którym kolejna osoba losuje kartę!
+W | {gracz}, przez dwie kolejne tury mów do wszystkich tak, jakbyś był bardzo dumnym, średniowiecznym heroldem ogłaszającym dekrety króla!
+W | [20s] {gracz}, przeczytaj trzy losowe nazwy aplikacji ze swojego telefonu tonem lektora zapowiadającego najmroczniejszy thriller roku!
+W | {gracz}, przez jedną pełną rundę mów wyłącznie szeptem, ale gestykuluj rękami z taką energią, jakbyś krzyczał na cały stadion!
+W | [15s] {gracz}, wypowiedz zdanie „Ząb zupa zębowa, dąb zupa dębowa” dwa razy bez potknięcia, patrząc prosto w oczy {cel}!
+W | {gracz}, przez dwie kolejne kolejki do każdego swojego zdania musisz wpleść słowo „legendarny” albo „epicki”!
+W | [20s] {gracz}, streść zasady tej gry karcianej tak, jakbyś był znudzonym profesorem fizyki kwantowej na nudnym wykładzie!
+W | {gracz}, przez jedną pełną rundę odpowiadaj na każde pytanie dokładnie w dwóch słowach — ani jednego mniej, ani jednego więcej!
+W | [20s] {gracz}, wypowiedz cztery zdania zachwalające dzisiejszą ekipę, używając wyłącznie bardzo przesadnego, bajkowego tonu wróżki!
+W | {gracz}, przez dwie kolejne tury udawaj, że masz w głosie „echo” — powtarzaj cicho ostatnie słowo każdego swojego zdania dwa razy!
+W | [15s] {gracz}, zamknij tę serię głosową krótkim, 15-sekundowym podsumowaniem obecnej rundy w stylu szybkiego prezentera wiadomości ze świata!
+W | [20s] {gracz}, zagraj przez 20 sekund rolę „ludzkiej perkusji” — wybijaj rytm dłońmi o uda i stół do wyimaginowanej solówki rockowej!
+W | [20s] {gracz}, weź bardzo znany anglojęzyczny hit (np. z radia) i wyrecytuj jego przetłumaczony na polski refren z maksymalnym dramatyzmem — grupa zgaduje tytuł!
+W | [20s] {gracz}, zatańcz na środku pokoju kolejno 3 różne style muzyczne co 6 sekund (wybiera {cel}, np. balet, techno, wesele)!
+W | [15s] {gracz}, zrób efektowny „drop” muzyki klubowej wyłącznie własnym głosem (budowanie napięcia + mocne wejście basu)!
+W | [20s] {gracz}, zanuć bez użycia słów słynny polski hit imprezowy, a {cel} i grupa muszą odgadnąć wykonawcę przed końcem czasu!
+W | [20s] {gracz}, wejdź w rolę dyrygenta chóru: wyznacz każdej osobie przy stole jeden krótki dźwięk (np. „bum”, „cyk”, „laa”) i skomponuj z nich 10-sekundowy hit!
+W | [15s] {gracz}, zrób perfekcyjny playback wyłącznie samymi ruchami twarzy i rąk do 15 sekund losowej piosenki wybranej przez osobę po Twojej lewej!
+W | [20s] {gracz}, zaśpiewaj cztery losowe nazwy przedmiotów z tego pokoju na melodię znanej piosenki (np. „Wlazł kotek” albo dowolnego hitu)!
+W | [20s] {gracz}, pokaż bez muzyki swój najbardziej pewny siebie „krok na wejście do klubu”, robiąc rundkę wokół stołu!
+W | [15s] {gracz}, spróbuj zagrać melodię „Sto lat” wyłącznie za pomocą gwizdania, pstrykania albo stukania palcami w blat stołu!
+W | [20s] {gracz}, udawaj DJ-a na wielkim festiwalu elektronicznym — zrób przejście między dwoma wyimaginowanymi kawałkami z pełną obsługą niewidzialnej konsoli!
+W | [20s] {gracz}, wymyśl krótki, czterowersowy refren o dzisiejszej domówce i zaśpiewaj go na melodię dowolnego przeboju disco albo pop!
+W | [15s] {gracz}, stań na środku i wykonaj 15-sekundowy taniec wyłącznie samą górną połową ciała (nogi przyklejone nieruchomo do podłogi)!
+W | [20s] {gracz}, zrób imitację trzech różnych instrumentów muzycznych (np. trąbka, gitara basowa, saksofon) wyłącznie głosem i postawą ciała!
+W | [20s] {gracz}, zatańcz w zwolnionym tempie (0.25x) najbardziej energiczny, szalony taniec klubowy, jaki potrafisz wymyślić!
+W | [15s] {gracz}, wyrecytuj tekst refrenu dowolnego hitu rapowego tak, jakby to była spokojna kołysanka na dobranoc!
+W | [20s] {gracz}, wybierz {cel} na swojego tancerza tła — stajesz z przodu i śpiewasz do wyimaginowanego mikrofonu, a {cel} musi kopiować Twoje ruchy!
+W | [15s] {gracz}, zrób krótki pokaz „tańca krzesłowego” — pełna choreografia z energią bez wstawania ze swojego miejsca!
+W | [20s] {gracz}, wymień w rytmie wyklaskiwanym przez cały stół 8 znanych piosenkarzy lub zespołów bez wypadnięcia z bitu!
+W | [15s] {gracz}, udawaj bardzo przejętego wokalistę zespołu metalowego, który wykrzykuje ze sceny „KOCHAM TEN STÓŁ I TEN POKÓJ!”!
+W | [20s] {gracz}, spróbuj zanucić motyw muzyczny ze słynnej gry wideo, serialu albo reklamy — jeśli choć jedna osoba zgadnie, zbierasz owacje!
+W | [20s] {gracz}, pokaż grupie swój autorski „taniec po strzeleniu bramki / wygraniu miliona” i nadaj mu oficjalną nazwę!
+W | [15s] {gracz}, odtwórz samym głosem dźwięk strojenia starego radia, przeskakując co 3 sekundy między różnymi „stacjami muzycznymi”!
+W | [20s] {gracz}, włącz na telefonie 15 sekund ulubionego imprezowego klasyka i razem z {cel} zróbcie natychmiastową, zsynchronizowaną scenkę z teledysku!
+W | [15s] {gracz}, zakończ blok muzyczny najbardziej epickim ukłonem gwiazdy rocka na bis i rzuć w stronę stołu wyimaginowaną kostkę gitarową!
+W | {gracz}, poprowadź błyskawiczną grę w „łańcuch słów”: rzucasz pierwsze słowo, a każda kolejna osoba musi w 3 sekundy podać słowo na jego ostatnią literę!
+W | {gracz}, zarządź grę „Głuchy telefon ekspres”: wymyśl absurdalne, 6-słowne zdanie i szepnij je osobie po lewej — sprawdźcie, co dotrze do Ciebie na końcu!
+W | {gracz}, poprowadź rundę „Każdy, kto...” (wymyśl jedno zabawne zdanie, np. „Każdy, kto dzisiaj ziewnął”) — osoby, których to dotyczy, muszą w 3 sekundy zamienić się miejscami!
+W | [30s] {gracz}, uruchom grupową grę „Liczenie w ciemno”: wszyscy zamykają oczy i próbujecie wspólnie doliczyć do 15 — jeśli dwie osoby odezwą się razem, zaczynacie od 1!
+W | {gracz}, wymyśl jedno tajne słowo z kategorii „jedzenie” i daj grupie 5 pytań tak/nie — jeśli nie zgadną, cały stół bije Ci brawo!
+W | {gracz}, zarządź natychmiastowy „Stop-klatka”: na Twoje klaśnięcie wszyscy przy stole zastygają na 10 sekund w obecnej pozycji — kto pierwszy drgnie, robi śmieszną minę!
+W | {gracz}, poprowadź rundę „Szybki rytm”: ustal prosty wzór (dwa klaśnięcia w kolana, jedno w dłonie) — na każde klaśnięcie kolejna osoba mówi nazwę kraju!
+W | {gracz}, rzuć grupie jedno podchwytliwe „Dwie prawdy i jedno kłamstwo” o swoich imprezowych lub wakacyjnych przygodach — reszta głosuje!
+W | {gracz}, wybierz dowolną literę alfabetu i poprowadź szybką kolejkę wokół stołu: każdy podaje jedną rzecz, którą zabrałby na domówkę na tę literę!
+W | {gracz}, ogłoś błyskawiczne głosowanie na dwa skrajne obozy (wymyśl temat, np. „kebab w bułce vs w tortilli”) — mniejszość robi zbiorowy ukłon!
+W | {gracz}, rozpocznij historię jednym dziwnym zdaniem (np. „Wszystko zaczęło się, gdy weszła lama...”) — każda osoba przy stole dopowiada po jednym zdaniu dookoła!
+W | {gracz}, poprowadź grę „Lustro grupowe”: robisz powoli 3 różne pozy rękami i twarzą, a cały stół musi je skopiować idealnie jak Twoja sekcja taneczna!
+W | [20s] {gracz}, zrób szybki quiz o sobie dla całego stołu: zadaj 3 krótkie pytania A/B o własne nawyki i sprawdź, kto zna Cię najlepiej!
+W | {gracz}, zarządź „Szybki skan”: rzucasz nazwę koloru lub materiału, a cały stół ma 4 sekundy, żeby wskazać palcem różne obiekty pasujące do hasła (bez powtórek)!
+W | {gracz}, wymyśl jedno krótkie hasło powitalne dla tej ekipy — na „trzy-cztery” cały stół musi je wykrzyczeć z pełnym zgraniem!
+W | {gracz}, wybierz dwie osoby przy stole, które mają w 10 sekund wymyślić wspólny okrzyk bojowy, a Ty i reszta oceniacie efekt w skali 1–10!
+W | {gracz}, poprowadź błyskawiczną grę w „Zgadnij piosenkę po tekście”: przeczytaj bez melodii 2 linijki znanego hitu — kto pierwszy zgadnie tytuł, wygrywa szacunek!
+W | {gracz}, zarządź rundę „Bez mrugania — Battle Royale”: na Twoje „START” cały stół patrzy w jeden punkt bez mrugania — wygrywa ostatnia osoba na placu boju!
+W | {gracz}, rzuć hasło „Wskazujemy!” i wymyśl lekką kategorię (np. „Kto najlepiej odnalazłby się w programie kulinarnym?”) — wszyscy wskazują palcem jednocześnie!
+W | {gracz}, rozpocznij rundę „Skojarzenia w 2 sekundy”: rzucasz słowo osobie po prawej, ona kolejnej — idziecie dwa pełne kółka wokół stołu bez zacięcia!
+W | {gracz}, wyznacz jeden przedmiot ze stołu jako „gorący mikrofon” — przekazujecie go w kółko, a każdy musi w 3 sekundy powiedzieć jedno zabawne słowo na literę „P”!
+W | {gracz}, zarządź „Synchronizację kciuków”: na „trzy-cztery” każdy pokazuje kciuk w górę lub w dół — jeśli wszyscy pokażą to samo, wygrywacie jako drużyna!
+W | {gracz}, poprowadź szybką grę „Kto szybciej wskaże”: podaj jedną cechę (np. „najdłuższe sznurówki”, „najciemniejsza bluza”) i sprawdź, kto przy stole wygrywa!
+W | {gracz}, wymyśl tytuł zmyślonego filmu akcji, a każda kolejna osoba przy stole w 3 sekundy wymyśla dla siebie rolę w tym filmie!
+W | {gracz}, ogłoś oficjalny „Reset Energii”: cały stół wstaje, robi jeden synchroniczny podskok albo trzy szybkie klaśnięcia i wraca na miejsca!
+W | {gracz}, otwórz notatnik w telefonie, wpisz słowo „Dzisiaj na imprezie” i klikaj wyłącznie środkową podpowiedź klawiatury 12 razy — przeczytaj na głos, co wyszło!
+W | {gracz}, wejdź na Wikipedię, kliknij „Losuj artykuł” i w 15 sekund przekonaj stół jak ekspert, dlaczego ten temat jest absolutnie fascynujący!
+W | {gracz}, znajdź w swojej galerii telefonu najszybciej jak potrafisz zdjęcie, na którym widać cokolwiek w kolorze żółtym, i pokaż ekran grupie!
+W | {gracz}, włącz dyktowanie głosowe w notatniku telefonu, wypowiedz jedno zdanie z bardzo przesadnym obcym akcentem i pokaż, jakie bzdury zapisał telefon!
+W | {gracz}, pokaż grupie 3 wybrane emotki na ekranie telefonu reprezentujące tytuł znanego filmu — reszta stołu ma 15 sekund na odgadnięcie!
+W | {gracz}, otwórz aplikację muzyczną, włącz tryb losowania ze swojej głównej playlisty i puść pierwsze 3 sekundy utworu — sprawdź, czy {cel} zgadnie tytuł!
+W | {gracz}, otwórz mapę świata w telefonie, zbliż losowe miejsce na ślepo i w 10 sekund wymyśl, co nasza ekipa robiłaby tam na wakacjach!
+W | {gracz}, sprawdź w telefonie swoje 5 najczęściej używanych emotek i odtwórz każdą z nich swoją własną twarzą po kolei przed grupą!
+W | {gracz}, wyszukaj w internecie najśmieszniejszą recenzję 1-gwiazdkową dowolnego znanego zabytku (np. Wieży Eiffla albo Wawelu) i przeczytaj ją z pełną powagą!
+W | {gracz}, zrób teraz telefonem (przednią kamerą w trybie szerokokątnym) najbardziej absurdalne, grupowe zdjęcie z perspektywy podłogi albo sufitu!
+W | {gracz}, otwórz kalkulator, wpisz bez patrzenia na ekran swój numer buta pomnożony przez liczbę osób w pokoju — pokaż, co przypadkiem wklepałeś!
+W | {gracz}, pokaż grupie ostatnie zdjęcie jakiegoś zwierzęcia, samochodu albo mema, które zapisałeś w telefonie w tym miesiącu!
+W | {gracz}, wpisz w wyszukiwarce Google „czy to normalne że” i przeczytaj na głos z kamienną twarzą trzy pierwsze podpowiedzi autouzupełniania!
+W | {gracz}, znajdź w swojej galerii zdjęcie zrobione dokładnie rok temu (lub z tego samego miesiąca rok wcześniej) i krótko opowiedz, co wtedy robiłeś!
+W | {gracz}, otwórz generator losowych słów albo pierwszą lepszą stronę z wiadomościami i w 15 sekund zrób krótkie „Wiadomości z ostatniej chwili” na podstawie nagłówków!
+W | {gracz}, ustaw w telefonie stoper i pozwól {cel} wystartować — musisz zatrzymać go w ciemno dokładnie między 4.80 a 5.20 sekundy!
+W | {gracz}, pokaż grupie swoją najbardziej losową, dziwną zakładkę zapisaną w przeglądarce albo filmik z listy „Do obejrzenia”!
+W | {gracz}, wpisz w wyszukiwarce frazę „floryda człowiek” (albo „Polska nietypowa interwencja”) i przeczytaj na głos najdziwniejszy nagłówek, jaki wyskoczy!
+W | {gracz}, puść z telefonu na 5 sekund dowolny efekt dźwiękowy (np. z YouTube — śmiech, trąbka, kot) i dopasuj go do osoby siedzącej po Twojej prawej!
+W | {gracz}, sprawdź w telefonie, jaką najstarszą aplikację lub grę masz zainstalowaną (przewiń na sam koniec ekranów) i wytłumacz, dlaczego wciąż tam jest!
+W | {gracz}, otwórz aplikację pogodową i sprawdź aktualną pogodę w mieście wybranym przez {cel} — zrób z tego 10-sekundowe wejście na żywo!
+W | {gracz}, napisz w notatniku telefonu jedno zdanie wyłącznie kciukiem swojej słabszej ręki z zamkniętymi oczami i pokaż stołowi arcydzieło literówek!
+W | {gracz}, sprawdź w telefonie swój dzisiejszy wynik kroków i obstaw z {cel}, kto z Waszej dwójki ma wyższy — przegrany robi elegancki ukłon!
+W | {gracz}, znajdź w sieci jedno zupełnie losowe, śmieszne zdjęcie stockowe (np. „dziwne zdjęcie z sałatką”) i wymyśl do niego podpis mema dla tego stołu!
+W | {gracz}, nagraj 5-sekundowy filmik w trybie „boomerang” albo slow-mo, jak cały stół wznosi toast do obiektywu — na pamiątkę tej gry!
+W | [20s] {gracz}, spróbuj obrócić pusty plastikowy kubek albo małą butelkę (bottle flip) tak, żeby wylądowała idealnie pionowo — masz maksymalnie 5 prób przed końcem czasu!
+W | {gracz}, połóż monetę lub kapsel na krawędzi stołu i pstryknięciem palca spróbuj zatrzymać go jak najbliżej przeciwnej krawędzi bez spadania (mini curling)!
+W | [15s] {gracz}, przełóż mały przedmiot (np. długopis lub kartę) z prawej ręki do lewej dookoła swojej talii 10 razy jak najszybciej bez upuszczenia!
+W | {gracz}, spróbuj chwycić palcami w locie banknot lub złożoną karteczkę papieru puszczoną bez ostrzeżenia przez {cel} z wysokości Twojej dłoni!
+W | [20s] {gracz}, złóż z jednej kartki papieru lub serwetki najprostszy samolocik i spróbuj dolecieć nim aż do krzesła {cel}!
+W | [15s] {gracz}, spróbuj jednocześnie stukać prawą stopą w podłogę szybki rytm, a prawą ręką rysować w powietrzu idealne, powolne kółka!
+W | {gracz}, połóż małą kulkę z papieru na blacie i spróbuj samym dmuchaniem (bez dotykania rękami) przesunąć ją prosto przed {cel}!
+W | [20s] {gracz}, postaw długopis pionowo na czubku dłoni (lub na stole) i spróbuj utrzymać go w równowadze przez co najmniej 4 sekundy!
+W | {gracz}, zamknij oczy, wyciągnij obie ręce szeroko na boki, a potem powoli zbliżaj palce wskazujące obu dłoni, próbując trafić idealnie czubek w czubek za pierwszym razem!
+W | [15s] {gracz}, spróbuj podbić lekką serwetkę albo zwiniętą skarpetkę grzbietem dłoni 5 razy pod rząd bez spadnięcia na ziemię!
+W | {gracz}, ułóż na stole 3 monety, kapsle albo drobne przedmioty w linii i spróbuj jednym pstryknięciem pierwszego trafić prosto w trzeci (mini bilard)!
+W | [20s] {gracz}, spróbuj zawiązać prosty supeł na sznurówce, pasku albo zwiniętej chusteczce, patrząc wyłącznie w sufit (zero zerkania w dół)!
+W | {gracz}, połóż kartę do gry (albo podkładkę pod kubek) na swojej głowie i spróbuj usiąść na podłodze oraz wstać bez zrzucenia jej!
+W | [15s] {gracz}, wyciągnij przed siebie obie dłonie: na prawej pokaż znak „OK”, na lewej znak pokoju ✌️ — a teraz zamień znaki między dłońmi 5 razy pod rząd bez pomyłki!
+W | {gracz}, spróbuj rzucić małą kulkę z serwetki za siebie przez ramię (nie patrząc!) jak najbliżej środka stołu!
+W | [20s] {gracz}, zbuduj z 3–5 kart, podkładek albo książek mały „domek” lub mostek, który utrzyma na górze długopis!
+W | {gracz}, spróbuj zamknąć oczy, zrobić w miejscu jeden pełny obrót o 360 stopni i zatrzymać się przodem idealnie w stronę {cel}!
+W | [15s] {gracz}, przejedź palcem wskazującym po konturze stołu albo po powietrzu, rysując jednocześnie lewą ręką pionową linię, a prawą poziomy zygzak!
+W | {gracz}, spróbuj utrzymać łyżeczkę, długopis albo słomkę poprzecznie na grzbietach palców wyprostowanej dłoni i przenieść ją na drugą stronę stołu!
+W | [20s] {gracz}, zagraj w „łapanie monet z łokcia”: połóż kapsel lub drobny bezpieczny przedmiot na zgiętym łokciu i szybkim ruchem spróbuj złapać go tą samą dłonią!
+W | {gracz}, spróbuj stać na jednej nodze i dotknąć czubkiem wolnej stopy trzech różnych punktów na podłodze bez utraty równowagi!
+W | [15s] {gracz}, zaklaszcz przed sobą, potem za plecami, potem pod uniesionym prawym kolanem, potem pod lewym — powtórz całą sekwencję dwa razy bez błędu!
+W | {gracz}, spróbuj zapisać na kartce (lub palcem na stole) słowo „CHAOS” jednocześnie obiema rękami naraz — lewą w odbiciu lustrzanym!
+W | [20s] {gracz}, spróbuj podnieść ze stołu lub podłogi pusty kubek albo długopis, używając wyłącznie swoich dwóch łokci (bez pomocy palców)!
+W | {gracz}, wykonaj 3-sekundowy, perfekcyjnie płynny „fala rękami” (body wave ramionami) od lewej dłoni aż po prawą, przekazując falę dalej do {cel}!
+W | [20s] {gracz}, wymyśl na poczekaniu autorski koktajl bezalkoholowy lub imprezowy nazwany imieniem {cel} — podaj jego 3 składniki i cenę!
+W | [20s] {gracz}, wymyśl trzy absolutnie genialne, śmieszne nazwy dla sieci Wi-Fi w tym mieszkaniu!
+W | [25s] {gracz}, zaprezentuj grupie pomysł na najgorszy startup świata (np. „Uber dla gołębi”) i spróbuj przekonać {cel}, żeby w niego zainwestował!
+W | [15s] {gracz}, wymień 6 rzeczy, których absolutnie nie chcesz usłyszeć od taksówkarza o trzeciej w nocy!
+W | [20s] {gracz}, wymień 7 fatalnych miejsc na zorganizowanie swoich 20. urodzin!
+W | [15s] {gracz}, wymień 6 wymówek, dlaczego nagle wyszedłeś z imprezy bez butów!
+W | [20s] {gracz}, wymień 8 rzeczy, które można przypadkiem znaleźć pod kanapą dzień po wielkiej domówce!
+W | [15s] {gracz}, wymień 5 absolutnie najgorszych piosenek do puszczenia podczas romantycznej kolacji!
+W | [20s] {gracz}, wymyśl na poczekaniu 4 oryginalne nazwy dla nowej drużyny e-sportowej złożonej z osób przy tym stole!
+W | [25s] {gracz}, stwórz błyskawiczny, 2-linijkowy „diss track z miłością” o {cel} (lekko i zabawnie, na koniec obowiązkowo z komplementem)!
+W | [15s] {gracz}, wymień 6 rzeczy, które potrafią wywołać natychmiastową kłótnię podczas wspólnego grania w planszówki!
+W | [20s] {gracz}, wymyśl 3 nowe, absurdalne znaki drogowe, które powinny stać przy wejściu do tego pokoju!
+W | [15s] {gracz}, wymień 5 dziwnych powodów, dla których ktoś mógłby odmówić kawałka darmowej pizzy!
+W | [20s] {gracz}, nadaj każdemu graczowi przy stole (minimum 3 osobom) zabawną ksywkę jak z gangu samochodowego z „Szybkich i Wściekłych”!
+W | [20s] {gracz}, wymień 7 rzeczy, których absolutnie nie wolno robić na pierwszym spotkaniu z rodzicami znajomego!
+W | [25s] {gracz}, wymyśl i wręcz wyimaginowaną statuetkę „Imprezowej Legendy” osobie po swojej lewej, wymyślając 3 absurdalne osiągnięcia z dzisiejszego dnia!
+W | [15s] {gracz}, wymień 6 rzeczy, które brzmią super, kiedy mówi je przyjaciel, ale przerażająco, kiedy mówi je obcy człowiek w ciemnym parku!
+W | [20s] {gracz}, wymyśl tytuł oraz trzy główne zasady nowej gry olimpijskiej o nazwie „Ekstremalne Siedzenie przy Stole”!
+W | [15s] {gracz}, wymień 6 słów, które absolutnie nie pasują do eleganckiej kolacji przy świecach!
+W | [20s] {gracz}, wymyśl 3 całkowicie zmyślone, absurdalne „fakty historyczne” o tym, kto wynalazł chipsy ziemniaczane!
+W | [15s] {gracz}, wymień 5 rzeczy, które gwarantują, że kierowca autobusu spojrzy na Ciebie w lusterku z wielkim niepokojem!
+W | [20s] {gracz}, stwórz na poczekaniu krótki, chwytliwy slogan reklamowy dla każdego z trzech najbliższych przedmiotów leżących przed Tobą!
+W | [15s] {gracz}, wymień 6 rzeczy, które są świetne w dzień, ale kompletnie przerażające o 3:00 w nocy!
+W | [20s] {gracz}, wymyśl szybki scenariusz kontynuacji kultowego filmu, w którym główny zwrot akcji polega na tym, że pojawia się {cel}!
+W | {gracz}, na wielki finał wymyśl jedną krótką, niepowtarzalną zasadę bonusową dla osoby po swojej prawej na jej najbliższą turę (np. czyta kartę na stojąco)!
