@@ -70,8 +70,28 @@
       inset: 0;
       pointer-events: none;
       z-index: 0;
-      background: radial-gradient(circle at 50% 18%, var(--accent-glow), transparent 62%);
-      transition: background 0.5s var(--ease);
+      background: radial-gradient(circle at 50% 22%, var(--accent-glow), transparent 62%);
+      transition: background 0.55s var(--ease);
+    }
+
+    /* Dramatyczna winieta dla mocnych kart (16+ / 18+) */
+    .drama-vignette {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0;
+      transition: opacity 0.45s var(--ease), background 0.45s var(--ease);
+    }
+
+    .drama-vignette.fx-hardcore {
+      opacity: 1;
+      background: radial-gradient(circle at 50% 50%, transparent 45%, rgba(234, 88, 12, 0.24) 100%);
+    }
+
+    .drama-vignette.fx-dorosli {
+      opacity: 1;
+      background: radial-gradient(circle at 50% 50%, transparent 40%, rgba(225, 29, 72, 0.34) 100%);
     }
 
     .app {
@@ -332,6 +352,7 @@
     .deck-card:hover {
       border-color: var(--border-hover);
       background: var(--surface-hover);
+      transform: translateY(-2px);
     }
 
     .deck-card:active {
@@ -516,38 +537,50 @@
       cursor: not-allowed;
     }
 
+    /* === EKRAN ROZGRYWKI + DODATKI === */
     .game-container {
       width: 100%;
-      max-width: 520px;
+      max-width: 540px;
       margin: 0 auto;
       display: flex;
       flex-direction: column;
-      gap: 16px;
+      gap: 14px;
       flex: 1;
     }
 
     .game-status {
       display: flex;
-      justify-content: space-between;
-      align-items: center;
+      flex-direction: column;
+      gap: 12px;
       background: var(--surface);
       backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
       border: 1px solid var(--border);
       border-radius: var(--radius-md);
-      padding: 13px 16px;
+      padding: 14px 16px 12px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .game-status-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
     }
 
     .turn-label {
-      font-size: 0.72rem;
+      font-size: 0.7rem;
       color: var(--text-muted);
       text-transform: uppercase;
       letter-spacing: 0.12em;
     }
 
     .turn-player {
-      font-size: 1.2rem;
-      font-weight: 600;
+      font-size: 1.25rem;
+      font-weight: 700;
       color: var(--text);
+      line-height: 1.2;
     }
 
     .deck-progress {
@@ -555,6 +588,58 @@
       font-size: 0.82rem;
       font-weight: 500;
       color: var(--text-secondary);
+    }
+
+    .game-meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+    }
+
+    .meta-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+      font-size: 0.74rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .meta-pill.streak-hot {
+      background: rgba(251, 146, 60, 0.14);
+      border-color: rgba(251, 146, 60, 0.42);
+      color: #fdba74;
+    }
+
+    .meta-pill.leader-pill {
+      background: rgba(251, 191, 36, 0.12);
+      border-color: rgba(251, 191, 36, 0.35);
+      color: #fde68a;
+      margin-left: auto;
+    }
+
+    .deck-progress-track {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 3px;
+      background: rgba(255, 255, 255, 0.05);
+    }
+
+    .deck-progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent), #ffffff);
+      transition: width 0.45s var(--ease), background 0.35s var(--ease);
     }
 
     .choice-panel {
@@ -586,13 +671,14 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      transition: transform 0.2s var(--ease), border-color 0.2s var(--ease), background 0.2s var(--ease);
+      transition: transform 0.2s var(--ease), border-color 0.2s var(--ease), background 0.2s var(--ease), box-shadow 0.2s var(--ease);
     }
 
     .choice-btn:hover {
       background: var(--surface-hover);
       border-color: var(--border-hover);
       transform: translateY(-2px);
+      box-shadow: 0 12px 26px -14px rgba(0, 0, 0, 0.8);
     }
 
     .choice-btn:active {
@@ -619,29 +705,38 @@
       font-size: 1.75rem;
     }
 
+    /* === NOWY WYGLĄD KARTY I ANIMACJE TRUDNOŚCI === */
     .card-stage {
       flex: 1;
       display: flex;
       flex-direction: column;
       justify-content: center;
       align-items: center;
-      gap: 16px;
-      min-height: 410px;
+      gap: 18px;
+      min-height: 430px;
     }
 
     .card-scene {
       width: 100%;
-      max-width: 390px;
-      height: 410px;
-      perspective: 1200px;
+      max-width: 396px;
+      height: 430px;
+      perspective: 1400px;
       cursor: pointer;
+      transform-style: preserve-3d;
+    }
+
+    .card-tilt-wrap {
+      width: 100%;
+      height: 100%;
+      transition: transform 0.18s ease-out;
+      transform-style: preserve-3d;
     }
 
     .card-inner {
       position: relative;
       width: 100%;
       height: 100%;
-      transition: transform 0.65s var(--ease);
+      transition: transform 0.7s cubic-bezier(0.2, 0.85, 0.25, 1);
       transform-style: preserve-3d;
     }
 
@@ -654,79 +749,126 @@
       inset: 0;
       -webkit-backface-visibility: hidden;
       backface-visibility: hidden;
-      border-radius: 20px;
-      border: 1px solid var(--accent);
-      box-shadow: 0 20px 50px -16px rgba(0, 0, 0, 0.9), 0 0 28px -12px var(--accent-glow);
+      border-radius: 24px;
+      border: 1.5px solid var(--accent);
+      box-shadow:
+        0 24px 56px -18px rgba(0, 0, 0, 0.92),
+        0 0 34px -10px var(--accent-glow),
+        inset 0 1px 0 rgba(255, 255, 255, 0.18);
       overflow: hidden;
       display: flex;
       flex-direction: column;
     }
 
+    /* Subtelny połysk przechodzący po karcie */
+    .card-face::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(125deg, transparent 22%, rgba(255, 255, 255, 0.08) 48%, transparent 72%);
+      background-size: 220% 220%;
+      background-position: 100% 0%;
+      pointer-events: none;
+      transition: background-position 0.8s var(--ease);
+    }
+
+    .card-scene:hover .card-face::after {
+      background-position: 0% 100%;
+    }
+
     .card-back {
       background:
-        repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.02) 0 10px, transparent 10px 20px),
-        radial-gradient(circle at 50% 45%, var(--accent-soft), #0c0e14 78%);
+        radial-gradient(circle at 50% 28%, var(--accent-soft), transparent 62%),
+        repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.018) 0 10px, transparent 10px 20px),
+        linear-gradient(165deg, #131622 0%, #090b11 100%);
       align-items: center;
       justify-content: center;
-      padding: 24px;
+      padding: 20px;
       text-align: center;
     }
 
     .card-back-frame {
+      position: relative;
       width: 100%;
       height: 100%;
-      border: 1px dashed rgba(255, 255, 255, 0.18);
-      border-radius: 14px;
+      border: 1px dashed rgba(255, 255, 255, 0.2);
+      border-radius: 16px;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
       gap: 14px;
       padding: 20px;
+      background: rgba(8, 9, 14, 0.32);
+    }
+
+    .back-age-tag {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      display: none;
     }
 
     .back-emblem {
-      width: 76px;
-      height: 76px;
-      border-radius: 18px;
-      background: var(--accent-soft);
-      border: 1px solid var(--accent);
+      width: 86px;
+      height: 86px;
+      border-radius: 22px;
+      background: radial-gradient(circle at 30% 30%, var(--accent-soft), rgba(8, 9, 14, 0.85));
+      border: 1.5px solid var(--accent);
+      box-shadow: 0 0 28px -6px var(--accent-glow);
       display: grid;
       place-items: center;
-      font-size: 2.2rem;
+      font-size: 2.5rem;
+      animation: floatEmblem 3.2s ease-in-out infinite;
     }
 
     .back-deck-name {
-      font-size: 1.3rem;
-      font-weight: 600;
+      font-size: 1.25rem;
+      font-weight: 700;
       letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--accent);
+      text-shadow: 0 0 18px var(--accent-glow);
     }
 
     .back-type-pill {
-      padding: 5px 14px;
+      padding: 5px 15px;
       border-radius: 999px;
       background: rgba(255, 255, 255, 0.07);
       border: 1px solid var(--border);
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 600;
-      letter-spacing: 0.1em;
+      letter-spacing: 0.12em;
       text-transform: uppercase;
       color: var(--text);
     }
 
     .tap-hint {
       margin-top: 8px;
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       color: var(--text-muted);
+      animation: pulseHint 2.2s ease-in-out infinite;
     }
 
     .card-front {
       transform: rotateY(180deg);
-      background: linear-gradient(170deg, #141720 0%, #0b0d13 100%);
+      background:
+        radial-gradient(circle at 50% 0%, var(--accent-soft), transparent 58%),
+        linear-gradient(170deg, #161a26 0%, #0a0c12 100%);
       padding: 22px;
       justify-content: space-between;
+    }
+
+    /* Górny pasek akcentowy wewnątrz awersu */
+    .card-front::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 16%;
+      right: 16%;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--accent), transparent);
+      opacity: 0.85;
     }
 
     .card-header {
@@ -734,12 +876,19 @@
       justify-content: space-between;
       align-items: center;
       gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .card-header-left {
+      display: flex;
+      align-items: center;
+      gap: 6px;
     }
 
     .pill {
       padding: 5px 12px;
       border-radius: 999px;
-      font-size: 0.72rem;
+      font-size: 0.71rem;
       font-weight: 600;
       letter-spacing: 0.08em;
       text-transform: uppercase;
@@ -770,23 +919,23 @@
       align-items: center;
       justify-content: center;
       text-align: center;
-      padding: 16px 4px;
+      padding: 18px 6px;
       gap: 16px;
     }
 
     .card-text {
-      font-size: 1.25rem;
+      font-size: 1.26rem;
       font-weight: 500;
-      line-height: 1.45;
+      line-height: 1.48;
       color: var(--text);
     }
 
     .hl-player {
       display: inline-block;
       padding: 1px 8px;
-      border-radius: 6px;
+      border-radius: 7px;
       background: var(--accent-soft);
-      border: 1px solid rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.16);
       color: var(--accent);
       font-weight: 600;
     }
@@ -794,9 +943,9 @@
     .hl-target {
       display: inline-block;
       padding: 1px 8px;
-      border-radius: 6px;
+      border-radius: 7px;
       background: rgba(251, 191, 36, 0.12);
-      border: 1px solid rgba(251, 191, 36, 0.3);
+      border: 1px solid rgba(251, 191, 36, 0.32);
       color: #fcd34d;
       font-weight: 600;
     }
@@ -829,23 +978,43 @@
     }
 
     .card-footer-note {
-      text-align: center;
-      font-size: 0.72rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.7rem;
       color: var(--text-muted);
       letter-spacing: 0.08em;
       text-transform: uppercase;
+      padding-top: 10px;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    /* Animacje wejścia kart dopasowane do trudności */
+    .card-scene.enter-chill { animation: enterChill 0.55s var(--ease) both; }
+    .card-scene.enter-impreza { animation: enterImpreza 0.55s cubic-bezier(0.34, 1.56, 0.64, 1) both; }
+    .card-scene.enter-szczere { animation: enterSzczere 0.65s var(--ease) both; }
+    .card-scene.enter-pary { animation: enterPary 0.55s var(--ease) both; }
+    .card-scene.enter-hardcore { animation: enterHardcore 0.58s var(--ease) both; }
+    .card-scene.enter-dorosli { animation: enterDorosli 0.65s var(--ease) both; }
+
+    /* Pulsowanie po odkryciu dla mocnych poziomów */
+    .card-scene.reveal-hardcore .card-front {
+      animation: pulseHardcore 2.2s ease-in-out infinite;
+    }
+    .card-scene.reveal-dorosli .card-front {
+      animation: pulseDorosli 1.9s ease-in-out infinite;
     }
 
     .action-bar {
       width: 100%;
-      max-width: 390px;
+      max-width: 396px;
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
       opacity: 0;
       pointer-events: none;
-      transform: translateY(8px);
-      transition: all 0.25s var(--ease);
+      transform: translateY(10px);
+      transition: all 0.3s var(--ease);
     }
 
     .action-bar.visible {
@@ -1113,19 +1282,70 @@
     }
 
     @keyframes fadeUp {
-      from {
-        opacity: 0;
-        transform: translateY(10px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
     }
 
     @keyframes fadeIn {
       from { opacity: 0; }
       to { opacity: 1; }
+    }
+
+    @keyframes floatEmblem {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-6px); }
+    }
+
+    @keyframes pulseHint {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 1; }
+    }
+
+    @keyframes enterChill {
+      from { opacity: 0; transform: translateY(24px) scale(0.95); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    @keyframes enterImpreza {
+      0% { opacity: 0; transform: translateY(34px) scale(0.86) rotate(-4deg); }
+      70% { opacity: 1; transform: translateY(-5px) scale(1.03) rotate(1.2deg); }
+      100% { opacity: 1; transform: translateY(0) scale(1) rotate(0); }
+    }
+
+    @keyframes enterSzczere {
+      from { opacity: 0; transform: scale(0.92); filter: blur(6px); }
+      to { opacity: 1; transform: scale(1); filter: blur(0); }
+    }
+
+    @keyframes enterPary {
+      0% { opacity: 0; transform: translateX(-32px) rotate(-3deg) scale(0.94); }
+      100% { opacity: 1; transform: translateX(0) rotate(0) scale(1); }
+    }
+
+    @keyframes enterHardcore {
+      0% { opacity: 0; transform: scale(1.12); }
+      35% { opacity: 1; transform: scale(0.98) translate(-5px, 2px); }
+      55% { transform: scale(1.01) translate(5px, -2px); }
+      75% { transform: translate(-3px, 1px); }
+      100% { opacity: 1; transform: scale(1) translate(0, 0); }
+    }
+
+    @keyframes enterDorosli {
+      0% { opacity: 0; transform: scale(1.16) rotate(-2deg); filter: brightness(1.4); }
+      30% { opacity: 1; transform: scale(0.97) translate(6px, -3px) rotate(1deg); }
+      50% { transform: translate(-6px, 2px) rotate(-1deg); }
+      72% { transform: translate(3px, -1px); }
+      100% { opacity: 1; transform: scale(1) translate(0, 0) rotate(0); filter: brightness(1); }
+    }
+
+    @keyframes pulseHardcore {
+      0%, 100% { box-shadow: 0 24px 56px -18px rgba(0, 0, 0, 0.92), 0 0 28px -8px rgba(251, 146, 60, 0.35); }
+      50% { box-shadow: 0 24px 56px -18px rgba(0, 0, 0, 0.92), 0 0 46px -4px rgba(251, 146, 60, 0.65); }
+    }
+
+    @keyframes pulseDorosli {
+      0%, 100% { box-shadow: 0 24px 56px -18px rgba(0, 0, 0, 0.92), 0 0 32px -6px rgba(251, 113, 133, 0.42); }
+      50% { box-shadow: 0 24px 56px -18px rgba(0, 0, 0, 0.92), 0 0 54px -2px rgba(225, 29, 72, 0.78); }
     }
 
     @media (max-width: 820px) {
@@ -1154,6 +1374,10 @@
         flex-direction: column;
         align-items: flex-start;
       }
+
+      .meta-pill.leader-pill {
+        margin-left: 0;
+      }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -1167,6 +1391,7 @@
 <body>
   <canvas id="spaceCanvas" aria-hidden="true"></canvas>
   <div class="ambient-glow"></div>
+  <div class="drama-vignette" id="dramaVignette" aria-hidden="true"></div>
 
   <div class="app">
     <header class="topbar">
@@ -1201,7 +1426,6 @@
     <!-- EKRAN 1: MENU / USTAWIENIA -->
     <main id="screenLobby" class="screen active">
       <div class="lobby-grid">
-        <!-- LEWA KOLUMNA: KATEGORIE -->
         <div class="lobby-col">
           <section class="panel-box">
             <div class="section-title">
@@ -1212,7 +1436,6 @@
           </section>
         </div>
 
-        <!-- PRAWA KOLUMNA: GRACZE, USTAWIENIA I START -->
         <div class="lobby-col">
           <section class="panel-box">
             <div class="section-title">
@@ -1275,13 +1498,25 @@
     <main id="screenGame" class="screen">
       <div class="game-container">
         <div class="game-status">
-          <div>
-            <div class="turn-label">Tura gracza</div>
-            <div class="turn-player" id="activePlayerName">Gracz</div>
+          <div class="game-status-top">
+            <div>
+              <div class="turn-label">Tura gracza</div>
+              <div class="turn-player" id="activePlayerName">Gracz</div>
+            </div>
+            <div class="deck-progress">
+              <div id="cardsLeftLabel">Pozostało: 0</div>
+              <div id="roundLabel" style="font-weight:400; font-size:0.76rem; color:var(--text-muted);">Runda 1</div>
+            </div>
           </div>
-          <div class="deck-progress">
-            <div id="cardsLeftLabel">Pozostało: 0</div>
-            <div id="roundLabel" style="font-weight:400; font-size:0.76rem; color:var(--text-muted);">Runda 1</div>
+
+          <div class="game-meta-bar">
+            <span class="meta-pill" id="sessionTimerPill">⏱ 00:00</span>
+            <span class="meta-pill" id="streakPill">🔥 Seria: 0</span>
+            <span class="meta-pill leader-pill" id="leaderPill" style="display:none;">👑 Lider: —</span>
+          </div>
+
+          <div class="deck-progress-track">
+            <div class="deck-progress-fill" id="deckProgressFill"></div>
           </div>
         </div>
 
@@ -1312,25 +1547,34 @@
 
         <div id="cardStage" class="card-stage" style="display:none;">
           <div class="card-scene" id="cardScene">
-            <div class="card-inner" id="cardInner">
-              <div class="card-face card-back">
-                <div class="card-back-frame">
-                  <div class="back-emblem" id="backEmblem">🧊</div>
-                  <div class="back-deck-name" id="backDeckName">Na rozgrzewkę</div>
-                  <div class="back-type-pill" id="backTypePill">Wyzwanie</div>
-                  <div class="tap-hint">Dotknij kartę, aby odkryć</div>
+            <div class="card-tilt-wrap" id="cardTiltWrap">
+              <div class="card-inner" id="cardInner">
+                <div class="card-face card-back">
+                  <div class="card-back-frame">
+                    <span class="deck-age back-age-tag" id="backAgeTag"></span>
+                    <div class="back-emblem" id="backEmblem">🧊</div>
+                    <div class="back-deck-name" id="backDeckName">Na rozgrzewkę</div>
+                    <div class="back-type-pill" id="backTypePill">Wyzwanie</div>
+                    <div class="tap-hint">Dotknij kartę, aby odkryć</div>
+                  </div>
                 </div>
-              </div>
-              <div class="card-face card-front">
-                <div class="card-header">
-                  <span class="pill pill-deck" id="frontDeckPill">Na rozgrzewkę</span>
-                  <span class="pill pill-type-P" id="frontTypePill">Pytanie</span>
+                <div class="card-face card-front">
+                  <div class="card-header">
+                    <div class="card-header-left">
+                      <span class="pill pill-deck" id="frontDeckPill">Na rozgrzewkę</span>
+                      <span class="deck-age" id="frontAgeTag" style="display:none;"></span>
+                    </div>
+                    <span class="pill pill-type-P" id="frontTypePill">Pytanie</span>
+                  </div>
+                  <div class="card-body">
+                    <div class="card-text" id="frontCardText">Treść karty...</div>
+                    <button class="timer-btn" id="cardTimerBtn" style="display:none;">⏱️ 30s — Start</button>
+                  </div>
+                  <div class="card-footer-note">
+                    <span>Karcianka • Poziom <span id="frontLevelNum">1</span></span>
+                    <span id="frontRoundTag">#1</span>
+                  </div>
                 </div>
-                <div class="card-body">
-                  <div class="card-text" id="frontCardText">Treść karty...</div>
-                  <button class="timer-btn" id="cardTimerBtn" style="display:none;">⏱️ 30s — Start</button>
-                </div>
-                <div class="card-footer-note">Karcianka • Poziom <span id="frontLevelNum">1</span></div>
               </div>
             </div>
           </div>
@@ -1343,7 +1587,7 @@
 
         <div id="emptyDeckPanel" class="panel-box" style="display:none; text-align:center; padding:32px 20px;">
           <h2 style="margin-bottom:8px; font-size:1.15rem;">Wszystkie karty rozegrane</h2>
-          <p style="color:var(--text-secondary); font-size:0.88rem; margin-bottom:20px;">Przetasuj talię ponownie albo wróć do menu, żeby zmienić kategorie.</p>
+          <p id="emptySummaryText" style="color:var(--text-secondary); font-size:0.88rem; margin-bottom:20px;">Przetasuj talię ponownie albo wróć do menu, żeby zmienić kategorie.</p>
           <button class="btn-primary" id="btnReshuffle">Przetasuj talię od nowa</button>
         </div>
       </div>
@@ -1427,8 +1671,8 @@
         desc: 'Luźne pytania i proste zadania na początek spotkania, bez presji.',
         icon: '🧊',
         color: '#2dd4bf',
-        glow: 'rgba(45, 212, 191, 0.22)',
-        soft: 'rgba(45, 212, 191, 0.08)',
+        glow: 'rgba(45, 212, 191, 0.25)',
+        soft: 'rgba(45, 212, 191, 0.1)',
         fallback: `P | Jaki był najbardziej absurdalny zakup w Twoim życiu?\nW | [30s] {gracz}, wymień 8 rzeczy, które zabrałbyś na bezludną wyspę.`
       },
       {
@@ -1440,8 +1684,8 @@
         desc: 'Klasyczne wyzwania, śmiech i rozkręcenie towarzystwa.',
         icon: '⚡',
         color: '#c084fc',
-        glow: 'rgba(192, 132, 252, 0.22)',
-        soft: 'rgba(192, 132, 252, 0.08)',
+        glow: 'rgba(192, 132, 252, 0.26)',
+        soft: 'rgba(192, 132, 252, 0.1)',
         fallback: `P | Kto przy tym stole najgorzej kłamie i dlaczego?\nW | {gracz}, zamień się miejscem z {cel} na 2 rundy.`
       },
       {
@@ -1453,8 +1697,8 @@
         desc: 'Pytania, które wyciągają prawdziwe opinie i ciekawe historie.',
         icon: '👁️',
         color: '#60a5fa',
-        glow: 'rgba(96, 165, 250, 0.22)',
-        soft: 'rgba(96, 165, 250, 0.08)',
+        glow: 'rgba(96, 165, 250, 0.25)',
+        soft: 'rgba(96, 165, 250, 0.1)',
         fallback: `P | Jaką jedną rzecz w sobie najbardziej chciałbyś zmienić?\nP | Czego najbardziej żałujesz, że nie powiedziałeś komuś na czas?`
       },
       {
@@ -1466,8 +1710,8 @@
         desc: 'Zadania i pytania w dwójkach — wspólne akcje albo mały pojedynek.',
         icon: '🤝',
         color: '#38bdf8',
-        glow: 'rgba(56, 189, 248, 0.22)',
-        soft: 'rgba(56, 189, 248, 0.08)',
+        glow: 'rgba(56, 189, 248, 0.25)',
+        soft: 'rgba(56, 189, 248, 0.1)',
         fallback: `P | {gracz} i {cel}: kto z was lepiej zna drugą osobę i dlaczego?\nW | [20s] {gracz} i {cel}, wymieńcie się miejscami i zróbcie identyczną minę.`
       },
       {
@@ -1479,8 +1723,8 @@
         desc: 'Bardziej odważne wyzwania i ostrzejsze pytania dla zgranej ekipy.',
         icon: '🔥',
         color: '#fb923c',
-        glow: 'rgba(251, 146, 60, 0.24)',
-        soft: 'rgba(251, 146, 60, 0.09)',
+        glow: 'rgba(251, 146, 60, 0.3)',
+        soft: 'rgba(251, 146, 60, 0.12)',
         fallback: `P | Jaka była Twoja najbardziej ryzykowna decyzja w tym roku?\nW | {gracz}, oddaj telefon {cel} na 60 sekund bez żadnego tłumaczenia.`
       },
       {
@@ -1492,8 +1736,8 @@
         desc: 'Najostrzejsze karty i odważne tematy wyłącznie dla pełnoletnich graczy.',
         icon: '🔞',
         color: '#fb7185',
-        glow: 'rgba(251, 113, 133, 0.26)',
-        soft: 'rgba(251, 113, 133, 0.1)',
+        glow: 'rgba(251, 113, 133, 0.34)',
+        soft: 'rgba(251, 113, 133, 0.14)',
         fallback: `P | Jaka jest najbardziej nieprzyzwoita rzecz, jaką kiedykolwiek zrobiłeś?\nW | {gracz}, wybierz {cel} i odpowiedz szczerze na jedno dowolne pytanie.`
       }
     ];
@@ -1506,38 +1750,155 @@
       rawDecks: {},
       parsedDecks: {},
       pool: [],
+      initialPoolSize: 0,
       scores: {},
       currentPlayerIndex: 0,
       round: 1,
+      streak: 0,
+      bestStreak: 0,
       currentCard: null,
       isFlipped: false,
       activePanelDeck: 'chill',
-      timerInterval: null
+      timerInterval: null,
+      sessionStart: null,
+      sessionInterval: null
     };
 
+    /* === NOWY PAKIET DŹWIĘKÓW (WEB AUDIO API) === */
     let audioCtx = null;
-    function playTone(freq, duration, type = 'sine', vol = 0.07) {
-      if (!state.sound) return;
+    function getAudio() {
+      if (!state.sound) return null;
       try {
         if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
         if (audioCtx.state === 'suspended') audioCtx.resume();
-        const osc = audioCtx.createOscillator();
-        const gain = audioCtx.createGain();
-        osc.type = type;
-        osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
-        gain.gain.setValueAtTime(vol, audioCtx.currentTime);
-        gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + duration);
-        osc.connect(gain);
-        gain.connect(audioCtx.destination);
-        osc.start();
-        osc.stop(audioCtx.currentTime + duration);
-      } catch (e) {}
+        return audioCtx;
+      } catch (e) {
+        return null;
+      }
     }
 
-    function sfxFlip() { playTone(320, 0.08, 'triangle', 0.08); setTimeout(() => playTone(520, 0.1, 'sine', 0.06), 55); }
-    function sfxClick() { playTone(440, 0.05, 'sine', 0.05); }
-    function sfxSuccess() { playTone(523, 0.09, 'sine', 0.07); setTimeout(() => playTone(659, 0.14, 'sine', 0.07), 80); }
-    function sfxAlarm() { playTone(880, 0.15, 'square', 0.06); setTimeout(() => playTone(660, 0.25, 'square', 0.06), 180); }
+    function playNote(freq, delay = 0, duration = 0.18, type = 'sine', vol = 0.08, endFreq = null, cutoff = null) {
+      const ctx = getAudio();
+      if (!ctx) return;
+      const t = ctx.currentTime + delay;
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = type;
+      osc.frequency.setValueAtTime(freq, t);
+      if (endFreq) osc.frequency.exponentialRampToValueAtTime(Math.max(20, endFreq), t + duration);
+
+      gain.gain.setValueAtTime(0.0001, t);
+      gain.gain.linearRampToValueAtTime(vol, t + 0.015);
+      gain.gain.exponentialRampToValueAtTime(0.0008, t + duration);
+
+      if (cutoff) {
+        const filter = ctx.createBiquadFilter();
+        filter.type = 'lowpass';
+        filter.frequency.setValueAtTime(cutoff, t);
+        osc.connect(filter);
+        filter.connect(gain);
+      } else {
+        osc.connect(gain);
+      }
+      gain.connect(ctx.destination);
+      osc.start(t);
+      osc.stop(t + duration + 0.02);
+    }
+
+    function sfxClick() {
+      playNote(480, 0, 0.055, 'sine', 0.045, 540);
+    }
+
+    function sfxDrawWhoosh() {
+      playNote(240, 0, 0.09, 'triangle', 0.045, 420);
+    }
+
+    function sfxStartGame() {
+      playNote(392, 0, 0.12, 'triangle', 0.06);
+      playNote(523.25, 0.09, 0.14, 'triangle', 0.065);
+      playNote(659.25, 0.18, 0.22, 'sine', 0.07);
+    }
+
+    /* Dźwięk odkrycia karty dopasowany do poziomu trudności */
+    function sfxRevealByDeck(deckId) {
+      switch (deckId) {
+        case 'chill':
+          // Miękki, relaksujący dzwonek
+          playNote(523.25, 0, 0.26, 'sine', 0.065);
+          playNote(659.25, 0.08, 0.3, 'sine', 0.055);
+          playNote(783.99, 0.16, 0.36, 'sine', 0.045);
+          break;
+        case 'impreza':
+          // Żywe, skoczne arpeggio
+          playNote(440, 0, 0.09, 'triangle', 0.07);
+          playNote(554.37, 0.06, 0.09, 'triangle', 0.07);
+          playNote(659.25, 0.12, 0.12, 'triangle', 0.075);
+          playNote(880, 0.18, 0.2, 'sine', 0.065);
+          break;
+        case 'szczere':
+          // Głęboki, nastrojowy akord
+          playNote(293.66, 0, 0.42, 'sine', 0.07);
+          playNote(440, 0.09, 0.38, 'triangle', 0.045);
+          playNote(523.25, 0.18, 0.45, 'sine', 0.04);
+          break;
+        case 'pary':
+          // Podwójny zgrany duet harmoniczny
+          playNote(392, 0, 0.2, 'triangle', 0.06);
+          playNote(493.88, 0.02, 0.2, 'sine', 0.06);
+          playNote(587.33, 0.13, 0.24, 'triangle', 0.065);
+          playNote(783.99, 0.15, 0.28, 'sine', 0.055);
+          break;
+        case 'hardcore':
+          // Mocne, napięte wejście z basem (16+)
+          playNote(130.81, 0, 0.32, 'sawtooth', 0.08, 92, 620);
+          playNote(261.63, 0.05, 0.18, 'square', 0.045, 246, 900);
+          playNote(311.13, 0.14, 0.28, 'sawtooth', 0.06, null, 1100);
+          break;
+        case 'dorosli':
+          // Dramatyczny sub-bass + intensywny mroczny akord (18+)
+          playNote(98, 0, 0.48, 'sawtooth', 0.095, 65, 420);
+          playNote(146.83, 0.06, 0.4, 'sawtooth', 0.06, 138, 650);
+          playNote(233.08, 0.16, 0.44, 'triangle', 0.065, 220);
+          playNote(466.16, 0.24, 0.32, 'sine', 0.045);
+          break;
+        default:
+          playNote(440, 0, 0.16, 'sine', 0.06);
+      }
+    }
+
+    /* Dźwięk wyniku tury (Pytanie vs Wyzwanie, Udane vs Nieudane) */
+    function sfxOutcome(cardType, success) {
+      if (cardType === 'W') {
+        if (success) {
+          // Udane wyzwanie: mocna fanfara
+          playNote(523.25, 0, 0.1, 'triangle', 0.075);
+          playNote(659.25, 0.08, 0.1, 'triangle', 0.075);
+          playNote(783.99, 0.16, 0.12, 'triangle', 0.08);
+          playNote(1046.5, 0.24, 0.28, 'sine', 0.08);
+        } else {
+          // Nieudane wyzwanie: klasyczne opadające "wah-wah"
+          playNote(293.66, 0, 0.16, 'sawtooth', 0.055, 260, 750);
+          playNote(246.94, 0.16, 0.16, 'sawtooth', 0.055, 215, 650);
+          playNote(196, 0.32, 0.34, 'sawtooth', 0.06, 145, 520);
+        }
+      } else {
+        if (success) {
+          // Udane pytanie: lekki, przyjemny dwudźwięk
+          playNote(587.33, 0, 0.11, 'sine', 0.065);
+          playNote(880, 0.09, 0.18, 'sine', 0.065);
+        } else {
+          // Odrzucone pytanie: cichsze opadające "nope"
+          playNote(340, 0, 0.11, 'triangle', 0.05, 270);
+          playNote(250, 0.11, 0.16, 'triangle', 0.05, 195);
+        }
+      }
+    }
+
+    function sfxAlarm() {
+      playNote(880, 0, 0.14, 'square', 0.055);
+      playNote(660, 0.16, 0.22, 'square', 0.055);
+      playNote(880, 0.38, 0.18, 'square', 0.055);
+    }
 
     function showToast(msg) {
       const el = document.getElementById('toast');
@@ -1671,6 +2032,9 @@
 
     function setTheme(deck) {
       const r = document.documentElement.style;
+      const vig = document.getElementById('dramaVignette');
+      vig.className = 'drama-vignette';
+
       if (!deck) {
         r.setProperty('--accent', '#e5e7eb');
         r.setProperty('--accent-glow', 'rgba(229, 231, 235, 0.14)');
@@ -1680,6 +2044,56 @@
       r.setProperty('--accent', deck.color);
       r.setProperty('--accent-glow', deck.glow);
       r.setProperty('--accent-soft', deck.soft);
+
+      if (deck.id === 'hardcore') vig.classList.add('fx-hardcore');
+      if (deck.id === 'dorosli') vig.classList.add('fx-dorosli');
+    }
+
+    /* === LICZNIK CZASU PARTII, PASEK POSTĘPU, SERIA I LIDER === */
+    function formatElapsed(ms) {
+      const totalSec = Math.floor(ms / 1000);
+      const hrs = Math.floor(totalSec / 3600);
+      const mins = Math.floor((totalSec % 3600) / 60).toString().padStart(2, '0');
+      const secs = (totalSec % 60).toString().padStart(2, '0');
+      return hrs > 0 ? `${hrs}:${mins}:${secs}` : `${mins}:${secs}`;
+    }
+
+    function startSessionClock() {
+      stopSessionClock();
+      state.sessionStart = Date.now();
+      const pill = document.getElementById('sessionTimerPill');
+      pill.textContent = '⏱ 00:00';
+      state.sessionInterval = setInterval(() => {
+        pill.textContent = '⏱ ' + formatElapsed(Date.now() - state.sessionStart);
+      }, 1000);
+    }
+
+    function stopSessionClock() {
+      if (state.sessionInterval) {
+        clearInterval(state.sessionInterval);
+        state.sessionInterval = null;
+      }
+    }
+
+    function updateMetaBar() {
+      const played = Math.max(0, state.initialPoolSize - state.pool.length);
+      const pct = state.initialPoolSize > 0 ? Math.min(100, (played / state.initialPoolSize) * 100) : 0;
+      document.getElementById('deckProgressFill').style.width = pct + '%';
+
+      const streakPill = document.getElementById('streakPill');
+      streakPill.textContent = `🔥 Seria: ${state.streak}`;
+      streakPill.classList.toggle('streak-hot', state.streak >= 3);
+
+      const leaderPill = document.getElementById('leaderPill');
+      if (state.settings.scoring === 'on' && state.players.length > 0) {
+        const sorted = [...state.players].sort((a, b) => (state.scores[b] || 0) - (state.scores[a] || 0));
+        const topName = sorted[0];
+        const topScore = state.scores[topName] || 0;
+        leaderPill.style.display = 'inline-flex';
+        leaderPill.textContent = topScore > 0 ? `👑 ${topName} (${topScore} pkt)` : '👑 Lider: brak';
+      } else {
+        leaderPill.style.display = 'none';
+      }
     }
 
     function buildPool() {
@@ -1688,21 +2102,25 @@
         (state.parsedDecks[id] || []).forEach(c => list.push({ ...c }));
       });
       state.pool = shuffle(list);
+      state.initialPoolSize = state.pool.length;
     }
 
     function startGame() {
-      sfxSuccess();
+      sfxStartGame();
       buildPool();
       state.scores = {};
       state.players.forEach(p => state.scores[p] = 0);
       state.currentPlayerIndex = 0;
       state.round = 1;
+      state.streak = 0;
+      state.bestStreak = 0;
 
       document.getElementById('screenLobby').classList.remove('active');
       document.getElementById('screenGame').classList.add('active');
       document.getElementById('btnExit').style.display = 'inline-flex';
       document.getElementById('btnScore').style.display = (state.settings.scoring === 'on' && state.players.length > 0) ? 'inline-flex' : 'none';
 
+      startSessionClock();
       nextTurn(true);
     }
 
@@ -1746,11 +2164,15 @@
       document.getElementById('activePlayerName').textContent = getActivePlayer();
       document.getElementById('roundLabel').textContent = 'Runda ' + state.round;
       document.getElementById('cardsLeftLabel').textContent = 'Pozostało: ' + state.pool.length;
+      updateMetaBar();
 
       if (state.pool.length === 0) {
         document.getElementById('choicePanel').style.display = 'none';
         document.getElementById('cardStage').style.display = 'none';
         document.getElementById('emptyDeckPanel').style.display = 'block';
+        const elapsed = state.sessionStart ? formatElapsed(Date.now() - state.sessionStart) : '00:00';
+        document.getElementById('emptySummaryText').textContent =
+          `Czas partii: ${elapsed} • Najlepsza seria: ${state.bestStreak}. Przetasuj talię albo wróć do menu.`;
         setTheme(null);
         return;
       }
@@ -1785,10 +2207,18 @@
       state.currentCard = card;
       const deck = DECKS.find(d => d.id === card.deckId) || DECKS[0];
       setTheme(deck);
+      sfxDrawWhoosh();
 
       document.getElementById('cardsLeftLabel').textContent = 'Pozostało: ' + state.pool.length;
+      updateMetaBar();
+
       document.getElementById('choicePanel').style.display = 'none';
       document.getElementById('cardStage').style.display = 'flex';
+
+      const scene = document.getElementById('cardScene');
+      scene.className = 'card-scene';
+      void scene.offsetWidth;
+      scene.classList.add('enter-' + deck.id);
 
       const cardInner = document.getElementById('cardInner');
       cardInner.classList.remove('flipped');
@@ -1798,11 +2228,27 @@
       document.getElementById('backDeckName').textContent = deck.name;
       document.getElementById('backTypePill').textContent = card.type === 'P' ? 'Pytanie' : 'Wyzwanie';
 
+      const backAge = document.getElementById('backAgeTag');
+      const frontAge = document.getElementById('frontAgeTag');
+      if (deck.age) {
+        const cls = deck.age === '18+' ? 'deck-age deck-age-18' : 'deck-age deck-age-16';
+        backAge.className = cls + ' back-age-tag';
+        backAge.textContent = deck.age;
+        backAge.style.display = 'inline-block';
+        frontAge.className = cls;
+        frontAge.textContent = deck.age;
+        frontAge.style.display = 'inline-block';
+      } else {
+        backAge.style.display = 'none';
+        frontAge.style.display = 'none';
+      }
+
       document.getElementById('frontDeckPill').textContent = deck.icon + ' ' + deck.name;
       const typePill = document.getElementById('frontTypePill');
       typePill.textContent = card.type === 'P' ? 'Pytanie' : 'Wyzwanie';
       typePill.className = 'pill pill-type-' + card.type;
       document.getElementById('frontLevelNum').textContent = deck.level;
+      document.getElementById('frontRoundTag').textContent = '#' + state.round;
 
       const player = getActivePlayer();
       const target = getRandomTarget(player);
@@ -1826,7 +2272,7 @@
       if (state.settings.scoring === 'on' && state.players.length > 0) {
         actionBar.classList.remove('single');
         document.getElementById('btnSkip').style.display = 'block';
-        document.getElementById('btnDone').textContent = 'Wykonane +1';
+        document.getElementById('btnDone').textContent = card.type === 'W' ? 'Wykonane +1' : 'Odpowiedziane +1';
         document.getElementById('btnDone').className = 'act-btn act-done';
       } else {
         actionBar.classList.add('single');
@@ -1836,13 +2282,36 @@
       }
     }
 
-    document.getElementById('cardScene').addEventListener('click', () => {
+    /* Delikatny efekt 3D tilt przy ruchu myszką nad kartą */
+    const cardSceneEl = document.getElementById('cardScene');
+    const cardTiltEl = document.getElementById('cardTiltWrap');
+    cardSceneEl.addEventListener('mousemove', (e) => {
+      const rect = cardSceneEl.getBoundingClientRect();
+      const x = (e.clientX - rect.left) / rect.width - 0.5;
+      const y = (e.clientY - rect.top) / rect.height - 0.5;
+      cardTiltEl.style.transform = `rotateX(${(-y * 9).toFixed(2)}deg) rotateY(${(x * 9).toFixed(2)}deg)`;
+    });
+    cardSceneEl.addEventListener('mouseleave', () => {
+      cardTiltEl.style.transform = 'rotateX(0deg) rotateY(0deg)';
+    });
+
+    cardSceneEl.addEventListener('click', () => {
       if (state.isFlipped) return;
       state.isFlipped = true;
-      sfxFlip();
-      if (navigator.vibrate) navigator.vibrate(25);
+      const deckId = state.currentCard ? state.currentCard.deckId : 'chill';
+      sfxRevealByDeck(deckId);
+
+      if (navigator.vibrate) {
+        if (deckId === 'dorosli') navigator.vibrate([40, 35, 65]);
+        else if (deckId === 'hardcore') navigator.vibrate([35, 25, 45]);
+        else navigator.vibrate(20);
+      }
+
       document.getElementById('cardInner').classList.add('flipped');
-      setTimeout(() => document.getElementById('actionBar').classList.add('visible'), 250);
+      if (deckId === 'hardcore') cardSceneEl.classList.add('reveal-hardcore');
+      if (deckId === 'dorosli') cardSceneEl.classList.add('reveal-dorosli');
+
+      setTimeout(() => document.getElementById('actionBar').classList.add('visible'), 260);
     });
 
     document.getElementById('cardTimerBtn').addEventListener('click', (e) => {
@@ -1859,7 +2328,7 @@
         left--;
         if (left > 0) {
           btn.textContent = `⏱️ ${left}s`;
-          if (left <= 3) playTone(600, 0.05, 'sine', 0.05);
+          if (left <= 3) playNote(640, 0, 0.06, 'sine', 0.055);
         } else {
           stopCardTimer();
           btn.classList.remove('running');
@@ -1872,18 +2341,29 @@
     });
 
     document.getElementById('btnDone').onclick = () => {
+      const card = state.currentCard;
+      const deck = card ? DECKS.find(d => d.id === card.deckId) : null;
+      state.streak++;
+      if (state.streak > state.bestStreak) state.bestStreak = state.streak;
+
       if (state.settings.scoring === 'on' && state.players.length > 0) {
         const p = getActivePlayer();
         state.scores[p] = (state.scores[p] || 0) + 1;
-        sfxSuccess();
+        sfxOutcome(card ? card.type : 'P', true);
       } else {
-        sfxClick();
+        sfxOutcome(card ? card.type : 'P', true);
+      }
+
+      if (window.spawnCardBurst) {
+        window.spawnCardBurst(deck ? deck.color : '#f3f4f6', card && card.type === 'W' ? 32 : 18);
       }
       nextTurn();
     };
 
     document.getElementById('btnSkip').onclick = () => {
-      sfxClick();
+      const card = state.currentCard;
+      state.streak = 0;
+      sfxOutcome(card ? card.type : 'P', false);
       nextTurn();
     };
 
@@ -1892,13 +2372,14 @@
     document.getElementById('btnPickAny').onclick = () => { sfxClick(); drawCard('ANY'); };
 
     document.getElementById('btnReshuffle').onclick = () => {
-      sfxSuccess();
+      sfxStartGame();
       buildPool();
       nextTurn(true);
     };
 
     document.getElementById('btnExit').onclick = () => {
       stopCardTimer();
+      stopSessionClock();
       setTheme(null);
       document.getElementById('screenGame').classList.remove('active');
       document.getElementById('screenLobby').classList.add('active');
@@ -1916,7 +2397,8 @@
       sorted.forEach((p, i) => {
         const row = document.createElement('div');
         row.className = 'score-row';
-        row.innerHTML = `<span>${i + 1}. <b>${escapeHtml(p)}</b></span><span class="score-pts">${state.scores[p] || 0} pkt</span>`;
+        const medal = i === 0 && (state.scores[p] || 0) > 0 ? '👑 ' : `${i + 1}. `;
+        row.innerHTML = `<span>${medal}<b>${escapeHtml(p)}</b></span><span class="score-pts">${state.scores[p] || 0} pkt</span>`;
         list.appendChild(row);
       });
       openModal('modalScore');
@@ -1971,7 +2453,7 @@
       state.parsedDecks[id] = parseDeckText(content, id);
       localStorage.setItem('karcianka_deck_' + id, content);
       renderDecksGrid();
-      sfxSuccess();
+      sfxOutcome('P', true);
       showToast('Zapisano — nowe karty działają od razu.');
     };
 
@@ -2047,12 +2529,32 @@
       bg.addEventListener('click', e => { if (e.target === bg) bg.classList.remove('open'); });
     });
 
+    /* Tło kosmosu + wystrzały iskier po zaliczeniu karty */
     (function initSpace() {
       const canvas = document.getElementById('spaceCanvas');
       if (!canvas) return;
       const ctx = canvas.getContext('2d');
       const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      let w = 0, h = 0, stars = [];
+      let w = 0, h = 0, stars = [], bursts = [];
+
+      window.spawnCardBurst = function (color, count = 24) {
+        if (reduced) return;
+        const cx = w / 2;
+        const cy = h * 0.48;
+        for (let i = 0; i < count; i++) {
+          const ang = Math.random() * Math.PI * 2;
+          const spd = 2.2 + Math.random() * 5.2;
+          bursts.push({
+            x: cx,
+            y: cy,
+            vx: Math.cos(ang) * spd,
+            vy: Math.sin(ang) * spd - 1.5,
+            r: 2 + Math.random() * 2.5,
+            life: 1,
+            color
+          });
+        }
+      };
 
       function resize() {
         const dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -2088,6 +2590,23 @@
           ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
           ctx.fill();
         }
+
+        for (let i = bursts.length - 1; i >= 0; i--) {
+          const b = bursts[i];
+          b.x += b.vx;
+          b.y += b.vy;
+          b.vy += 0.11;
+          b.vx *= 0.98;
+          b.life -= 0.02;
+          if (b.life <= 0) { bursts.splice(i, 1); continue; }
+          ctx.globalAlpha = b.life;
+          ctx.fillStyle = b.color;
+          ctx.beginPath();
+          ctx.arc(b.x, b.y, b.r, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.globalAlpha = 1;
+        }
+
         if (!reduced) requestAnimationFrame(draw);
       }
       resize();
