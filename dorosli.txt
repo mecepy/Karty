@@ -498,3 +498,105 @@ W | {gracz}, odegraj z {cel} na środku pokoju najbardziej namiętną scenę z f
 W | {gracz}, pozwól całemu stołowi przegłosować, czy masz teraz pocałować {cel} w szyję, zatańczyć mu na kolanach czy zdjąć koszulkę.
 W | {gracz}, wybierz najbardziej odważne wyzwanie z dotychczasowych, które ktoś inny wcześniej odrzucił, i wykonaj je bez mrugnięcia okiem z {cel}.
 W | {gracz}, zamknij tę rundę z przytupem: szepnij {cel}, co zrobicie po zakończeniu tej gry, i przypieczętuj to gorącym pocałunkiem w wybrane przez niego miejsce.
+P | [tajne] {gracz}, jaka jest jedna fantazja, której najbardziej boisz się wypowiedzieć na głos, bo zmieniłaby sposób, w jaki widzą Cię inni?
+P | {gracz}, czy kiedykolwiek utrzymywałeś z kimś flirt tylko dlatego, że podobało Ci się poczucie władzy nad jego zainteresowaniem?
+P | {gracz}, jaka jest najbardziej egoistyczna rzecz, której oczekiwałbyś od partnera w sferze intymnej?
+P | [tajne] {gracz}, czy jest ktoś z Twojego otoczenia, o kim zdarzyło Ci się myśleć w sposób, którego nigdy byś nie przyznał?
+P | {gracz}, czy kiedykolwiek udawałeś, że ktoś Cię nie pociąga, chociaż tak naprawdę bardzo chciałeś jego uwagi?
+P | {gracz}, co byłoby dla Ciebie większym upokorzeniem: ujawnienie Twoich fantazji czy przeczytanie na głos Twoich najbardziej desperackich wiadomości?
+P | [tajne] {gracz}, jaki jest Twój najbardziej nietypowy fetysz lub rodzaj fascynacji, o którym prawie nikt nie wie?
+P | {gracz}, czy zdarzyło Ci się porównywać dwie osoby pod kątem tego, z którą chciałbyś spędzić noc?
+P | {gracz}, jaka jest najgorsza rzecz, którą zrobiłeś, żeby zatrzymać przy sobie osobę, która zaczynała tracić zainteresowanie?
+P | [tajne] {gracz}, czy jest ktoś, kogo pocałowałbyś bez długiego zastanawiania się, gdybyś wiedział, że nie będzie żadnych konsekwencji?
+P | {gracz}, czy kiedykolwiek ukrywałeś przed partnerem, że jakaś konkretna osoba wyjątkowo Cię pociąga?
+P | {gracz}, jaka część Twojej osobowości najbardziej przeszkadza Ci w budowaniu bliskiej relacji?
+P | [tajne] {gracz}, jaka jest najbardziej kompromitująca rzecz, którą zrobiłeś pod wpływem podniecenia?
+P | {gracz}, czy zdarzyło Ci się żałować, że nie wykorzystałeś okazji do zbliżenia z kimś, kto wyraźnie dawał Ci sygnały?
+P | {gracz}, czy wolałbyś, żeby partner poznał wszystkie Twoje fantazje, czy wszystkie Twoje sekrety z przeszłości?
+P | {gracz}, czy kiedykolwiek celowo wzbudziłeś w kimś zazdrość, mimo że wiedziałeś, że możesz go tym zranić?
+P | [tajne] {gracz}, jaka myśl o osobie siedzącej przy tym stole byłaby dla Ciebie najbardziej kompromitująca?
+P | {gracz}, czy zdarzyło Ci się odczuwać pociąg do kogoś, kogo nie szanowałeś jako człowieka?
+P | {gracz}, co najbardziej ukrywasz: swoje pragnienia, brak doświadczenia czy to, jak bardzo potrzebujesz akceptacji?
+P | [tajne] {gracz}, czy masz fantazję, którą uważasz za zbyt odważną nawet do opowiedzenia najbliższej osobie?
+P | {gracz}, czy kiedykolwiek zostałeś w relacji tylko dlatego, że bałeś się samotności, mimo że nie czułeś już pożądania?
+P | {gracz}, jaka jest najbardziej nieuczciwa rzecz, którą powiedziałeś, żeby ktoś się w Tobie zakochał?
+P | [tajne] {gracz}, czy zdarzyło Ci się fantazjować o kimś, kto jest związany z osobą, którą dobrze znasz?
+P | {gracz}, czy bardziej przeraża Cię odrzucenie fizyczne, czy usłyszenie, że ktoś nie potrafi Ci zaufać?
+P | {gracz}, jaki szczegół Twojego życia intymnego najbardziej chciałbyś wymazać z pamięci?
+P | [tajne] {gracz}, czy kiedykolwiek miałeś ochotę przekroczyć granicę flirtu z osobą, z którą absolutnie nie powinieneś?
+P | {gracz}, czy potrafiłbyś powiedzieć partnerowi, że nie jesteś zadowolony z Waszego życia intymnego, bez łagodzenia prawdy?
+P | {gracz}, co jest Twoją największą słabością, kiedy ktoś okazuje Ci bezpośrednie zainteresowanie?
+P | [tajne] {gracz}, czy jest osoba, której imię wywołuje u Ciebie wspomnienia, których nie chciałbyś tłumaczyć obecnemu partnerowi?
+P | {gracz}, czy kiedykolwiek skłamałeś na temat liczby swoich doświadczeń, żeby nie wypaść gorzej od innych?
+P | {gracz}, jaka jest najbardziej wstydliwa rzecz, którą zrobiłeś, żeby poczuć się atrakcyjnie?
+P | [tajne] {gracz}, czy masz zapisane zdjęcie, wiadomość albo wspomnienie, do którego wracasz częściej, niż chciałbyś przyznać?
+P | {gracz}, czy kiedykolwiek chciałeś, żeby ktoś był zazdrosny o Twoją bliskość z inną osobą?
+P | {gracz}, co byłoby dla Ciebie trudniejsze do wyznania: zdrada emocjonalna, fizyczna czy fantazjowanie o kimś bliskim partnerowi?
+P | [tajne] {gracz}, jaka jest najbardziej odważna rzecz, którą chciałbyś zaproponować w relacji, ale obawiasz się oceny?
+P | {gracz}, czy kiedykolwiek zgodziłeś się na intymność tylko po to, żeby nie stracić czyjegoś zainteresowania?
+P | {gracz}, czy bardziej pociąga Cię osoba, która przejmuje inicjatywę, czy taka, która każe Ci o nią zabiegać?
+P | [tajne] {gracz}, czy zdarzyło Ci się wyobrażać sobie pocałunek z kimś, z kim na co dzień się nie dogadujesz?
+P | {gracz}, jaka jest najgorsza rzecz, którą zrobiłeś z zazdrości, ale do dziś nie masz odwagi się do niej przyznać?
+P | {gracz}, czy kiedykolwiek świadomie przemilczałeś swoje potrzeby, a potem obwiniałeś drugą osobę, że ich nie zauważyła?
+P | [tajne] {gracz}, czy jest coś, co chciałbyś wypróbować w sypialni, ale boisz się, że zostaniesz wyśmiany?
+P | {gracz}, czy zdarzyło Ci się utrzymywać kontakt z byłą osobą głównie dlatego, że nadal działała na Ciebie fizycznie?
+P | {gracz}, co najbardziej podważa Twoją pewność siebie, kiedy ktoś widzi Cię w bardzo intymnej sytuacji?
+P | [tajne] {gracz}, czy kiedykolwiek pragnąłeś osoby, której nie wybrałbyś na partnera, ale z którą chciałbyś przeżyć jedną noc?
+P | {gracz}, czy potrafiłbyś przyznać przed grupą, że kiedyś wykorzystałeś czyjeś uczucia dla własnej korzyści?
+P | {gracz}, jaka prawda o Twoim podejściu do związków byłaby dla Twoich znajomych największym zaskoczeniem?
+P | [tajne] {gracz}, czy jest ktoś, komu chciałbyś wysłać bardzo bezpośrednią wiadomość, ale powstrzymuje Cię strach przed odpowiedzią?
+P | {gracz}, czy bardziej wstydzisz się swoich pragnień, czy zachowań, do których potrafisz się posunąć, kiedy ktoś Ci się podoba?
+P | {gracz}, czy kiedykolwiek udawałeś obojętność po odrzuceniu, a później próbowałeś odzyskać uwagę tej osoby?
+P | [tajne] {gracz}, jaki sekret z Twojej historii romantycznej najbardziej zmieniłby opinię pozostałych graczy?
+P | {gracz}, gdybyś musiał wskazać jedną rzecz, której nigdy nie powiedziałeś partnerowi, co byłoby najtrudniejsze do wyznania?
+W | [15s] {gracz}, patrząc {cel} w oczy, powiedz mu najbardziej bezczelny komplement, jaki potrafisz wymyślić bez używania słowa „ładny”.
+W | {gracz}, wybierz osobę, która wyrazi zgodę, i przez 20 sekund flirtuj z nią tak, jakbyście mieli za sobą bardzo intensywną randkę.
+W | [20s] {gracz}, opowiedz {cel} szeptem najbardziej prowokacyjną, ale nieobraźliwą propozycję wspólnego wieczoru.
+W | {gracz}, odegraj przez 30 sekund scenę, w której próbujesz przyznać się komuś do bardzo niegrzecznej fantazji, ale ciągle brakuje Ci odwagi.
+W | [15s] {gracz}, powiedz osobie, która się zgodzi, co jako pierwsze zwróciło Twoją uwagę w jej wyglądzie.
+W | {gracz}, przez jedną rundę odpowiadaj na pytania grupy tak, jakbyś był osobą, która nie ma absolutnie żadnych zahamowań w rozmowie o swoich pragnieniach.
+W | [20s] {gracz}, odegraj z {cel} scenę napiętego flirtu, w której oboje wiecie, że jedno zdanie może zmienić atmosferę.
+W | {gracz}, opowiedz grupie o najbardziej zawstydzającej sytuacji, w której ktoś przyłapał Cię na gapieniu się na atrakcyjną osobę.
+W | [15s] {gracz}, zapytaj {cel}, czy zgodzi się na pocałunek w dłoń; jeśli odmówi, wykonaj teatralny ukłon.
+W | {gracz}, pokaż bez słów, jak wygląda Twoja reakcja, kiedy osoba, która Ci się podoba, mówi Ci, że też Cię pragnie.
+W | [30s] {gracz}, odegraj z {cel} scenę, w której jedno z Was proponuje pocałunek, a drugie musi odpowiedzieć całkowicie szczerze.
+W | {gracz}, wymień trzy rzeczy, które potrafią Cię natychmiast rozproszyć, kiedy ktoś zaczyna z Tobą flirtować.
+W | [15s] {gracz}, szepnij {cel} jedno zdanie, które brzmiałoby jak początek sekretnej znajomości.
+W | {gracz}, przez jedną rundę nie używaj słów „ładny”, „fajny” ani „miły”, kiedy komplementujesz innych graczy.
+W | [20s] {gracz}, odegraj scenę, w której musisz przyznać {cel}, że od początku gry zwrócił Twoją uwagę.
+W | {gracz}, wybierz osobę, która się zgodzi, i zaproponuj jej najbardziej bezczelny tekst na podryw, jaki potrafisz wymyślić.
+W | [15s] {gracz}, utrzymaj kontakt wzrokowy z {cel} i powiedz mu, co w jego zachowaniu wydaje Ci się najbardziej pociągające.
+W | {gracz}, przez 30 sekund odgrywaj osobę, która właśnie została przyłapana na wysyłaniu bardzo flirtującej wiadomości.
+W | [20s] {gracz}, poproś {cel} o zgodę na przytulenie; jeśli się zgodzi, przytul go przez kilka sekund, bez pośpiechu.
+W | {gracz}, opisz grupie trzy granice, których nigdy nie przekroczyłbyś nawet pod wpływem ogromnego zauroczenia.
+W | [15s] {gracz}, powiedz {cel} najbardziej dwuznaczne zdanie, jakie możesz wypowiedzieć bez używania wulgaryzmów.
+W | {gracz}, odegraj scenę, w której próbujesz uwieść kogoś wyłącznie głosem i sposobem mówienia.
+W | [30s] {gracz}, zagraj z {cel} krótką scenę zazdrości, w której oboje próbujecie ukryć, że zależy Wam na sobie.
+W | {gracz}, wybierz osobę i powiedz jej, jaki rodzaj pocałunku uważasz za najbardziej intensywny.
+W | [15s] {gracz}, zapytaj {cel}, czy pozwoli Ci pocałować go w policzek; przy odmowie przyjmij ją z uśmiechem.
+W | {gracz}, przez jedną rundę mów o swoich romantycznych i intymnych preferencjach bez używania żartów jako wymówki.
+W | [20s] {gracz}, odegraj z {cel} scenę, w której jedno z Was wyznaje, że ma bardzo odważną fantazję, ale nie wie, jak ją opowiedzieć.
+W | {gracz}, wymyśl dla siebie najbardziej bezczelny pseudonim, którego używałbyś podczas flirtu.
+W | [15s] {gracz}, powiedz {cel}, jaki gest z jego strony mógłby sprawić, że kompletnie straciłbyś wątek rozmowy.
+W | {gracz}, opowiedz grupie o najbardziej niezręcznym momencie, w którym ktoś błędnie odczytał Twoje zainteresowanie.
+W | [30s] {gracz}, odegraj z {cel} scenę, w której jedno z Was pyta o granice, a drugie odpowiada szczerze i bez skrępowania.
+W | {gracz}, przez 20 sekund utrzymuj poważną minę, podczas gdy pozostali gracze próbują Cię rozśmieszyć dwuznacznymi tekstami.
+W | [15s] {gracz}, powiedz osobie, która się zgodzi, jaki detal jej stylu najbardziej Ci się podoba.
+W | {gracz}, odegraj krótką scenę, w której przyłapano Cię na fantazjowaniu o kimś z obecnych, ale nie możesz zdradzić o kim.
+W | [20s] {gracz}, zapytaj {cel}, czy zgodzi się na taniec w bliskiej odległości przez 20 sekund; oboje możecie przerwać w dowolnej chwili.
+W | {gracz}, wymień trzy rzeczy, które chciałbyś usłyszeć od osoby, z którą jesteś sam na sam.
+W | [15s] {gracz}, powiedz {cel} jedno zdanie, które byłoby dla Ciebie trudniejsze do wypowiedzenia niż „podobasz mi się”.
+W | {gracz}, przez jedną rundę odpowiadaj na każde pytanie tak szczerze, jak potrafisz, bez zasłaniania się „nie wiem”.
+W | [20s] {gracz}, odegraj z {cel} scenę, w której próbujesz przekonać go do pocałunku, ale akceptujesz każdą odpowiedź bez dyskusji.
+W | {gracz}, pokaż mimiką, jak wygląda Twoja reakcja, kiedy ktoś mówi Ci, że zna Twój największy sekret.
+W | [15s] {gracz}, szepnij {cel} komplement dotyczący jego głosu, spojrzenia albo sposobu mówienia.
+W | {gracz}, opowiedz grupie o jednej rzeczy, której nigdy nie zrobiłbyś na randce, nawet gdyby druga osoba bardzo Ci się podobała.
+W | [30s] {gracz}, odegraj scenę, w której przyznajesz się do zazdrości, ale próbujesz udawać, że wcale Ci nie zależy.
+W | {gracz}, wybierz osobę, która się zgodzi, i zaproponuj jej krótką scenę filmowego pocałunku bez faktycznego kontaktu.
+W | [15s] {gracz}, powiedz {cel}, co Twoim zdaniem jest bardziej uwodzicielskie: pewność siebie, bezczelność czy tajemniczość.
+W | {gracz}, przez 30 sekund przedstawiaj siebie jako najgorszy możliwy wybór na randkę, ale rób to z pełną powagą.
+W | [20s] {gracz}, odegraj z {cel} scenę, w której jedno z Was przyznaje, że ma ochotę na pocałunek, a drugie decyduje, czy odwzajemnia zainteresowanie.
+W | {gracz}, opowiedz grupie o swoim najbardziej kompromitującym sposobie zwracania na siebie uwagi.
+W | [15s] {gracz}, zapytaj {cel}, czy pozwoli Ci powiedzieć mu na ucho jedną rzecz, której nie powiedziałbyś przy całym stole.
+W | {gracz}, przez jedną rundę nie unikaj tematów związanych z zazdrością, pożądaniem i bliskością, jeśli ktoś o nie zapyta.
+W | [30s] {gracz}, odegraj z {cel} scenę, w której oboje próbujecie ustalić, czy Wasz flirt jest tylko żartem, czy kryje się za nim coś prawdziwego.
