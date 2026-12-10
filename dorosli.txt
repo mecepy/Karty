@@ -600,3 +600,503 @@ W | {gracz}, opowiedz grupie o swoim najbardziej kompromitującym sposobie zwrac
 W | [15s] {gracz}, zapytaj {cel}, czy pozwoli Ci powiedzieć mu na ucho jedną rzecz, której nie powiedziałbyś przy całym stole.
 W | {gracz}, przez jedną rundę nie unikaj tematów związanych z zazdrością, pożądaniem i bliskością, jeśli ktoś o nie zapyta.
 W | [30s] {gracz}, odegraj z {cel} scenę, w której oboje próbujecie ustalić, czy Wasz flirt jest tylko żartem, czy kryje się za nim coś prawdziwego.
+P | {gracz}, jak zazwyczaj dajesz drugiej osobie znać bez użycia słów, że masz na nią ogromną ochotę?
+P | {gracz}, co bardziej nakręca Cię na samym początku zbliżenia: powolne rozbieranie czy zrywanie z siebie ubrań w pośpiechu?
+P | {gracz}, czy utrzymujesz intensywny kontakt wzrokowy w trakcie seksu, czy częściej zamykasz oczy?
+P | {gracz}, jaka jedna rzecz w wyglądzie lub zachowaniu na imprezie sprawia, że natychmiast zaczynasz wyobrażać sobie kogoś w łóżku?
+P | {gracz}, czy kręci Cię seks na kuchennym blacie, na pralce albo na podłodze zamiast w wygodnym łóżku?
+P | {gracz}, co wolisz: długą grę wstępną pełną drażnienia bez dotykania kluczowych miejsc czy szybkie przejście do konkretów?
+P | {gracz}, jaki rodzaj bielizny u partnera działa na Ciebie najbardziej: koronka, czerń, sportowy luz czy jej całkowity brak?
+P | {gracz}, czy tatuaże, kolczyki lub piercing w intymnych miejscach podkręcają u Ciebie pożądanie?
+P | {gracz}, co bardziej na Ciebie działa: mocny, pewny chwyt za talię i kark czy bardzo delikatne muskanie opuszkami palców?
+P | {gracz}, czy kręci Cię moment, w którym sam musisz wyprosić partnera o kolejny krok?
+P | {gracz}, jaka jest Twoja ulubiona forma pieszczot, po której miękną Ci kolana w kilka sekund?
+P | {gracz}, czy uważasz, że najlepszy seks wymaga pełnego skupienia i powagi, czy lubisz, gdy w łóżku jest też trochę śmiechu?
+P | {gracz}, czy podnieca Cię napięcie seksualne z kimś, z kim teoretycznie w ogóle nie powinno do niczego dojść?
+P | {gracz}, jaki dźwięk wydawany przez partnera w łóżku działa na Ciebie jak największy afrodyzjak?
+P | {gracz}, czy lubisz, gdy partner zostawia Ci po nocy widoczne ślady: zadrapania na plecach albo lekkie siniaki?
+P | {gracz}, co bardziej Cię kręci w dirty talku: wulgarne, dosadne komendy czy subtelne, wyuzdane opisywanie tego, co zaraz się stanie?
+P | {gracz}, czy potrafisz czerpać równie dużą przyjemność z dawania rozkoszy partnerowi, co z jej otrzymywania?
+P | {gracz}, jaka pora roku lub pogoda najbardziej nastraja Cię na długie siedzenie pod kołdrą bez ubrań?
+P | {gracz}, czy kręci Cię seks przy otwartym oknie, kiedy słychać dźwięki ulicy lub deszczu?
+P | {gracz}, czy lubisz, gdy partner przejmuje pełną kontrolę nad tempem, czy sam wolisz dyktować rytm?
+P | {gracz}, co bardziej działa na Twoją wyobraźnię: zdjęcie w półmroku zostawiające pole do domysłów czy pełna nagość bez filtra?
+P | {gracz}, jaka piosenka lub gatunek muzyki idealnie nadaje się według Ciebie na gorącą playlistę do sypialni?
+P | {gracz}, czy podnieca Cię sama świadomość, że ktoś przy stole lub w klubie patrzy na Ciebie z wyraźnym pożądaniem?
+P | {gracz}, co najbardziej lubisz robić przez pierwsze dziesięć minut tuż po udanym seksie?
+P | {gracz}, czy kręci Cię, gdy druga osoba jest w łóżku bezczelna i bardzo pewna swoich umiejętności?
+P | {gracz}, jakie miejsce na ciele partnera najchętniej całujesz w trakcie długiej gry wstępnej?
+P | {gracz}, czy zdarza Ci się inicjować seks w środku nocy, budząc partnera pieszczotami?
+P | {gracz}, czy wolisz, gdy partner mówi Ci dokładnie, czego w danej chwili chce, czy kiedy sam musisz to wyczuć?
+P | {gracz}, jaki element ubioru partnera najbardziej lubisz z niego powoli ściągać?
+P | {gracz}, czy kręci Cię szybki seks na stojąco pod ścianą tuż po wejściu do mieszkania?
+P | {gracz}, co według Ciebie jest największym zabójcą atmosfery jeszcze zanim wylądujecie w łóżku?
+P | {gracz}, czy lubisz, gdy po pierwszym razie chwila przerwy natychmiast zamienia się w drugą, ostrzejszą rundę?
+P | {gracz}, jak ważny jest dla Ciebie zapach skóry i perfum drugiej osoby w trakcie zbliżenia?
+P | {gracz}, czy kręci Cię flirtowanie przez cały wieczór na imprezie ze świadomością, co wydarzy się zaraz po powrocie do domu?
+P | {gracz}, wolisz całkowitą improwizację w łóżku czy dopracowanie do perfekcji swoich sprawdzonych patentów?
+P | {gracz}, czy podnieca Cię myśl o tym, żeby ktoś rozebrał Cię całkowicie, kiedy Ty masz ręce przytrzymane za plecami?
+P | {gracz}, jaka cecha głosu drugiej osoby potrafi wywołać u Ciebie natychmiastowe dreszcze?
+P | {gracz}, czy lubisz powolne, bardzo namiętne pocałunki z języczkiem, czy wolisz krótkie, drapieżne przygryzanie warg?
+P | {gracz}, co bardziej rozgrzewa Cię przed spotkaniem: gorące zdjęcia czy bezwstydna wiadomość głosowa?
+P | {gracz}, czy kręci Cię seks w hotelu, w którym nikt Was nie zna i nikt nie zapuka do drzwi?
+P | {gracz}, czy uważasz, że w łóżku powinno się mówić głośno, jeśli coś nie działa, czy lepiej delikatnie pokierować dłonią partnera?
+P | {gracz}, jaki gest podczas tańca w klubie albo na domówce natychmiast wysyła Ci sygnał „idziemy stąd”?
+P | {gracz}, czy lubisz długie, powolne zbliżenia trwające godzinę, czy wolisz trzy intensywne kwadranse w ciągu wieczoru?
+P | {gracz}, czy podnieca Cię myśl o seksie w środku dnia w pełnym słońcu bez zasłaniania rolet?
+P | {gracz}, co jest dla Ciebie bardziej intymne: wspólny prysznic po seksie czy zasypianie nago w uścisku?
+P | {gracz}, czy kręci Cię, kiedy druga osoba specjalnie opóźnia moment finału, żeby doprowadzić Cię na skraj cierpliwości?
+P | {gracz}, jaka jedna rzecz w zachowaniu partnera sprawia, że od razu wiesz, iż ta noc będzie niezapomniana?
+P | {gracz}, czy wolisz mieć pełną swobodę ruchów w łóżku, czy lubisz być przyszpilony do materaca?
+P | {gracz}, czy uważasz, że najlepsza chemia seksualna pojawia się od pierwszego spojrzenia, czy buduje się ją dopiero po czasie?
+P | {gracz}, gdybyś miał wskazać jeden zmysł (wzrok, słuch, dotyk, zapach, smak), który najbardziej nakręca Cię w seksie, co wygrywa?
+P | {gracz}, wolałbyś przez rok uprawiać seks wyłącznie po ciemku czy wyłącznie przy pełnym, ostrym świetle?
+P | {gracz}, wolałbyś spędzić jedną absolutnie obłędną noc z nieznajomym czy mieć przez rok poprawny, ale przewidywalny seks?
+P | {gracz}, wolałbyś, żeby partner czytał Ci w myślach w łóżku, czy żebyś Ty zawsze dokładnie wiedział, co najbardziej podnieca jego?
+P | {gracz}, wolałbyś zostać przyłapany w trakcie seksu przez przyjaciela czy przez nieznajomego w miejscu publicznym?
+P | {gracz}, wolałbyś na stałe zrezygnować z całowania w usta czy z mówienia podczas seksu?
+P | {gracz}, wolałbyś mieć partnera, który jest niezwykle kreatywny, ale mało wytrzymały, czy maratończyka robiącego zawsze dokładnie to samo?
+P | {gracz}, wolałbyś przypadkiem wysłać swoje pikantne zdjęcie na grupę znajomych czy nagranie głosowe z jękami do swojego byłego?
+P | {gracz}, wolałbyś uprawiać seks wyłącznie w samochodzie przez pół roku czy wyłącznie w łazience?
+P | {gracz}, wolałbyś być tym, kto zawsze dyktuje zasady w sypialni, czy tym, kto dostaje wyłącznie polecenia do wykonania?
+P | {gracz}, wolałbyś mieć w łóżku absolutną ciszę jak w bibliotece czy dźwięki słyszalne dwa piętra niżej?
+P | {gracz}, wolałbyś, żeby partner używał w łóżku wyłącznie kostek lodu czy wyłącznie ciepłego olejku i bitej śmietany?
+P | {gracz}, wolałbyś przetestować ze swoim partnerem klub dla swingersów czy sesję w profesjonalnym pokoju BDSM?
+P | {gracz}, wolałbyś przez miesiąc codziennie dostawać gorące wiadomości bez możliwości spotkania czy widywać się raz w miesiącu na całą dziką dobę?
+P | {gracz}, wolałbyś, żeby Twoja historia z trybu incognito została przeczytana przez obecny stół, czy żeby ktoś opublikował Twoją listę fantazji anonimowo?
+P | {gracz}, wolałbyś seks na dzikiej plaży z piaskiem wszędzie czy w bardzo ciasnym aucie na leśnym parkingu?
+P | {gracz}, wolałbyś zrezygnować na rok z seksu albo zrezygnować na rok z masturbacji — co byłoby trudniejsze?
+P | {gracz}, wolałbyś, żeby partner był totalnym profesjonalistą bez żadnych emocji, czy szaleńczo w Tobie zakochanym amatorem?
+P | {gracz}, wolałbyś mieć niesamowitą grę wstępną i przeciętny finał czy brak gry wstępnej, ale absolutnie kosmiczne zbliżenie?
+P | {gracz}, wolałbyś nigdy więcej nie używać żadnych gadżetów erotycznych czy musieć używać przynajmniej jednego przy każdym razie?
+P | {gracz}, wolałbyś dowiedzieć się, kto ze znajomych o Tobie fantazjuje, czy z kim przespał się każdy przy tym stole?
+P | {gracz}, wolałbyś spędzić noc w luksusowym apartamencie z jacuzzi i lustrami na suficie czy pod gwiazdami w środku lasu?
+P | {gracz}, wolałbyś mieć stuprocentową pewność, że nigdy nie złapiesz niezręcznej wpadki w łóżku, czy zawsze doprowadzać każdego partnera na szczyt?
+P | {gracz}, wolałbyś przez tydzień chodzić zupełnie bez bielizny czy spać codziennie nago w domu pełnym gości?
+P | {gracz}, wolałbyś nagrać gorący filmik tylko dla siebie i partnera czy wystąpić w profesjonalnej, zmysłowej sesji zdjęciowej?
+P | {gracz}, wolałbyś, żeby partner delikatnie Cię gryzł i drapał czy wyłącznie pieścił Cię jak porcelanę?
+P | {gracz}, wolałbyś szybki numerek w przebieralni w galerii handlowej czy na dachu budynku w centrum miasta w nocy?
+P | {gracz}, wolałbyś usłyszeć od partnera, że jesteś najlepszy, z jakim kiedykolwiek był, czy że najbardziej go peszysz, bo tak mocno go kręcisz?
+P | {gracz}, wolałbyś zamienić się ciałami z osobą przeciwnej płci na 24 godziny wyłącznie w celach eksperymentalnych czy nigdy nie próbować?
+P | {gracz}, wolałbyś przez miesiąc nie móc inicjować seksu samemu czy nie móc odmówić partnerowi żadnej zachcianki?
+P | {gracz}, wolałbyś zmysłowy striptiz przy muzyce czy długi erotyczny masaż z zawiązanymi oczami?
+P | {gracz}, wolałbyś, żeby partner mówił do Ciebie bardzo bezwstydnie po polsku czy wyłącznie po angielsku?
+P | {gracz}, wolałbyś przeżyć jednorazowy, filmowy romans na wakacjach za granicą czy wielomiesięczny układ friends with benefits na miejscu?
+P | {gracz}, wolałbyś, żeby Twój partner miał wyższe libido od Ciebie czy dokładnie takie samo, nawet jeśli oznacza to rzadszy seks?
+P | {gracz}, wolałbyś uprawiać seks na pierwszym spotkaniu i mieć genialną chemię czy czekać trzy miesiące na średni rezultat?
+P | {gracz}, wolałbyś, żeby ktoś zostawił Ci wyraźną malinkę na szyi przed ważnym spotkaniem czy przypadkiem wysłać screena sprośnego czatu na złą rozmowę?
+P | {gracz}, wolałbyś mieć w łóżku pełną swobodę eksperymentów z jednym stałym partnerem czy kolekcjonować zupełnie nowe przygody?
+P | {gracz}, wolałbyś podczas seksu słuchać ostrego rocka, zmysłowego R&B czy wyłącznie oddechów i dźwięków w pokoju?
+P | {gracz}, wolałbyś, żeby w połowie zbliżenia zadzwonił Twój szef/rodzic czy żeby sąsiad zaczął walić miotłą w sufit?
+P | {gracz}, wolałbyś wypróbować z partnerem kajdanki i opaskę na oczy czy wspólne oglądanie filmu dla dorosłych jako wstęp?
+P | {gracz}, wolałbyś, żeby Twój partner zrealizował z Tobą Twoją najdzikszą fantazję, ale Ty w zamian musisz bez pytania spełnić jego?
+P | {gracz}, wolałbyś gorący seks po ostrej kłótni na zgodę czy po wspólnym, pijackim powrocie z najlepszej imprezy roku?
+P | {gracz}, wolałbyś mieć idealną technikę w seksie oralnym czy absolutną wytrzymałość w klasycznym zbliżeniu?
+P | {gracz}, wolałbyś być podrywany przez kogoś bardzo bezczelnego wprost czy wciągany powoli w subtelną grę spojrzeń?
+P | {gracz}, wolałbyś zapomnieć o istnieniu jednego byłego partnera z łóżka czy przeżyć z kimś jedną konkretną noc jeszcze raz?
+P | {gracz}, wolałbyś podczas gry w rozbieranego pokera zostać w samej bieliźnie w piątej minucie czy wypić trzy mocne shoty, żeby się wykupić?
+P | {gracz}, wolałbyś spędzić noc z kimś 10/10 z wyglądu i 3/10 z energii w łóżku czy z kimś 6/10 z wyglądu i 10/10 z ognia i techniki?
+P | {gracz}, wolałbyś, żeby partner budził Cię w niedzielę seksem oralnym czy przynosił śniadanie do łóżka nago?
+P | {gracz}, wolałbyś mieć własny tajny pokój z gadżetami w mieszkaniu czy nigdy nie musieć się martwić o żadne wpadki i antykoncepcję?
+P | {gracz}, wolałbyś na gorącej imprezie zamknąć się z kimś w pokoju na 15 minut czy wyjść razem po angielsku i zniknąć do rana?
+P | {gracz}, wolałbyś wyznać dzisiaj całemu stołowi swój największy fetysz czy wykonać najbardziej pikantne wyzwanie z tej talii?
+P | Kto przy tym stole według Ciebie najlepiej całuje, nawet jeśli nigdy tego nie sprawdzałeś?
+P | {gracz}, jak myślisz — co najszybciej potrafiłoby sprawić, że {cel} straciłby dzisiaj swoją kamienną twarz?
+P | Kto przy stole ma największe szanse na to, żeby dzisiaj po imprezie nie wrócić sam do domu?
+P | {gracz}, w jakim przebraniu lub stylówce {cel} wyglądałby Twoim zdaniem najbardziej pociągająco?
+P | Kto przy tym stole najprawdopodobniej ma na koncie najbardziej szaloną przygodę z aplikacji randkowej?
+P | {gracz}, gdybyś miał ocenić bez kłamstwa, jak dobrze {cel} potrafi flirtować w skali od 1 do 10, ile dajesz?
+P | Kto przy stole wysyła według Ciebie najbardziej bezwstydne wiadomości po północy?
+P | {gracz}, jaki jeden gest u {cel} mógłbyś uznać za najbardziej zmysłowy albo kuszący?
+P | Kto przy tym stole najchętniej wypróbowałby seks w całkowicie nietypowym miejscu publicznym?
+P | {gracz}, gdybyś musiał wymyślić najbardziej pikantny komplement dla {cel}, jak by on brzmiał?
+P | Kto przy stole najdłużej wytrzymałby bez seksu, a kto po tygodniu zaczyna chodzić po ścianach?
+P | {gracz}, jak sądzisz — czy {cel} woli w łóżku pełną spontaniczność czy dokładne spełnianie swoich konkretnych fantazji?
+P | Kto przy tym stole ma według Ciebie najbardziej niegrzeczny umysł, mimo że na co dzień zachowuje pełną kulturę?
+P | {gracz}, z którą osobą przy stole najbardziej bałbyś się zagrać w „7 minut w niebie”, bo mogłoby się to wymknąć spod kontroli?
+P | Kto przy stole najczęściej udaje, że nie rozumie dwuznacznych żartów, a tak naprawdę wyłapuje je jako pierwszy?
+P | {gracz}, gdyby {cel} był główną postacią w gorącym romansie na Netflixie, jaką rolę by grał?
+P | Kto przy tym stole najprędzej zgodziłby się na namiętny pocałunek z nieznajomym na wakacjach za granicą?
+P | {gracz}, czy uważasz, że między Tobą a {cel} mogłoby zaiskrzyć, gdybyście poznali się w zupełnie innych okolicznościach?
+P | Kto przy stole ma najseksowniejszy uśmiech, kiedy próbuje kogoś przekonać do swojej racji?
+P | {gracz}, co według Ciebie najbardziej kręci {cel} u płci, która mu się podoba?
+P | Kto przy tym stole najprawdopodobniej ma najwięcej pikantnych historii z wyjazdów, o których nikomu jeszcze nie opowiadał?
+P | {gracz}, gdybyś musiał zabrać {cel} na najgorętszą randkę życia, gdzie byście poszli i jak by się skończyła?
+P | Kto przy stole najszybciej przejąłby inicjatywę, gdyby w pokoju nagle zgasło światło na 5 minut?
+P | {gracz}, jak myślisz — czy {cel} miałby odwagę wysłać komuś swoje zmysłowe zdjęcie na pierwszą prośbę?
+P | Kto przy tym stole najprawdopodobniej najlepiej sprawdza się w erotycznym masażu?
+P | {gracz}, gdybyś miał wybrać jedną osobę ze stołu do gorącej sceny pocałunku w filmie akcji, kto by to był?
+P | Kto przy stole najprędzej wdałby się w zakazany romans w pracy, na studiach albo na wakacjach?
+P | {gracz}, jaką jedną pikantną radę dałbyś dzisiaj {cel} przed jego następną randką?
+P | Kto przy tym stole ma według Ciebie najlepsze wyczucie, kiedy skończyć żarty i przejść do poważnego flirtu?
+P | {gracz}, czy kiedykolwiek przyłapałeś się na tym, że przyglądasz się dłużej ustom albo sylwetce kogoś z tego stołu?
+P | Kto przy stole najprawdopodobniej zostawia na szyi partnera najwięcej śladów po udanej nocy?
+P | {gracz}, jak sądzisz — czy {cel} jest bardziej typem „powolny, zmysłowy kochanek” czy „dziki huragan bez hamulców”?
+P | Kto przy tym stole ma największą szansę złamać komuś serce w jedną noc i nawet nie poczuć wyrzutów sumienia?
+P | {gracz}, gdybyś miał zamienić się na jedną noc życiem miłosnym z kimś z tego stołu, kogo byś wybrał?
+P | Kto przy stole najlepiej odnalazłby się na imprezie w stylu „Eyes Wide Shut” w maskach?
+P | {gracz}, co najbardziej rozgrzałoby atmosferę między Tobą a {cel}, gdybyście zostali tu sami po wyjściu reszty?
+P | Kto przy tym stole najczęściej kłamie na temat swoich pikantnych doświadczeń — zawyżając je albo ukrywając prawdę?
+P | {gracz}, jaką piosenkę włączyłbyś w tle, gdybyś miał spędzić gorący wieczór sam na sam z {cel}?
+P | Kto przy stole najprędzej kupiłby coś szalonego w sex-shopie w środku nocy pod wpływem impulsu?
+P | {gracz}, jak myślisz — czy {cel} łatwo się czerwieni, kiedy słyszy bardzo bezpośredni komplement 18+?
+P | Kto przy tym stole ma najbardziej hipnotyzujące spojrzenie, któremu ciężko odmówić?
+P | {gracz}, gdybyś miał ustawić stół w kolejności od osoby najbardziej grzecznej do najbardziej niegrzecznej, kto otwiera i kto zamyka listę?
+P | Kto przy stole najprawdopodobniej ma za sobą najbardziej absurdalną wpadkę łóżkową?
+P | {gracz}, gdyby {cel} zaproponował Ci teraz szybkie wyjście na balkon albo do drugiego pokoju „pogadać na osobności”, idziesz bez wahania?
+P | Kto przy tym stole ma według Ciebie największą fantazję w kwestii pozycji i nowych miejsc do seksu?
+P | {gracz}, co w głosie lub sposobie bycia {cel} mogłoby na kogoś działać jak magnes?
+P | Kto przy stole najprędzej wykąpałby się nago w morzu lub jeziorze w środku nocy na wyjeździe ze znajomymi?
+P | {gracz}, gdyby cały stół miał spędzić noc w jednym wielkim pokoju hotelowym z jednym łóżkiem, obok kogo byś się położył?
+P | Kto przy tym stole najbardziej udaje, że ta gra go nie rusza, a w środku aż kipi z emocji?
+P | {gracz}, gdybyś musiał wybrać jedną osobę ze stołu, której szepniesz dziś na ucho swój największy sekret 18+, na kogo pada wybór?
+P | {gracz}, jaka była najbardziej bezczelna wiadomość z podtekstem, jaką kiedykolwiek dostałeś od kogoś znienacka?
+P | {gracz}, czy kiedykolwiek kąpałeś się całkowicie nago w morzu, jeziorze albo basenie pod osłoną nocy?
+P | {gracz}, jaki był najdłuższy czas, przez jaki całowałeś się i pieściłeś z kimś, zanim w ogóle doszło do zdjęcia ubrań?
+P | {gracz}, czy zdarzyło Ci się kiedyś wylądować z kimś w łóżku z czystej nudy, a potem okazało się, że to był strzał w dziesiątkę?
+P | {gracz}, jaka była najbardziej komiczna lub nerwowa ucieczka przed rodzicami albo współlokatorem partnera, w jakiej brałeś udział?
+P | {gracz}, czy kiedykolwiek miałeś randkę z aplikacji, na której oboje wiedzieliście już po pięciu minutach, że kolacja się nie odbędzie?
+P | {gracz}, jaki był Twój absolutnie najlepszy pocałunek w życiu i gdzie dokładnie do niego doszło?
+P | {gracz}, czy zdarzyło Ci się kiedyś obudzić w środku nocy i zauważyć, że nie masz na sobie kompletnie nic, mimo że nie byłeś sam?
+P | {gracz}, jaki był najdziwniejszy prezent z kategorii 18+, jaki kiedykolwiek dostałeś albo podarowałeś?
+P | {gracz}, czy kiedykolwiek wyszedłeś z imprezy albo klubu z kimś poznanym dokładnie tego samego wieczoru?
+P | {gracz}, jaka była najbardziej nieodpowiednia sytuacja (np. kino, autobus, rodzinny obiad), w której ktoś położył Ci rękę tam, gdzie nie powinien?
+P | {gracz}, czy zdarzyło Ci się kiedyś mieć seks z kimś, kto kompletnie nie był w Twoim typie, ale chemia rozwaliła system?
+P | {gracz}, czy kiedykolwiek byłeś na plaży dla naturystów albo opalałeś się zupełnie bez stroju?
+P | {gracz}, jaki był najbardziej niezręczny poranek „dzień po” w Twoim życiu?
+P | {gracz}, czy zdarzyło Ci się kiedyś ukrywać przed znajomymi, z kim dokładnie się spotykasz lub sypiasz?
+P | {gracz}, jaka była najdziwniejsza pora dnia lub nocy, o której uprawiałeś seks (np. 5 rano przed pracą albo 15 minut przed pociągiem)?
+P | {gracz}, czy kiedykolwiek uprawiałeś seks w czyimś innym łóżku podczas wizyty lub na wyjeździe?
+P | {gracz}, jaka była najbardziej pikantna gra imprezowa, w jaką grałeś przed dzisiejszym wieczorem?
+P | {gracz}, czy zdarzyło Ci się kiedyś dostać nudesy w momencie, gdy ktoś inny patrzył akurat w ekran Twojego telefonu?
+P | {gracz}, czy kiedykolwiek musiałeś po nocy szukać zagubionej części swojej bielizny w czyimś mieszkaniu?
+P | {gracz}, jaka była najbardziej zaskakująca rzecz, jaką odkryłeś o sobie samym dopiero w trakcie seksu?
+P | {gracz}, czy zdarzyło Ci się kiedyś wrócić do domu rano w tym samym ubraniu z poprzedniego dnia i wymyślać przed domownikami alibi?
+P | {gracz}, czy kiedykolwiek uprawiałeś seks, mając świadomość, że za oknem albo za cienką ścianą ktoś wszystko słyszy?
+P | {gracz}, jaki był najgorszy komplement, jaki kiedykolwiek usłyszałeś w łóżku lub tuż po zbliżeniu?
+P | {gracz}, czy zdarzyło Ci się kiedyś zrobić komuś striptiz na poważnie albo z przymrużeniem oka?
+P | {gracz}, czy kiedykolwiek spędziłeś całą noc na rozmowie i gorącym sextingu, nie śpiąc nawet przez godzinę?
+P | {gracz}, jaka była najbardziej szalona rzecz, na jaką zgodziłeś się w sypialni z czystej ciekawości?
+P | {gracz}, czy zdarzyło Ci się kiedyś przerwać zbliżenie z powodu ataku niekontrolowanego śmiechu?
+P | {gracz}, czy kiedykolwiek zamówiłeś coś z internetu z kategorii 18+ i bałeś się, że paczkę otworzy ktoś z domowników?
+P | {gracz}, jaki jest najkrótszy czas od poznania nowej osoby do pierwszego pocałunku w Twoim rekordzie życiowym?
+P | {gracz}, czy zdarzyło Ci się kiedyś uprawiać seks z włączonym w tle filmem, którego nikt nie oglądał, i pamiętasz, jaki to był tytuł?
+P | {gracz}, czy kiedykolwiek pocałowałeś kogoś z zaskoczenia, żeby uciszyć kłótnię albo przerwać jego gadanie?
+P | {gracz}, jaka była najbardziej ryzykowna rzecz, jaką zrobiłeś w kinie na tylnym rzędzie?
+P | {gracz}, czy zdarzyło Ci się kiedyś pomyśleć podczas randki „zero przyszłości, ale dzisiaj biorę to w ciemno”?
+P | {gracz}, czy kiedykolwiek wysłałeś komuś pikantne zdjęcie zrobione w pracy, szkole albo w publicznej toalecie?
+P | {gracz}, jaka była najbardziej niegrzeczna obietnica, jaką złożyłeś komuś przez SMS-a, i czy ją spełniłeś?
+P | {gracz}, czy zdarzyło Ci się kiedyś mieć siniaki, zadrapania albo zakwasy po nocy tak intensywnej, że trudno było usiąść?
+P | {gracz}, czy kiedykolwiek zasnąłeś nago w dzień i obudził Cię ktoś pukający do drzwi lub dzwoniący domofonem?
+P | {gracz}, jaka była najbardziej szalona rzecz, jaką zrobiłeś na imprezie pod wpływem samego napięcia, bez alkoholu?
+P | {gracz}, czy zdarzyło Ci się kiedyś pisać pikantne wiadomości z dwiema różnymi osobami tego samego wieczoru?
+P | {gracz}, czy kiedykolwiek słyszałeś, jak Twoi znajomi, współlokatorzy albo sąsiedzi uprawiają bardzo głośny seks za ścianą?
+P | {gracz}, jaka była najbardziej nieoczekiwana sytuacja, w której nagle zaiskrzyło między Tobą a kimś, kogo wcześniej traktowałeś wyłącznie jak znajomego?
+P | {gracz}, czy zdarzyło Ci się kiedyś mieć zakaz wstępu albo dziwne spojrzenia w jakimś miejscu po pamiętnej nocy?
+P | {gracz}, czy kiedykolwiek używałeś w łóżku lodu, wosku, piórka albo apaszki jako rekwizytu?
+P | {gracz}, jaka była najbardziej bezwstydna rzecz, jaką kiedykolwiek powiedziałeś partnerowi prosto do ucha?
+P | {gracz}, czy zdarzyło Ci się kiedyś udawać przed partnerem, że coś Ci się podoba, chociaż w środku myślałeś tylko „byle już skończył”?
+P | {gracz}, czy kiedykolwiek rozebrałeś kogoś w myślach podczas nudnego spotkania, a ta osoba nagle na Ciebie spojrzała?
+P | {gracz}, jaki był najbardziej spontaniczny numerek w Twoim życiu, na który miałeś dosłownie pięć minut?
+P | {gracz}, czy zdarzyło Ci się kiedyś żałować, że nie poszedłeś na całość, kiedy ktoś dawał Ci bardzo wyraźne znaki?
+P | {gracz}, jaka jest jedna historia z kategorii 18+ z Twojego życia, którą opowiadasz wyłącznie po północy i w małym gronie?
+P | {gracz}, jaki scenariusz roleplayu (np. nieznajomi w barze, szef i pracownik, kontrola celna) najbardziej rozbudza Twoją wyobraźnię?
+P | {gracz}, czy gdybyś mógł przeżyć jedną noc w stylu absolutnego „bez limitu i bez tabu”, co znalazłoby się na pierwszym miejscu listy?
+P | {gracz}, jaka jest jedna granica w sypialni, której absolutnie nigdy nie przekroczysz, nawet dla osoby, w której jesteś szaleńczo zakochany?
+P | {gracz}, czy bardziej kręci Cię seks na zgodę po ostrej kłótni czy dziki seks z tęsknoty po długiej rozłące?
+P | {gracz}, co myślisz o wspólnym wyjściu z partnerem do klubu ze striptizem — świetna gra wstępna czy zdecydowane nie?
+P | {gracz}, czy podnieca Cię sama wizja zamiany ról w sypialni (np. zwykle dominujesz, a jedną noc oddajesz pełną kontrolę)?
+P | {gracz}, jaki rodzaj filmu erotycznego albo sceny z normalnego kina sprawił, że zrobiło Ci się naprawdę gorąco?
+P | {gracz}, czy uważasz, że w stałym związku można nadal czuć takie samo dzikie pożądanie jak na samym początku, i co jest do tego kluczem?
+P | {gracz}, gdybyś mógł spędzić weekend w luksusowym pokoju z lustrami, jacuzzi i pełnym wyposażeniem BDSM, od czego byś zaczął?
+P | {gracz}, czy kręci Cię pomysł gry wstępnej przez cały dzień, w której oboje macie zakaz dotykania siebie aż do północy?
+P | {gracz}, co bardziej pociąga Cię w drugiej osobie: idealna sylwetka czy bezczelna pewność siebie i seksapil w ruchach?
+P | {gracz}, czy kiedykolwiek fantazjowałeś o seksie w luksusowym pociągu sypialnym, prywatnym jachcie albo na dachu wieżowca?
+P | {gracz}, jaka jest Twoja opinia o układach bez zobowiązań — czy kiedykolwiek kończą się bez dramatu?
+P | {gracz}, czy potrafiłbyś pozostać dobrym znajomym z kimś, z kim miałeś obłędny seks tylko raz?
+P | {gracz}, co sądzisz o używaniu specjalnych kart, kości albo aplikacji z wyzwaniami erotycznymi w sypialni?
+P | {gracz}, czy kręci Cię zazdrość partnera w małej dawce, kiedy widzi, że ktoś inny otwarcie Cię podrywa?
+P | {gracz}, jaka jedna rzecz, którą partner robi w łóżku z własnej inicjatywy, zawsze doprowadza Cię do szaleństwa?
+P | {gracz}, czy podnieca Cię myśl o tym, żeby ktoś kazał Ci zdjąć bieliznę przed wyjściem na wspólną kolację w restauracji?
+P | {gracz}, co według Ciebie jest najbardziej przereklamowaną fantazją, która w filmach wygląda świetnie, a w życiu bywa niewygodna?
+P | {gracz}, czy gdybyś mógł wymyślić idealny afrodyzjak działający w 10 sekund, na kim i kiedy byś go przetestował?
+P | {gracz}, czy lubisz, gdy w łóżku jest pełna wolność mówienia sobie wprost „mocniej”, „wolniej”, „nie przestawaj”?
+P | {gracz}, jak szybko po rozstaniu jesteś zazwyczaj gotowy na nowy, niezobowiązujący romans albo przygodę?
+P | {gracz}, czy uważasz, że z każdą kolejną osobą człowiek uczy się o sobie czegoś nowego w sypialni?
+P | {gracz}, jaka część gry wstępnej jest Twoim zdaniem najczęściej pomijana, a potrafi zrobić ogromną różnicę?
+P | {gracz}, czy kręci Cię motyw „nieznajomych w barze” — umawiasz się z własnym partnerem i udajecie, że widzicie się pierwszy raz w życiu?
+P | {gracz}, co myślisz o wspólnym robieniu sobie gorących zdjęć Polaroidem (bez chmury i bez telefonu)?
+P | {gracz}, czy jest coś, co kiedyś wydawało Ci się kompletnie dziwne w seksie, a dzisiaj w sumie byś tego spróbował?
+P | {gracz}, jak bardzo alkohol zmienia Twoje zachowanie w kwestii flirtu i odwagi w łóżku?
+P | {gracz}, czy wolisz partnera, który potrafi rozmawiać o seksie otwarcie przy śniadaniu, czy takiego, który buduje tajemnicę aż do nocy?
+P | {gracz}, co bardziej Cię kręci: kiedy druga osoba głośno wymienia Twoje imię czy kiedy kompletnie traci głos z rozkoszy?
+P | {gracz}, czy potrafisz rozpoznać po sposobie, w jaki ktoś całuje, jak będzie się zachowywał w łóżku?
+P | {gracz}, jaka jest najbardziej szalona rzecz, na którą pozwoliłbyś partnerowi, gdybyś miał zawiązane oczy?
+P | {gracz}, czy myślałeś kiedyś o wspólnej, profesjonalnej sesji fotograficznej w bieliźnie lub nago z drugą połówką?
+P | {gracz}, co najbardziej podkręca u Ciebie ochotę po długim, stresującym tygodniu?
+P | {gracz}, czy uważasz, że ludzie zbyt rzadko mówią wprost o swoich prawdziwych fantazjach ze strachu przed oceną?
+P | {gracz}, gdybyś mógł spędzić jedną noc w świecie dowolnego filmu lub gry z wybraną fikcyjną postacią, na kogo by padło?
+P | {gracz}, czy kręci Cię seks w deszczu albo na rozgrzanej masce samochodu w środku lasu?
+P | {gracz}, jaki jest Twój sprawdzony sposób na zbudowanie ogromnego napięcia seksualnego w zaledwie pięć minut rozmowy?
+P | {gracz}, czy bardziej lubisz, kiedy inicjatywa w łóżku dzieli się 50/50, czy kiedy jedna osoba totalnie przejmuje stery?
+P | {gracz}, co myślisz o używaniu specjalnych olejków rozgrzewających, jadalnych żeli albo kostek lodu jako stałej gry wstępnej?
+P | {gracz}, czy gdybyś mógł cofnąć się w czasie do jednej jedynej gorącej nocy z przeszłości i przeżyć ją jeszcze raz, którą wybierasz?
+P | {gracz}, jaka jest jedna rzecz, której bardzo chciałbyś nauczyć się w sypialni do perfekcji?
+P | {gracz}, czy uważasz, że seks bez żadnych uczuć potrafi być tak samo genialny jak ten z osobą, w której jesteś zakochany?
+P | {gracz}, co jest dla Ciebie bardziej kuszące: subtelne muśnięcie kolana pod stołem czy bezczelny SMS wysłany z drugiego końca pokoju?
+P | {gracz}, czy kiedykolwiek zgodziłbyś się na grę w rozbieraną wersję tej gry, gdyby wszyscy przy stole powiedzieli „wchodzimy w to”?
+P | {gracz}, jaka jest najbardziej pikantna rzecz, jaką wyznałeś komuś dopiero po północy?
+P | {gracz}, co musiałaby szepnąć Ci na ucho odpowiednia osoba, żebyś natychmiast wstał i wyszedł z nią z imprezy?
+P | {gracz}, czy czujesz, że Twoje libido jest raczej wyższe czy niższe niż u większości Twoich znajomych?
+P | {gracz}, jaka jedna fantazja z tej rozmowy zaczęła Ci właśnie chodzić po głowie i nie chce wyjść?
+P | {gracz}, gdyby ten wieczór miał dostać kategorię wiekową i krótki opis zwiastuna 18+, jak by on brzmiał?
+W | [tajne] {gracz}, w ciągu dwóch kolejnych rund wpleć naturalnie w rozmowę słowo „kajdanki” tak, żeby nikt nie zorientował się, że to tajna misja.
+W | [tajne] {gracz}, zanim minie następna runda, wpleć naturalnie w jakiekolwiek zdanie słowo „afrodyzjak” bez zdradzania swojej karty.
+W | [tajne] {gracz}, w ciągu dwóch kolejnych tur przemyć w swojej wypowiedzi słowo „lateks” z kompletnie poważną miną.
+W | [tajne] {gracz}, przed swoją następną turą użyj naturalnie w rozmowie słowa „malinka” tak, żeby nikt Cię nie przyłapał.
+W | [tajne] {gracz}, w ciągu dwóch kolejnych rund wpleć w rozmowę wyrażenie „bita śmietana” w całkowicie zwyczajnym kontekście.
+W | [tajne] {gracz}, zanim znowu nadejdzie Twoja kolej, przemyć w rozmowie słowo „gorset” z kamienną twarzą.
+W | [tajne] {gracz}, w ciągu dwóch kolejnych rund wpleć naturalnie w wypowiedź słowo „pejcz” bez uśmiechania się podejrzanie.
+W | [tajne] {gracz}, do końca następnej kolejki przemyć w dowolnym zdaniu słowo „striptiz”.
+W | [tajne] {gracz}, w ciągu dwóch najbliższych rund użyj naturalnie w rozmowie słowa „pokusa”.
+W | [tajne] {gracz}, przed swoją kolejną turą wpleć dyskretnie w rozmowę słowo „fetysz”.
+W | [tajne] {gracz}, w ciągu dwóch kolejnych tur wpleć naturalnie w zdanie słowo „lubrykant” i sprawdź, czy ktokolwiek zareaguje.
+W | [tajne] {gracz}, zanim minie następna runda, przemyć w wypowiedzi słowo „namiętność” z pełną powagą.
+W | [tajne] {gracz}, w ciągu dwóch kolejnych rund użyj naturalnie w rozmowie wyrażenia „ciemny pokój”.
+W | [tajne] {gracz}, do swojej następnej tury wpleć w dowolną wypowiedź słowo „koronka”.
+W | [tajne] {gracz}, w ciągu dwóch najbliższych rund przemyć w zdaniu słowo „rozkosz” tak, żeby nikt się nie domyślił.
+W | [tajne] {gracz}, przed swoją kolejną turą użyj naturalnie w rozmowie słowa „bielizna”.
+W | [tajne] {gracz}, w ciągu dwóch kolejnych tur wpleć dyskretnie w wypowiedź wyrażenie „gra wstępna”.
+W | [tajne] {gracz}, zanim minie następna kolejka, przemyć w rozmowie słowo „sypialnia”.
+W | [tajne] {gracz}, w ciągu dwóch kolejnych rund użyj naturalnie w wypowiedzi słowa „orgazm” lub „szczyt” — bez zdradzania zadania.
+W | [tajne] {gracz}, do końca następnej rundy wpleć dyskretnie w rozmowę wyrażenie „na ostro”.
+W | [tajne] {gracz}, przez dwie kolejne rundy za każdym razem, gdy {cel} na Ciebie spojrzy, powoli przygryź swoją dolną wargę i odwróć wzrok.
+W | [tajne] {gracz}, w ciągu dwóch kolejnych tur dwa razy rzuć {cel} bardzo wyraźne, przeciągłe spojrzenie prosto na jego usta — nie przyznawaj się do misji!
+W | [tajne] {gracz}, do swojej następnej kolejki dyskretnie mrugnij zalotnie do trzech różnych osób przy stole tak, żeby reszta tego nie wyłapała.
+W | [tajne] {gracz}, przez najbliższą rundę za każdym razem, gdy bierzesz łyk napoju, patrz głęboko i prowokująco prosto w oczy {cel}.
+W | [tajne] {gracz}, w ciągu dwóch kolejnych tur znajdź naturalny pretekst, żeby lekko dotknąć dłoni lub ramienia {cel} na dwie sekundy.
+W | [tajne] {gracz}, przez dwie kolejne rundy za każdym razem, gdy ktoś przy stole powie słowo „seks” albo „łóżko”, cicho westchnij i popraw włosy.
+W | [tajne] {gracz}, w ciągu najbliższej rundy szepnij {cel} coś krótkiego i dwuznacznego na ucho w losowym momencie, kiedy nikt nie patrzy.
+W | [tajne] {gracz}, przez dwie kolejne tury mów do {cel} zauważalnie niższym, bardziej zmysłowym tonem głosu niż do reszty stołu.
+W | [tajne] {gracz}, zanim znowu nadejdzie Twoja kolej, powoli i bardzo ostentacyjnie obliż swoje usta, patrząc w stronę {cel}.
+W | [tajne] {gracz}, w ciągu dwóch kolejnych rund znajdź powód, żeby przysunąć swoje krzesło odrobinę bliżej {cel} bez żadnego komentarza.
+W | [tajne] {gracz}, przez najbliższą rundę przytakuj z niezwykle gorącym, dwuznacznym uśmiechem na absolutnie każde zdanie {cel}.
+W | [tajne] {gracz}, w ciągu dwóch kolejnych tur powiedz na głos jedno zupełnie zwykłe zdanie takim tonem, jakby było czystym dirty talkiem, i udawaj, że to przypadek.
+W | [tajne] {gracz}, przed swoją kolejną turą puść dyskretnego całusa w powietrze w stronę {cel}, kiedy reszta będzie zajęta czytaniem karty.
+W | [tajne] {gracz}, przez najbliższą rundę przejeżdżaj powoli palcem po krawędzi swojej szklanki lub butelki, utrzymując wzrok na {cel}.
+W | [tajne] {gracz}, w ciągu dwóch kolejnych rund znajdź naturalny sposób, żeby zapytać {cel} „Czy Tobie też zrobiło się tu tak gorąco?”.
+W | [tajne] [30s] {gracz}, pokaż kalamburami bez dźwięku hasło „Ukrywanie się w szafie przed rodzicami partnera” — grupa musi zgadnąć!
+W | [tajne] [30s] {gracz}, odegraj bez słów hasło „Szukanie prezerwatywy po ciemku w pośpiechu” — reszta stołu zgaduje!
+W | [tajne] [30s] {gracz}, pokaż kalamburami bez głosu hasło „Pierwsza, bardzo niezręczna wizyta w sex-shopie” — grupa zgaduje!
+W | [tajne] [30s] {gracz}, odegraj bez dźwięku hasło „Nieudany striptiz z zaplątaną koszulką” — reszta musi odgadnąć!
+W | [tajne] [20s] {gracz}, pokaż bez słów hasło „Złapanie skurczu łydki w najważniejszym momencie w łóżku” — grupa zgaduje!
+W | [tajne] [30s] {gracz}, odegraj kalamburami hasło „Szybkie zakładanie ubrań na lewą stronę, gdy ktoś puka do drzwi” — reszta zgaduje!
+W | [tajne] [20s] {gracz}, pokaż bez dźwięku hasło „Próba rozpięcia bardzo opornego zapięcia w ciemności” — grupa musi zgadnąć!
+W | [tajne] [30s] {gracz}, odegraj bez słów hasło „Udawanie, że oglądacie film, kiedy współlokator wchodzi do pokoju” — reszta zgaduje!
+W | [tajne] [30s] {gracz}, pokaż kalamburami hasło „Taniec na rurze na strasznie śliskiej podłodze” — grupa odgaduje scenkę!
+W | [tajne] [20s] {gracz}, odegraj bez dźwięku hasło „Próba ukrycia wielkiej malinki na szyi szalikiem w upał” — reszta zgaduje!
+W | [tajne] [30s] {gracz}, pokaż bez słów hasło „Seks w bardzo ciasnym samochodzie na tylnym siedzeniu” — grupa musi zgadnąć!
+W | [tajne] [20s] {gracz}, odegraj kalamburami hasło „Wysyłanie pikantnego selfie i nagła panika, bo poszło na zły czat” — reszta zgaduje!
+W | [tajne] [30s] {gracz}, pokaż bez dźwięku hasło „Wychodzenie po cichu o 5 rano z czyjegoś mieszkania ze skrzypiącymi drzwiami” — grupa zgaduje!
+W | [tajne] [20s] {gracz}, odegraj bez słów hasło „Złamanie łóżka w trakcie ostrej akcji” — reszta stołu musi zgadnąć!
+W | [tajne] [30s] {gracz}, pokaż kalamburami hasło „Gra wstępna z kostką lodu, która nagle wpadła za bieliznę” — grupa zgaduje!
+W | [20s] {gracz}, usiądź bardzo blisko obok {cel}, oprzyj dłoń na jego kolanie i patrz mu prosto w oczy, nie mówiąc ani jednego słowa.
+W | [30s] {gracz}, stań naprzeciwko {cel}, złap go za obie dłonie, przyciągnij powoli do siebie i utrzymaj z nim intensywny kontakt wzrokowy.
+W | [20s] {gracz}, przejedź powoli opuszkami palców wzdłuż linii szczęki i szyi {cel}, zatrzymując się tuż przed jego obojczykiem.
+W | {gracz}, oprzyj swoje udo o udo {cel} i utrzymuj ten kontakt przez dwie pełne rundy, zachowując całkowicie niewinną minę.
+W | [30s] {gracz}, zatańcz z {cel} bardzo powolny, zmysłowy taniec z jedną ręką na jego karku i drugą na jego biodrze.
+W | [20s] {gracz}, zamknij oczy i pozwól {cel} powoli przesuwać opuszki palców po Twojej szyi i policzkach, aż poczujesz dreszcze.
+W | {gracz}, weź dłoń {cel} i połóż ją na swoim biodrze albo talii — ma ją tam trzymać przez całą następną turę.
+W | [30s] {gracz}, wykonaj {cel} powolny masaż przedramion i wewnętrznej strony dłoni, patrząc przy tym bezczelnie w jego oczy.
+W | [20s] {gracz}, pochyl się nad siedzącym {cel}, oprzyj obie ręce na oparciu jego krzesła po obu stronach i uśmiechnij się wyzywająco.
+W | {gracz}, pozwól {cel} delikatnie przeczesać palcami Twoje włosy od czoła aż po sam kark z pełnym skupieniem.
+W | [30s] {gracz}, zrób z {cel} zmysłowy „taniec bez dotyku” — krążcie wokół siebie w odległości zaledwie dwóch centymetrów, nie dotykając się ani razu.
+W | [20s] {gracz}, złap {cel} delikatnie za nadgarstki, przyciągnij go do siebie i nie puszczaj aż do końca odliczania.
+W | {gracz}, usiądź na podłodze między kolanami {cel} i oprzyj plecy o jego nogi na czas jednej pełnej kolejki.
+W | [25s] {gracz}, powoli gładź plecy {cel} dłonią od karku w dół kręgosłupa, zbliżając usta na centymetr od jego ucha.
+W | [20s] {gracz}, pozwól {cel} położyć obie dłonie na Twojej talii i przyciągnąć Cię dokładnie na taką odległość, na jaką ma ochotę.
+W | {gracz}, spleć nogi z nogami {cel} pod stołem lub na kanapie i utrzymuj ten splot przez dwie kolejne tury.
+W | [30s] {gracz}, stań przed {cel}, który ma zamknięte oczy, i powoli rysuj palcem kształt serca na jego klatce piersiowej lub plecach.
+W | [20s] {gracz}, przytul się policzkiem do policzka {cel}, zamknij oczy i oddychaj głęboko tuż przy jego uchu.
+W | {gracz}, pozwól {cel} wybrać jedną bezpieczną część swojego ciała (dłoń, ramię, kark, udo), którą musisz zmysłowo rozmasować przez 20 sekund.
+W | [30s] {gracz}, usiądź bokiem na kolanach {cel}, zarzuć mu rękę na szyję i przez pół minuty rozmawiaj z resztą stołu jakby nigdy nic.
+W | [20s] {gracz}, lekko pociągnij {cel} za kołnierz koszulki lub krawędź bluzy prosto ku sobie i zatrzymaj twarz tuż przed jego twarzą.
+W | {gracz}, przesuń delikatnie kciukiem po dolnej wardze {cel}, nie odrywając wzroku od jego oczu.
+W | [30s] {gracz}, stań plecami przy ścianie, a {cel} podchodzi na odległość oddechu i opiera jedną dłoń przy Twojej głowie aż do zera na stoperze.
+W | [20s] {gracz}, powoli przejedź grzbietem dłoni po boku ciała {cel} od żeber aż po samo biodro.
+W | {gracz}, weź dłoń {cel} i poprowadź ją po wybranym przez siebie miejscu na swoim ciele od pasa w górę.
+W | [30s] {gracz}, zrób {cel} relaksujący, ale bardzo zmysłowy masaż skóry głowy i skroni, stojąc tuż za jego plecami.
+W | [20s] {gracz}, usiądź twarzą w twarz z {cel} na jednym krześle lub na skraju kanapy tak, żeby Wasze ciała stykały się od kolan po barki.
+W | {gracz}, pozwól {cel} zawiązać Ci oczy — przez 15 sekund będzie lekko muskał Twoją szyję, policzek i nadgarstek palcem, a Ty nie możesz się poruszyć.
+W | [25s] {gracz}, przytul mocno {cel} w talii, unieś jego spojrzenie palcem pod brodą i powiedz cicho „Nie uciekaj wzrokiem”.
+W | [20s] {gracz}, przejedź opuszkami palców po karku {cel} prosto w stronę linii włosów, wywołując u niego gęsią skórkę.
+W | {gracz}, połóż swoją dłoń płasko na klatce piersiowej {cel} dokładnie nad sercem i wytrzymaj tak przez 15 sekund w absolutnej ciszy.
+W | [30s] {gracz}, stań za {cel}, obejmij go od tyłu, oprzyj brodę na jego ramieniu i kołysz się z nim bardzo powoli.
+W | [20s] {gracz}, usiądź obok {cel}, złap jego dłoń i przeplatając palce, powoli gładź kciukiem jego nadgarstek.
+W | {gracz}, daj {cel} jedno lekkie, prowokujące klepnięcie w udo albo pośladek i rzuć mu bezczelny uśmiech.
+W | [30s] {gracz}, zrób z {cel} „próbę cierpliwości” — patrzcie sobie prosto w oczy z odległości 5 centymetrów; kto pierwszy pęknie, oddaje fant.
+W | [20s] {gracz}, pozwól {cel} delikatnie odsunąć Twoje włosy z szyi (lub odsłonić kark) i przyjrzeć się z bardzo bliska.
+W | {gracz}, usiądź tak blisko {cel}, żeby Wasze ramiona i boki stykały się mocno aż do końca dwóch następnych tur.
+W | [30s] {gracz}, wykonaj dla {cel} powolny, uwodzicielski ruch biodrami stojąc tuż przed jego kolanami, bez opierania się o nic.
+W | [20s] {gracz}, przyłóż swoją otwartą dłoń do policzka {cel}, przybliż twarz i sprawdź, kto pierwszy wstrzyma oddech.
+W | {gracz}, pozwól {cel} przytrzymać Cię lekko za biodra i obrócić tyłem do siebie, obejmując Cię mocno na 15 sekund.
+W | [25s] {gracz}, przejedź paznokciami bardzo delikatnie po wewnętrznej stronie przedramion {cel} od nadgarstka aż po łokieć.
+W | [20s] {gracz}, klęknij obok krzesła {cel}, oprzyj łokcie na jego kolanach i patrz prosto na jego usta aż do końca czasu.
+W | {gracz}, oddaj {cel} pełną kontrolę nad swoimi dłońmi przez jedną rundę — gdzie je położy (w granicach zgody), tam muszą zostać.
+W | [30s] {gracz}, zatańcz z {cel} w rytm wolnej piosenki wybranej przez stół, trzymając dłonie na jego dolnej części pleców.
+W | [20s] {gracz}, zbliż swoje czoło i nos do twarzy {cel}, zamykając oczy i dzieląc z nim tę samą przestrzeń oddechu.
+W | {gracz}, pozwól {cel} powoli przesunąć dłonią po Twoim ramieniu aż do dłoni i mocno ścisnąć Twoje palce.
+W | [25s] {gracz}, usiądź na podłodze naprzeciwko {cel} z nogami skrzyżowanymi tak blisko, że Wasze kolana zachodzą na siebie, i nie odrywaj wzroku.
+W | [20s] {gracz}, oprzyj głowę na klatce piersiowej lub ramieniu {cel} i posłuchaj bicia jego serca w kompletnej ciszy.
+W | {gracz}, przejedź powoli dwoma palcami po obojczyku {cel} od jednego ramienia aż do drugiego.
+W | [30s] {gracz}, zakończ to zbliżenie mocnym, długim przytuleniem {cel}, podczas którego oboje nie wydajecie żadnego dźwięku.
+W | {gracz}, złóż bardzo powolny, gorący pocałunek tuż za uchem {cel}, tam gdzie skóra jest najbardziej wrażliwa.
+W | {gracz}, weź kostkę lodu w palce, przejedź nią po nadgarstku i szyi {cel}, a potem osusz to miejsce swoimi ustami.
+W | [15s] {gracz}, szepnij prosto do ucha {cel} jedno zdanie, które Twoim zdaniem mogłoby go dziś rozebrać w minutę.
+W | {gracz}, pocałuj {cel} w dłoń, powoli przesuwając usta aż na wewnętrzną stronę jego nadgarstka.
+W | {gracz}, zrób ścieżkę z trzech gorących pocałunków wzdłuż linii szczęki {cel}, kończąc centymetr od jego ust.
+W | [15s] {gracz}, zbliż usta do szyi {cel} na odległość milimetra i powoli przesuwaj je w górę bez dotykania skóry, drażniąc go samym ciepłem.
+W | {gracz}, weź kawałek czekolady, owocu lub żelka w usta i pozwól {cel} odgryźć dokładnie połowę bez używania rąk.
+W | {gracz}, pocałuj powoli obojczyk {cel}, a potem delikatnie chuchnij ciepłym powietrzem prosto w to miejsce.
+W | [20s] {gracz}, z zamkniętymi oczami pozwól {cel} złożyć jeden długi, powolny pocałunek w dowolnym wybranym przez niego miejscu od ramion w górę.
+W | {gracz}, pocałuj {cel} w kącik ust z lewej strony, potem z prawej strony — środek zostaw w zawieszeniu jako zapowiedź.
+W | {gracz}, zamocz czubek palca w swoim drinku, przejedź nim po szyi {cel}, a potem zliż kropelkę prosto ze skóry.
+W | [15s] {gracz}, powoli wciągnij powietrze przy szyi {cel}, jakbyś upajał się jego zapachem, i szepnij mu, czym dokładnie pachnie.
+W | {gracz}, złóż namiętny pocałunek w usta {cel} na 3 sekundy albo wypij karną kolejkę i oddaj jeden fant.
+W | {gracz}, delikatnie przygryź płatek ucha {cel} na dwie sekundy, a potem od razu pocałuj go tuż poniżej.
+W | [15s] {gracz}, zbliż swoje usta do ust {cel} tak blisko, żeby niemal się muskały, i wyszepcz powoli jego imię trzy razy.
+W | {gracz}, pocałuj {cel} w ramię, powoli zsuwając krawędź jego koszulki o kilka centymetrów.
+W | {gracz}, weź mały łyk swojego napoju, potrzymaj kostkę lodu w ustach przez 5 sekund, a potem złóż lodowaty pocałunek na policzku lub szyi {cel}.
+W | {gracz}, pozwól {cel} wybrać miejsce na Twojej dłoni lub przedramieniu i zostawić na nim powolny, gorący pocałunek.
+W | [20s] {gracz}, przez dwadzieścia sekund szeptaj prosto do ucha {cel} najbardziej niegrzeczne słowa, jakie przyjdą Ci do głowy — bez przerywania.
+W | {gracz}, pocałuj delikatnie powiekę, policzek i podbródek {cel}, przytrzymując jego twarz w obu dłoniach.
+W | {gracz}, przekaż {cel} z ust do ust zwiniętą serwetkę albo kartę do gry — jeśli spadnie, robicie krótki pocałunek w usta.
+W | {gracz}, zrób {cel} „body shota w wersji ekspres”: kropla napoju na jego dłoń lub nadgarstek, szybkie zlizanie i od razu Twój kieliszek.
+W | [15s] {gracz}, muskaj delikatnie wargami ucho {cel}, ani razu nie odzywając się ani słowem.
+W | {gracz}, pocałuj {cel} w środek czoła z taką intensywnością, jakby to była ostatnia noc na świecie, a potem zejdź ustami na jego skroń.
+W | {gracz}, pozwól {cel} posmarować swoje usta kropelką słodkiego napoju, a potem zetrzyj ją powoli kciukiem (lub ustami, jeśli oboje chcecie).
+W | [15s] {gracz}, przejedź bardzo powoli kostką lodu po swoich własnych wargach i szyi, patrząc cały czas wyzywająco w oczy {cel}.
+W | {gracz}, złóż gorący pocałunek na karku {cel}, lekko chwytając go przy tym za biodra od tyłu.
+W | {gracz}, powoli obliż krawędź swojej szklanki, patrząc prosto na {cel}, a potem podaj mu ją, żeby napił się dokładnie z tego samego miejsca.
+W | {gracz}, pocałuj powoli wewnętrzną stronę łokcia {cel}, gdzie skóra jest najdelikatniejsza.
+W | [15s] {gracz}, oddychaj powoli i ciężko prosto na usta {cel} z odległości dwóch centymetrów — bez dotykania ich!
+W | {gracz}, pozwól {cel} chwycić Cię delikatnie za włosy z tyłu głowy i złożyć jeden zdecydowany pocałunek w szyję.
+W | {gracz}, zjedz kawałek owocu lub słodycza położony na nadgarstku {cel}, używając wyłącznie swoich ust.
+W | {gracz}, złóż trzy powolne pocałunki w linii prostej od ramienia {cel} aż pod samo ucho.
+W | [15s] {gracz}, zbliż usta do ucha {cel} i opisz szeptem jedną konkretną rzecz, którą zrobiłbyś mu, gdyby zgasło światło.
+W | {gracz}, pocałuj {cel} w dłoń, a potem lekko przygryź opuszek jego palca wskazującego.
+W | {gracz}, przejedź językiem po własnej górnej wardze, uśmiechnij się bezczelnie do {cel} i złóż mu gorący pocałunek tuż przy kąciku ust.
+W | {gracz}, pozwól {cel} położyć kostkę lodu na Twoim obojczyku i przesuwać ją wzdłuż szyi przez 15 sekund.
+W | {gracz}, pocałuj {cel} w kolano lub udo tuż nad kolanem, patrząc w górę prosto w jego oczy.
+W | [15s] {gracz}, szepnij {cel} do jednego ucha swoją największą fantazję, a do drugiego ucha pytanie „Wchodzisz w to?”.
+W | {gracz}, złóż powolny pocałunek dokładnie w zagłębieniu szyi {cel} między obojczykami.
+W | {gracz}, daj {cel} wybrać: albo daje Ci teraz namiętny pocałunek w szyję, albo Ty dostajesz prawo pocałować go w dowolne miejsce powyżej ramion.
+W | {gracz}, powoli wciągnij łyk napoju przez słomkę, którą {cel} trzyma w swojej ręce, nie spuszczając z niego wzroku.
+W | [15s] {gracz}, przytrzymaj twarz {cel} dłońmi, zbliż się na ułamek centymetra i sprawdź, czy to {cel} pierwszy nie wytrzyma i Cię pocałuje.
+W | {gracz}, pocałuj {cel} w brzuch tuż przy krawędzi koszulki albo zamiast tego wypij pełny kieliszek duszkiem.
+W | {gracz}, pozwól {cel} zostawić na Twojej szyi jedno delikatne muśnięcie zębami — nie wolno Ci się cofnąć ani zaśmiać!
+W | {gracz}, złóż szybki, drapieżny pocałunek na policzku {cel} tuż obok ust i szepnij „To dopiero rozgrzewka”.
+W | [15s] {gracz}, przejedź powoli ustami wzdłuż przedramienia {cel} od dłoni do łokcia, za każdym razem zatrzymując się na sekundę.
+W | {gracz}, zliż odrobinę soli, cukru lub sosu z grzbietu dłoni {cel}, patrząc mu prosto w oczy.
+W | {gracz}, pocałuj {cel} w usta z języczkiem przez 5 sekund — albo oboje zdejmujecie po jednym elemencie ubrania!
+W | [10s] {gracz}, zamknij tę serię gorącym pocałunkiem w wybrane przez {cel} miejsce (policzek, szyja, ucho lub usta) bez żadnego wahania.
+W | [20s] {gracz}, opowiedz {cel} najniższym, najseksowniejszym głosem, jak wyglądałaby Wasza pierwsza godzina w zamkniętym pokoju hotelowym.
+W | [15s] {gracz}, przeczytaj dowolny zwyczajny SMS ze swojego telefonu takim tonem, jakbyś właśnie miał szczytować.
+W | [30s] {gracz}, wciel się w bezwzględnego, pewnego siebie dominanta i wydaj {cel} dwa zmysłowe, słowne rozkazy do wykonania tu i teraz.
+W | {gracz}, powiedz głośno każdej osobie przy stole, z jaką jedną fantazją albo klimatem 18+ najbardziej Ci się kojarzy.
+W | [20s] {gracz}, odegraj na środku pokoju scenę filmowego uwodzenia nieznajomego w barze — {cel} gra Twoją zdobycz.
+W | {gracz}, wymień na jednym wdechu trzy najbardziej niegrzeczne miejsca, w których miałbyś ochotę spędzić noc z {cel}.
+W | [20s] {gracz}, zadzwoń na wyimaginowaną infolinię sex-shopu i bardzo szczegółowo opisz, jakiego gadżetu szukasz dzisiaj dla {cel}.
+W | {gracz}, przez dwie kolejne rundy zwracaj się do {cel} wyłącznie per „Mój grzeszku” albo „Kochanie” z uwodzicielskim tonem.
+W | [15s] {gracz}, zrób zmysłową, chrapliwą reklamę ulubionej pozycji łóżkowej, nie podając jej nazwy — grupa zgaduje, o którą chodzi.
+W | {gracz}, powiedz prosto w oczy {cel} jedną pikantną rzecz, której jeszcze nigdy nikomu przy tym stole nie powiedziałeś.
+W | [30s] {gracz}, odegraj z {cel} scenkę: zostaliście przyłapani w hotelowej windzie przez kamerę, ale zupełnie Was to nie powstrzymuje.
+W | {gracz}, wystaw głośno każdemu graczowi przy stole jedną „odznakę łóżkową” (np. Mistrz Gry Wstępnej, Diabeł w Przebraniu, Niebezpieczny Flirt).
+W | [20s] {gracz}, opisz z pełną powagą i zmysłowym tonem, co dokładnie dzieje się z Tobą, kiedy ktoś całuje Cię w szyję.
+W | {gracz}, wymyśl na poczekaniu tytuł filmu 18+, w którym główne role grasz Ty i {cel}, i streść fabułę w dwóch gorących zdaniach.
+W | [15s] {gracz}, spójrz głęboko w oczy {cel} i wyrecytuj powoli trzy słowa, które najbardziej kręcą Cię w łóżku.
+W | {gracz}, przez jedną pełną rundę kończ każdą swoją wypowiedź słowami „...i dokładnie tak kończy się dobra noc”.
+W | [20s] {gracz}, odegraj instruktaż „jak zdjąć koszulkę w najbardziej kuszący sposób świata”, komentując każdy ruch jak profesjonalny trener.
+W | {gracz}, powiedz głośno, co Twoim zdaniem jest największym tajnym fetyszem osoby siedzącej dokładnie naprzeciwko Ciebie.
+W | [25s] {gracz}, przeprowadź z {cel} bezczelny, dwupytaniowy wywiad „na gorąco” o jego najbardziej dziką noc — {cel} musi odpowiedzieć!
+W | {gracz}, przyznaj się głośno do jednej rzeczy, która podnieca Cię w wyglądzie {cel} właśnie w tym momencie.
+W | [15s] {gracz}, zaśpiewaj dwa wersy znanej, zupełnie niewinnej piosenki tak, jakby była piosenką do prywatnego striptizu.
+W | {gracz}, wybierz przy stole jedną osobę do „szybkiego numerku”, jedną do „całej nocy w hotelu” i jedną do „wiązania krawatem”.
+W | [20s] {gracz}, wciel się w rolę pokornego, uległego partnera i poproś {cel} na głos o pozwolenie na wzięcie kolejnego łyka napoju.
+W | {gracz}, powiedz {cel} jeden tak bezpośredni komplement z kategorii 18+, żeby musiał wziąć głęboki oddech.
+W | [30s] {gracz}, odegraj z {cel} scenę tajnego romansu w biurze, w której za drzwiami właśnie przechodzi szef.
+W | {gracz}, nazwij głośno trzy rzeczy, których absolutnie nie wolno Ci robić w łóżku, i trzy, które są wręcz obowiązkowe.
+W | [15s] {gracz}, zrób perfekcyjną imitację ciężkiego, przyspieszonego oddechu po bardzo ostrym maratonie łóżkowym.
+W | {gracz}, przeczytaj głośno losowe zdanie z internetu lub z etykiety napoju, dodając na końcu „...kiedy jesteśmy nadzy”.
+W | [20s] {gracz}, opisz {cel} w trzech gorących zdaniach, jak dokładnie wyglądałby Twój wymarzony erotyczny masaż dla niego.
+W | {gracz}, wskaż osobę przy stole, z którą najchętniej poszedłbyś na randkę w ciemno bez żadnych zasad, i powiedz dlaczego.
+W | [20s] {gracz}, wciel się w sprzedawcę w luksusowym sex-shopie i poleć {cel} idealny produkt na dzisiejszą noc, używając przedmiotu ze stołu.
+W | {gracz}, spytaj {cel} uwodzicielskim tonem „Co zrobisz, jeśli przegrasz tę rundę?” i skomentuj jego odpowiedź z uśmiechem.
+W | [15s] {gracz}, spójrz na {cel} i powiedz „Chodź tu do mnie” na trzy sposoby: łagodnie, rozkazująco i ledwo słyszalnym szeptem.
+W | {gracz}, powiedz głośno, którą jedną rzecz z wcześniejszych odpowiedzi innych graczy najbardziej zapamiętałeś.
+W | [25s] {gracz}, zrób zmysłowy, powolny komentarz sportowy na temat tego, jak {cel} bierze łyk napoju — podkręcając napięcie do maksimum.
+W | {gracz}, wymyśl na poczekaniu hasło bezpieczeństwa (safeword) dla Ciebie i dla {cel} oraz wyjaśnij, dlaczego akurat takie.
+W | [20s] {gracz}, odegraj z {cel} 20-sekundową grę spojrzeń i słów bez dotyku — kto pierwszy spuści wzrok, przyznaje się do jednego fetyszu.
+W | {gracz}, powiedz głośno, jaka część ciała osób obecnych przy tym stole najbardziej przyciąga dziś Twój wzrok.
+W | [15s] {gracz}, wydaj trzy różne dźwięki przyjemności — od subtelnego westchnienia po absolutny brak kontroli.
+W | {gracz}, opowiedz w dwóch zdaniach, jaką rolę w filmie erotycznym (np. pielęgniarz, policjant, nauczyciel, kurier) najlepiej zagrałby {cel}.
+W | [20s] {gracz}, spójrz prosto na {cel} i wylicz pięć powodów, dlaczego nie powinien spać dzisiaj sam.
+W | {gracz}, przez jedną pełną rundę za każdym razem, gdy padnie Twoje imię, odpowiadasz powolnym „Tak, słucham Cię uważnie...”.
+W | [25s] {gracz}, wymyśl krótki, bardzo pikantny horoskop na dzisiejszą noc dla {cel} i przeczytaj go głosem wróżbity.
+W | {gracz}, powiedz szczerze, co było najbardziej kuszącą myślą, jaka przeszła Ci przez głowę w ciągu ostatniej godziny tej gry.
+W | [15s] {gracz}, odegraj mimiką twarzy moment, w którym ktoś niespodziewanie kładzie Ci dłoń na udzie pod stołem na rodzinnej kolacji.
+W | {gracz}, powiedz {cel} na głos jedną rzecz, na którą pozwoliłbyś mu dzisiaj w zamkniętym pokoju, gdyby nie było reszty stołu.
+W | [20s] {gracz}, wyrecytuj krótką „instrukcję obsługi” swojego ciała w łóżku w trzech bardzo konkretnych punktach.
+W | {gracz}, zrób głośną, bezlitosną ocenę w skali 1–10 tego, jak mocno dzisiaj iskrzy przy tym stole, i wskaż główne źródło ognia.
+W | [15s] {gracz}, spójrz na {cel} i wyrecytuj szeptem „Dzisiaj nie ma żadnych zasad” tak przekonująco, żeby w pokoju zapadła cisza.
+W | {gracz}, wyznaj bez owijania w bawełnę, kogo przy tym stole najtrudniej byłoby Ci odmówić dzisiaj wieczorem.
+W | {gracz}, zdejmij jeden wybrany element ubrania albo oddaj {cel} dwa wybrane przez niego fanty na cztery kolejne rundy.
+W | {gracz}, pozwól {cel} otworzyć ostatnią wysłaną przez Ciebie notatkę lub zdjęcie z ostatnich 24 godzin w telefonie — tylko on może zobaczyć ekran!
+W | {gracz}, wyślij do losowej sympatii albo znajomego spoza gry wiadomość „Właśnie pomyślałem o Tobie w bardzo niegrzecznej sytuacji” — albo wypij podwójną kolejkę!
+W | {gracz}, zamknij się z {cel} w drugim pokoju lub łazience na 90 sekund bez telefonów — reszta nie ma prawa zadawać pytań po powrocie.
+W | [20s] {gracz}, zrób z {cel} najbardziej prowokujące, gorące zdjęcie na telefon (tylko do Waszego wglądu) i pokażcie je stołowi na równe 3 sekundy.
+W | {gracz}, odepnij pasek, rozepnij dwa guziki koszuli albo zsuń jedno ramiączko i pozostań tak przez trzy kolejne kolejki.
+W | {gracz}, wypij swój napój lub shota, trzymając ręce za plecami, podczas gdy {cel} karmi Cię kieliszkiem i patrzy Ci w oczy.
+W | {gracz}, napisz na telefonie w notatniku jedną swoją bezwstydną fantazję z udziałem kogoś stąd i daj przeczytać wyłącznie {cel}.
+W | {gracz}, zagraj z {cel} w „papier, kamień, nożyce” do dwóch wygranych — przegrany zdejmuje jedną wybraną rzecz i siada na kolanach wygranego na 1 rundę!
+W | {gracz}, pokaż grupie ostatnią pikantną piosenkę lub playlistę „na noc” ze swojego Spotify/YouTube i puść 15 sekund.
+W | [20s] {gracz}, wykonaj przy krześle {cel} bardzo powolny, zmysłowy striptiz polegający na zdjęciu bluzy, kurtki lub marynarki.
+W | {gracz}, pozwól {cel} użyć Twojego paska, szalika lub krawata do delikatnego związania Ci dłoni z przodu na czas jednej pełnej rundy.
+W | {gracz}, wypij dwa karne łyki lub shoty albo pozwól {cel} wymyślić Ci jedno dowolne wyzwanie 18+ w granicach Twojej zgody.
+W | {gracz}, zamień się z {cel} koszulką lub bluzą w sąsiednim pokoju i wróćcie do stołu na dwie kolejne kolejki.
+W | {gracz}, włącz stoper na 15 sekund i pozwól {cel} napisać na Twojej szyi lub obojczyku jedno krótkie słowo palcem — musisz je odgadnąć!
+W | {gracz}, weź kartę do gry między wargi i przekaż ją w kółko przez cały stół (albo bezpośrednio do {cel}) bez użycia rąk — komu spadnie, pije karną kolejkę!
+W | {gracz}, pokaż wyłącznie osobie {cel} jedno najodważniejsze zdjęcie ze swojej galerii lub ukrytego folderu (albo zdejmij jeden element ubioru).
+W | [30s] {gracz}, usiądź z {cel} pod jednym kocem na pół minuty — macie zrobić w środku jedną rzecz, o której stół ma potem zgadywać (np. zamiana biżuterii, pocałunek w policzek, masaż).
+W | {gracz}, wyślij do byłego partnera lub starej sympatii samą emotkę 😈 albo wypij dwa karne kieliszki bez grymasu.
+W | {gracz}, pozwól {cel} wybrać jedną rzecz z Twojego ubrania, którą musisz odpiąć, podwinąć albo zdjąć na dwie rundy.
+W | {gracz}, rzuć kostką (albo wybierz w ciemno liczbę 1–6 z {cel}): parzysta = 5-sekundowy pocałunek w szyję {cel}, nieparzysta = 10-sekundowy taniec na kolanach {cel}!
+W | {gracz}, otwórz przeglądarkę na telefonie i pokaż wyłącznie {cel} liczbę otwartych kart oraz pierwszą podpowiedź po wpisaniu litery „p” lub „s”.
+W | [20s] {gracz}, zaprezentuj na środku pokoju swój najbardziej zmysłowy chód i pozę z końcowym mrugnięciem prosto do {cel}.
+W | {gracz}, usiądź okrakiem na krześle twarzą do {cel} i pozwól mu poić Cię ze swojej szklanki przez całą kolejną rundę.
+W | {gracz}, schowaj małą karteczkę lub monetę w kieszeni lub za paskiem i pozwól {cel} wyciągnąć ją jedną ręką z zamkniętymi oczami.
+W | {gracz}, zadzwoń na głośnomówiącym do znajomego spoza imprezy i powiedz całkowicie poważnym głosem „Hej, nie uwierzysz, w co się właśnie rozebraliśmy”, a po 3 sekundach wyjaśnij, że to gra!
+W | {gracz}, pozwól {cel} narysować szminką lub zmywalnym pisakiem znak „X” na wybranym przez niego miejscu powyżej pasa — nie ścieraj go do końca gry.
+W | [15s] {gracz}, zatańcz z {cel} w pełnym zbliżeniu do wybranego przez stół gorącego utworu, trzymając dłonie na jego talii.
+W | {gracz}, nagraj na telefonie {cel} krótką, 5-sekundową, bardzo dwuznaczną głosówkę na pamiątkę tego wieczoru (bez wysyłania nikomu dalej!).
+W | {gracz}, zamknij oczy — dwie osoby wybrane przez stół szepną Ci kolejno po jednym pikantnym słowie do ucha, a Ty musisz zgadnąć, która z nich to {cel}.
+W | {gracz}, zdejmij górną warstwę ubrania i oddaj ją {cel} — odzyskasz ją dopiero wtedy, gdy spełnisz jedno małe życzenie {cel}.
+W | {gracz}, wsuń kostkę lodu pod krawędź swojej koszulki na brzuchu i wytrzymaj 10 sekund, patrząc bez mrugnięcia w oczy {cel}.
+W | {gracz}, pozwól całemu stołowi przegłosować jedną z trzech opcji dla Ciebie: gorący pocałunek w szyję {cel}, 20-sekundowy masaż ud {cel} albo zdjęcie jednego ubrania!
+W | {gracz}, wyjdź na 10 sekund do drugiego pokoju z {cel} i wróćcie z absolutnie kamiennymi twarzami, sprawiając, żeby reszta miała dzikie domysły!
+W | {gracz}, przejdź na kolanach od swojego miejsca do {cel}, złóż pocałunek na jego dłoni lub kolanie i wróć z bezczelnym uśmiechem.
+W | {gracz}, ustaw w swoim telefonie na 15 minut nazwę kontaktu {cel} na coś absolutnie niegrzecznego wymyślonego przez stół i pokaż ekran.
+W | [20s] {gracz}, zrób z {cel} wyścig w jak najszybszym zjedzeniu długiego żelka lub paluszka z dwóch końców jednocześnie — bez użycia rąk!
+W | {gracz}, pozwól {cel} zadać Ci trzy bardzo intymne pytania „tak/nie” szeptem na ucho — odpowiadasz na głos, ale nikt nie zna pytań!
+W | {gracz}, weź łyk napoju, a potem podaj szklankę {cel}, który musi wypić kolejny łyk dokładnie z tego samego miejsca na krawędzi, patrząc Ci w oczy.
+W | {gracz}, zrób sobie z {cel} wspólne zdjęcie w lustrze w najbardziej zmysłowej pozie, na jaką macie odwagę, i zostawcie je jako sekretną pamiątkę.
+W | {gracz}, połóż się na plecach na podłodze lub kanapie na 15 sekund, a {cel} opiera dłonie po obu stronach Twojej głowy i patrzy z góry prosto w Twoje oczy.
+W | {gracz}, wybierz osobę przy stole, z którą zamienisz się jednym elementem garderoby (bez skarpetek i biżuterii) na trzy pełne kolejki.
+W | {gracz}, pozwól {cel} zawiązać Ci oczy apaszką lub bluzą i poprowadzić Cię przez 15 sekund po pokoju, trzymając Cię wyłącznie za biodra.
+W | [20s] {gracz}, zademonstruj przed stołem, jak wygląda Twoja ulubiona mina tuż przed pocałunkiem, a potem przetestuj ją na {cel} z odległości 3 centymetrów.
+W | {gracz}, napisz na kartce jedno odważne wyzwanie 18+, złóż ją i wręcz {cel} — musi ją otworzyć i wykonać w swojej następnej turze!
+W | {gracz}, wypij shota lub spory łyk drinka siedząc na kolanach {cel}, podczas gdy on obejmuje Cię jedną ręką w talii.
+W | {gracz}, pozwól {cel} wybrać utwór z telefonu, do którego przez 20 sekund wykonasz zmysłowy pokaz tańca wyłącznie dla jego oczu.
+W | {gracz}, wybierz dwie osoby przy stole, które muszą teraz wymienić się 10-sekundowym, głębokim spojrzeniem w oczy z odległości 10 centymetrów!
+W | {gracz}, masz kartę „Gorący Jokerek” — sam wybierasz, czy wolisz teraz pocałować {cel} w szyję, zdjąć jeden element ubioru czy zdradzić swoją najdzikszą fantazję!
+W | {gracz}, przypieczętuj tę rundę w wielkim stylu: przyciągnij {cel} za dłoń, szepnij mu coś absolutnie bezwstydnego do ucha i zostaw po sobie gorący pocałunek w wybrane przez niego miejsce.
