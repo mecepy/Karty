@@ -1,0 +1,73 @@
+# =========================================================
+# KARTY ZDARZEŃ SPECJALNYCH (zdarzenia.txt)
+# Format: TYP | [opcje] Treść
+# Typy: ALL, LOCK, ABCD, VOTE, RULE, PAUSE, STEAL, DOUBLE, BOMB
+# Dodatkowe tagi: [tajne], [20s], [3r], {gracz}, {cel}
+# Dla ABCD użyj: ABCD | Pytanie || Opcja A ; Opcja B ; Opcja C ; Opcja D
+# =========================================================
+
+ALL | Wszyscy muszą w 5 sekund dotknąć czegoś niebieskiego. Kto ostatni, robi 5 przysiadów!
+ALL | Wszyscy zamieniają się miejscami o jedno krzesło w prawo na najbliższe 2 rundy.
+ALL | Na 3, 2, 1 wszyscy robią najgłupszą minę świata. {gracz} wskazuje, kto wygrał!
+ALL | Wszyscy kładą telefony ekranem w dół. Kto pierwszy po niego sięgnie, traci 1 punkt.
+ALL | Wszyscy mówią po kolei jedno słowo — zróbcie razem zdanie o tym spotkaniu.
+ALL | Kto ma na sobie najmniej czarnego koloru, wymyśla nowe przezwisko dla {gracz}.
+ALL | Wszyscy stają na jednej nodze. Kto pierwszy straci równowagę, wykonuje mały ukłon przed resztą.
+ALL | Każdy gracz musi w 10 sekund powiedzieć komplement osobie po swojej lewej stronie.
+
+LOCK | {gracz}, zamień się skarpetką albo butem z {cel} na najbliższe 2 rundy.
+LOCK | [15s] {gracz}, zrób 10 szybkich przysiadów albo pajacyków. Nie ma odwrotu!
+LOCK | {gracz}, wypij spory łyk swojego napoju bez używania rąk (albo z zamkniętymi oczami).
+LOCK | {gracz}, wygłoś 10-sekundowe poważne podziękowania dla {cel} jak na rozdaniu Oskarów.
+LOCK | {gracz}, zmień pozycję siedzenia na najbardziej absurdalną i wytrzymaj tak do swojej następnej tury.
+LOCK | [20s] {gracz}, opisz swój wczorajszy dzień głosem robota.
+LOCK | {gracz}, przybij piątkę każdemu przy stole, mówiąc za każdym razem inne zabawne hasło.
+LOCK | [tajne] {gracz}, przez całą kolejną minutę musisz wpleść w rozmowę słowo „ogórek” tak, żeby nikt się nie zorientował.
+
+ABCD | {gracz}, z czego najłatwiej zrezygnowałbyś na cały miesiąc? || Telefon ; Słodycze ; Muzyka ; Napoje gazowane i kawa
+ABCD | {gracz}, jaką supermoc wybierasz na jeden dzień? || Niewidzialność ; Czytanie w myślach ; Teleportacja ; Zatrzymywanie czasu
+ABCD | {gracz}, gdybyś musiał wyjechać jutro w jedno miejsce, co wybierasz? || Góry bez zasięgu ; Gorąca plaża ; Tokio w nocy ; Dom na bezludnej wyspie
+ABCD | {gracz}, co najbardziej denerwuje Cię u ludzi? || Spóźnianie się ; Mlaskanie ; Brak odpisywania ; Przerywanie w pół zdania
+ABCD | {gracz}, gdybyś wygrał 100 000 zł, co robisz jako pierwsze? || Kupuję auto/sprzęt ; Jadę w podróż życia ; Inwestuję wszystko ; Robię wielką imprezę
+ABCD | {gracz}, która pora dnia to Twój najlepszy czas? || Wczesny ranek ; Południe ; Wieczór ; 2:00 w nocy
+ABCD | {gracz}, w jakim filmie chciałbyś zagrać główną rolę? || Komedia ; Horror ; Sci-Fi ; Film akcji
+ABCD | {gracz}, co wolisz na szybki posiłek o północy? || Pizza ; Kebab ; Tosty z serem ; Słodkie płatki
+
+VOTE | Głosowanie: kto przy tym stole najszybciej zgubiłby się w obcym mieście?
+VOTE | Głosowanie: kto z obecnych najpewniej przeżyłby apokalipsę zombie?
+VOTE | Głosowanie: kto tutaj ma najgorsze wymówki na spóźnienie?
+VOTE | Głosowanie: kto z tej ekipy najczęściej śmieje się w nieodpowiednim momencie?
+VOTE | Głosowanie: kto z obecnych ma największy talent do wpadania w kłopoty?
+VOTE | Głosowanie: komu z tej grupy powierzylibyście tajne hasło do banku?
+VOTE | Głosowanie: kto najszybciej zasnąłby podczas oglądania horroru?
+VOTE | Głosowanie: kto przy stole najbardziej udaje, że ma wszystko pod kontrolą?
+
+RULE | [3r] Zakaz mówienia słów „tak” oraz „nie”. Kto się pomyli, robi 3 przysiady!
+RULE | [3r] Przed każdą swoją odpowiedzią gracz musi powiedzieć „Szanowna komisjo...”.
+RULE | [4r] Zakaz pokazywania palcem na kogokolwiek. Można wskazywać tylko łokciem!
+RULE | [3r] Wszyscy mówią do siebie wyłącznie w trzeciej osobie (np. „Michał uważa, że...”).
+RULE | [2r] Zakaz używania imion — trzeba mówić do innych „Szefie” albo „Kierowniku”.
+RULE | [3r] Za każdym razem, gdy ktoś się zaśmieje, musi klasnąć raz w dłonie.
+RULE | [3r] Zakaz krzyżowania rąk i nóg podczas siedzenia.
+
+PAUSE | [2r] {gracz} dostaje przymusowy urlop i odpada z gry na 2 swoje tury.
+PAUSE | [1r] {gracz} idzie na krótką ławkę kar — traci swoją następną kolejkę!
+PAUSE | [2r] {gracz} wchodzi w tryb obserwatora — nie dostaje kart przez 2 tury, ale może komentować wszystko.
+PAUSE | [1r] {gracz} dostaje tarczę ochronną — omija jedną swoją turę i odpoczywa.
+
+STEAL | {gracz}, możesz ukraść 1 punkt od {cel}, jeśli powiesz mu jeden szczery, oryginalny komplement.
+STEAL | {gracz}, kradniesz 1 punkt od {cel}! Chyba że {cel} w 5 sekund wymieni 3 Twoje zalety.
+STEAL | {gracz}, zagraj z {cel} w papier-kamień-nożyce (do 1 wygranej). Jeśli wygrasz, zabierasz mu punkt!
+STEAL | {gracz}, podatek od luksusu! Możesz przejąć 1 punkt od {cel} bez żadnego tłumaczenia.
+
+DOUBLE | [20s] {gracz}, wymień 10 stolic europejskich. Sukces = +2 pkt, odrzucenie = -1 pkt!
+DOUBLE | [25s] {gracz}, wymień 12 marek telefonów lub elektroniki. Sukces = +2 pkt, odrzucenie = -1 pkt!
+DOUBLE | [tajne] [30s] {gracz}, pokaż kalamburami hasło „Wizyta u dentysty” bez żadnego dźwięku! Jeśli zgadną = +2 pkt!
+DOUBLE | [tajne] [30s] {gracz}, pokaż kalamburami hasło „Ucieczka przed psem” bez używania głosu! Jeśli zgadną = +2 pkt!
+DOUBLE | {gracz}, powiedz szczerze o najbardziej żenującej sytuacji z ostatniego roku. Odwaga = +2 pkt!
+
+BOMB | [18s] Przekazujcie telefon dalej! Każdy musi podać markę samochodu. U kogo wybuchnie, przegrywa turę!
+BOMB | [16s] Przekazujcie telefon dalej! Każdy musi podać nazwę miasta w Polsce. Bez powtórzeń!
+BOMB | [20s] Przekazujcie telefon dalej! Każdy podaje tytuł filmu lub serialu. U kogo wybuchnie, robi 5 przysiadów!
+BOMB | [15s] Przekazujcie telefon dalej! Każdy podaje rzecz, którą znajdziesz w kuchni!
+BOMB | [18s] Przekazujcie telefon dalej! Każdy podaje zwierzę na dowolną literę — bez powtórzeń!
