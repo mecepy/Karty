@@ -358,7 +358,7 @@ W | {gracz}, przez całą następną rundę nie wolno Ci mówić normalnie – k
 W | [30s] {gracz}, wejdź na krzesło lub środek pokoju i wygłoś płomienne przemówienie wyborcze o tym, dlaczego powinieneś zostać prezydentem tego pokoju.
 W | {gracz}, udawaj wiernego psa {cel} przez całą jedną rundę – musisz siedzieć obok niego i reagować na komendę „daj głos”.
 W | [20s] {gracz}, zaprezentuj najbardziej żenujący, przerysowany pokaz mody przez środek pokoju, z zatrzymaniem i spojrzeniem „modela” na końcu.
-W | {gracz}, wyjdź za drzwi pokoju, zapukaj, wejdź z powrotem i zachowuj się tak, jakbyś widział wszystkich pierwszy raz w życiu i był przerażony.
+W | [tajne] {gracz}, wyjdź za drzwi pokoju, zapukaj, wejdź z powrotem i zachowuj się tak, jakbyś widział wszystkich pierwszy raz w życiu i był przerażony.
 W | [30s] {gracz}, komentuj głosem komentatora sportowego na najwyższych obrotach każdą, nawet najmniejszą czynność, którą wykonuje {cel}.
 W | {gracz}, przez dwie kolejne kolejki musisz mówić z wyraźnym, wybranym przez grupę obcym akcentem.
 W | [20s] {gracz}, zrób reklamę telewizyjną swoich własnych skarpetek lub butów, przekonując wszystkich, że zmienią ich życie.
