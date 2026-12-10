@@ -1,1 +1,203 @@
-
+P | {gracz}, kto z obecnych tutaj przetrwałby najdłużej na bezludnej wyspie i dlaczego?
+P | Kto przy tym stole najgorzej kłamie, ale zawsze ma na to gotową wymówkę?
+P | {gracz}, jaka jest najbardziej absurdalna plotka, jaką o sobie słyszałeś?
+P | Kto z graczy najbardziej pasuje do roli szefa mafii, a kto do roli pierwszego podejrzanego?
+P | {gracz}, gdybyś miał w 10 sekund zamienić się życiem z {cel}, co byś zrobił jako pierwsze?
+P | Jaka piosenka powinna lecieć w tle za każdym razem, gdy {gracz} wchodzi do pokoju?
+P | {gracz}, czego najbardziej żałujesz po ostatniej mocniejszej imprezie lub wyjściu?
+P | Kto z tej ekipy najłatwiej wpada w tarapaty przez własny język?
+P | {gracz}, jaki był najdziwniejszy powód, dla którego ktoś odmówił wyjścia na imprezę?
+P | Gdyby zgasło światło na 5 minut, kto z obecnych zrobiłby największy chaos?
+P | {gracz}, z kim z obecnych osób najchętniej poszedłbyś na stand-up albo koncert?
+P | Jaki był najbardziej żenujący moment, w którym {gracz} udawał, że wszystko rozumie?
+P | Kto przy stole ma najbardziej podejrzany uśmiech, gdy nic nie mówi?
+P | {gracz}, jakiej jednej rzeczy nigdy nie powiedziałbyś głośno przed {cel}?
+P | Kto z nas najbardziej przesadza z opowieściami po dwóch łykach czegoś zimnego?
+P | {gracz}, jaki jest Twój najbardziej niepopularny pogląd na temat muzyki lub filmów?
+P | Kto z graczy najszybciej zasnąłby na stojąco podczas głośnej imprezy?
+P | {gracz}, jakie hasło najlepiej opisuje Twój styl bycia na domówkach?
+P | Gdyby każdy dostał rolę w filmie akcji, kto z obecnych byłby głównym złoczyńcą?
+P | {gracz}, co najdziwniejszego zdarzyło Ci się w drodze na spotkanie albo w drodze powrotnej?
+P | Kto z tej grupy najgorzej znosi przegraną w grach towarzyskich?
+P | {gracz}, jaki jest Twój ukryty talent, o którym większość tu siedzących nie ma pojęcia?
+P | Kto pierwszy wpadłby na pomysł, żeby zamawiać jedzenie o 3:00 w nocy?
+P | {gracz}, za co najbardziej lubisz towarzystwo {cel} na spotkaniach?
+P | Jaki był najbardziej nietrafiony prezent, jaki kiedykolwiek dostałeś?
+P | Kto z nas ma największy talent do zgubienia się w prostym miejscu?
+P | {gracz}, gdybyś miał wymyślić ksywkę dla {cel} na dzisiejszy wieczór, jak by brzmiała?
+P | Co najbardziej denerwuje Cię u ludzi podczas wspólnego grania albo oglądania filmu?
+P | Kto z graczy najpewniej przeżyłby apokalipsę zombie, a kto odpadłby w pierwszej godzinie?
+P | {gracz}, jaki jest Twój najbardziej absurdalny strach z dzieciństwa, który został do dziś?
+P | Kto przy stole najbardziej udaje, że ma wszystko zaplanowane?
+P | {gracz}, gdybyś mógł usunąć jedną rzecz z internetu na cały dzień, co by to było?
+P | Jaka była najbardziej szalona wymówka, jakiej użyłeś, żeby wyjść z nudnego spotkania?
+P | Kto z nas najszybciej wpada w śmiech, gdy trzeba zachować powagę?
+P | {gracz}, co w zachowaniu {cel} najbardziej Cię rozbraja?
+P | Gdybyście mieli otworzyć wspólny lokal, kto by gotował, a kto by go zamknął po 2 dniach?
+P | {gracz}, jaki jest Twój najbardziej pamiętny kulinarny eksperyment?
+P | Kto z obecnych najrzadziej patrzy na zegarek, gdy zaczyna się robić późno?
+P | {gracz}, w jakiej sytuacji ostatnio udawałeś, że nie słyszysz, jak ktoś Cię woła?
+P | Jaki jest najbardziej absurdalny trend w internecie, którego kompletnie nie czaisz?
+P | Kto z tej ekipy najlepiej odnalazłby się jako prowadzący teleturniej?
+P | {gracz}, co robisz najchętniej, gdy wszyscy inni już idą spać?
+P | Kto z graczy najłatwiej daje się wkręcić w głupi zakład?
+P | {gracz}, jaki jest Twój najbardziej nietypowy nawyk przed snem?
+P | Gdyby każdy musiał wygłosić 30-sekundowe przemówienie, kto miałby najwięcej do powiedzenia?
+P | {gracz}, co było najdziwniejszą rzeczą, jaką kiedykolwiek znalazłeś?
+P | Kto z obecnych ma największy dystans do samego siebie?
+P | {gracz}, gdybyś miał wybrać {cel} do wspólnej ucieczki przed ochroną, jak by to wyglądało?
+P | Jaka jest najbardziej absurdalna zasada, którą wprowadziłbyś na każdej domówce?
+P | Kto z nas najczęściej mówi „jeszcze tylko jeden odcinek / jedna runda”?
+P | {gracz}, jaki był Twój najbardziej nieudany żart, po którym zapadła cisza?
+P | Kto przy stole najbardziej pasuje do roli sędziego w sporze?
+P | {gracz}, czego najbardziej nie lubisz w byciu w centrum uwagi?
+P | Gdybyście mieli nagrać wspólny teledysk, kto miałby najbardziej dramatyczne wejście?
+P | {gracz}, jaki jest Twój najbardziej absurdalny zakup pod wpływem impulsu?
+P | Kto z graczy najtrudniej dochowuje tajemnic, gdy chodzi o coś naprawdę śmiesznego?
+P | {gracz}, co najbardziej lubisz w spontanicznych wyjściach bez żadnego planu?
+P | Jaka jest najbardziej dziwna rzecz, którą potrafisz zrobić szybciej niż większość ludzi?
+P | Kto z nas najgorzej radzi sobie z wyborem jednego filmu na wieczór?
+P | {gracz}, gdybyś miał ocenić atmosferę przy tym stole w skali od 1 do 10, co byś powiedział?
+P | Kto z obecnych najbardziej wygląda, jakby właśnie knuł coś wielkiego?
+P | {gracz}, jaki był najbardziej zaskakujący komplement, jaki usłyszałeś w tym roku?
+P | Co jest najbardziej irracjonalną rzeczą, którą robisz, gdy się stresujesz?
+P | Kto z graczy najpewniej wygrałby w papier, kamień, nożyce o życie?
+P | {gracz}, gdybyś miał podsumować ten wieczór jednym słowem, jakie by to było?
+P | Kto z nas najczęściej gubi wątek w połowie zdania?
+P | {gracz}, jakiej piosenki nie znosisz, ale znasz jej tekst na pamięć?
+P | Gdybyście mieli założyć zespół disco albo rock, kto grałby na trójkącie?
+P | {gracz}, co najdziwniejszego jadłeś albo piłeś z czystej ciekawości?
+P | Kto przy stole najłatwiej przekonuje innych do swoich pomysłów?
+P | {gracz}, jaki jest Twój najbardziej nietypowy sposób na poprawę humoru?
+P | Kto z graczy najbardziej przypomina postać z kreskówki i dlaczego?
+P | {gracz}, czego najbardziej boisz się w przyszłości, ale mówisz o tym na luzie?
+P | Gdyby każdy dostał magiczną moc na jeden wieczór, jakiej byś zażyczył sobie dla {cel}?
+P | {gracz}, jaka jest najbardziej absurdalna rzecz, o której kiedyś dyskutowałeś na poważnie?
+P | Kto z obecnych najrzadziej odpisuje na grupowym czacie?
+P | {gracz}, co w tej chwili najbardziej byś zjadł, gdyby pojawiło się na stole?
+P | Kto z nas najłatwiej wpada w zachwyt nad drobiazgami?
+P | {gracz}, jaki był Twój najbardziej pamiętny moment „czysty przypadek”?
+P | Gdybyście mieli wyjechać w góry w ciemno, kto by spakował najpotrzebniejsze rzeczy?
+P | {gracz}, co najbardziej lubisz w tym, jak reaguje {cel} na głupie żarty?
+P | Kto przy stole ma najbardziej charakterystyczny śmiech?
+P | {gracz}, jaka jest jedna rzecz, którą zawsze odkładasz na „potem”?
+P | Kto z graczy najpewniej zapomniałby hasła do własnego konta w kluczowym momencie?
+P | {gracz}, gdybyś miał napisać ostrzeżenie na drzwiach do swojego pokoju, co by tam pisało?
+P | Jaka jest najbardziej dziwna teoria spiskowa, jaką kiedykolwiek wymyśliłeś dla żartu?
+P | Kto z obecnych najlepiej udaje, że pracuje, gdy nic nie robi?
+P | {gracz}, jaki jest Twój najbardziej ulubiony żart, który nigdy się nie starzeje?
+P | Gdybyście mieli zagrać w kalambury, kto by najgorzej rysował?
+P | {gracz}, co najbardziej cenią w Tobie znajomi, gdy robi się luźniej?
+P | Kto z nas najczęściej mówi „zaraz wracam” i znika na pół godziny?
+P | {gracz}, jaki był najbardziej szalony pomysł, który na trzeźwo wydawał się genialny?
+P | Kto przy stole najbardziej lubi rządzić na padzie albo pilocie?
+P | {gracz}, jaka jest najbardziej absurdalna rzecz, którą kiedykolwiek obroniłeś w dyskusji?
+P | Gdyby każdy dostał tytuł „króla/królowej wieczoru” za coś konkretnego, za co byś go przyznał {cel}?
+P | {gracz}, co jest najbardziej nieoczywistą rzeczą, która potrafi Cię wkurzyć?
+P | Kto z graczy najłatwiej odgaduje, co zaraz powie druga osoba?
+P | {gracz}, jaki był Twój najbardziej pamiętny błąd w grze wieloosobowej?
+P | Kto z nas najchętniej zamieniłby ten wieczór na wielką bitwę na poduszki?
+P | {gracz}, co byś zrobił, gdyby ktoś teraz przerwał grę i ogłosił alarm żartobliwy?
+P | Jaka jest najbardziej dziwna rzecz, którą trzymasz w kieszeni, torbie lub plecaku?
+P | Kto z obecnych najdłużej potrafi opowiadać o jednej rzeczy?
+P | {gracz}, jaki jest Twój najbardziej ulubiony moment z dzisiejszego spotkania?
+P | Kto z graczy najpewniej zasnąłby podczas oglądania horroru?
+P | {gracz}, gdybyś miał wybrać jeden dźwięk jako swój dzwonek na resztę życia, co by to było?
+P | Kto przy stole ma najbardziej pokerową twarz podczas kłamstwa?
+P | {gracz}, co najdziwniejszego zrobiłeś, żeby nie wydać się, że coś zepsułeś?
+P | Gdybyście mieli wybrać hasło przewodnie tej domówki, jak by brzmiało?
+P | {gracz}, jaki jest Twój najbardziej nietypowy ulubiony smak?
+P | Kto z nas najłatwiej wpada w panikę z powodu baterii na 1%?
+P | {gracz}, co byś powiedział {cel}, gdybyście utknęli razem w kolejce na dwie godziny?
+P | Kto z graczy najbardziej przypomina szalonego wynalazcę?
+P | {gracz}, jaki był Twój najbardziej absurdalny sen z ostatniego miesiąca?
+P | Kto przy stole najrzadziej mówi „nie”?
+P | {gracz}, jaka jest najbardziej niepotrzebna wiedza, którą znasz na wylot?
+P | Gdybyście mieli otworzyć własną agencję detektywistyczną, jak by się nazywała?
+P | {gracz}, co najbardziej rozśmiesza Cię, gdy inni próbują być poważni?
+P | Kto z graczy najchętniej przejąłby kontrolę nad muzyką na cały wieczór?
+P | {gracz}, jaki jest Twój najbardziej ulubiony sposób na spędzenie leniwego popołudnia?
+P | Kto z nas najłatwiej zapomina, po co wszedł do kuchni?
+P | {gracz}, co byś zrobił, gdybyś wygrał milion złotych z warunkiem, że musisz wydać go w 24h?
+P | Kto z obecnych najbardziej wygląda, jakby znał skrót do każdego miejsca?
+P | {gracz}, jaki był Twój najbardziej zaskakujący zwrot akcji w zwykłym dniu?
+P | Kto z graczy najlepiej sprawdza się jako rozjemca, gdy robi się gorąco?
+P | {gracz}, co jest najbardziej nietypową rzeczą, w której jesteś naprawdę dobry?
+P | Gdyby każdy dostał rolę w sitcomie, jaką postać grałby {gracz}?
+P | Kto z nas najczęściej mówi „a u mnie działa”?
+P | {gracz}, jaka jest najbardziej absurdalna rzecz, którą kiedykolwiek napisałeś?
+P | Kto przy stole najbardziej lubi niespodziewane zwroty akcji?
+P | {gracz}, co byś zrobił, gdyby {cel} nagle zaczął mówić wyłącznie wierszem?
+P | Kto z graczy najdłużej potrafi nie sprawdzić telefonu?
+P | {gracz}, jaki jest Twój najbardziej ulubiony żart słowny?
+P | Gdybyście mieli założyć klub nocnych marków, kto byłby prezesem?
+P | {gracz}, co było najdziwniejszym powodem, dla którego ktoś się z Ciebie śmiał?
+P | Kto z nas najłatwiej daje się rozproszyć przez kota, psa albo powiadomienie?
+P | {gracz}, jaki jest Twój najbardziej ulubiony motyw przewodni w filmach lub grach?
+P | Kto przy stole najpewniej przetrwałby bez kawy cały tydzień?
+P | {gracz}, co najbardziej lubisz w tym, gdy plany całkowicie się sypią i robi się ciekawie?
+P | Kto z graczy najrzadziej narzeka na pogodę?
+P | {gracz}, gdybyś miał wymyślić supermoc dla {cel}, jaka by była?
+P | Kto z nas ma najbardziej nieprzewidywalne poczucie humoru?
+P | {gracz}, jaki był Twój najbardziej pamiętny moment „nie wierzę, że to się udało”?
+P | Gdybyście mieli zagrać turniej w dowolną grę, kto by faworyzował zwycięstwo?
+P | {gracz}, co jest najbardziej absurdalną rzeczą, którą kiedykolwiek obiecałeś?
+P | Kto przy stole najchętniej opowiada historie z serii „to było tak...”?
+P | {gracz}, jaka jest jedna rzecz, której nigdy byś nie zjadł nawet za zakład?
+P | Kto z graczy najbardziej wygląda, jakby wiedział coś, czego reszta jeszcze nie wie?
+P | {gracz}, co najbardziej lubisz we wspólnych spotkaniach w tym gronie?
+P | Kto z nas najszybciej znajduje rozwiązanie, gdy reszta kombinuje naokoło?
+P | {gracz}, jaki jest Twój najbardziej ulubiony cytat albo powiedzonko z internetu?
+P | Gdybyście mieli stworzyć własny hymn imprezowy, kto wymyśliłby refren?
+P | {gracz}, co było najdziwniejszym miejscem, w którym kiedykolwiek zasnąłeś?
+P | Kto z graczy najpewniej zgubiłby się w własnym domu po ciemku?
+P | {gracz}, jakiej jednej rzeczy najbardziej brakuje Ci, gdy jest zimno i ponuro?
+P | Kto przy stole ma najbardziej zaraźliwy entuzjazm do nowych pomysłów?
+P | {gracz}, co byś zrobił, gdyby nagle zniknęły wszystkie budziki na świecie?
+P | Kto z nas najłatwiej wpada na pomysł, żeby zrobić coś zupełnie od czapy?
+P | {gracz}, jaki był Twój najbardziej zabawny moment z {cel}?
+P | Kto z graczy najpewniej wygrałby konkurs na najbardziej dramatyczną minę?
+P | {gracz}, co jest najbardziej nietypowym pytaniem, jakie kiedykolwiek usłyszałeś?
+P | Gdybyście mieli otworzyć własną pizzerię lub burgerownię, jak by się nazywała?
+P | {gracz}, co najbardziej lubisz w tym, gdy wszyscy śmieją się z tego samego żartu?
+P | Kto przy stole najrzadziej traci cierpliwość?
+P | {gracz}, jaki jest Twój najbardziej ulubiony sposób na spędzenie piątkowego wieczoru?
+P | Kto z graczy najpewniej zapomniałby, o co miał zapytać?
+P | {gracz}, co byś zrobił, gdybyś mógł cofnąć jedną rzecz z dzisiejszego dnia?
+P | Kto z nas najłatwiej robi wrażenie osoby całkowicie wyluzowanej?
+P | {gracz}, jaki jest Twój najbardziej absurdalny pomysł na prezent dla kogoś?
+P | Gdybyście mieli nakręcić krótki film komediowy, kto by go reżyserował?
+P | {gracz}, co jest najbardziej charakterystycznym elementem Twojego stylu?
+P | Kto z graczy najchętniej podejmuje wyzwania bez zastanowienia?
+P | {gracz}, jaki był Twój najbardziej pamiętny moment z gier lub imprez?
+P | Kto przy stole ma najbardziej czujne ucho na plotki i ciekawostki?
+P | {gracz}, co byś zrobił, gdyby każdy przy stole musiał przez minutę mówić jak komentator e-sportu?
+P | Kto z nas najczęściej wymyśla nowe teorie na poczekaniu?
+P | {gracz}, jaki jest Twój najbardziej ulubiony moment roku?
+P | Kto z graczy najpewniej przetrwałby bez telefonu przez cały weekend?
+P | {gracz}, co najbardziej cenisz u ludzi, z którymi spędzasz wolny czas?
+P | Kto przy stole ma najbardziej nieprzewidywalne reakcje?
+P | {gracz}, jaki był Twój najbardziej szalony pomysł na spędzenie wakacji?
+P | Gdybyście mieli stworzyć własną drużynę na turniej, kto byłby kapitanem?
+P | {gracz}, co jest najbardziej zabawną rzeczą, którą o sobie wiesz?
+P | Kto z graczy najrzadziej bierze rzeczy zbyt serio?
+P | {gracz}, jaki jest Twój najbardziej ulubiony sposób na rozładowanie stresu?
+P | Kto przy stole ma najbardziej wyrazisty sposób opowiadania?
+P | {gracz}, co byś zrobił, gdybyś dostał nagle wolny miesiąc i nieograniczony budżet na podróże?
+P | Kto z nas najłatwiej wpada w dobry nastrój, gdy wchodzi do pokoju?
+P | {gracz}, jaki jest Twój najbardziej ulubiony żart, którym zawsze rozkręcasz towarzystwo?
+P | Kto z graczy najpewniej wygrałby pojedynek na najbardziej absurdalną wymówkę?
+P | {gracz}, co jest najbardziej zaskakującą rzeczą, którą potrafisz?
+P | Gdybyście mieli wymyślić motto na koniec dzisiejszego spotkania, jakie by to było?
+P | {gracz}, jaki jest Twój najbardziej ulubiony moment w tej grze?
+P | Kto z graczy najchętniej wchodzi w każdą nową przygodę?
+P | {gracz}, co byś powiedział {cel}, gdybyście właśnie wygrali główną nagrodę?
+P | Kto przy stole ma najbardziej niepowtarzalny styl?
+P | {gracz}, jaki jest Twój najbardziej szalony pomysł, który wciąż czeka na realizację?
+P | Kto z nas najłatwiej sprawia, że wszyscy wokół się uśmiechają?
+P | {gracz}, co najbardziej lubisz w tym gronie?
+P | Kto z graczy najpewniej wymyśliłby najdziwniejszą zasadę tej gry?
+P | {gracz}, jaki jest Twój najbardziej ulubiony sposób na świętowanie małych sukcesów?
+P | Kto przy stole ma największy luz?
+P | {gracz}, co jest najbardziej zabawnym wspomnieniem z ostatnich spotkań?
+P | {gracz}, gdybyś miał podsumować ten moment jednym uśmiechem, co byś powiedział?
