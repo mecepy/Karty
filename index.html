@@ -97,7 +97,6 @@
       opacity: 1;
       background: radial-gradient(circle at 50% 50%, transparent 46%, rgba(251, 191, 36, 0.2) 100%);
     }
-
     .app {
       position: relative;
       z-index: 1;
@@ -144,10 +143,13 @@
       display: flex;
       gap: 8px;
       align-items: center;
+      flex-wrap: wrap;
       margin-left: auto;
     }
 
     .icon-btn {
+      position: relative;
+      overflow: hidden;
       background: var(--surface);
       border: 1px solid var(--border);
       color: var(--text-secondary);
@@ -163,6 +165,8 @@
       align-items: center;
       justify-content: center;
       gap: 7px;
+      user-select: none;
+      -webkit-user-select: none;
       transition: transform 0.15s var(--ease), background 0.2s var(--ease), border-color 0.2s var(--ease), color 0.2s var(--ease);
     }
 
@@ -173,6 +177,7 @@
     }
 
     .icon-btn:active { transform: scale(0.96); }
+    .icon-btn.off-state { opacity: 0.5; color: var(--text-muted); }
 
     .icon-btn svg {
       width: 16px;
@@ -182,6 +187,39 @@
       fill: none;
       stroke-linecap: round;
       stroke-linejoin: round;
+    }
+
+    .hold-end-btn {
+      border-color: rgba(239, 68, 68, 0.38);
+      color: #fca5a5;
+    }
+
+    .hold-end-btn:hover {
+      border-color: rgba(239, 68, 68, 0.72);
+      color: #ffffff;
+    }
+
+    .hold-end-fill {
+      position: absolute;
+      inset: 0;
+      width: 0%;
+      background: linear-gradient(90deg, rgba(239, 68, 68, 0.35), rgba(239, 68, 68, 0.85));
+      pointer-events: none;
+      z-index: 0;
+      transition: width 0.15s linear;
+    }
+
+    .hold-end-btn.holding .hold-end-fill {
+      width: 100%;
+      transition: width 1.2s linear;
+    }
+
+    .hold-end-label {
+      position: relative;
+      z-index: 1;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
     }
 
     .page-header {
@@ -250,17 +288,36 @@
       letter-spacing: 0.14em;
       color: var(--text-muted);
       font-weight: 600;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
       display: flex;
       justify-content: space-between;
       align-items: center;
     }
 
-    .player-input-row {
+    .age-filter-bar {
       display: flex;
-      gap: 8px;
-      margin-bottom: 12px;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 14px;
     }
+
+    .age-filter-btn {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      border-radius: 999px;
+      padding: 5px 11px;
+      font-family: inherit;
+      font-size: 0.74rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s var(--ease);
+    }
+
+    .age-filter-btn:hover { border-color: var(--border-hover); color: var(--text); }
+    .age-filter-btn.active { background: rgba(255, 255, 255, 0.11); border-color: var(--border-hover); color: var(--text); font-weight: 600; }
+
+    .player-input-row { display: flex; gap: 8px; margin-bottom: 12px; }
 
     .text-input {
       flex: 1;
@@ -308,22 +365,10 @@
       gap: 8px;
     }
 
-    .chip button {
-      background: none;
-      border: none;
-      color: var(--text-muted);
-      font-size: 1rem;
-      cursor: pointer;
-      line-height: 1;
-    }
-
+    .chip button { background: none; border: none; color: var(--text-muted); font-size: 1rem; cursor: pointer; line-height: 1; }
     .chip button:hover { color: var(--danger); }
 
-    .decks-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 12px;
-    }
+    .decks-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 
     .deck-card {
       position: relative;
@@ -338,12 +383,7 @@
       flex-direction: column;
     }
 
-    .deck-card:hover {
-      border-color: var(--border-hover);
-      background: var(--surface-hover);
-      transform: translateY(-2px);
-    }
-
+    .deck-card:hover { border-color: var(--border-hover); background: var(--surface-hover); transform: translateY(-2px); }
     .deck-card:active { transform: scale(0.98); }
 
     .deck-card.selected {
@@ -352,13 +392,7 @@
       box-shadow: 0 0 24px -10px var(--d-glow);
     }
 
-    .deck-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 10px;
-    }
-
+    .deck-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
     .deck-icon { font-size: 1.35rem; line-height: 1; }
 
     .deck-check {
@@ -373,15 +407,9 @@
       transition: all 0.2s var(--ease);
     }
 
-    .deck-card.selected .deck-check {
-      background: var(--d-color);
-      border-color: var(--d-color);
-      color: #08090c;
-    }
-
+    .deck-card.selected .deck-check { background: var(--d-color); border-color: var(--d-color); color: #08090c; }
     .deck-name { font-weight: 600; font-size: 0.98rem; margin-bottom: 3px; color: var(--text); }
     .deck-desc { font-size: 0.78rem; color: var(--text-secondary); line-height: 1.35; margin-bottom: 10px; flex: 1; }
-
     .deck-badges { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-top: 2px; }
 
     .deck-count {
@@ -420,7 +448,7 @@
     .setting-row:last-child { border-bottom: none; padding-bottom: 0; }
     .setting-row:first-of-type { padding-top: 0; }
     .setting-label { font-size: 0.9rem; font-weight: 500; color: var(--text); }
-    .setting-sub { font-size: 0.76rem; color: var(--text-muted); }
+    .setting-sub { font-size: 0.75rem; color: var(--text-muted); line-height: 1.35; }
 
     .seg-control {
       display: flex;
@@ -467,10 +495,23 @@
     .btn-primary:active:not(:disabled) { transform: scale(0.98); }
     .btn-primary:disabled { opacity: 0.35; cursor: not-allowed; }
 
-    /* === EKRAN ROZGRYWKI === */
+    .btn-danger {
+      background: rgba(239, 68, 68, 0.18);
+      border: 1px solid rgba(239, 68, 68, 0.55);
+      color: #fca5a5;
+      padding: 11px 16px;
+      border-radius: var(--radius-sm);
+      font-family: inherit;
+      font-weight: 600;
+      font-size: 0.86rem;
+      cursor: pointer;
+      transition: all 0.2s var(--ease);
+    }
+
+    .btn-danger:hover { background: #ef4444; color: #ffffff; }
     .game-container {
       width: 100%;
-      max-width: 540px;
+      max-width: 560px;
       margin: 0 auto;
       display: flex;
       flex-direction: column;
@@ -481,13 +522,13 @@
     .game-status {
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 10px;
       background: var(--surface);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
       border: 1px solid var(--border);
       border-radius: var(--radius-md);
-      padding: 14px 16px 12px;
+      padding: 14px 16px 14px;
       position: relative;
       overflow: hidden;
     }
@@ -501,7 +542,7 @@
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 8px;
+      gap: 7px;
       padding-top: 10px;
       border-top: 1px solid var(--border);
     }
@@ -514,24 +555,55 @@
       border-radius: 999px;
       background: rgba(255, 255, 255, 0.04);
       border: 1px solid var(--border);
-      font-size: 0.74rem;
+      font-size: 0.73rem;
       font-weight: 500;
       color: var(--text-secondary);
       font-variant-numeric: tabular-nums;
+      transition: transform 0.2s var(--ease), background 0.2s var(--ease);
     }
 
     .meta-pill.streak-hot { background: rgba(251, 146, 60, 0.14); border-color: rgba(251, 146, 60, 0.42); color: #fdba74; }
+    .meta-pill.streak-pop { transform: scale(1.1); }
     .meta-pill.leader-pill { background: rgba(251, 191, 36, 0.12); border-color: rgba(251, 191, 36, 0.35); color: #fde68a; margin-left: auto; }
+    .meta-pill.assist-pill { background: rgba(45, 212, 191, 0.12); border-color: rgba(45, 212, 191, 0.4); color: #5eead4; }
 
-    .deck-progress-track { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: rgba(255, 255, 255, 0.05); }
-    .deck-progress-fill { height: 100%; width: 0%; background: linear-gradient(90deg, var(--accent), #ffffff); transition: width 0.45s var(--ease), background 0.35s var(--ease); }
-
-    /* Pasek aktywnych zasad globalnych */
-    .active-rules-bar {
-      display: none;
+    .tempo-box {
+      display: flex;
       flex-direction: column;
-      gap: 6px;
+      gap: 5px;
+      padding-top: 8px;
+      border-top: 1px dashed rgba(255, 255, 255, 0.07);
     }
+
+    .tempo-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .tempo-row strong { color: var(--text-secondary); font-weight: 600; }
+
+    .tempo-track {
+      width: 100%;
+      height: 5px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.07);
+      overflow: hidden;
+    }
+
+    .tempo-fill {
+      height: 100%;
+      width: 0%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #38bdf8, var(--accent));
+      transition: width 0.45s var(--ease), background 0.35s var(--ease);
+    }
+
+    .active-rules-bar { display: none; flex-direction: column; gap: 6px; }
 
     .active-rule-item {
       display: flex;
@@ -581,14 +653,13 @@
     .choice-sub { font-size: 0.8rem; color: var(--text-muted); margin-top: 2px; }
     .choice-emoji { font-size: 1.75rem; }
 
-    /* === KARTA + EKRAN TAJNOŚCI + WIDŻETY ZDARZEŃ === */
     .card-stage {
       flex: 1;
       display: flex;
       flex-direction: column;
       justify-content: center;
       align-items: center;
-      gap: 18px;
+      gap: 16px;
       min-height: 445px;
     }
 
@@ -602,12 +673,7 @@
       transform-style: preserve-3d;
     }
 
-    .card-tilt-wrap {
-      width: 100%;
-      height: 100%;
-      transition: transform 0.18s ease-out;
-      transform-style: preserve-3d;
-    }
+    .card-tilt-wrap { width: 100%; height: 100%; transition: transform 0.18s ease-out; transform-style: preserve-3d; }
 
     .card-inner {
       position: relative;
@@ -725,12 +791,7 @@
       color: var(--text);
     }
 
-    .tap-hint {
-      margin-top: 6px;
-      font-size: 0.8rem;
-      color: var(--text-muted);
-      animation: pulseHint 2.2s ease-in-out infinite;
-    }
+    .tap-hint { margin-top: 6px; font-size: 0.8rem; color: var(--text-muted); animation: pulseHint 2.2s ease-in-out infinite; }
 
     .card-front {
       transform: rotateY(180deg);
@@ -751,7 +812,6 @@
       background: linear-gradient(90deg, transparent, var(--accent), transparent);
       opacity: 0.85;
     }
-
     .card-header { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
     .card-header-left { display: flex; align-items: center; gap: 6px; }
 
@@ -781,14 +841,23 @@
       overflow-y: auto;
     }
 
-    .card-text {
-      font-size: 1.18rem;
+    .card-text { font-size: 1.18rem; font-weight: 500; line-height: 1.44; color: var(--text); }
+
+    .reroll-target-btn {
+      background: rgba(251, 191, 36, 0.08);
+      border: 1px solid rgba(251, 191, 36, 0.32);
+      color: #fde68a;
+      border-radius: 999px;
+      padding: 4px 11px;
+      font-family: inherit;
+      font-size: 0.73rem;
       font-weight: 500;
-      line-height: 1.44;
-      color: var(--text);
+      cursor: pointer;
+      transition: all 0.2s var(--ease);
     }
 
-    /* Ekran blokady prywatności dla tagu [tajne] */
+    .reroll-target-btn:hover { background: rgba(251, 191, 36, 0.18); border-color: rgba(251, 191, 36, 0.6); }
+
     .secret-shield {
       display: none;
       flex-direction: column;
@@ -833,21 +902,8 @@
       cursor: pointer;
     }
 
-    /* Interaktywne widżety kart zdarzeń */
-    .event-widget {
-      width: 100%;
-      display: none;
-      flex-direction: column;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .ev-options-grid {
-      width: 100%;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 8px;
-    }
+    .event-widget { width: 100%; display: none; flex-direction: column; align-items: center; gap: 8px; }
+    .ev-options-grid { width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 
     .ev-opt-btn {
       display: flex;
@@ -881,13 +937,7 @@
       flex-shrink: 0;
     }
 
-    .ev-vote-grid {
-      width: 100%;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 7px;
-    }
+    .ev-vote-grid { width: 100%; display: flex; flex-wrap: wrap; justify-content: center; gap: 7px; }
 
     .ev-vote-btn {
       padding: 7px 13px;
@@ -956,11 +1006,13 @@
       font-weight: 600;
     }
 
+    .timer-wrap { display: none; flex-direction: column; align-items: center; gap: 6px; width: 100%; max-width: 220px; }
+
     .timer-btn {
       background: rgba(255, 255, 255, 0.06);
       border: 1px solid var(--accent);
       color: var(--text);
-      padding: 9px 18px;
+      padding: 8px 18px;
       border-radius: 999px;
       font-family: inherit;
       font-size: 0.9rem;
@@ -973,7 +1025,11 @@
     }
 
     .timer-btn.running { background: var(--accent); color: #08090c; }
+    .timer-btn.urgent { transform: scale(1.06); border-color: #fb923c; }
     .timer-btn.done { background: var(--danger); border-color: var(--danger); color: #fff; }
+
+    .timer-bar-track { width: 100%; height: 4px; border-radius: 999px; background: rgba(255, 255, 255, 0.08); overflow: hidden; }
+    .timer-bar-fill { height: 100%; width: 100%; background: var(--accent); transition: width 0.25s linear, background 0.25s ease; }
 
     .card-footer-note {
       display: flex;
@@ -987,7 +1043,6 @@
       border-top: 1px solid rgba(255, 255, 255, 0.06);
     }
 
-    /* Animacje wejścia kart */
     .card-scene.enter-chill { animation: enterChill 0.55s var(--ease) both; }
     .card-scene.enter-impreza { animation: enterImpreza 0.55s cubic-bezier(0.34, 1.56, 0.64, 1) both; }
     .card-scene.enter-szczere { animation: enterSzczere 0.65s var(--ease) both; }
@@ -1028,8 +1083,74 @@
     .act-done, .act-next { background: var(--text); color: #08090c; border: 1px solid var(--text); }
     .act-skip { background: var(--surface); color: var(--text-secondary); border: 1px solid var(--border); }
     .act-skip:hover { border-color: var(--border-hover); color: var(--text); }
+    .summary-stats {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 8px;
+      margin: 16px 0;
+      text-align: center;
+    }
 
-    /* MODALE */
+    .summary-box {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 10px 6px;
+    }
+
+    .summary-val { font-size: 1rem; font-weight: 700; color: var(--text); font-variant-numeric: tabular-nums; }
+    .summary-lbl { font-size: 0.66rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.06em; margin-top: 2px; }
+
+    .summary-winner {
+      margin-bottom: 14px;
+      padding: 12px 14px;
+      border-radius: var(--radius-md);
+      background: linear-gradient(135deg, rgba(251, 191, 36, 0.15), rgba(245, 158, 11, 0.06));
+      border: 1px solid rgba(251, 191, 36, 0.42);
+      color: #fde68a;
+      font-size: 0.92rem;
+      font-weight: 600;
+      display: none;
+    }
+
+    .awards-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 16px;
+      text-align: left;
+    }
+
+    .award-card {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .award-top { display: flex; align-items: center; gap: 7px; font-size: 0.74rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #fde68a; }
+    .award-player { font-size: 1rem; font-weight: 700; color: var(--text); }
+    .award-reason { font-size: 0.76rem; color: var(--text-secondary); line-height: 1.35; }
+
+    .summary-ranking { display: flex; flex-direction: column; gap: 6px; margin-bottom: 18px; text-align: left; }
+    .summary-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+
+    .history-item {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .history-top { display: flex; justify-content: space-between; align-items: center; font-size: 0.72rem; color: var(--text-muted); }
+    .history-text { font-size: 0.86rem; color: var(--text); }
+
     .modal-backdrop {
       position: fixed;
       inset: 0;
@@ -1058,6 +1179,32 @@
       gap: 14px;
     }
 
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(5, 6, 9, 0.75);
+      backdrop-filter: blur(6px);
+      z-index: 60;
+      display: none;
+      justify-content: flex-end;
+    }
+
+    .drawer-backdrop.open { display: flex; animation: fadeIn 0.2s ease; }
+
+    .drawer-panel {
+      width: 100%;
+      max-width: 400px;
+      height: 100dvh;
+      overflow-y: auto;
+      background: var(--surface-solid);
+      border-left: 1px solid var(--border-hover);
+      padding: 22px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      animation: slideInRight 0.28s var(--ease) both;
+    }
+
     .modal-head { display: flex; justify-content: space-between; align-items: center; }
     .modal-title { font-size: 1.05rem; font-weight: 600; }
 
@@ -1066,12 +1213,13 @@
       justify-content: space-between;
       align-items: center;
       background: var(--bg);
-      padding: 12px 14px;
+      padding: 10px 14px;
       border-radius: var(--radius-sm);
       border: 1px solid var(--border);
+      font-size: 0.88rem;
     }
 
-    .score-pts { font-size: 1rem; font-weight: 600; color: var(--text); }
+    .score-pts { font-size: 0.96rem; font-weight: 600; color: var(--text); }
 
     .tabs { display: flex; gap: 6px; flex-wrap: wrap; }
 
@@ -1202,8 +1350,21 @@
 
     .toast.show { transform: translateX(-50%) translateY(0); opacity: 1; }
 
+    html.reduced-motion .card-scene,
+    html.reduced-motion .card-scene .card-front,
+    html.reduced-motion .back-emblem,
+    html.reduced-motion .tap-hint,
+    html.reduced-motion .ev-action-btn.ticking,
+    html.reduced-motion .drawer-panel {
+      animation: none !important;
+    }
+    html.reduced-motion .card-inner { transition: transform 0.12s linear !important; }
+    html.reduced-motion .card-tilt-wrap { transform: none !important; }
+    html.reduced-motion .card-face::after { display: none !important; }
+
     @keyframes fadeUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
     @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes slideInRight { from { transform: translateX(100%); } to { transform: translateX(0); } }
     @keyframes floatEmblem { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
     @keyframes pulseHint { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
 
@@ -1247,7 +1408,8 @@
     @media (max-width: 560px) {
       .app { padding: 14px 16px 28px; gap: 14px; }
       .page-header, .panel-box { padding: 16px; }
-      .decks-grid, .ev-options-grid { grid-template-columns: 1fr; gap: 10px; }
+      .decks-grid, .ev-options-grid, .awards-grid, .summary-actions { grid-template-columns: 1fr; gap: 10px; }
+      .summary-stats { grid-template-columns: 1fr 1fr; }
       .setting-row { flex-direction: column; align-items: flex-start; }
       .meta-pill.leader-pill { margin-left: 0; }
     }
@@ -1272,16 +1434,25 @@
         <button class="icon-btn" id="btnSound" title="Dźwięk" aria-label="Dźwięk">
           <svg id="soundIcon" viewBox="0 0 24 24"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
         </button>
+        <button class="icon-btn" id="btnHistory" style="display:none;" title="Historia kart">
+          <span>🕒</span>
+          <span>Historia</span>
+        </button>
         <button class="icon-btn" id="btnScore" style="display:none;" title="Wyniki">
           <svg viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
           <span>Wyniki</span>
+        </button>
+        <button class="icon-btn" id="btnInGameSettings" style="display:none;" title="Ustawienia partii">
+          <span>⚙️</span>
+          <span>Ustawienia</span>
         </button>
         <button class="icon-btn" id="btnPanel" title="Panel kart">
           <svg viewBox="0 0 24 24"><line x1="4" y1="7" x2="20" y2="7"/><circle cx="9" cy="7" r="2"/><line x1="4" y1="12" x2="20" y2="12"/><circle cx="15" cy="12" r="2"/><line x1="4" y1="17" x2="20" y2="17"/><circle cx="10" cy="17" r="2"/></svg>
           <span>Karty</span>
         </button>
-        <button class="icon-btn" id="btnExit" style="display:none;" title="Wróć do menu gry">
-          <span>✕ Menu gry</span>
+        <button class="icon-btn hold-end-btn" id="btnHoldEnd" style="display:none;" title="Przytrzymaj, aby zakończyć partię">
+          <span class="hold-end-fill"></span>
+          <span class="hold-end-label">🏁 Zakończ (przytrzymaj)</span>
         </button>
       </div>
     </header>
@@ -1291,7 +1462,6 @@
       <p class="page-subtitle">Pytania, wyzwania i losowe karty zdarzeń specjalnych — wybierz zasady i graj.</p>
     </div>
 
-    <!-- EKRAN 1: MENU / USTAWIENIA -->
     <main id="screenLobby" class="screen active">
       <div class="lobby-grid">
         <div class="lobby-col">
@@ -1299,6 +1469,11 @@
             <div class="section-title">
               <span>Kategorie kart</span>
               <span id="totalSelectedCards">0 kart</span>
+            </div>
+            <div class="age-filter-bar" id="ageFilterBar">
+              <button type="button" class="age-filter-btn active" data-age-filter="all">Wszystkie</button>
+              <button type="button" class="age-filter-btn" data-age-filter="no18">Bez 18+</button>
+              <button type="button" class="age-filter-btn" data-age-filter="safe">Tylko bez 16+ i 18+</button>
             </div>
             <div class="decks-grid" id="decksGrid"></div>
           </section>
@@ -1359,12 +1534,34 @@
             <div class="setting-row">
               <div>
                 <div class="setting-label">Karty zdarzeń ⚡</div>
-                <div class="setting-sub" id="eventsSubLabel">Ankiety, zasady, bomba, zadania dla wszystkich</div>
+                <div class="setting-sub" id="eventsSubLabel">Ankiety, zasady, bomba, akcje dla wszystkich</div>
               </div>
               <div class="seg-control" data-setting="eventsMode">
                 <button class="seg-btn" data-val="off">Wył.</button>
                 <button class="seg-btn active" data-val="normal">Czasem</button>
                 <button class="seg-btn" data-val="often">Często</button>
+              </div>
+            </div>
+
+            <div class="setting-row">
+              <div>
+                <div class="setting-label">Wyrównanie szans 🛡️</div>
+                <div class="setting-sub">Łatwiejsze karty dla ostatniego gracza (min. 3 graczy i 2+ kategorie)</div>
+              </div>
+              <div class="seg-control" data-setting="assistLowest">
+                <button class="seg-btn active" data-val="off">Wył.</button>
+                <button class="seg-btn" data-val="on">Wł.</button>
+              </div>
+            </div>
+
+            <div class="setting-row">
+              <div>
+                <div class="setting-label">Ogranicz animacje 🎬</div>
+                <div class="setting-sub">Wyłącza ruch gwiazd, 3D i animacje kart</div>
+              </div>
+              <div class="seg-control" data-setting="reducedMotion">
+                <button class="seg-btn active" data-val="off">Wył.</button>
+                <button class="seg-btn" data-val="on">Wł.</button>
               </div>
             </div>
           </section>
@@ -1374,7 +1571,6 @@
       </div>
     </main>
 
-    <!-- EKRAN 2: ROZGRYWKA -->
     <main id="screenGame" class="screen">
       <div class="game-container">
         <div class="game-status">
@@ -1392,15 +1588,21 @@
           <div class="game-meta-bar">
             <span class="meta-pill" id="sessionTimerPill">⏱ 00:00</span>
             <span class="meta-pill" id="streakPill">🔥 Seria: 0</span>
+            <span class="meta-pill assist-pill" id="assistPill" style="display:none;">🛡️ Łatwiejsza karta</span>
             <span class="meta-pill leader-pill" id="leaderPill" style="display:none;">👑 Lider: —</span>
           </div>
 
-          <div class="deck-progress-track">
-            <div class="deck-progress-fill" id="deckProgressFill"></div>
+          <div class="tempo-box">
+            <div class="tempo-row">
+              <span>Tempo: <strong id="tempoAvgLabel">—</strong></span>
+              <span>Szacowany koniec: <strong id="tempoEtaLabel">—</strong></span>
+            </div>
+            <div class="tempo-track">
+              <div class="tempo-fill" id="deckProgressFill"></div>
+            </div>
           </div>
         </div>
 
-        <!-- AKTYWNE GLOBALNE ZASADY -->
         <div class="active-rules-bar" id="activeRulesBar"></div>
 
         <div id="choicePanel" class="choice-panel" style="display:none;">
@@ -1451,7 +1653,6 @@
                     <span class="pill pill-type-P" id="frontTypePill">Pytanie</span>
                   </div>
                   <div class="card-body">
-                    <!-- BLOKADA TAJNEJ KARTY [tajne] -->
                     <div class="secret-shield" id="secretShield">
                       <div class="secret-shield-icon">🤫</div>
                       <div class="secret-shield-title">Tajna karta</div>
@@ -1461,10 +1662,17 @@
                       <button type="button" class="secret-btn" id="btnRevealSecret">👁️ Pokaż mi treść</button>
                     </div>
 
-                    <!-- TREŚĆ KARTY -->
                     <div class="card-text" id="frontCardText">Treść karty...</div>
+                    <button type="button" class="reroll-target-btn" id="btnRerollTarget" style="display:none;">🔄 Zmień {cel}</button>
                     <div class="event-widget" id="eventWidget"></div>
-                    <button class="timer-btn" id="cardTimerBtn" style="display:none;">⏱️ 30s — Start</button>
+
+                    <div class="timer-wrap" id="timerWrap">
+                      <button type="button" class="timer-btn" id="cardTimerBtn">⏱️ 30s — Start</button>
+                      <div class="timer-bar-track">
+                        <div class="timer-bar-fill" id="timerBarFill"></div>
+                      </div>
+                    </div>
+
                     <button type="button" class="secret-hide-btn" id="btnHideSecret">🙈 Ukryj treść ponownie</button>
                   </div>
                   <div class="card-footer-note">
@@ -1481,17 +1689,134 @@
             <button class="act-btn act-done" id="btnDone">Wykonane +1</button>
           </div>
         </div>
+        <div id="emptyDeckPanel" class="panel-box" style="display:none; text-align:center; padding:26px 20px;">
+          <h2 id="summaryHeading" style="margin-bottom:4px; font-size:1.25rem;">Podsumowanie partii</h2>
+          <p id="summarySub" style="color:var(--text-secondary); font-size:0.84rem;">Świetna robota! Zobaczcie, jak poszła ta rozgrywka.</p>
 
-        <div id="emptyDeckPanel" class="panel-box" style="display:none; text-align:center; padding:32px 20px;">
-          <h2 style="margin-bottom:8px; font-size:1.15rem;">Wszystkie karty rozegrane</h2>
-          <p id="emptySummaryText" style="color:var(--text-secondary); font-size:0.88rem; margin-bottom:20px;">Przetasuj talię ponownie albo wróć do menu, żeby zmienić kategorie.</p>
-          <button class="btn-primary" id="btnReshuffle">Przetasuj talię od nowa</button>
+          <div class="summary-stats">
+            <div class="summary-box">
+              <div class="summary-val" id="sumTime">00:00</div>
+              <div class="summary-lbl">Czas gry</div>
+            </div>
+            <div class="summary-box">
+              <div class="summary-val" id="sumPlayed">0</div>
+              <div class="summary-lbl">Karty</div>
+            </div>
+            <div class="summary-box">
+              <div class="summary-val" id="sumPace">—</div>
+              <div class="summary-lbl">Śr. tempo</div>
+            </div>
+            <div class="summary-box">
+              <div class="summary-val" id="sumStreak">0</div>
+              <div class="summary-lbl">Najl. seria</div>
+            </div>
+          </div>
+
+          <div class="summary-winner" id="summaryWinner"></div>
+          <div class="awards-grid" id="awardsGrid"></div>
+          <div class="summary-ranking" id="summaryRanking"></div>
+
+          <div class="summary-actions">
+            <button class="btn-outline" id="btnSummaryMenu" style="padding:14px;">Wróć do menu</button>
+            <button class="btn-primary" id="btnReshuffle">Zagraj jeszcze raz</button>
+          </div>
         </div>
       </div>
     </main>
   </div>
 
-  <!-- MODAL: WYNIKI -->
+  <div class="drawer-backdrop" id="drawerSettings">
+    <div class="drawer-panel">
+      <div class="modal-head">
+        <div class="modal-title">Ustawienia w trakcie partii</div>
+        <button class="icon-btn" onclick="closeDrawer('drawerSettings')">✕</button>
+      </div>
+      <div class="info-banner">Zmiany działają od razu lub od kolejnej tury — bez przerywania gry.</div>
+
+      <div class="setting-row">
+        <div>
+          <div class="setting-label">Wybór karty</div>
+          <div class="setting-sub">Ręczny wybór czy losowo</div>
+        </div>
+        <div class="seg-control" data-setting="cardMode">
+          <button class="seg-btn active" data-val="choose">Wybór</button>
+          <button class="seg-btn" data-val="random">Losowo</button>
+        </div>
+      </div>
+
+      <div class="setting-row">
+        <div>
+          <div class="setting-label">Kolejność graczy</div>
+          <div class="setting-sub">Po kolei czy losowo</div>
+        </div>
+        <div class="seg-control" data-setting="turnMode">
+          <button class="seg-btn active" data-val="order">Po kolei</button>
+          <button class="seg-btn" data-val="random">Losowo</button>
+        </div>
+      </div>
+
+      <div class="setting-row">
+        <div>
+          <div class="setting-label">Punktacja</div>
+          <div class="setting-sub">Naliczanie punktów i lider</div>
+        </div>
+        <div class="seg-control" data-setting="scoring">
+          <button class="seg-btn active" data-val="on">Wł.</button>
+          <button class="seg-btn" data-val="off">Wył.</button>
+        </div>
+      </div>
+
+      <div class="setting-row">
+        <div>
+          <div class="setting-label">Karty zdarzeń ⚡</div>
+          <div class="setting-sub">Częstotliwość zdarzeń specjalnych</div>
+        </div>
+        <div class="seg-control" data-setting="eventsMode">
+          <button class="seg-btn" data-val="off">Wył.</button>
+          <button class="seg-btn active" data-val="normal">Czasem</button>
+          <button class="seg-btn" data-val="often">Często</button>
+        </div>
+      </div>
+
+      <div class="setting-row">
+        <div>
+          <div class="setting-label">Wyrównanie szans 🛡️</div>
+          <div class="setting-sub">Łatwiejsze kategorie dla ostatniego gracza (3+ graczy, 2+ kategorie)</div>
+        </div>
+        <div class="seg-control" data-setting="assistLowest">
+          <button class="seg-btn active" data-val="off">Wył.</button>
+          <button class="seg-btn" data-val="on">Wł.</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modalEndConfirm">
+    <div class="modal" style="max-width:420px;">
+      <div class="modal-head">
+        <div class="modal-title">Zakończyć partię teraz?</div>
+        <button class="icon-btn" onclick="closeModal('modalEndConfirm')">✕</button>
+      </div>
+      <p style="font-size:0.88rem; color:var(--text-secondary);">
+        Zostanie wyświetlone pełne podsumowanie gry, statystyki i wyróżnienia dla graczy.
+      </p>
+      <div class="btn-row">
+        <button class="btn-outline" onclick="closeModal('modalEndConfirm')">Graj dalej</button>
+        <button class="btn-danger" id="btnConfirmEndNow">Tak, zakończ i pokaż podsumowanie</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modalHistory">
+    <div class="modal">
+      <div class="modal-head">
+        <div class="modal-title">Ostatnie karty w partii</div>
+        <button class="icon-btn" onclick="closeModal('modalHistory')">✕</button>
+      </div>
+      <div id="historyList" style="display:flex; flex-direction:column; gap:8px;"></div>
+    </div>
+  </div>
+
   <div class="modal-backdrop" id="modalScore">
     <div class="modal">
       <div class="modal-head">
@@ -1502,7 +1827,6 @@
     </div>
   </div>
 
-  <!-- MODAL: PANEL ZARZĄDZANIA KARTAMI -->
   <div class="modal-backdrop" id="modalPanel">
     <div class="modal">
       <div class="modal-head">
@@ -1644,7 +1968,14 @@
     const state = {
       players: JSON.parse(localStorage.getItem('karcianka_players') || '[]'),
       selectedDecks: new Set(['chill', 'impreza']),
-      settings: { cardMode: 'choose', turnMode: 'order', scoring: 'on', eventsMode: 'normal' },
+      settings: {
+        cardMode: 'choose',
+        turnMode: 'order',
+        scoring: 'on',
+        eventsMode: 'normal',
+        assistLowest: 'off',
+        reducedMotion: localStorage.getItem('karcianka_reduced_motion') === '1' ? 'on' : 'off'
+      },
       sound: true,
       rawDecks: {},
       parsedDecks: {},
@@ -1653,7 +1984,10 @@
       pool: [],
       eventPool: [],
       initialPoolSize: 0,
+      playedCount: 0,
+      history: [],
       scores: {},
+      playerStats: {},
       pausedPlayers: {},
       activeRules: [],
       lastTurnWasEvent: false,
@@ -1671,7 +2005,28 @@
       sessionInterval: null
     };
 
-    /* === PAKIET DŹWIĘKÓW (WEB AUDIO API) === */
+    function isReducedMotion() {
+      return state.settings.reducedMotion === 'on';
+    }
+
+    function syncAllSettingsUI() {
+      document.documentElement.classList.toggle('reduced-motion', isReducedMotion());
+      document.querySelectorAll('.seg-control').forEach(ctrl => {
+        const key = ctrl.dataset.setting;
+        const val = state.settings[key];
+        ctrl.querySelectorAll('.seg-btn').forEach(btn => {
+          btn.classList.toggle('active', btn.dataset.val === val);
+        });
+      });
+
+      const inGame = document.getElementById('screenGame').classList.contains('active');
+      if (inGame) {
+        document.getElementById('btnScore').style.display =
+          (state.settings.scoring === 'on' && state.players.length > 0) ? 'inline-flex' : 'none';
+        updateMetaBar();
+      }
+    }
+
     let audioCtx = null;
     function getAudio() {
       if (!state.sound) return null;
@@ -1798,7 +2153,6 @@
     function escapeHtml(str) {
       return str.replace(/[&<>"']/g, m => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));
     }
-
     function parseDeckText(text, deckId) {
       const lines = text.split(/\r?\n/);
       const cards = [];
@@ -1846,7 +2200,6 @@
         state.parsedDecks[deck.id] = parseDeckText(state.rawDecks[deck.id], deck.id);
       }));
 
-      // Ładowanie zdarzenia.txt
       const evLocal = !ignoreLocal ? localStorage.getItem('karcianka_deck_zdarzenia') : null;
       if (evLocal !== null) {
         state.rawEvents = evLocal;
@@ -1865,6 +2218,30 @@
 
       renderDecksGrid();
     }
+
+    document.querySelectorAll('#ageFilterBar .age-filter-btn').forEach(btn => {
+      btn.onclick = () => {
+        sfxClick();
+        document.querySelectorAll('#ageFilterBar .age-filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const mode = btn.dataset.ageFilter;
+
+        if (mode === 'all') {
+          DECKS.forEach(d => state.selectedDecks.add(d.id));
+        } else if (mode === 'no18') {
+          DECKS.forEach(d => {
+            if (d.age === '18+') state.selectedDecks.delete(d.id);
+            else state.selectedDecks.add(d.id);
+          });
+        } else if (mode === 'safe') {
+          DECKS.forEach(d => {
+            if (d.age) state.selectedDecks.delete(d.id);
+            else state.selectedDecks.add(d.id);
+          });
+        }
+        renderDecksGrid();
+      };
+    });
 
     function renderPlayers() {
       const chips = document.getElementById('playerChips');
@@ -1952,7 +2329,7 @@
       r.setProperty('--accent', themeObj.color);
       r.setProperty('--accent-glow', themeObj.glow);
       r.setProperty('--accent-soft', themeObj.soft);
-      if (vignetteClass) vig.classList.add(vignetteClass);
+      if (vignetteClass && !isReducedMotion()) vig.classList.add(vignetteClass);
     }
 
     function formatElapsed(ms) {
@@ -1963,13 +2340,46 @@
       return hrs > 0 ? `${hrs}:${mins}:${secs}` : `${mins}:${secs}`;
     }
 
+    function updateTempoBar() {
+      const avgEl = document.getElementById('tempoAvgLabel');
+      const etaEl = document.getElementById('tempoEtaLabel');
+      const elapsedSec = state.sessionStart ? Math.max(1, Math.floor((Date.now() - state.sessionStart) / 1000)) : 0;
+
+      if (state.playedCount === 0) {
+        avgEl.textContent = 'rozgrzewka...';
+        etaEl.textContent = `${state.pool.length} kart`;
+        return;
+      }
+
+      const secPerCard = Math.max(1, Math.round(elapsedSec / state.playedCount));
+      avgEl.textContent = `${secPerCard}s / kartę`;
+
+      const estSecLeft = secPerCard * state.pool.length;
+      if (state.pool.length === 0) {
+        etaEl.textContent = '0 min';
+      } else if (estSecLeft < 60) {
+        etaEl.textContent = `< 1 min`;
+      } else {
+        const mins = Math.round(estSecLeft / 60);
+        if (mins >= 60) {
+          const h = Math.floor(mins / 60);
+          const m = mins % 60;
+          etaEl.textContent = `~${h}h ${m}m`;
+        } else {
+          etaEl.textContent = `~${mins} min`;
+        }
+      }
+    }
+
     function startSessionClock() {
       stopSessionClock();
       state.sessionStart = Date.now();
       const pill = document.getElementById('sessionTimerPill');
       pill.textContent = '⏱ 00:00';
+      updateTempoBar();
       state.sessionInterval = setInterval(() => {
         pill.textContent = '⏱ ' + formatElapsed(Date.now() - state.sessionStart);
+        updateTempoBar();
       }, 1000);
     }
 
@@ -1996,7 +2406,18 @@
       `).join('');
     }
 
-    function updateMetaBar() {
+    function isLowestPlayerAssisted(playerName) {
+      if (state.settings.assistLowest !== 'on') return false;
+      if (state.settings.scoring !== 'on') return false;
+      if (state.players.length < 3 || state.selectedDecks.size < 2) return false;
+      const vals = state.players.map(p => state.scores[p] || 0);
+      const minScore = Math.min(...vals);
+      const maxScore = Math.max(...vals);
+      if (minScore === maxScore) return false;
+      return (state.scores[playerName] || 0) === minScore;
+    }
+
+    function updateMetaBar(popStreak = false) {
       const played = Math.max(0, state.initialPoolSize - state.pool.length);
       const pct = state.initialPoolSize > 0 ? Math.min(100, (played / state.initialPoolSize) * 100) : 0;
       document.getElementById('deckProgressFill').style.width = pct + '%';
@@ -2004,6 +2425,13 @@
       const streakPill = document.getElementById('streakPill');
       streakPill.textContent = `🔥 Seria: ${state.streak}`;
       streakPill.classList.toggle('streak-hot', state.streak >= 3);
+      if (popStreak && !isReducedMotion()) {
+        streakPill.classList.add('streak-pop');
+        setTimeout(() => streakPill.classList.remove('streak-pop'), 220);
+      }
+
+      const assistPill = document.getElementById('assistPill');
+      assistPill.style.display = isLowestPlayerAssisted(getActivePlayer()) ? 'inline-flex' : 'none';
 
       const leaderPill = document.getElementById('leaderPill');
       if (state.settings.scoring === 'on' && state.players.length > 0) {
@@ -2014,6 +2442,128 @@
         leaderPill.textContent = topScore > 0 ? `👑 ${topName} (${topScore} pkt)` : '👑 Lider: brak';
       } else {
         leaderPill.style.display = 'none';
+      }
+
+      updateTempoBar();
+    }
+
+    function ensurePlayerStat(name) {
+      if (!state.playerStats[name]) {
+        state.playerStats[name] = { doneW: 0, doneP: 0, eventsDone: 0, skipped: 0, courageScore: 0, hardDone: 0, totalDone: 0 };
+      }
+      return state.playerStats[name];
+    }
+
+    function showSummaryScreen(endedEarly = false) {
+      stopCardTimers();
+      stopSessionClock();
+      document.getElementById('choicePanel').style.display = 'none';
+      document.getElementById('cardStage').style.display = 'none';
+      document.getElementById('emptyDeckPanel').style.display = 'block';
+      document.getElementById('btnHoldEnd').style.display = 'none';
+      setTheme(null);
+
+      document.getElementById('summaryHeading').textContent = endedEarly ? 'Partia zakończona!' : 'Koniec talii — podsumowanie!';
+      document.getElementById('summarySub').textContent = endedEarly
+        ? `Zakończono wcześniej — w talii zostało jeszcze ${state.pool.length} kart.`
+        : 'Wszystkie karty z wybranej puli zostały rozegrane!';
+
+      const elapsedMs = state.sessionStart ? (Date.now() - state.sessionStart) : 0;
+      const elapsedSec = Math.max(1, Math.floor(elapsedMs / 1000));
+      document.getElementById('sumTime').textContent = formatElapsed(elapsedMs);
+      document.getElementById('sumPlayed').textContent = String(state.playedCount);
+      document.getElementById('sumPace').textContent = state.playedCount > 0 ? `${Math.max(1, Math.round(elapsedSec / state.playedCount))}s` : '—';
+      document.getElementById('sumStreak').textContent = String(state.bestStreak);
+
+      const winnerEl = document.getElementById('summaryWinner');
+      const rankingEl = document.getElementById('summaryRanking');
+      const awardsEl = document.getElementById('awardsGrid');
+      rankingEl.innerHTML = '';
+      awardsEl.innerHTML = '';
+
+      if (state.players.length > 0) {
+        const sorted = [...state.players].sort((a, b) => (state.scores[b] || 0) - (state.scores[a] || 0));
+        const bestPts = state.scores[sorted[0]] || 0;
+
+        if (state.settings.scoring === 'on') {
+          const winners = sorted.filter(p => (state.scores[p] || 0) === bestPts);
+          winnerEl.style.display = 'block';
+          winnerEl.textContent = bestPts > 0
+            ? `👑 Zwycięzca partii: ${winners.join(', ')} (${bestPts} pkt)`
+            : '👑 Remis — nikt nie zdobył jeszcze punktów.';
+
+          sorted.forEach((p, idx) => {
+            const st = ensurePlayerStat(p);
+            const row = document.createElement('div');
+            row.className = 'score-row';
+            const medal = idx === 0 && bestPts > 0 ? '🥇' : (idx === 1 ? '🥈' : (idx === 2 ? '🥉' : `${idx + 1}.`));
+            row.innerHTML = `
+              <span>${medal} <b>${escapeHtml(p)}</b> <small style="color:var(--text-muted);">(${st.totalDone} zalicz. / ${st.skipped} odrzuc.)</small></span>
+              <span class="score-pts">${state.scores[p] || 0} pkt</span>
+            `;
+            rankingEl.appendChild(row);
+          });
+        } else {
+          winnerEl.style.display = 'none';
+        }
+
+        const awards = [];
+        const statsEntries = state.players.map(p => ({ name: p, ...ensurePlayerStat(p) }));
+
+        const bravest = [...statsEntries].sort((a, b) => b.courageScore - a.courageScore)[0];
+        if (bravest && bravest.courageScore > 0) {
+          awards.push({
+            icon: '🦁',
+            title: 'Najbardziej odważny',
+            player: bravest.name,
+            reason: bravest.hardDone > 0
+              ? `Zaliczył ${bravest.hardDone} trudnych kart (16+/18+) i zdobył najwyższy wskaźnik odwagi.`
+              : `Najchętniej podejmował się trudniejszych wyzwań i pytań (${bravest.totalDone} zaliczonych).`
+          });
+        }
+
+        const champW = [...statsEntries].sort((a, b) => b.doneW - a.doneW)[0];
+        if (champW && champW.doneW > 0) {
+          awards.push({
+            icon: '⚡',
+            title: 'Mistrz Wyzwań',
+            player: champW.name,
+            reason: `Wykonał najwięcej wyzwań w tej partii (${champW.doneW}).`
+          });
+        }
+
+        const champP = [...statsEntries].sort((a, b) => b.doneP - a.doneP)[0];
+        if (champP && champP.doneP > 0) {
+          awards.push({
+            icon: '💬',
+            title: 'Szczery do bólu',
+            player: champP.name,
+            reason: `Odpowiedział na najwięcej pytań (${champP.doneP}).`
+          });
+        }
+
+        const cautious = [...statsEntries].sort((a, b) => b.skipped - a.skipped)[0];
+        if (cautious && cautious.skipped > 0) {
+          awards.push({
+            icon: '🛡️',
+            title: 'Najbardziej ostrożny',
+            player: cautious.name,
+            reason: `Odrzucił najwięcej kart w trakcie gry (${cautious.skipped}).`
+          });
+        }
+
+        awards.forEach(a => {
+          const card = document.createElement('div');
+          card.className = 'award-card';
+          card.innerHTML = `
+            <div class="award-top"><span>${a.icon}</span><span>${escapeHtml(a.title)}</span></div>
+            <div class="award-player">${escapeHtml(a.player)}</div>
+            <div class="award-reason">${escapeHtml(a.reason)}</div>
+          `;
+          awardsEl.appendChild(card);
+        });
+      } else {
+        winnerEl.style.display = 'none';
       }
     }
 
@@ -2031,10 +2581,16 @@
       sfxStartGame();
       buildPool();
       state.scores = {};
+      state.playerStats = {};
       state.pausedPlayers = {};
       state.activeRules = [];
+      state.history = [];
+      state.playedCount = 0;
       state.lastTurnWasEvent = false;
-      state.players.forEach(p => state.scores[p] = 0);
+      state.players.forEach(p => {
+        state.scores[p] = 0;
+        ensurePlayerStat(p);
+      });
       state.currentPlayerIndex = 0;
       state.round = 1;
       state.streak = 0;
@@ -2042,7 +2598,9 @@
 
       document.getElementById('screenLobby').classList.remove('active');
       document.getElementById('screenGame').classList.add('active');
-      document.getElementById('btnExit').style.display = 'inline-flex';
+      document.getElementById('btnHoldEnd').style.display = 'inline-flex';
+      document.getElementById('btnInGameSettings').style.display = 'inline-flex';
+      document.getElementById('btnHistory').style.display = 'inline-flex';
       document.getElementById('btnScore').style.display = (state.settings.scoring === 'on' && state.players.length > 0) ? 'inline-flex' : 'none';
 
       renderActiveRules();
@@ -2050,13 +2608,29 @@
       nextTurn(true);
     }
 
+    function exitToMenu() {
+      stopCardTimers();
+      stopSessionClock();
+      setTheme(null);
+      document.getElementById('screenGame').classList.remove('active');
+      document.getElementById('screenLobby').classList.add('active');
+      document.getElementById('btnHoldEnd').style.display = 'none';
+      document.getElementById('btnInGameSettings').style.display = 'none';
+      document.getElementById('btnHistory').style.display = 'none';
+      document.getElementById('btnScore').style.display = 'none';
+    }
+
     function getActivePlayer() {
       if (state.players.length === 0) return 'Gracz';
       return state.players[state.currentPlayerIndex];
     }
 
-    function getRandomTarget(activeName) {
-      const others = state.players.filter(p => p !== activeName);
+    function getRandomTarget(activeName, excludeName = null) {
+      let others = state.players.filter(p => p !== activeName);
+      if (others.length > 1 && excludeName) {
+        const filtered = others.filter(p => p !== excludeName);
+        if (filtered.length > 0) others = filtered;
+      }
       if (others.length === 0) return 'osoba po Twojej lewej';
       return others[Math.floor(Math.random() * others.length)];
     }
@@ -2085,8 +2659,8 @@
       state.secretRevealed = false;
 
       if (!isFirst) {
-        // Odliczanie globalnych zasad
-        state.activeRules.forEach(r => r.left--);
+        state.activeRules.forEach(r => 
+r.left--);
         const expired = state.activeRules.filter(r => r.left <= 0);
         state.activeRules = state.activeRules.filter(r => r.left > 0);
         if (expired.length > 0) showToast('📜 Jedna z globalnych zasad właśnie wygasła!');
@@ -2095,7 +2669,6 @@
         advancePlayerIndex();
         state.round++;
 
-        // Obsługa pauzowanych graczy (z zabezpieczeniem przed zapętleniem)
         if (state.players.length > 1) {
           let guard = 0;
           while (guard < state.players.length) {
@@ -2119,19 +2692,12 @@
       updateMetaBar();
 
       if (state.pool.length === 0) {
-        document.getElementById('choicePanel').style.display = 'none';
-        document.getElementById('cardStage').style.display = 'none';
-        document.getElementById('emptyDeckPanel').style.display = 'block';
-        const elapsed = state.sessionStart ? formatElapsed(Date.now() - state.sessionStart) : '00:00';
-        document.getElementById('emptySummaryText').textContent =
-          `Czas partii: ${elapsed} • Najlepsza seria: ${state.bestStreak}. Przetasuj talię albo wróć do menu.`;
-        setTheme(null);
+        showSummaryScreen(false);
         return;
       }
 
       document.getElementById('emptyDeckPanel').style.display = 'none';
 
-      // Losowanie Karty Zdarzenia Specjalnego
       const evMode = state.settings.eventsMode;
       const chance = evMode === 'often' ? 0.42 : (evMode === 'normal' ? 0.24 : 0);
       if (!isFirst && chance > 0 && !state.lastTurnWasEvent && state.parsedEvents.length > 0 && Math.random() < chance) {
@@ -2163,11 +2729,24 @@
       }
     }
 
+    function renderFormattedCardText(card, player, target) {
+      const formatted = escapeHtml(card.text)
+        .replace(/\{gracz\}/gi, `<span class="hl-player">${escapeHtml(player)}</span>`)
+        .replace(/\{cel\}/gi, `<span class="hl-target">${escapeHtml(target)}</span>`);
+      document.getElementById('frontCardText').innerHTML = formatted;
+
+      const rerollBtn = document.getElementById('btnRerollTarget');
+      const hasCel = /\{cel\}/i.test(card.text);
+      const canReroll = hasCel && state.players.filter(p => p !== player).length > 1;
+      rerollBtn.style.display = canReroll ? 'inline-block' : 'none';
+    }
+
     function applySecretState(card, player) {
       const shield = document.getElementById('secretShield');
       const textEl = document.getElementById('frontCardText');
+      const rerollBtn = document.getElementById('btnRerollTarget');
       const evWidget = document.getElementById('eventWidget');
-      const timerBtn = document.getElementById('cardTimerBtn');
+      const timerWrap = document.getElementById('timerWrap');
       const hideBtn = document.getElementById('btnHideSecret');
 
       if (card.secret && !state.secretRevealed) {
@@ -2175,14 +2754,16 @@
           `Nie pokazuj ekranu innym i nie czytaj na głos! Tylko ${player} patrzy na treść.`;
         shield.style.display = 'flex';
         textEl.style.display = 'none';
+        rerollBtn.style.display = 'none';
         evWidget.style.display = 'none';
-        timerBtn.style.display = 'none';
+        timerWrap.style.display = 'none';
         hideBtn.style.display = 'none';
       } else {
         shield.style.display = 'none';
         textEl.style.display = 'block';
+        renderFormattedCardText(card, player, state.currentTarget);
         if (card.isEvent && evWidget.children.length > 0) evWidget.style.display = 'flex';
-        if (card.timer > 0 && card.eventType !== 'BOMB') timerBtn.style.display = 'inline-flex';
+        if (card.timer > 0 && card.eventType !== 'BOMB') timerWrap.style.display = 'flex';
         hideBtn.style.display = card.secret ? 'inline-block' : 'none';
       }
     }
@@ -2204,8 +2785,10 @@
 
       const scene = document.getElementById('cardScene');
       scene.className = 'card-scene';
-      void scene.offsetWidth;
-      scene.classList.add(meta.enterClass);
+      if (!isReducedMotion()) {
+        void scene.offsetWidth;
+        scene.classList.add(meta.enterClass);
+      }
 
       document.getElementById('cardInner').classList.remove('flipped');
       document.getElementById('actionBar').classList.remove('visible');
@@ -2224,59 +2807,13 @@
         backAge.className = `deck-age ${meta.badgeClass} back-age-tag`;
         backAge.textContent = meta.badgeText;
         backAge.style.display = 'inline-block';
-        frontAge.className = `deck-age ${meta.badgeClass}`;
-        frontAge.textContent = meta.badgeText;
-        frontAge.style.display = 'inline-block';
-      } else {
-        backAge.style.display = 'none';
-        frontAge.style.display = 'none';
-      }
-
-      document.getElementById('frontDeckPill').textContent = meta.icon + ' ' + meta.frontDeckLabel;
-      const typePill = document.getElementById('frontTypePill');
-      typePill.textContent = meta.typeLabel;
-      typePill.className = 'pill pill-type-' + card.type;
-      document.getElementById('frontFooterLeft').textContent = meta.footerLeft;
-      document.getElementById('frontRoundTag').textContent = '#' + state.round;
-
-      const formatted = escapeHtml(card.text)
-        .replace(/\{gracz\}/gi, `<span class="hl-player">${escapeHtml(player)}</span>`)
-        .replace(/\{cel\}/gi, `<span class="hl-target">${escapeHtml(target)}</span>`);
-      document.getElementById('frontCardText').innerHTML = formatted;
-
-      // Widżet zdarzeń specjalnych
-      const evWidget = document.getElementById('eventWidget');
-      if (card.isEvent && window.KarciankaEvents) {
-        window.KarciankaEvents.renderEventWidget(card, evWidget, {
-          players: state.players,
-          activePlayer: player,
-          targetPlayer: target,
-          scores: state.scores,
-          scoringOn: state.settings.scoring === 'on',
-          playNote,
-          showToast,
-          escapeHtml,
-          registerTimer: (id) => state.timerIntervals.push(id),
-          onScoresChanged: updateMetaBar
-        });
-      } else {
-        evWidget.innerHTML = '';
-        evWidget.style.display = 'none';
-      }
-
-      // Stoper (dla zwykłych kart oraz zdarzeń innych niż BOMB)
-      const timerBtn = document.getElementById('cardTimerBtn');
-      timerBtn.className = 'timer-btn';
-      if (card.timer > 0 && card.eventType !== 'BOMB') {
-        timerBtn.style.display = 'inline-flex';
-        timerBtn.textContent = `⏱️ ${card.timer}s — Start`;
+        frontAge.className = `deck-age ${meta.badgeClass}`; frontAge.textContent = meta.badgeText; frontAge.style.display = 'inline-block'; } else { backAge.style.display = 'none'; frontAge.style.display = 'none'; }  document.getElementById('frontDeckPill').textContent = meta.icon + ' ' + meta.frontDeckLabel; const typePill = document.getElementById('frontTypePill'); typePill.textContent = meta.typeLabel; typePill.className = 'pill pill-type-' + card.type; document.getElementById('frontFooterLeft').textContent = meta.footerLeft; document.getElementById('frontRoundTag').textContent = '#' + state.round;  renderFormattedCardText(card, player, target);  const evWidget = document.getElementById('eventWidget'); if (card.isEvent && window.KarciankaEvents) { window.KarciankaEvents.renderEventWidget(card, evWidget, { players: state.players, activePlayer: player, targetPlayer: target, scores: state.scores, scoringOn: state.settings.scoring === 'on', playNote, showToast, escapeHtml, registerTimer: (id) => state.timerIntervals.push(id), onScoresChanged: () => updateMetaBar() }); } else { evWidget.innerHTML = ''; evWidget.style.display = 'none'; }  const timerWrap = document.getElementById('timerWrap'); const timerBtn = document.getElementById('cardTimerBtn'); const timerBar = document.getElementById('timerBarFill'); timerBtn.className = 'timer-btn'; timerBar.style.width = '100\%'; timerBar.style.background = 'var(--accent)';  if (card.timer > 0 && card.eventType !== 'BOMB') { timerWrap.style.display = 'flex'; timerBtn.textContent = `⏱️ ${card.timer}s — Start`;
         timerBtn.dataset.sec = card.timer;
         timerBtn.dataset.running = '0';
       } else {
-        timerBtn.style.display = 'none';
+        timerWrap.style.display = 'none';
       }
 
-      // Przyciski akcji pod kartą
       const actionBar = document.getElementById('actionBar');
       const btnSkip = document.getElementById('btnSkip');
       const btnDone = document.getElementById('btnDone');
@@ -2319,9 +2856,37 @@
       applySecretState(card, player);
     }
 
+    document.getElementById('btnRerollTarget').addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (!state.currentCard) return;
+      const player = getActivePlayer();
+      state.currentTarget = getRandomTarget(player, state.currentTarget);
+      sfxClick();
+      renderFormattedCardText(state.currentCard, player, state.currentTarget);
+    });
+
     function drawCard(wantedType) {
-      let idx = wantedType === 'ANY' ? 0 : state.pool.findIndex(c => c.type === wantedType);
+      let idx = -1;
+      const activePlayer = getActivePlayer();
+
+      if (isLowestPlayerAssisted(activePlayer)) {
+        let bestLevel = Infinity;
+        state.pool.forEach((c, i) => {
+          if (wantedType !== 'ANY' && c.type !== wantedType) return;
+          const deck = DECKS.find(d => d.id === c.deckId);
+          const lvl = deck ? deck.level : 99;
+          if (lvl < bestLevel) {
+            bestLevel = lvl;
+            idx = i;
+          }
+        });
+      }
+
+      if (idx === -1) {
+        idx = wantedType === 'ANY' ? 0 : state.pool.findIndex(c => c.type === wantedType);
+      }
       if (idx === -1) return;
+
       const card = state.pool.splice(idx, 1)[0];
       const deck = DECKS.find(d => d.id === card.deckId) || DECKS[0];
 
@@ -2334,30 +2899,49 @@
         badgeClass: deck.age === '18+' ? 'deck-age-18' : 'deck-age-16',
         enterClass: 'enter-' + deck.id,
         vignette: deck.id === 'hardcore' ? 'fx-hardcore' : (deck.id === 'dorosli' ? 'fx-dorosli' : ''),
-        footerLeft: `Karcianka • Poziom ${deck.level}`
+        footerLeft: `Karcianka • Poziom ${deck.level}` }); }  function drawEventCard() { const card = state.eventPool.shift(); const evMeta = window.KarciankaEvents.EVENT_TYPES[card.eventType]; prepareCardView(card, evMeta, { icon: evMeta.icon, backTitle: 'Karta Zdarzenia', frontDeckLabel: evMeta.name, typeLabel: evMeta.badge, badgeText: 'SPECJALNA', badgeClass: 'deck-age-ev', enterClass: 'enter-event', vignette: 'fx-event', footerLeft: `Zdarzenie • ${evMeta.name}`
       });
     }
 
-    function drawEventCard() {
-      const card = state.eventPool.shift();
-      const evMeta = window.KarciankaEvents.EVENT_TYPES[card.eventType];
-      prepareCardView(card, evMeta, {
-        icon: evMeta.icon,
-        backTitle: 'Karta Zdarzenia',
-        frontDeckLabel: evMeta.name,
-        typeLabel: evMeta.badge,
-        badgeText: 'SPECJALNA',
-        badgeClass: 'deck-age-ev',
-        enterClass: 'enter-event',
-        vignette: 'fx-event',
-        footerLeft: `Zdarzenie • ${evMeta.name}`
-      });
-    }
+    (function initHoldToEnd() {
+      const btn = document.getElementById('btnHoldEnd');
+      let holdTimer = null;
 
-    /* 3D tilt przy ruchu myszką */
+      function startHold(e) {
+        if (e.type === 'mousedown' && e.button !== 0) return;
+        btn.classList.add('holding');
+        clearTimeout(holdTimer);
+        holdTimer = setTimeout(() => {
+          btn.classList.remove('holding');
+          sfxClick();
+          openModal('modalEndConfirm');
+        }, 1200);
+      }
+
+      function cancelHold() {
+        btn.classList.remove('holding');
+        clearTimeout(holdTimer);
+        holdTimer = null;
+      }
+
+      btn.addEventListener('mousedown', startHold);
+      btn.addEventListener('mouseup', cancelHold);
+      btn.addEventListener('mouseleave', cancelHold);
+      btn.addEventListener('touchstart', (e) => { e.preventDefault(); startHold(e); }, { passive: false });
+      btn.addEventListener('touchend', cancelHold);
+      btn.addEventListener('touchcancel', cancelHold);
+    })();
+
+    document.getElementById('btnConfirmEndNow').onclick = () => {
+      closeModal('modalEndConfirm');
+      sfxStartGame();
+      showSummaryScreen(true);
+    };
+
     const cardSceneEl = document.getElementById('cardScene');
     const cardTiltEl = document.getElementById('cardTiltWrap');
     cardSceneEl.addEventListener('mousemove', (e) => {
+      if (isReducedMotion()) return;
       const rect = cardSceneEl.getBoundingClientRect();
       const x = (e.clientX - rect.left) / rect.width - 0.5;
       const y = (e.clientY - rect.top) / rect.height - 0.5;
@@ -2378,18 +2962,18 @@
         sfxRevealByDeck(card ? card.deckId : 'chill');
       }
 
-      if (navigator.vibrate) {
+      if (!isReducedMotion() && navigator.vibrate) {
         if (card && (card.deckId === 'dorosli' || card.isEvent)) navigator.vibrate([40, 35, 65]);
         else if (card && card.deckId === 'hardcore') navigator.vibrate([35, 25, 45]);
         else navigator.vibrate(20);
       }
 
       document.getElementById('cardInner').classList.add('flipped');
-      if (card && card.deckId === 'hardcore') cardSceneEl.classList.add('reveal-hardcore');
-      if (card && card.deckId === 'dorosli') cardSceneEl.classList.add('reveal-dorosli');
+      if (!isReducedMotion() && card && card.deckId === 'hardcore') cardSceneEl.classList.add('reveal-hardcore');
+      if (!isReducedMotion() && card && card.deckId === 'dorosli') cardSceneEl.classList.add('reveal-dorosli');
 
       if (!card || !card.secret) {
-        setTimeout(() => document.getElementById('actionBar').classList.add('visible'), 260);
+        setTimeout(() => document.getElementById('actionBar').classList.add('visible'), isReducedMotion() ? 40 : 260);
       }
     });
 
@@ -2411,104 +2995,120 @@
     document.getElementById('cardTimerBtn').addEventListener('click', (e) => {
       e.stopPropagation();
       const btn = e.currentTarget;
+      const barFill = document.getElementById('timerBarFill');
       if (btn.dataset.running === '1') return;
-      let left = parseInt(btn.dataset.sec, 10);
+      const total = parseInt(btn.dataset.sec, 10);
+      let left = total;
       btn.dataset.running = '1';
       btn.classList.add('running');
-      btn.textContent = `⏱️ ${left}s`;
-      sfxClick();
-
-      const iv = setInterval(() => {
-        left--;
-        if (left > 0) {
-          btn.textContent = `⏱️ ${left}s`;
-          if (left <= 3) playNote(640, 0, 0.06, 'sine', 0.055);
+      btn.textContent = `⏱️ ${left}s`; sfxClick();  const iv = setInterval(() => { left--; const pct = Math.max(0, (left / total) * 100); barFill.style.width = pct + '\%';  if (left > 0) { btn.textContent = `⏱️ ${left}s`;
+          if (left <= 5) {
+            btn.classList.add('urgent');
+            barFill.style.background = '#fb923c';
+            playNote(680, 0, 0.06, 'sine', 0.055);
+          }
         } else {
           clearInterval(iv);
-          btn.classList.remove('running');
+          btn.classList.remove('running', 'urgent');
           btn.classList.add('done');
+          barFill.style.width = '0%';
+          barFill.style.background = '#ef4444';
           btn.textContent = 'Koniec czasu';
           sfxAlarm();
-          if (navigator.vibrate) navigator.vibrate([120, 60, 120]);
+          if (!isReducedMotion() && navigator.vibrate) navigator.vibrate([120, 60, 120]);
         }
       }, 1000);
       state.timerIntervals.push(iv);
     });
 
+    function recordHistory(card, player, statusLabel) {
+      if (!card) return;
+      const plainText = card.text
+        .replace(/\{gracz\}/gi, player)
+        .replace(/\{cel\}/gi, state.currentTarget || 'ktoś inny');
+      state.history.unshift({
+        round: state.round,
+        player,
+        text: plainText,
+        status: statusLabel
+      });
+      if (state.history.length > 8) state.history.pop();
+    }
+
     document.getElementById('btnDone').onclick = () => {
       const card = state.currentCard;
       const p = getActivePlayer();
       const scoringActive = state.settings.scoring === 'on' && state.players.length > 0;
+      const pStat = state.players.length > 0 ? ensurePlayerStat(p) : null;
       let burstColor = '#f3f4f6';
 
+      state.playedCount++;
       state.streak++;
       if (state.streak > state.bestStreak) state.bestStreak = state.streak;
 
       if (card && card.isEvent) {
         const evMeta = window.KarciankaEvents.EVENT_TYPES[card.eventType];
         burstColor = evMeta ? evMeta.color : '#fbbf24';
+        if (pStat) {
+          pStat.eventsDone++;
+          pStat.totalDone++;
+          pStat.courageScore += (card.eventType === 'DOUBLE' || card.eventType === 'LOCK') ? 5 : 3;
+        }
 
         if (card.eventType === 'RULE') {
           state.activeRules.push({ text: card.text, left: card.rounds });
           renderActiveRules();
-          showToast(`📜 Globalna zasada aktywna przez ${card.rounds} rundy!`);
-        } else if (card.eventType === 'PAUSE' && state.players.length > 1) {
-          state.pausedPlayers[p] = (state.pausedPlayers[p] || 0) + card.rounds;
-          showToast(`⏸️ ${p} pauzuje przez ${card.rounds} tury!`);
-        } else if (card.eventType === 'DOUBLE' && scoringActive) {
-          state.scores[p] = (state.scores[p] || 0) + 2;
-        } else if (card.eventType === 'LOCK' && scoringActive) {
-          state.scores[p] = (state.scores[p] || 0) + 1;
-        }
-        sfxOutcome('E', true);
-      } else {
-        const deck = card ? DECKS.find(d => d.id === card.deckId) : null;
-        burstColor = deck ? deck.color : '#f3f4f6';
-        if (scoringActive) state.scores[p] = (state.scores[p] || 0) + 1;
-        sfxOutcome(card ? card.type : 'P', true);
+          showToast(`📜 Globalna zasada aktywna przez ${card.rounds} rundy!`); } else if (card.eventType === 'PAUSE' && state.players.length > 1) { state.pausedPlayers[p] = (state.pausedPlayers[p] \vert{}\vert{} 0) + card.rounds; showToast(`⏸️ ${p} pauzuje przez ${card.rounds} tury!`); } else if (card.eventType === 'DOUBLE' && scoringActive) { state.scores[p] = (state.scores[p] \vert{}\vert{} 0) + 2; } else if (card.eventType === 'LOCK' && scoringActive) { state.scores[p] = (state.scores[p] \vert{}\vert{} 0) + 1; } recordHistory(card, p, 'Wykonane'); sfxOutcome('E', true); } else { const deck = card ? DECKS.find(d => d.id === card.deckId) : null; burstColor = deck ? deck.color : '#f3f4f6'; if (scoringActive) state.scores[p] = (state.scores[p] \vert{}\vert{} 0) + 1; if (pStat && card) { pStat.totalDone++; if (card.type === 'W') pStat.doneW++; else pStat.doneP++; const lvl = deck ? deck.level : 1; pStat.courageScore += lvl + (card.type === 'W' ? 1 : 0); if (lvl >= 5) pStat.hardDone++; } recordHistory(card, p, 'Wykonane'); sfxOutcome(card ? card.type : 'P', true); }  updateMetaBar(true); if (!isReducedMotion() && window.spawnCardBurst) { window.spawnCardBurst(burstColor, card && (card.type === 'W' \vert{}\vert{} card.isEvent) ? 32 : 18); } nextTurn(); };  document.getElementById('btnSkip').onclick = () => { const card = state.currentCard; const p = getActivePlayer(); state.playedCount++; state.streak = 0;  if (state.players.length > 0) { ensurePlayerStat(p).skipped++; }  if (card && card.isEvent && card.eventType === 'DOUBLE' && state.settings.scoring === 'on' && state.players.length > 0) { state.scores[p] = Math.max(0, (state.scores[p] \vert{}\vert{} 0) - 1); showToast(`${p} traci 1 punkt za odrzucenie podwójnej stawki!`);
       }
-
-      if (window.spawnCardBurst) {
-        window.spawnCardBurst(burstColor, card && (card.type === 'W' || card.isEvent) ? 32 : 18);
-      }
-      nextTurn();
-    };
-
-    document.getElementById('btnSkip').onclick = () => {
-      const card = state.currentCard;
-      const p = getActivePlayer();
-      state.streak = 0;
-
-      if (card && card.isEvent && card.eventType === 'DOUBLE' && state.settings.scoring === 'on' && state.players.length > 0) {
-        state.scores[p] = Math.max(0, (state.scores[p] || 0) - 1);
-        showToast(`${p} traci 1 punkt za odrzucenie podwójnej stawki!`);
-      }
+      recordHistory(card, p, 'Odrzucone');
+      updateMetaBar();
       sfxOutcome(card ? card.type : 'P', false);
       nextTurn();
     };
 
-    document.getElementById('btnPickP').onclick = () => { sfxClick(); drawCard('P'); };
+    document.getElementById('btnPickP').onclick = () => { sfxClick(); drawCard
+('P'); };
     document.getElementById('btnPickW').onclick = () => { sfxClick(); drawCard('W'); };
     document.getElementById('btnPickAny').onclick = () => { sfxClick(); drawCard('ANY'); };
 
     document.getElementById('btnReshuffle').onclick = () => {
-      sfxStartGame();
-      buildPool();
-      nextTurn(true);
+      startGame();
     };
 
-    document.getElementById('btnExit').onclick = () => {
-      stopCardTimers();
-      stopSessionClock();
-      setTheme(null);
-      document.getElementById('screenGame').classList.remove('active');
-      document.getElementById('screenLobby').classList.add('active');
-      document.getElementById('btnExit').style.display = 'none';
-      document.getElementById('btnScore').style.display = 'none';
-    };
+    document.getElementById('btnSummaryMenu').onclick = exitToMenu;
 
     function openModal(id) { document.getElementById(id).classList.add('open'); }
     function closeModal(id) { document.getElementById(id).classList.remove('open'); }
+    function openDrawer(id) { document.getElementById(id).classList.add('open'); }
+    function closeDrawer(id) { document.getElementById(id).classList.remove('open'); }
+
+    document.getElementById('btnInGameSettings').onclick = () => {
+      sfxClick();
+      syncAllSettingsUI();
+      openDrawer('drawerSettings');
+    };
+
+    document.getElementById('btnHistory').onclick = () => {
+      const list = document.getElementById('historyList');
+      list.innerHTML = '';
+      if (state.history.length === 0) {
+        list.innerHTML = '<div style="font-size:0.84rem;color:var(--text-muted);">Brak rozegranych kart w tej partii.</div>';
+      } else {
+        state.history.forEach(item => {
+          const div = document.createElement('div');
+          div.className = 'history-item';
+          div.innerHTML = `
+            <div class="history-top">
+              <span>Runda #${item.round} • <b>${escapeHtml(item.player)}</b></span>
+              <span>${escapeHtml(item.status)}</span>
+            </div>
+            <div class="history-text">${escapeHtml(item.text)}</div>
+          `;
+          list.appendChild(div);
+        });
+      }
+      openModal('modalHistory');
+    };
 
     document.getElementById('btnScore').onclick = () => {
       const list = document.getElementById('scoreList');
@@ -2525,7 +3125,6 @@
       openModal('modalScore');
     };
 
-    /* === PANEL KART (.txt) Z OBSŁUGĄ ZDARZEŃ I [tajne] === */
     function updatePanelEditorUI() {
       const isEv = state.activePanelDeck === 'zdarzenia';
       const qaType = document.getElementById('qaType');
@@ -2550,7 +3149,7 @@
           <option value="P">P | Pytanie</option>
           <option value="W">W | Wyzwanie</option>
         `;
-        banner.innerHTML = `Jedna linijka = jedna karta. Zacznij od <b>P |</b> (Pytanie) lub <b>W |</b> (Wyzwanie).<br>Znaczniki: <b>{gracz}</b>, <b>{cel}</b>, <b>[30s]</b> (stoper) oraz <b>[tajne]</b> (ukrywa treść przed resztą graczy, np. do kalamburów).`;
+        banner.innerHTML = `Jedna linijka = jedna karta. Zacznij od <b>P |</b> (Pytanie) lub <b>W |</b> (Wyzwanie).<br>Znaczniki: <b>{gracz}</b>, <b>{cel}</b>, <b>[30s]</b> (stoper) oraz <b>[tajne]</b> (ukrywa ekran przed resztą graczy, np. do kalamburów).`;
         document.getElementById('panelTextarea').value = state.rawDecks[state.activePanelDeck] || '';
       }
     }
@@ -2677,16 +3276,18 @@
       ctrl.querySelectorAll('.seg-btn').forEach(btn => {
         btn.onclick = () => {
           sfxClick();
-          ctrl.querySelectorAll('.seg-btn').forEach(b => b.classList.remove('active'));
-          btn.classList.add('active');
           state.settings[key] = btn.dataset.val;
+          if (key === 'reducedMotion') {
+            localStorage.setItem('karcianka_reduced_motion', btn.dataset.val === 'on' ? '1' : '0');
+          }
+          syncAllSettingsUI();
         };
       });
     });
 
     document.getElementById('btnSound').onclick = (e) => {
       state.sound = !state.sound;
-      e.currentTarget.style.opacity = state.sound ? '1' : '0.45';
+      e.currentTarget.classList.toggle('off-state', !state.sound);
       if (state.sound) sfxClick();
     };
 
@@ -2696,16 +3297,19 @@
       bg.addEventListener('click', e => { if (e.target === bg) bg.classList.remove('open'); });
     });
 
-    /* Tło kosmosu + wystrzały iskier */
+    document.querySelectorAll('.drawer-backdrop').forEach(bg => {
+      bg.addEventListener('click', e => { if (e.target === bg) bg.classList.remove('open'); });
+    });
+
     (function initSpace() {
       const canvas = document.getElementById('spaceCanvas');
       if (!canvas) return;
       const ctx = canvas.getContext('2d');
-      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const systemReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       let w = 0, h = 0, stars = [], bursts = [];
 
       window.spawnCardBurst = function (color, count = 24) {
-        if (reduced) return;
+        if (systemReduced || isReducedMotion()) return;
         const cx = w / 2, cy = h * 0.48;
         for (let i = 0; i < count; i++) {
           const ang = Math.random() * Math.PI * 2;
@@ -2733,8 +3337,9 @@
       window.addEventListener('resize', resize);
       function draw() {
         ctx.clearRect(0, 0, w, h);
+        const freezeMotion = systemReduced || isReducedMotion();
         for (const s of stars) {
-          if (!reduced) {
+          if (!freezeMotion) {
             s.phase += s.speed; s.y += s.dy;
             if (s.y < -5) { s.y = h + 5; s.x = Math.random() * w; }
           }
@@ -2744,21 +3349,27 @@
         }
         for (let i = bursts.length - 1; i >= 0; i--) {
           const b = bursts[i];
-          b.x += b.vx; b.y += b.vy; b.vy += 0.11; b.vx *= 0.98; b.life -= 0.02;
+          if (!freezeMotion) {
+            b.x += b.vx; b.y += b.vy; b.vy += 0.11; b.vx *= 0.98; b.life -= 0.02;
+          } else {
+            b.life -= 0.08;
+          }
           if (b.life <= 0) { bursts.splice(i, 1); continue; }
-          ctx.globalAlpha = b.life; ctx.fillStyle = b.color;
+          ctx.globalAlpha = Math.max(0, b.life); ctx.fillStyle = b.color;
           ctx.beginPath(); ctx.arc(b.x, b.y, b.r, 0, Math.PI * 2); ctx.fill();
           ctx.globalAlpha = 1;
         }
-        if (!reduced) requestAnimationFrame(draw);
+        requestAnimationFrame(draw);
       }
       resize();
       draw();
     })();
 
+    syncAllSettingsUI();
     renderPlayers();
     loadAllDecks();
   </script>
   <script src="/motywy.js" defer></script>
 </body>
 </html>
+
