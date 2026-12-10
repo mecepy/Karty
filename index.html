@@ -97,6 +97,7 @@
       opacity: 1;
       background: radial-gradient(circle at 50% 50%, transparent 46%, rgba(251, 191, 36, 0.2) 100%);
     }
+
     .app {
       position: relative;
       z-index: 1;
@@ -189,6 +190,7 @@
       stroke-linejoin: round;
     }
 
+    /* Przycisk zakończenia partii z przytrzymaniem */
     .hold-end-btn {
       border-color: rgba(239, 68, 68, 0.38);
       color: #fca5a5;
@@ -509,6 +511,8 @@
     }
 
     .btn-danger:hover { background: #ef4444; color: #ffffff; }
+
+    /* === EKRAN ROZGRYWKI === */
     .game-container {
       width: 100%;
       max-width: 560px;
@@ -567,6 +571,7 @@
     .meta-pill.leader-pill { background: rgba(251, 191, 36, 0.12); border-color: rgba(251, 191, 36, 0.35); color: #fde68a; margin-left: auto; }
     .meta-pill.assist-pill { background: rgba(45, 212, 191, 0.12); border-color: rgba(45, 212, 191, 0.4); color: #5eead4; }
 
+    /* Pasek tempa gry */
     .tempo-box {
       display: flex;
       flex-direction: column;
@@ -812,6 +817,7 @@
       background: linear-gradient(90deg, transparent, var(--accent), transparent);
       opacity: 0.85;
     }
+
     .card-header { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
     .card-header-left { display: flex; align-items: center; gap: 6px; }
 
@@ -1083,6 +1089,8 @@
     .act-done, .act-next { background: var(--text); color: #08090c; border: 1px solid var(--text); }
     .act-skip { background: var(--surface); color: var(--text-secondary); border: 1px solid var(--border); }
     .act-skip:hover { border-color: var(--border-hover); color: var(--text); }
+
+    /* === ROZBUDOWANE PODSUMOWANIE PARTII === */
     .summary-stats {
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -1135,9 +1143,21 @@
     .award-player { font-size: 1rem; font-weight: 700; color: var(--text); }
     .award-reason { font-size: 0.76rem; color: var(--text-secondary); line-height: 1.35; }
 
-    .summary-ranking { display: flex; flex-direction: column; gap: 6px; margin-bottom: 18px; text-align: left; }
-    .summary-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .summary-ranking {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 18px;
+      text-align: left;
+    }
 
+    .summary-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    /* Historia kart */
     .history-item {
       background: var(--bg);
       border: 1px solid var(--border);
@@ -1151,6 +1171,7 @@
     .history-top { display: flex; justify-content: space-between; align-items: center; font-size: 0.72rem; color: var(--text-muted); }
     .history-text { font-size: 0.86rem; color: var(--text); }
 
+    /* MODALE I WYSUWANY PANEL USTAWIEŃ */
     .modal-backdrop {
       position: fixed;
       inset: 0;
@@ -1179,6 +1200,7 @@
       gap: 14px;
     }
 
+    /* Wysuwane okienko ustawień w trakcie gry (drawer z prawej) */
     .drawer-backdrop {
       position: fixed;
       inset: 0;
@@ -1350,6 +1372,7 @@
 
     .toast.show { transform: translateX(-50%) translateY(0); opacity: 1; }
 
+    /* TRYB OGRANICZONYCH ANIMACJI */
     html.reduced-motion .card-scene,
     html.reduced-motion .card-scene .card-front,
     html.reduced-motion .back-emblem,
@@ -1462,6 +1485,7 @@
       <p class="page-subtitle">Pytania, wyzwania i losowe karty zdarzeń specjalnych — wybierz zasady i graj.</p>
     </div>
 
+    <!-- EKRAN 1: MENU / USTAWIENIA -->
     <main id="screenLobby" class="screen active">
       <div class="lobby-grid">
         <div class="lobby-col">
@@ -1571,6 +1595,7 @@
       </div>
     </main>
 
+    <!-- EKRAN 2: ROZGRYWKA -->
     <main id="screenGame" class="screen">
       <div class="game-container">
         <div class="game-status">
@@ -1592,6 +1617,7 @@
             <span class="meta-pill leader-pill" id="leaderPill" style="display:none;">👑 Lider: —</span>
           </div>
 
+          <!-- Pasek tempa rozgrywki -->
           <div class="tempo-box">
             <div class="tempo-row">
               <span>Tempo: <strong id="tempoAvgLabel">—</strong></span>
@@ -1689,6 +1715,8 @@
             <button class="act-btn act-done" id="btnDone">Wykonane +1</button>
           </div>
         </div>
+
+        <!-- EKRAN PODSUMOWANIA PARTII -->
         <div id="emptyDeckPanel" class="panel-box" style="display:none; text-align:center; padding:26px 20px;">
           <h2 id="summaryHeading" style="margin-bottom:4px; font-size:1.25rem;">Podsumowanie partii</h2>
           <p id="summarySub" style="color:var(--text-secondary); font-size:0.84rem;">Świetna robota! Zobaczcie, jak poszła ta rozgrywka.</p>
@@ -1725,6 +1753,7 @@
     </main>
   </div>
 
+  <!-- WYSUWANY PANEL USTAWIEŃ PODCZAS PARTII -->
   <div class="drawer-backdrop" id="drawerSettings">
     <div class="drawer-panel">
       <div class="modal-head">
@@ -1791,6 +1820,7 @@
     </div>
   </div>
 
+  <!-- MODAL: POTWIERDZENIE ZAKOŃCZENIA PARTII -->
   <div class="modal-backdrop" id="modalEndConfirm">
     <div class="modal" style="max-width:420px;">
       <div class="modal-head">
@@ -1807,6 +1837,7 @@
     </div>
   </div>
 
+  <!-- MODAL: HISTORIA KART -->
   <div class="modal-backdrop" id="modalHistory">
     <div class="modal">
       <div class="modal-head">
@@ -1817,6 +1848,7 @@
     </div>
   </div>
 
+  <!-- MODAL: WYNIKI -->
   <div class="modal-backdrop" id="modalScore">
     <div class="modal">
       <div class="modal-head">
@@ -1827,6 +1859,7 @@
     </div>
   </div>
 
+  <!-- MODAL: PANEL ZARZĄDZANIA KARTAMI -->
   <div class="modal-backdrop" id="modalPanel">
     <div class="modal">
       <div class="modal-head">
@@ -2027,6 +2060,7 @@
       }
     }
 
+    /* === PAKIET DŹWIĘKÓW (WEB AUDIO API) === */
     let audioCtx = null;
     function getAudio() {
       if (!state.sound) return null;
@@ -2153,6 +2187,7 @@
     function escapeHtml(str) {
       return str.replace(/[&<>"']/g, m => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));
     }
+
     function parseDeckText(text, deckId) {
       const lines = text.split(/\r?\n/);
       const cards = [];
@@ -2406,6 +2441,7 @@
       `).join('');
     }
 
+    /* Sprawdza czy aktywny gracz kwalifikuje się do wyrównania szans */
     function isLowestPlayerAssisted(playerName) {
       if (state.settings.assistLowest !== 'on') return false;
       if (state.settings.scoring !== 'on') return false;
@@ -2454,6 +2490,7 @@
       return state.playerStats[name];
     }
 
+    /* === ROZBUDOWANE PODSUMOWANIE PARTII === */
     function showSummaryScreen(endedEarly = false) {
       stopCardTimers();
       stopSessionClock();
@@ -2507,6 +2544,7 @@
           winnerEl.style.display = 'none';
         }
 
+        // Generowanie wyróżnień / tytułów
         const awards = [];
         const statsEntries = state.players.map(p => ({ name: p, ...ensurePlayerStat(p) }));
 
@@ -2659,8 +2697,7 @@
       state.secretRevealed = false;
 
       if (!isFirst) {
-        state.activeRules.forEach(r => 
-r.left--);
+        state.activeRules.forEach(r => r.left--);
         const expired = state.activeRules.filter(r => r.left <= 0);
         state.activeRules = state.activeRules.filter(r => r.left > 0);
         if (expired.length > 0) showToast('📜 Jedna z globalnych zasad właśnie wygasła!');
@@ -2807,7 +2844,52 @@ r.left--);
         backAge.className = `deck-age ${meta.badgeClass} back-age-tag`;
         backAge.textContent = meta.badgeText;
         backAge.style.display = 'inline-block';
-        frontAge.className = `deck-age ${meta.badgeClass}`; frontAge.textContent = meta.badgeText; frontAge.style.display = 'inline-block'; } else { backAge.style.display = 'none'; frontAge.style.display = 'none'; }  document.getElementById('frontDeckPill').textContent = meta.icon + ' ' + meta.frontDeckLabel; const typePill = document.getElementById('frontTypePill'); typePill.textContent = meta.typeLabel; typePill.className = 'pill pill-type-' + card.type; document.getElementById('frontFooterLeft').textContent = meta.footerLeft; document.getElementById('frontRoundTag').textContent = '#' + state.round;  renderFormattedCardText(card, player, target);  const evWidget = document.getElementById('eventWidget'); if (card.isEvent && window.KarciankaEvents) { window.KarciankaEvents.renderEventWidget(card, evWidget, { players: state.players, activePlayer: player, targetPlayer: target, scores: state.scores, scoringOn: state.settings.scoring === 'on', playNote, showToast, escapeHtml, registerTimer: (id) => state.timerIntervals.push(id), onScoresChanged: () => updateMetaBar() }); } else { evWidget.innerHTML = ''; evWidget.style.display = 'none'; }  const timerWrap = document.getElementById('timerWrap'); const timerBtn = document.getElementById('cardTimerBtn'); const timerBar = document.getElementById('timerBarFill'); timerBtn.className = 'timer-btn'; timerBar.style.width = '100\%'; timerBar.style.background = 'var(--accent)';  if (card.timer > 0 && card.eventType !== 'BOMB') { timerWrap.style.display = 'flex'; timerBtn.textContent = `⏱️ ${card.timer}s — Start`;
+        frontAge.className = `deck-age ${meta.badgeClass}`;
+        frontAge.textContent = meta.badgeText;
+        frontAge.style.display = 'inline-block';
+      } else {
+        backAge.style.display = 'none';
+        frontAge.style.display = 'none';
+      }
+
+      document.getElementById('frontDeckPill').textContent = meta.icon + ' ' + meta.frontDeckLabel;
+      const typePill = document.getElementById('frontTypePill');
+      typePill.textContent = meta.typeLabel;
+      typePill.className = 'pill pill-type-' + card.type;
+      document.getElementById('frontFooterLeft').textContent = meta.footerLeft;
+      document.getElementById('frontRoundTag').textContent = '#' + state.round;
+
+      renderFormattedCardText(card, player, target);
+
+      const evWidget = document.getElementById('eventWidget');
+      if (card.isEvent && window.KarciankaEvents) {
+        window.KarciankaEvents.renderEventWidget(card, evWidget, {
+          players: state.players,
+          activePlayer: player,
+          targetPlayer: target,
+          scores: state.scores,
+          scoringOn: state.settings.scoring === 'on',
+          playNote,
+          showToast,
+          escapeHtml,
+          registerTimer: (id) => state.timerIntervals.push(id),
+          onScoresChanged: () => updateMetaBar()
+        });
+      } else {
+        evWidget.innerHTML = '';
+        evWidget.style.display = 'none';
+      }
+
+      const timerWrap = document.getElementById('timerWrap');
+      const timerBtn = document.getElementById('cardTimerBtn');
+      const timerBar = document.getElementById('timerBarFill');
+      timerBtn.className = 'timer-btn';
+      timerBar.style.width = '100%';
+      timerBar.style.background = 'var(--accent)';
+
+      if (card.timer > 0 && card.eventType !== 'BOMB') {
+        timerWrap.style.display = 'flex';
+        timerBtn.textContent = `⏱️ ${card.timer}s — Start`;
         timerBtn.dataset.sec = card.timer;
         timerBtn.dataset.running = '0';
       } else {
@@ -2869,6 +2951,7 @@ r.left--);
       let idx = -1;
       const activePlayer = getActivePlayer();
 
+      // Wyrównanie szans: dobierz kartę z najniższego dostępnego poziomu trudności
       if (isLowestPlayerAssisted(activePlayer)) {
         let bestLevel = Infinity;
         state.pool.forEach((c, i) => {
@@ -2899,10 +2982,27 @@ r.left--);
         badgeClass: deck.age === '18+' ? 'deck-age-18' : 'deck-age-16',
         enterClass: 'enter-' + deck.id,
         vignette: deck.id === 'hardcore' ? 'fx-hardcore' : (deck.id === 'dorosli' ? 'fx-dorosli' : ''),
-        footerLeft: `Karcianka • Poziom ${deck.level}` }); }  function drawEventCard() { const card = state.eventPool.shift(); const evMeta = window.KarciankaEvents.EVENT_TYPES[card.eventType]; prepareCardView(card, evMeta, { icon: evMeta.icon, backTitle: 'Karta Zdarzenia', frontDeckLabel: evMeta.name, typeLabel: evMeta.badge, badgeText: 'SPECJALNA', badgeClass: 'deck-age-ev', enterClass: 'enter-event', vignette: 'fx-event', footerLeft: `Zdarzenie • ${evMeta.name}`
+        footerLeft: `Karcianka • Poziom ${deck.level}`
       });
     }
 
+    function drawEventCard() {
+      const card = state.eventPool.shift();
+      const evMeta = window.KarciankaEvents.EVENT_TYPES[card.eventType];
+      prepareCardView(card, evMeta, {
+        icon: evMeta.icon,
+        backTitle: 'Karta Zdarzenia',
+        frontDeckLabel: evMeta.name,
+        typeLabel: evMeta.badge,
+        badgeText: 'SPECJALNA',
+        badgeClass: 'deck-age-ev',
+        enterClass: 'enter-event',
+        vignette: 'fx-event',
+        footerLeft: `Zdarzenie • ${evMeta.name}`
+      });
+    }
+
+    /* Przytrzymanie guzika zakończenia partii (1.2s) -> okno potwierdzenia */
     (function initHoldToEnd() {
       const btn = document.getElementById('btnHoldEnd');
       let holdTimer = null;
@@ -3001,7 +3101,16 @@ r.left--);
       let left = total;
       btn.dataset.running = '1';
       btn.classList.add('running');
-      btn.textContent = `⏱️ ${left}s`; sfxClick();  const iv = setInterval(() => { left--; const pct = Math.max(0, (left / total) * 100); barFill.style.width = pct + '\%';  if (left > 0) { btn.textContent = `⏱️ ${left}s`;
+      btn.textContent = `⏱️ ${left}s`;
+      sfxClick();
+
+      const iv = setInterval(() => {
+        left--;
+        const pct = Math.max(0, (left / total) * 100);
+        barFill.style.width = pct + '%';
+
+        if (left > 0) {
+          btn.textContent = `⏱️ ${left}s`;
           if (left <= 5) {
             btn.classList.add('urgent');
             barFill.style.background = '#fb923c';
@@ -3058,7 +3167,53 @@ r.left--);
         if (card.eventType === 'RULE') {
           state.activeRules.push({ text: card.text, left: card.rounds });
           renderActiveRules();
-          showToast(`📜 Globalna zasada aktywna przez ${card.rounds} rundy!`); } else if (card.eventType === 'PAUSE' && state.players.length > 1) { state.pausedPlayers[p] = (state.pausedPlayers[p] \vert{}\vert{} 0) + card.rounds; showToast(`⏸️ ${p} pauzuje przez ${card.rounds} tury!`); } else if (card.eventType === 'DOUBLE' && scoringActive) { state.scores[p] = (state.scores[p] \vert{}\vert{} 0) + 2; } else if (card.eventType === 'LOCK' && scoringActive) { state.scores[p] = (state.scores[p] \vert{}\vert{} 0) + 1; } recordHistory(card, p, 'Wykonane'); sfxOutcome('E', true); } else { const deck = card ? DECKS.find(d => d.id === card.deckId) : null; burstColor = deck ? deck.color : '#f3f4f6'; if (scoringActive) state.scores[p] = (state.scores[p] \vert{}\vert{} 0) + 1; if (pStat && card) { pStat.totalDone++; if (card.type === 'W') pStat.doneW++; else pStat.doneP++; const lvl = deck ? deck.level : 1; pStat.courageScore += lvl + (card.type === 'W' ? 1 : 0); if (lvl >= 5) pStat.hardDone++; } recordHistory(card, p, 'Wykonane'); sfxOutcome(card ? card.type : 'P', true); }  updateMetaBar(true); if (!isReducedMotion() && window.spawnCardBurst) { window.spawnCardBurst(burstColor, card && (card.type === 'W' \vert{}\vert{} card.isEvent) ? 32 : 18); } nextTurn(); };  document.getElementById('btnSkip').onclick = () => { const card = state.currentCard; const p = getActivePlayer(); state.playedCount++; state.streak = 0;  if (state.players.length > 0) { ensurePlayerStat(p).skipped++; }  if (card && card.isEvent && card.eventType === 'DOUBLE' && state.settings.scoring === 'on' && state.players.length > 0) { state.scores[p] = Math.max(0, (state.scores[p] \vert{}\vert{} 0) - 1); showToast(`${p} traci 1 punkt za odrzucenie podwójnej stawki!`);
+          showToast(`📜 Globalna zasada aktywna przez ${card.rounds} rundy!`);
+        } else if (card.eventType === 'PAUSE' && state.players.length > 1) {
+          state.pausedPlayers[p] = (state.pausedPlayers[p] || 0) + card.rounds;
+          showToast(`⏸️ ${p} pauzuje przez ${card.rounds} tury!`);
+        } else if (card.eventType === 'DOUBLE' && scoringActive) {
+          state.scores[p] = (state.scores[p] || 0) + 2;
+        } else if (card.eventType === 'LOCK' && scoringActive) {
+          state.scores[p] = (state.scores[p] || 0) + 1;
+        }
+        recordHistory(card, p, 'Wykonane');
+        sfxOutcome('E', true);
+      } else {
+        const deck = card ? DECKS.find(d => d.id === card.deckId) : null;
+        burstColor = deck ? deck.color : '#f3f4f6';
+        if (scoringActive) state.scores[p] = (state.scores[p] || 0) + 1;
+        if (pStat && card) {
+          pStat.totalDone++;
+          if (card.type === 'W') pStat.doneW++;
+          else pStat.doneP++;
+          const lvl = deck ? deck.level : 1;
+          pStat.courageScore += lvl + (card.type === 'W' ? 1 : 0);
+          if (lvl >= 5) pStat.hardDone++;
+        }
+        recordHistory(card, p, 'Wykonane');
+        sfxOutcome(card ? card.type : 'P', true);
+      }
+
+      updateMetaBar(true);
+      if (!isReducedMotion() && window.spawnCardBurst) {
+        window.spawnCardBurst(burstColor, card && (card.type === 'W' || card.isEvent) ? 32 : 18);
+      }
+      nextTurn();
+    };
+
+    document.getElementById('btnSkip').onclick = () => {
+      const card = state.currentCard;
+      const p = getActivePlayer();
+      state.playedCount++;
+      state.streak = 0;
+
+      if (state.players.length > 0) {
+        ensurePlayerStat(p).skipped++;
+      }
+
+      if (card && card.isEvent && card.eventType === 'DOUBLE' && state.settings.scoring === 'on' && state.players.length > 0) {
+        state.scores[p] = Math.max(0, (state.scores[p] || 0) - 1);
+        showToast(`${p} traci 1 punkt za odrzucenie podwójnej stawki!`);
       }
       recordHistory(card, p, 'Odrzucone');
       updateMetaBar();
@@ -3066,8 +3221,7 @@ r.left--);
       nextTurn();
     };
 
-    document.getElementById('btnPickP').onclick = () => { sfxClick(); drawCard
-('P'); };
+    document.getElementById('btnPickP').onclick = () => { sfxClick(); drawCard('P'); };
     document.getElementById('btnPickW').onclick = () => { sfxClick(); drawCard('W'); };
     document.getElementById('btnPickAny').onclick = () => { sfxClick(); drawCard('ANY'); };
 
@@ -3372,4 +3526,3 @@ r.left--);
   <script src="/motywy.js" defer></script>
 </body>
 </html>
-
