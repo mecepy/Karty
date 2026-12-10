@@ -229,14 +229,14 @@ W | {gracz}, przez następną minutę kończ każde swoje zdanie słowem „szef
 W | [20s] {gracz}, wygłoś dramatyczny monolog o tym, że w sklepie zabrakło Twoich ulubionych chipsów.
 W | {gracz}, mów tak cicho, jak komentator golfa podczas decydującego uderzenia, aż do kolejnej tury.
 W | [30s] {gracz}, pokaż bez słów dowolny znany film — reszta ekipy musi zgadnąć tytuł przed końcem czasu.
-W | [20s] {gracz}, odegraj bez użycia słów i dźwięków osobę, która próbuje rozplątać bardzo poplątane słuchawki.
+W | [tajne] [20s] {gracz}, odegraj bez użycia słów i dźwięków osobę, która próbuje rozplątać bardzo poplątane słuchawki.
 W | [30s] {gracz}, pokaż bez słów zwierzę wybrane po cichu przez {cel} — pozostali mają zgadnąć, co to za zwierzak.
-W | [20s] {gracz}, pokaż samą mimiką i rękami, że robisz naleśniki, ale patelnia zaczyna żyć własnym życiem.
+W | [tajne] [20s] {gracz}, pokaż samą mimiką i rękami, że robisz naleśniki, ale patelnia zaczyna żyć własnym życiem.
 W | [30s] {gracz}, odegraj w zwolnionym tempie scenę, w której biegniesz na uciekający autobus.
-W | [20s] {gracz}, pokaż bez słów, jak próbujesz cicho otworzyć paczkę chipsów w środku nocy, żeby nikogo nie obudzić.
-W | [20s] {gracz}, odegraj bez dźwięku osobę idącą pod ekstremalnie silny wiatr z wywróconą parasolką.
+W | [tajne] [20s] {gracz}, pokaż bez słów, jak próbujesz cicho otworzyć paczkę chipsów w środku nocy, żeby nikogo nie obudzić.
+W | [tajne] [20s] {gracz}, odegraj bez dźwięku osobę idącą pod ekstremalnie silny wiatr z wywróconą parasolką.
 W | [30s] {gracz}, pokaż bez słów znany sport wybrany przez siebie, a grupa musi go odgadnąć.
-W | [20s] {gracz}, udawaj bez słów kota, który za wszelką cenę chce zrzucić kubek ze stołu.
+W | [tajne] [20s] {gracz}, udawaj bez słów kota, który za wszelką cenę chce zrzucić kubek ze stołu.
 W | [30s] {gracz}, odegraj scenkę, w której próbujesz złożyć mebel bez instrukcji i zostają Ci trzy dziwne śrubki.
 W | [30s] {gracz}, odegraj krótką rozmowę telefoniczną, w której próbujesz wyjaśnić szefowi, że utknąłeś na drzewie.
 W | [30s] {gracz}, wciel się w kucharza z programu kulinarnego, który właśnie prezentuje kromkę chleba z masłem jako dzieło sztuki.
@@ -748,7 +748,7 @@ W | [20s] {gracz}, na zmianę z {cel} wymieńcie jak najwięcej marek samochodó
 W | {gracz}, powiedz {cel} szczerze, jaka piosenka, film albo gra według Ciebie na pewno by mu się spodobała.
 W | {gracz}, zrób z całą grupą szybką ankietę przez podniesienie ręki na dowolny luźny temat (np. „Kto lubi zimę?”).
 W | {gracz}, przybij z {cel} podwójną piątkę na obie ręce za dobrą atmosferę przy stole.
-W | [20s] {gracz}, pokaż za pomocą samych gestów (kalambury) czynność „mycie zębów w pośpiechu” – grupa zgaduje.
+W | [tajne] [20s] {gracz}, pokaż za pomocą samych gestów (kalambury) czynność „mycie zębów w pośpiechu” – grupa zgaduje.
 W | [15s] {gracz}, spróbuj utrzymać równowagę stojąc na jednej nodze z rękami wyciągniętymi na boki.
 W | {gracz}, spróbuj jednocześnie kręcić prawą dłonią kółka na brzuchu i lekko klepać się lewą dłonią po czubku głowy przez 10 sekund.
 W | [20s] {gracz}, pokaż bez słów dowolny zawód (np. kucharz, strażak, fryzjer), a {cel} musi go odgadnąć.
@@ -759,7 +759,7 @@ W | [20s] {gracz}, pokaż bez użycia słów swoje ulubione zwierzę – pierwsz
 W | {gracz}, spróbuj podrzucić zwiniętą kulkę z papieru (albo małą przekąskę) i złapać ją jedną ręką trzy razy pod rząd.
 W | [15s] {gracz}, zrób najbardziej przekonujący ruch „chodzenia w miejscu w zwolnionym tempie”, jak w filmie akcji.
 W | {gracz}, spróbuj dotknąć palcami jednej ręki czubka swojego nosa z zamkniętymi oczami – najpierw prawą, potem lewą ręką.
-W | [20s] {gracz}, odegraj bez słów scenkę „otwieranie słoika, który absolutnie nie chce się odkręcić”.
+W | [tajne] [20s] {gracz}, odegraj bez słów scenkę „otwieranie słoika, który absolutnie nie chce się odkręcić”.
 W | {gracz}, spróbuj utrzymać na czubku głowy poduszkę, książkę albo paczkę chusteczek i przejść pięć kroków do przodu.
 W | [15s] {gracz}, zrób pięć różnych min na komendę {cel}: zaskoczenie, radość, zamyślenie, duma i zaspany poranek.
 W | {gracz}, spróbuj trafić kulką papieru do kubka lub pustej szklanki stojącej po drugiej stronie stołu – masz trzy próby.
@@ -767,7 +767,7 @@ W | [20s] {gracz}, pokaż w kalamburach tytuł dowolnego bardzo znanego filmu lu
 W | {gracz}, spróbuj napisać w powietrzu swoje imię używając wyłącznie łokcia, a {cel} obserwuje ten pokaz z powagą.
 W | [15s] {gracz}, wstań na palce stóp i utrzymaj pozycję bez chwiania się aż do końca odliczania.
 W | {gracz}, zrób szybką rozgrzewkę nadgarstków i dłoni, a potem pokaż najbardziej imponujący „gwizd” albo pstryknięcie palcami, jakie umiesz.
-W | [20s] {gracz}, odegraj bez słów scenkę „czekanie na autobus w mroźny dzień, kiedy nagle nadjeżdża i musisz podbiec”.
+W | [tajne] [20s] {gracz}, odegraj bez słów scenkę „czekanie na autobus w mroźny dzień, kiedy nagle nadjeżdża i musisz podbiec”.
 W | {gracz}, spróbuj mrugnąć raz lewym okiem, raz prawym na zmianę pięć razy pod rząd – sprawdź, czy nie zamkniesz obu naraz.
 W | [15s] {gracz}, utrzymaj wyprostowane ręce przed sobą na wysokości barków z zamkniętymi oczami aż do końca czasu.
 W | {gracz}, zbuduj w 15 sekund mini-wieżę z co najmniej trzech bezpiecznych przedmiotów ze stołu (np. kubki, podkładki, etui).
@@ -775,27 +775,27 @@ W | [20s] {gracz}, pokaż za pomocą samych ruchów rąk i mimiki dowolny sport 
 W | {gracz}, przejdź się wokół swojego krzesła krokiem „pięta do palców” jak po niewidzialnej linie cyrkowej.
 W | [15s] {gracz}, zrób najbardziej profesjonalny „moonwalk” (krok Michaela Jacksona), na jaki Cię dzisiaj stać – nawet jeśli wyjdzie komicznie.
 W | {gracz}, spróbuj złapać w powietrzu długopis podrzucony na pół metra tak, żeby zrobił przynajmniej jeden pełny obrót.
-W | [20s] {gracz}, odegraj bez słów scenkę „szukanie w kieszeniach telefonu, który cały czas trzymasz w drugiej ręce”.
+W | [tajne] [20s] {gracz}, odegraj bez słów scenkę „szukanie w kieszeniach telefonu, który cały czas trzymasz w drugiej ręce”.
 W | {gracz}, usiądź idealnie prosto jak struna na jedną pełną rundę – zero garbienia się!
 W | [15s] {gracz}, zrób prosty układ taneczny samymi rękami siedząc na krześle, jakbyś tańczył na koncercie.
 W | {gracz}, spróbuj zawiązać kokardkę na sznurówce (albo złożyć serwetkę w trójkąt) używając tylko swojej słabszej ręki.
-W | [20s] {gracz}, pokaż bez słów, jak zachowujesz się, kiedy niespodziewanie zacznie padać ulewny deszcz bez parasola.
+W | [tajne] [20s] {gracz}, pokaż bez słów, jak zachowujesz się, kiedy niespodziewanie zacznie padać ulewny deszcz bez parasola.
 W | {gracz}, spróbuj utrzymać na zewnętrznej stronie dłoni monetę, kapsel lub cukierek przez 10 sekund, ruszając ręką w górę i w dół.
 W | [15s] {gracz}, odegraj najbardziej dramatyczne, ale ciche ziewnięcie i przeciągnięcie się świata.
 W | {gracz}, spróbuj zrobić 5 klasycznych, powolnych przysiadów dla rozruszania się po długim siedzeniu.
-W | [20s] {gracz}, pokaż w kalamburach czynność „robienie naleśników z podrzucaniem na patelni” – grupa ocenia technikę.
+W | [tajne] [20s] {gracz}, pokaż w kalamburach czynność „robienie naleśników z podrzucaniem na patelni” – grupa ocenia technikę.
 W | {gracz}, spróbuj narysować na kartce (albo palcem w powietrzu) idealne koło z zamkniętymi oczami.
 W | [15s] {gracz}, udawaj dyrygenta wielkiej orkiestry symfonicznej podczas najbardziej emocjonującego finału utworu.
 W | {gracz}, spróbuj podnieść palcami stopy skarpetkę albo zmiętą kartkę z podłogi – a jeśli masz buty, po prostu zrób 5 podskoków na jednej nodze.
-W | [20s] {gracz}, odegraj bez słów scenkę „jedzenie bardzo gorącej zupy, na którą dmuchasz z całej siły”.
+W | [tajne] [20s] {gracz}, odegraj bez słów scenkę „jedzenie bardzo gorącej zupy, na którą dmuchasz z całej siły”.
 W | {gracz}, zaklaszcz w dłonie za plecami, potem przed sobą, potem nad głową – powtórz sekwencję trzy razy coraz szybciej.
 W | [15s] {gracz}, zastygnij w pozie wybranego pomnika lub posągu, a reszta grupy zgaduje, kogo przedstawiasz.
 W | {gracz}, spróbuj utrzymać kartkę papieru na otwartej dłoni i dmuchnąć pod nią tak, żeby jak najdłużej unosiła się w powietrzu.
-W | [20s] {gracz}, pokaż bez słów, jak wygląda poranne wyłączanie budzika z drzemką numer cztery.
+W | [tajne] [20s] {gracz}, pokaż bez słów, jak wygląda poranne wyłączanie budzika z drzemką numer cztery.
 W | {gracz}, spróbuj dotknąć prawym łokciem lewego kolana, a potem lewym łokciem prawego kolana – pięć razy na każdą stronę.
 W | [15s] {gracz}, pokaż w zwolnionym tempie radość piłkarza po strzeleniu zwycięskiego gola w finale mistrzostw.
 W | {gracz}, przełóż mały przedmiot (np. długopis lub paczkę gum) z jednej ręki do drugiej za plecami pięć razy bez upuszczania.
-W | [20s] {gracz}, odegraj bez słów scenkę „wchodzenie po niewidzialnych schodach na trzecie piętro z ciężkimi zakupami”.
+W | [tajne] [20s] {gracz}, odegraj bez słów scenkę „wchodzenie po niewidzialnych schodach na trzecie piętro z ciężkimi zakupami”.
 W | {gracz}, zrób trzy głębokie, spokojne wdechy i wydechy, a reszta stołu niech zrobi je razem z Tobą dla pełnego relaksu.
 W | [15s] {gracz}, pokaż swój najbardziej pewny siebie, uśmiechnięty krok po wyimaginowanym czerwonym dywanie.
 W | [15s] {gracz}, wymień jak najwięcej owoców i warzyw w kolorze zielonym, zanim skończy się czas (cel: minimum 6).
