@@ -6,13 +6,13 @@
   <meta name="theme-color" content="#07080c">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="description" content="Karcianka — Pytania, Wyzwania, Karty Zdarzeń Specjalnych, system kar i przerwy etapowe.">
+  <meta name="description" content="Karcianka — gra pytania i wyzwania z dodatkami.">
   <title>Karcianka — Mecepy</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=2">
 
   <!-- Krytyczne style strażnika blokerów (działają nawet przy zablokowanym style.css) -->
   <style>
@@ -164,7 +164,7 @@
   <div id="dramaVignette" class="drama-vignette" aria-hidden="true"></div>
 
   <div class="app">
-    <!-- GÓRNY PASEK NARZĘDZI -->
+    <!-- GÓRNY PASEK NARZĘDZI (wszystkie ikony zawsze widoczne bez ucinania) -->
     <nav class="topbar" aria-label="Nawigacja gry">
       <a class="home-link" href="/">← Strona główna</a>
 
@@ -191,6 +191,14 @@
             <line x1="3" y1="21" x2="10" y2="14"/>
           </svg>
           <span class="btn-lbl">Pełny ekran</span>
+        </button>
+
+        <button id="btnPause" class="icon-btn" type="button" style="display:none;" title="Pauza — zatrzymaj grę i zegar" aria-label="Pauza">
+          <svg id="pauseIcon" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="6" y="4" width="4" height="16" rx="1"/>
+            <rect x="14" y="4" width="4" height="16" rx="1"/>
+          </svg>
+          <span id="pauseLabel" class="btn-lbl">Pauza</span>
         </button>
 
         <button id="btnHistory" class="icon-btn" type="button" style="display:none;" title="Historia ostatnich kart" aria-label="Historia ostatnich kart">
@@ -252,17 +260,16 @@
       <button id="btnDismissBlockerBar" class="blocker-bar-btn" type="button">Rozumiem</button>
     </div>
 
-    <!-- NAGŁÓWEK LOBBY (automatycznie ukrywany podczas gry) -->
+    <!-- CZYSTY, BEZRAMKOWY NAGŁÓWEK LOBBY -->
     <header class="page-header">
       <div class="page-header-left">
-        <div class="page-eyebrow">
-          <span class="page-eyebrow-dot"></span>
-          <span>MECEPY • GRA TOWARZYSKA</span>
+        <div class="page-title-row">
+          <h1 class="page-title">KARCIANKA</h1>
         </div>
-        <h1 class="page-title">KARCIANKA</h1>
-        <p class="page-subtitle">Pytania, wyzwania, karty zdarzeń, kary za odrzucenie i przerwy etapowe</p>
+        <p class="page-subtitle">Gra pytania i wyzwania z dodatkami</p>
       </div>
       <div class="page-header-meta">
+        <span id="seasonPillBadge" class="season-pill-badge"></span>
         <span id="headerTotalCards" class="header-stat-pill">🃏 0 kart w puli</span>
         <span id="headerPlayerCount" class="header-stat-pill">👥 0 osób</span>
       </div>
@@ -402,7 +409,7 @@
               <div class="expand-desc">
                 <div class="expand-desc-inner">
                   <div class="expand-desc-body">
-                    Naliczanie <strong>+1 pkt</strong> za wykonane karty (+2 / -1 przy podwójnej stawce), podgląd lidera 👑, tabela wyników oraz klasyfikacja w podsumowaniu partii.
+                    Naliczanie <strong>+1 pkt</strong> za wykonane karty (+2 / -1 przy podwójnej stawce, -3 pkt za odrzucenie karty wysokiego ryzyka 🔒), podgląd lidera 👑, tabela wyników oraz klasyfikacja w podsumowaniu partii.
                   </div>
                 </div>
               </div>
@@ -432,7 +439,7 @@
               <div class="expand-desc">
                 <div class="expand-desc-inner">
                   <div class="expand-desc-body">
-                    Specjalne karty akcji (Bomba, Ankieta A–D, Głosowanie, Kradzież punktu, Zasada globalna, Blokada, Podwójna stawka):<br>
+                    Specjalne karty akcji (Bomba, Ankieta A–D, Głosowanie, Kradzież punktu, Zasada globalna, Wysokie ryzyko -3 pkt, Podwójna stawka):<br>
                     <strong>Wył. (0%)</strong> — same zwykłe pytania i wyzwania.<br>
                     <strong>Mało (~15%)</strong> — sporadyczne urozmaicenie raz na kilka rund.<br>
                     <strong>Średnio (~28%)</strong> — zbalansowany miks zwykłych kart i akcji.<br>
@@ -527,7 +534,7 @@
               <div class="expand-desc">
                 <div class="expand-desc-inner">
                   <div class="expand-desc-body">
-                    Dzieli długą partię na etapy z krótką przerwą i podsumowaniem na żywo (zawsze <strong>między turami</strong>, nigdy w trakcie karty). Zegar partii automatycznie się pauzuje, żeby nie psuć średniego tempa. Tryb <strong>Auto</strong> dobiera długość etapu do wielkości wybranej puli.
+                    Dzieli długą partię na etapy z krótką przerwą i podsumowaniem na żywo (zawsze <strong>między turami</strong>). Dodatkowo w trakcie gry w dowolnym momencie możesz wcisnąć przycisk <strong>Pauza</strong> (lub klawisz <strong>P</strong>), aby ręcznie zatrzymać zegar, stoper i podejrzeć statystyki.
                   </div>
                 </div>
               </div>
@@ -570,209 +577,223 @@
       </div>
     </main>
 
-    <!-- ==================== EKRAN 2: ROZGRYWKA ==================== -->
+    <!-- ==================== EKRAN 2: ROZGRYWKA (16:9 DESKTOP + DEDYKOWANY MOBILE) ==================== -->
     <section id="screenGame" class="screen" aria-label="Ekran rozgrywki">
-      <div class="game-container">
-        <!-- KOMPAKTOWY PASEK STATUSU TURY -->
-        <div class="game-status">
-          <div class="game-status-top">
-            <div class="turn-block">
-              <div class="turn-label">Tura gracza</div>
-              <div id="activePlayerName" class="turn-player">Gracz</div>
+      <div id="gameWorkspace" class="game-workspace">
+        <!-- LEWY PANEL STATUSU (na komputerze boczny kokpit, na telefonie kompaktowa belka u góry) -->
+        <aside class="game-sidebar" aria-label="Status partii">
+          <div class="game-status">
+            <div class="game-status-top">
+              <div class="turn-block">
+                <div class="turn-label">Tura gracza</div>
+                <div id="activePlayerName" class="turn-player">Gracz</div>
+              </div>
+              <div class="deck-progress">
+                <div id="roundLabel">Runda 1</div>
+                <div id="cardsLeftLabel" class="deck-progress-sub">Pozostało: 0</div>
+              </div>
             </div>
-            <div class="deck-progress">
-              <div id="roundLabel">Runda 1</div>
-              <div id="cardsLeftLabel" class="deck-progress-sub">Pozostało: 0</div>
+
+            <div class="game-meta-bar">
+              <span id="sessionTimerPill" class="meta-pill">⏱ 00:00</span>
+              <span id="streakPill" class="meta-pill">🔥 Seria: 0</span>
+              <span id="stagePill" class="meta-pill stage-pill" style="display:none;">☕ Etap 1</span>
+              <span id="assistPill" class="meta-pill assist-pill" style="display:none;">🛡️ Łatwiejsza karta</span>
+              <span id="leaderPill" class="meta-pill leader-pill" style="display:none;">👑 Lider: brak</span>
             </div>
-          </div>
 
-          <div class="game-meta-bar">
-            <span id="sessionTimerPill" class="meta-pill">⏱ 00:00</span>
-            <span id="streakPill" class="meta-pill">🔥 Seria: 0</span>
-            <span id="stagePill" class="meta-pill stage-pill" style="display:none;">☕ Etap 1</span>
-            <span id="assistPill" class="meta-pill assist-pill" style="display:none;">🛡️ Łatwiejsza karta</span>
-            <span id="leaderPill" class="meta-pill leader-pill" style="display:none;">👑 Lider: brak</span>
-          </div>
-
-          <div class="tempo-box">
-            <div class="tempo-row">
-              <span>Tempo: <strong id="tempoAvgLabel">rozgrzewka...</strong></span>
-              <span>Szac. koniec: <strong id="tempoEtaLabel">—</strong></span>
-            </div>
-            <div class="tempo-track">
-              <div id="deckProgressFill" class="tempo-fill"></div>
-            </div>
-          </div>
-        </div>
-
-        <!-- AKTYWNE ZASADY GLOBALNE -->
-        <div id="activeRulesBar" class="active-rules-bar"></div>
-
-        <!-- WYBÓR: PYTANIE / WYZWANIE / LOSUJ -->
-        <div id="choicePanel" class="choice-panel" style="display:none;">
-          <div class="choice-heading">Co wybierasz na tę turę?</div>
-
-          <button id="btnPickP" class="choice-btn" type="button">
-            <div class="choice-left">
-              <div class="choice-title">Pytanie</div>
-              <div id="countP" class="choice-sub">Dostępnych: 0</div>
-            </div>
-            <span class="choice-emoji" aria-hidden="true">💬</span>
-          </button>
-
-          <button id="btnPickW" class="choice-btn" type="button">
-            <div class="choice-left">
-              <div class="choice-title">Wyzwanie</div>
-              <div id="countW" class="choice-sub">Dostępnych: 0</div>
-            </div>
-            <span class="choice-emoji" aria-hidden="true">⚡</span>
-          </button>
-
-          <button id="btnPickAny" class="choice-btn" type="button">
-            <div class="choice-left">
-              <div class="choice-title">Losuj w ciemno</div>
-              <div class="choice-sub">Zaskocz mnie</div>
-            </div>
-            <span class="choice-emoji" aria-hidden="true">🎲</span>
-          </button>
-        </div>
-
-        <!-- SCENA KARTY 3D + PRZYCISKI AKCJI -->
-        <div id="cardStage" class="card-stage" style="display:none;">
-          <div id="cardScene" class="card-scene">
-            <div id="cardTiltWrap" class="card-tilt-wrap">
-              <div id="cardInner" class="card-inner">
-                <!-- REWERS -->
-                <div class="card-face card-back">
-                  <div class="card-back-frame">
-                    <span id="backSecretPill" class="back-secret-pill">🔒 TAJNE</span>
-                    <span id="backAgeTag" class="deck-age back-age-tag"></span>
-                    <div id="backEmblem" class="back-emblem">🧊</div>
-                    <div id="backDeckName" class="back-deck-name">Kategoria</div>
-                    <div id="backTypePill" class="back-type-pill">Pytanie</div>
-                    <div id="backTapHint" class="tap-hint">Dotknij kartę, aby odkryć</div>
-                  </div>
-                </div>
-
-                <!-- AWERS -->
-                <div class="card-face card-front">
-                  <div class="card-header">
-                    <div class="card-header-left">
-                      <span id="frontDeckPill" class="pill pill-deck">Kategoria</span>
-                      <span id="frontAgeTag" class="deck-age" style="display:none;"></span>
-                    </div>
-                    <span id="frontTypePill" class="pill pill-type-P">Pytanie</span>
-                  </div>
-
-                  <div class="card-body">
-                    <div id="secretShield" class="secret-shield">
-                      <div class="secret-shield-icon">🙈</div>
-                      <div class="secret-shield-title">Tajna karta</div>
-                      <div id="secretShieldDesc" class="secret-shield-desc">Nie pokazuj ekranu innym i nie czytaj na głos!</div>
-                      <button id="btnRevealSecret" class="secret-btn" type="button">👁️ Odkryj tylko dla siebie</button>
-                    </div>
-
-                    <div id="frontCardText" class="card-text">Treść karty...</div>
-                    <button id="btnHideSecret" class="secret-hide-btn" type="button">🙈 Ukryj z powrotem</button>
-                    <button id="btnRerollTarget" class="reroll-target-btn" type="button" style="display:none;">🔄 Zmień {cel}</button>
-
-                    <div id="eventWidget" class="event-widget"></div>
-
-                    <div id="timerWrap" class="timer-wrap">
-                      <button id="cardTimerBtn" class="timer-btn" type="button">⏱️ 30s — Start</button>
-                      <div class="timer-bar-track">
-                        <div id="timerBarFill" class="timer-bar-fill"></div>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div class="card-footer-note">
-                    <span id="frontFooterLeft">Karcianka</span>
-                    <span id="frontRoundTag">#1</span>
-                  </div>
-                </div>
+            <div class="tempo-box">
+              <div class="tempo-row">
+                <span>Tempo: <strong id="tempoAvgLabel">rozgrzewka...</strong></span>
+                <span>Szac. koniec: <strong id="tempoEtaLabel">—</strong></span>
+              </div>
+              <div class="tempo-track">
+                <div id="deckProgressFill" class="tempo-fill"></div>
               </div>
             </div>
           </div>
 
-          <div id="actionBar" class="action-bar">
-            <button id="btnSkip" class="act-btn act-skip" type="button">Odrzucam</button>
-            <button id="btnDone" class="act-btn act-done" type="button">Wykonane +1</button>
-          </div>
-        </div>
+          <!-- AKTYWNE ZASADY GLOBALNE -->
+          <div id="activeRulesBar" class="active-rules-bar"></div>
 
-        <!-- EKRAN PRZERWY ETAPOWEJ (MINI-PODSUMOWANIE) -->
-        <div id="breakPanel" class="panel-box break-panel" style="display:none;">
-          <div id="breakBadge" class="break-badge">☕ Etap 1 ukończony</div>
-          <h2 id="breakHeading" style="font-size:1.25rem;margin-bottom:4px;">Krótka przerwa w rozgrywce</h2>
-          <p id="breakSub" style="color:var(--text-secondary);font-size:0.84rem;"></p>
+          <!-- SZYBKA PAUZA NA KOMPUTERZE -->
+          <button id="btnSidebarPause" class="sidebar-pause-btn" type="button">
+            <span>⏸️</span>
+            <span>Pauza i statystyki</span>
+          </button>
+          <div class="sidebar-kbd-hint">Spacja — odkryj kartę • P — pauza • Esc — zamknij</div>
+        </aside>
 
-          <div class="summary-stats">
-            <div class="summary-box">
-              <div id="breakTime" class="summary-val">00:00</div>
-              <div class="summary-lbl">Czas gry</div>
-            </div>
-            <div class="summary-box">
-              <div id="breakStageCards" class="summary-val">0/0</div>
-              <div class="summary-lbl">Zaliczone w etapie</div>
-            </div>
-            <div class="summary-box">
-              <div id="breakPace" class="summary-val">—</div>
-              <div class="summary-lbl">Śr. / kartę</div>
-            </div>
-            <div class="summary-box">
-              <div id="breakProgress" class="summary-val">0%</div>
-              <div class="summary-lbl">Postęp talii</div>
-            </div>
-          </div>
+        <!-- PRAWA SCENA GŁÓWNA (WYBÓR P/W, KARTA 3D, PRZERWA / PAUZA, PODSUMOWANIE) -->
+        <div class="game-main">
+          <!-- WYBÓR: PYTANIE / WYZWANIE / LOSUJ -->
+          <div id="choicePanel" class="choice-panel" style="display:none;">
+            <div class="choice-heading">Co wybierasz na tę turę?</div>
 
-          <div class="break-highlight-card">
-            <div id="breakHighlightIcon" class="break-highlight-icon">☕</div>
-            <div>
-              <div id="breakHighlightTitle" class="break-highlight-title">Chwila oddechu</div>
-              <div id="breakHighlightText" class="break-highlight-text"></div>
-            </div>
-          </div>
+            <div class="choice-cards-grid">
+              <button id="btnPickP" class="choice-btn" type="button">
+                <div class="choice-left">
+                  <div class="choice-title">Pytanie</div>
+                  <div id="countP" class="choice-sub">Dostępnych: 0</div>
+                </div>
+                <span class="choice-emoji" aria-hidden="true">💬</span>
+              </button>
 
-          <div id="breakRanking" class="summary-ranking"></div>
+              <button id="btnPickW" class="choice-btn" type="button">
+                <div class="choice-left">
+                  <div class="choice-title">Wyzwanie</div>
+                  <div id="countW" class="choice-sub">Dostępnych: 0</div>
+                </div>
+                <span class="choice-emoji" aria-hidden="true">⚡</span>
+              </button>
 
-          <div class="summary-actions">
-            <button id="btnBreakEnd" class="btn-outline" type="button">Zakończ partię</button>
-            <button id="btnBreakContinue" class="btn-primary" type="button" style="padding:12px 16px;">Kontynuuj dalej →</button>
-          </div>
-        </div>
-
-        <!-- PODSUMOWANIE KOŃCOWE PARTII -->
-        <div id="emptyDeckPanel" class="panel-box summary-panel" style="display:none;">
-          <h2 id="summaryHeading" style="font-size:1.3rem;margin-bottom:4px;">Podsumowanie partii</h2>
-          <p id="summarySub" style="color:var(--text-secondary);font-size:0.85rem;"></p>
-
-          <div class="summary-stats">
-            <div class="summary-box">
-              <div id="sumTime" class="summary-val">00:00</div>
-              <div class="summary-lbl">Czas gry</div>
-            </div>
-            <div class="summary-box">
-              <div id="sumPlayed" class="summary-val">0</div>
-              <div class="summary-lbl">Kart</div>
-            </div>
-            <div class="summary-box">
-              <div id="sumPace" class="summary-val">—</div>
-              <div class="summary-lbl">Śr. / kartę</div>
-            </div>
-            <div class="summary-box">
-              <div id="sumStreak" class="summary-val">0</div>
-              <div class="summary-lbl">Max seria</div>
+              <button id="btnPickAny" class="choice-btn" type="button">
+                <div class="choice-left">
+                  <div class="choice-title">Losuj w ciemno</div>
+                  <div class="choice-sub">Zaskocz mnie</div>
+                </div>
+                <span class="choice-emoji" aria-hidden="true">🎲</span>
+              </button>
             </div>
           </div>
 
-          <div id="summaryWinner" class="summary-winner"></div>
-          <div id="awardsGrid" class="awards-grid"></div>
-          <div id="summaryRanking" class="summary-ranking"></div>
+          <!-- SCENA KARTY 3D + PRZYCISKI AKCJI -->
+          <div id="cardStage" class="card-stage" style="display:none;">
+            <div id="cardScene" class="card-scene">
+              <div id="cardTiltWrap" class="card-tilt-wrap">
+                <div id="cardInner" class="card-inner">
+                  <!-- REWERS -->
+                  <div class="card-face card-back">
+                    <div class="card-back-frame">
+                      <span id="backSecretPill" class="back-secret-pill">🔒 TAJNE</span>
+                      <span id="backAgeTag" class="deck-age back-age-tag"></span>
+                      <div id="backEmblem" class="back-emblem">🧊</div>
+                      <div id="backDeckName" class="back-deck-name">Kategoria</div>
+                      <div id="backTypePill" class="back-type-pill">Pytanie</div>
+                      <div id="backTapHint" class="tap-hint">Dotknij kartę, aby odkryć</div>
+                    </div>
+                  </div>
 
-          <div class="summary-actions">
-            <button id="btnSummaryMenu" class="btn-outline" type="button">Wróć do menu</button>
-            <button id="btnReshuffle" class="btn-primary" type="button" style="padding:12px 16px;">Zagraj jeszcze raz</button>
+                  <!-- AWERS -->
+                  <div class="card-face card-front">
+                    <div class="card-header">
+                      <div class="card-header-left">
+                        <span id="frontDeckPill" class="pill pill-deck">Kategoria</span>
+                        <span id="frontAgeTag" class="deck-age" style="display:none;"></span>
+                      </div>
+                      <span id="frontTypePill" class="pill pill-type-P">Pytanie</span>
+                    </div>
+
+                    <div class="card-body">
+                      <div id="secretShield" class="secret-shield">
+                        <div class="secret-shield-icon">🙈</div>
+                        <div class="secret-shield-title">Tajna karta</div>
+                        <div id="secretShieldDesc" class="secret-shield-desc">Nie pokazuj ekranu innym i nie czytaj na głos!</div>
+                        <button id="btnRevealSecret" class="secret-btn" type="button">👁️ Odkryj tylko dla siebie</button>
+                      </div>
+
+                      <div id="frontCardText" class="card-text">Treść karty...</div>
+                      <button id="btnHideSecret" class="secret-hide-btn" type="button">🙈 Ukryj z powrotem</button>
+                      <button id="btnRerollTarget" class="reroll-target-btn" type="button" style="display:none;">🔄 Zmień {cel}</button>
+
+                      <div id="eventWidget" class="event-widget"></div>
+
+                      <div id="timerWrap" class="timer-wrap">
+                        <button id="cardTimerBtn" class="timer-btn" type="button">⏱️ 30s — Start</button>
+                        <div class="timer-bar-track">
+                          <div id="timerBarFill" class="timer-bar-fill"></div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="card-footer-note">
+                      <span id="frontFooterLeft">Karcianka</span>
+                      <span id="frontRoundTag">#1</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div id="actionBar" class="action-bar">
+              <button id="btnSkip" class="act-btn act-skip" type="button">Odrzucam</button>
+              <button id="btnDone" class="act-btn act-done" type="button">Wykonane +1</button>
+            </div>
+          </div>
+
+          <!-- EKRAN PRZERWY ETAPOWEJ / RĘCZNEJ PAUZY -->
+          <div id="breakPanel" class="panel-box break-panel" style="display:none;">
+            <div id="breakBadge" class="break-badge">☕ Etap 1 ukończony</div>
+            <h2 id="breakHeading" style="font-size:1.25rem;margin-bottom:4px;">Krótka przerwa w rozgrywce</h2>
+            <p id="breakSub" style="color:var(--text-secondary);font-size:0.84rem;"></p>
+
+            <div class="summary-stats">
+              <div class="summary-box">
+                <div id="breakTime" class="summary-val">00:00</div>
+                <div class="summary-lbl">Czas gry</div>
+              </div>
+              <div class="summary-box">
+                <div id="breakStageCards" class="summary-val">0/0</div>
+                <div class="summary-lbl">Zaliczone w etapie</div>
+              </div>
+              <div class="summary-box">
+                <div id="breakPace" class="summary-val">—</div>
+                <div class="summary-lbl">Śr. / kartę</div>
+              </div>
+              <div class="summary-box">
+                <div id="breakProgress" class="summary-val">0%</div>
+                <div class="summary-lbl">Postęp talii</div>
+              </div>
+            </div>
+
+            <div class="break-highlight-card">
+              <div id="breakHighlightIcon" class="break-highlight-icon">☕</div>
+              <div>
+                <div id="breakHighlightTitle" class="break-highlight-title">Chwila oddechu</div>
+                <div id="breakHighlightText" class="break-highlight-text"></div>
+              </div>
+            </div>
+
+            <div id="breakRanking" class="summary-ranking"></div>
+
+            <div class="summary-actions">
+              <button id="btnBreakEnd" class="btn-outline" type="button">Zakończ partię</button>
+              <button id="btnBreakContinue" class="btn-primary" type="button" style="padding:12px 16px;">Kontynuuj dalej →</button>
+            </div>
+          </div>
+
+          <!-- PODSUMOWANIE KOŃCOWE PARTII -->
+          <div id="emptyDeckPanel" class="panel-box summary-panel" style="display:none;">
+            <h2 id="summaryHeading" style="font-size:1.3rem;margin-bottom:4px;">Podsumowanie partii</h2>
+            <p id="summarySub" style="color:var(--text-secondary);font-size:0.85rem;"></p>
+
+            <div class="summary-stats">
+              <div class="summary-box">
+                <div id="sumTime" class="summary-val">00:00</div>
+                <div class="summary-lbl">Czas gry</div>
+              </div>
+              <div class="summary-box">
+                <div id="sumPlayed" class="summary-val">0</div>
+                <div class="summary-lbl">Kart</div>
+              </div>
+              <div class="summary-box">
+                <div id="sumPace" class="summary-val">—</div>
+                <div class="summary-lbl">Śr. / kartę</div>
+              </div>
+              <div class="summary-box">
+                <div id="sumStreak" class="summary-val">0</div>
+                <div class="summary-lbl">Max seria</div>
+              </div>
+            </div>
+
+            <div id="summaryWinner" class="summary-winner"></div>
+            <div id="awardsGrid" class="awards-grid"></div>
+            <div id="summaryRanking" class="summary-ranking"></div>
+
+            <div class="summary-actions">
+              <button id="btnSummaryMenu" class="btn-outline" type="button">Wróć do menu</button>
+              <button id="btnReshuffle" class="btn-primary" type="button" style="padding:12px 16px;">Zagraj jeszcze raz</button>
+            </div>
           </div>
         </div>
       </div>
@@ -912,7 +933,7 @@
             <button type="button" class="seg-btn" data-val="20">20m</button>
           </div>
         </div>
-        <div class="expand-desc"><div class="expand-desc-inner"><div class="expand-desc-body">Krótkie mini-podsumowania między etapami z automatyczną pauzą zegara.</div></div></div>
+        <div class="expand-desc"><div class="expand-desc-inner"><div class="expand-desc-body">Krótkie mini-podsumowania między etapami z automatyczną pauzą zegara (pauza ręczna w pasku górnym działa zawsze).</div></div></div>
       </div>
 
       <button class="btn-primary" type="button" style="margin-top:auto;" onclick="closeDrawer('drawerSettings')">Wróć do gry</button>
@@ -1165,13 +1186,13 @@
   <!-- MOTYWY SEZONOWE ZE STRONY GŁÓWNEJ (opcjonalne) -->
   <script src="/motywy.js" defer></script>
 
-  <!-- MODUŁY KARCIANKI (Etapy 1–7) -->
-  <script src="players.js" defer onerror="window.__karciankaScriptFailed('players.js')"></script>
-  <script src="audio.js" defer onerror="window.__karciankaScriptFailed('audio.js')"></script>
-  <script src="fx.js" defer onerror="window.__karciankaScriptFailed('fx.js')"></script>
-  <script src="penalties.js" defer onerror="window.__karciankaScriptFailed('penalties.js')"></script>
-  <script src="zdarzenia.js" defer onerror="window.__karciankaScriptFailed('zdarzenia.js')"></script>
-  <script src="app.js" defer onerror="window.__karciankaScriptFailed('app.js')"></script>
+  <!-- MODUŁY KARCIANKI -->
+  <script src="players.js?v=2" defer onerror="window.__karciankaScriptFailed('players.js')"></script>
+  <script src="audio.js?v=2" defer onerror="window.__karciankaScriptFailed('audio.js')"></script>
+  <script src="fx.js?v=2" defer onerror="window.__karciankaScriptFailed('fx.js')"></script>
+  <script src="penalties.js?v=2" defer onerror="window.__karciankaScriptFailed('penalties.js')"></script>
+  <script src="zdarzenia.js?v=2" defer onerror="window.__karciankaScriptFailed('zdarzenia.js')"></script>
+  <script src="app.js?v=2" defer onerror="window.__karciankaScriptFailed('app.js')"></script>
 
   <!-- WEWNĘTRZNY STRAŻNIK BLOKERÓW SKRYPTÓW I REKLAM -->
   <script>
@@ -1242,7 +1263,6 @@
           });
         }
 
-        // Po pełnym załadowaniu sprawdzamy stan wszystkich modułów
         setTimeout(function () {
           var missing = checkMissingModules();
           if (missing.length > 0 && guardModal) {
@@ -1254,7 +1274,6 @@
             return;
           }
 
-          // Jeśli wszystkie skrypty działają, ale wykryto aktywny bloker, pokaż dyskretny pasek w lobby
           var alreadyAck = false;
           try { alreadyAck = localStorage.getItem(ACK_KEY) === '1'; } catch (e) {}
           if (!alreadyAck && noticeBar && detectCosmeticBlocker()) {
