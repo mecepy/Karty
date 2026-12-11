@@ -1,5 +1,5 @@
 /* ==========================================================================
-   KARCIANKA — Krok 3: Główny kontroler aplikacji
+   KARCIANKA — Główny kontroler aplikacji
    Plik: app.js
    Spina moduły:
    - KarciankaPlayers  (players.js)
@@ -108,7 +108,7 @@
   ];
 
   const SEASON_LABELS = {
-    christmas: '🎅 Wesołych Świąt!',
+    christmas: '❄️ Wesołych Świąt!',
     winter: '❄️ Zimowy klimat',
     newyear: '🥂 Szczęśliwego Nowego Roku!',
     valentine: '✨ Walentynki',
@@ -309,7 +309,6 @@
     if (attrSeason !== null) {
       seasonId = normalizeSeasonId(attrSeason);
     } else {
-      // Sprawdź ewentualny baner wstrzyknięty przez /motywy.js
       const banner = document.querySelector('#season-banner, #motyw-banner, #theme-banner, .season-banner, .motyw-banner, .theme-banner, .seasonal-banner, [data-season-banner], [data-motyw-banner]');
       if (banner && banner.textContent) {
         const txt = banner.textContent.trim();
@@ -1399,7 +1398,6 @@
     }
 
     if (isManual) {
-      // Zapamiętaj aktualny widok i NIE zatrzymuj interwałów karty (zamarzają przez Breaks.isPaused())
       const choiceVisible = $('choicePanel') && $('choicePanel').style.display !== 'none';
       state.pausedFromView = choiceVisible ? 'choice' : 'card';
       state.isManualPause = true;
@@ -1899,7 +1897,7 @@
     if (rerollBtn) {
       const hasCel = /\{cel\}/i.test(card.text);
       const canReroll = hasCel && state.players.filter(p => p.name !== playerObj.name).length > 1;
-      rerollBtn.style.display = canReroll ? 'inline-block' : 'none';
+      rerollBtn.style.display = canReroll ? 'inline-flex' : 'none';
     }
   }
 
@@ -1947,7 +1945,6 @@
 
     if (card.isEvent) {
       if (card.eventType === 'LOCK') {
-        // Wyzwanie wysokiego ryzyka — można odrzucić za dużą karę (-3 pkt + mocna kara)
         actionBar.classList.remove('single');
         btnSkip.style.display = 'block';
         btnSkip.classList.add('act-skip-danger');
@@ -2736,7 +2733,6 @@
       });
     }
 
-    // Stoper karty — automatycznie zamarza podczas ręcznej pauzy
     if ($('cardTimerBtn')) {
       $('cardTimerBtn').addEventListener('click', (e) => {
         e.stopPropagation();
@@ -2883,7 +2879,6 @@
       });
     });
 
-    // Skróty klawiszowe na komputerze: Esc (zamknij modal), Spacja (odkryj kartę), P (pauza)
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') {
         document.querySelectorAll('.modal-backdrop.open, .drawer-backdrop.open').forEach(el => {
