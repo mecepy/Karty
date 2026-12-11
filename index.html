@@ -1,1708 +1,693 @@
 <!DOCTYPE html>
 <html lang="pl">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <meta name="theme-color" content="#08090c" />
-  <meta name="apple-mobile-web-app-capable" content="yes" />
-  <title>Karcianka — MECEPY</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#07080c">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="description" content="Karcianka — Pytania, Wyzwania, Karty Zdarzeń Specjalnych, system kar i przerwy etapowe.">
+  <title>Karcianka — Mecepy</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Krytyczne style strażnika blokerów (działają nawet przy zablokowanym style.css) -->
   <style>
-    :root {
-      --bg: #08090c;
-      --surface: rgba(17, 18, 22, 0.86);
-      --surface-solid: #111216;
-      --surface-hover: rgba(26, 28, 35, 0.95);
-      --surface-muted: rgba(14, 15, 19, 0.58);
-      --border: rgba(255, 255, 255, 0.09);
-      --border-hover: rgba(255, 255, 255, 0.28);
-      --text: #f3f4f6;
-      --text-secondary: #a1a6b3;
-      --text-muted: #656a78;
-      --accent: #e5e7eb;
-      --accent-glow: rgba(229, 231, 235, 0.14);
-      --accent-soft: rgba(255, 255, 255, 0.06);
-      --danger: #ef4444;
-      --success: #10b981;
-      --radius-lg: 16px;
-      --radius-md: 12px;
-      --radius-sm: 8px;
-      --ease: cubic-bezier(0.22, 1, 0.36, 1);
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      -webkit-tap-highlight-color: transparent;
-    }
-
-    html {
-      background-color: var(--bg);
-      color: var(--text);
-      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    body {
-      min-height: 100dvh;
-      background: radial-gradient(ellipse at 50% 0%, #10131c 0%, #08090c 68%);
-      display: flex;
-      flex-direction: column;
-      overflow-x: hidden;
-      position: relative;
-      line-height: 1.5;
-    }
-
-    #spaceCanvas {
-      position: fixed;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      z-index: 0;
-      pointer-events: none;
-    }
-
-    .ambient-glow {
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      z-index: 0;
-      background: radial-gradient(circle at 50% 22%, var(--accent-glow), transparent 62%);
-      transition: background 0.55s var(--ease);
-    }
-
-    .drama-vignette {
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      z-index: 0;
-      opacity: 0;
-      transition: opacity 0.45s var(--ease), background 0.45s var(--ease);
-    }
-
-    .drama-vignette.fx-hardcore {
-      opacity: 1;
-      background: radial-gradient(circle at 50% 50%, transparent 45%, rgba(234, 88, 12, 0.24) 100%);
-    }
-
-    .drama-vignette.fx-dorosli {
-      opacity: 1;
-      background: radial-gradient(circle at 50% 50%, transparent 40%, rgba(225, 29, 72, 0.34) 100%);
-    }
-
-    .drama-vignette.fx-event {
-      opacity: 1;
-      background: radial-gradient(circle at 50% 50%, transparent 46%, rgba(251, 191, 36, 0.2) 100%);
-    }
-
-    .app {
-      position: relative;
-      z-index: 1;
-      width: 100%;
-      max-width: 980px;
-      margin: 0 auto;
-      padding: 18px 24px 36px;
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      gap: 20px;
-    }
-
-    .topbar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-
-    .home-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      color: var(--text-secondary);
-      text-decoration: none;
-      font-size: 0.88rem;
-      font-weight: 500;
-      padding: 8px 14px;
-      border-radius: var(--radius-sm);
-      background: var(--surface);
-      border: 1px solid var(--border);
-      transition: color 0.2s var(--ease), border-color 0.2s var(--ease), background 0.2s var(--ease);
-    }
-
-    .home-link:hover {
-      color: var(--text);
-      border-color: var(--border-hover);
-      background: var(--surface-hover);
-    }
-
-    .icon-actions {
-      display: flex;
-      gap: 8px;
-      align-items: center;
-      flex-wrap: wrap;
-      margin-left: auto;
-    }
-
-    .icon-btn {
-      position: relative;
-      overflow: hidden;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      color: var(--text-secondary);
-      height: 38px;
-      min-width: 38px;
-      padding: 0 12px;
-      border-radius: var(--radius-sm);
-      font-family: inherit;
-      font-weight: 500;
-      font-size: 0.85rem;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 7px;
-      user-select: none;
-      -webkit-user-select: none;
-      transition: transform 0.15s var(--ease), background 0.2s var(--ease), border-color 0.2s var(--ease), color 0.2s var(--ease);
-    }
-
-    .icon-btn:hover {
-      background: var(--surface-hover);
-      border-color: var(--border-hover);
-      color: var(--text);
-    }
-
-    .icon-btn:active { transform: scale(0.96); }
-    .icon-btn.off-state { opacity: 0.5; color: var(--text-muted); }
-
-    .icon-btn svg {
-      width: 16px;
-      height: 16px;
-      stroke: currentColor;
-      stroke-width: 1.6;
-      fill: none;
-      stroke-linecap: round;
-      stroke-linejoin: round;
-    }
-
-    /* Przycisk zakończenia partii z przytrzymaniem */
-    .hold-end-btn {
-      border-color: rgba(239, 68, 68, 0.38);
-      color: #fca5a5;
-    }
-
-    .hold-end-btn:hover {
-      border-color: rgba(239, 68, 68, 0.72);
-      color: #ffffff;
-    }
-
-    .hold-end-fill {
-      position: absolute;
-      inset: 0;
-      width: 0%;
-      background: linear-gradient(90deg, rgba(239, 68, 68, 0.35), rgba(239, 68, 68, 0.85));
-      pointer-events: none;
-      z-index: 0;
-      transition: width 0.15s linear;
-    }
-
-    .hold-end-btn.holding .hold-end-fill {
-      width: 100%;
-      transition: width 1.2s linear;
-    }
-
-    .hold-end-label {
-      position: relative;
-      z-index: 1;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .page-header {
-      background: var(--surface);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 22px 24px;
-      text-align: center;
-      animation: fadeUp 0.5s var(--ease) both;
-    }
-
-    .page-title {
-      font-size: clamp(1.5rem, 3.2vw, 2.15rem);
-      font-weight: 600;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--text);
-      line-height: 1.15;
-    }
-
-    .page-subtitle {
-      margin-top: 6px;
-      font-size: 0.88rem;
-      color: var(--text-secondary);
-    }
-
-    .screen {
+    .blocker-bar {
       display: none;
-      flex-direction: column;
-      flex: 1;
-      gap: 20px;
-    }
-
-    .screen.active {
-      display: flex;
-      animation: fadeUp 0.4s var(--ease) both;
-    }
-
-    .lobby-grid {
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 20px;
-      align-items: start;
-    }
-
-    .lobby-col {
-      display: flex;
-      flex-direction: column;
-      gap: 20px;
-    }
-
-    .panel-box {
-      background: var(--surface);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 20px;
-    }
-
-    .section-title {
-      font-size: 0.74rem;
-      text-transform: uppercase;
-      letter-spacing: 0.14em;
-      color: var(--text-muted);
-      font-weight: 600;
-      margin-bottom: 12px;
-      display: flex;
+      align-items: center;
       justify-content: space-between;
-      align-items: center;
-    }
-
-    .age-filter-bar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-bottom: 14px;
-    }
-
-    .age-filter-btn {
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid var(--border);
-      color: var(--text-secondary);
-      border-radius: 999px;
-      padding: 5px 11px;
-      font-family: inherit;
-      font-size: 0.74rem;
-      font-weight: 500;
-      cursor: pointer;
-      transition: all 0.2s var(--ease);
-    }
-
-    .age-filter-btn:hover { border-color: var(--border-hover); color: var(--text); }
-    .age-filter-btn.active { background: rgba(255, 255, 255, 0.11); border-color: var(--border-hover); color: var(--text); font-weight: 600; }
-
-    .player-input-row { display: flex; gap: 8px; margin-bottom: 12px; }
-
-    .text-input {
-      flex: 1;
-      background: rgba(8, 9, 12, 0.75);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
-      padding: 10px 14px;
-      color: var(--text);
-      font-family: inherit;
-      font-size: 0.92rem;
-      outline: none;
-      transition: border-color 0.2s var(--ease);
-    }
-
-    .text-input:focus { border-color: var(--border-hover); }
-
-    .btn-small {
-      background: var(--text);
-      color: #08090c;
-      border: 1px solid var(--text);
-      border-radius: var(--radius-sm);
-      padding: 0 16px;
-      font-family: inherit;
-      font-weight: 600;
-      font-size: 0.88rem;
-      cursor: pointer;
-      transition: transform 0.15s var(--ease), opacity 0.2s var(--ease);
-    }
-
-    .btn-small:hover { opacity: 0.9; }
-    .btn-small:active { transform: scale(0.96); }
-
-    .chips { display: flex; flex-wrap: wrap; gap: 8px; }
-
-    .chip {
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid var(--border);
-      padding: 6px 12px;
-      border-radius: 999px;
-      font-size: 0.86rem;
-      font-weight: 500;
-      color: var(--text);
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .chip button { background: none; border: none; color: var(--text-muted); font-size: 1rem; cursor: pointer; line-height: 1; }
-    .chip button:hover { color: var(--danger); }
-
-    .decks-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-
-    .deck-card {
-      position: relative;
-      background: rgba(255, 255, 255, 0.02);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 15px 14px;
-      cursor: pointer;
-      transition: transform 0.2s var(--ease), border-color 0.25s var(--ease), background 0.25s var(--ease), box-shadow 0.25s var(--ease);
-      user-select: none;
-      display: flex;
-      flex-direction: column;
-    }
-
-    .deck-card:hover { border-color: var(--border-hover); background: var(--surface-hover); transform: translateY(-2px); }
-    .deck-card:active { transform: scale(0.98); }
-
-    .deck-card.selected {
-      border-color: var(--d-color);
-      background: linear-gradient(165deg, var(--d-soft), rgba(14, 16, 22, 0.92));
-      box-shadow: 0 0 24px -10px var(--d-glow);
-    }
-
-    .deck-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
-    .deck-icon { font-size: 1.35rem; line-height: 1; }
-
-    .deck-check {
-      width: 20px;
-      height: 20px;
-      border-radius: 50%;
-      border: 1px solid var(--border-hover);
-      display: grid;
-      place-items: center;
-      font-size: 0.72rem;
-      font-weight: 700;
-      transition: all 0.2s var(--ease);
-    }
-
-    .deck-card.selected .deck-check { background: var(--d-color); border-color: var(--d-color); color: #08090c; }
-    .deck-name { font-weight: 600; font-size: 0.98rem; margin-bottom: 3px; color: var(--text); }
-    .deck-desc { font-size: 0.78rem; color: var(--text-secondary); line-height: 1.35; margin-bottom: 10px; flex: 1; }
-    .deck-badges { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-top: 2px; }
-
-    .deck-count {
-      display: inline-block;
-      font-size: 0.72rem;
-      font-weight: 500;
-      padding: 3px 9px;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid var(--border);
-      color: var(--d-color);
-    }
-
-    .deck-age {
-      font-size: 0.68rem;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      padding: 3px 7px;
-      border-radius: 999px;
-      border: 1px solid transparent;
-    }
-
-    .deck-age-16 { background: rgba(251, 146, 60, 0.14); border-color: rgba(251, 146, 60, 0.45); color: #fdba74; }
-    .deck-age-18 { background: rgba(239, 68, 68, 0.18); border-color: rgba(239, 68, 68, 0.55); color: #fca5a5; }
-    .deck-age-ev { background: rgba(251, 191, 36, 0.16); border-color: rgba(251, 191, 36, 0.5); color: #fde68a; }
-
-    .setting-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
       gap: 12px;
-      padding: 12px 0;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .setting-row:last-child { border-bottom: none; padding-bottom: 0; }
-    .setting-row:first-of-type { padding-top: 0; }
-    .setting-label { font-size: 0.9rem; font-weight: 500; color: var(--text); }
-    .setting-sub { font-size: 0.75rem; color: var(--text-muted); line-height: 1.35; }
-
-    .seg-control {
-      display: flex;
-      background: rgba(8, 9, 12, 0.8);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
-      padding: 3px;
-      gap: 3px;
-      flex-shrink: 0;
-    }
-
-    .seg-btn {
-      background: transparent;
-      border: none;
-      color: var(--text-muted);
-      padding: 6px 10px;
-      border-radius: 6px;
-      font-family: inherit;
-      font-size: 0.76rem;
-      font-weight: 500;
-      cursor: pointer;
-      transition: all 0.2s var(--ease);
-    }
-
-    .seg-btn.active { background: rgba(255, 255, 255, 0.1); color: var(--text); }
-
-    .btn-primary {
-      width: 100%;
-      padding: 15px 20px;
-      border-radius: var(--radius-md);
-      border: 1px solid rgba(255, 255, 255, 0.22);
-      background: var(--text);
-      color: #08090c;
-      font-family: inherit;
-      font-size: 0.95rem;
-      font-weight: 600;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      cursor: pointer;
-      transition: transform 0.15s var(--ease), background 0.2s var(--ease), opacity 0.2s var(--ease);
-    }
-
-    .btn-primary:hover:not(:disabled) { background: #ffffff; transform: translateY(-1px); }
-    .btn-primary:active:not(:disabled) { transform: scale(0.98); }
-    .btn-primary:disabled { opacity: 0.35; cursor: not-allowed; }
-
-    .btn-danger {
-      background: rgba(239, 68, 68, 0.18);
-      border: 1px solid rgba(239, 68, 68, 0.55);
-      color: #fca5a5;
-      padding: 11px 16px;
-      border-radius: var(--radius-sm);
-      font-family: inherit;
-      font-weight: 600;
-      font-size: 0.86rem;
-      cursor: pointer;
-      transition: all 0.2s var(--ease);
-    }
-
-    .btn-danger:hover { background: #ef4444; color: #ffffff; }
-
-    /* === EKRAN ROZGRYWKI === */
-    .game-container {
-      width: 100%;
-      max-width: 560px;
-      margin: 0 auto;
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-      flex: 1;
-    }
-
-    .game-status {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      background: var(--surface);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 14px 16px 14px;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .game-status-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
-    .turn-label { font-size: 0.7rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.12em; }
-    .turn-player { font-size: 1.25rem; font-weight: 700; color: var(--text); line-height: 1.2; }
-    .deck-progress { text-align: right; font-size: 0.82rem; font-weight: 500; color: var(--text-secondary); }
-
-    .game-meta-bar {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 7px;
-      padding-top: 10px;
-      border-top: 1px solid var(--border);
-    }
-
-    .meta-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      padding: 3px 9px;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid var(--border);
-      font-size: 0.73rem;
-      font-weight: 500;
-      color: var(--text-secondary);
-      font-variant-numeric: tabular-nums;
-      transition: transform 0.2s var(--ease), background 0.2s var(--ease);
-    }
-
-    .meta-pill.streak-hot { background: rgba(251, 146, 60, 0.14); border-color: rgba(251, 146, 60, 0.42); color: #fdba74; }
-    .meta-pill.streak-pop { transform: scale(1.1); }
-    .meta-pill.leader-pill { background: rgba(251, 191, 36, 0.12); border-color: rgba(251, 191, 36, 0.35); color: #fde68a; margin-left: auto; }
-    .meta-pill.assist-pill { background: rgba(45, 212, 191, 0.12); border-color: rgba(45, 212, 191, 0.4); color: #5eead4; }
-
-    /* Pasek tempa gry */
-    .tempo-box {
-      display: flex;
-      flex-direction: column;
-      gap: 5px;
-      padding-top: 8px;
-      border-top: 1px dashed rgba(255, 255, 255, 0.07);
-    }
-
-    .tempo-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-      font-size: 0.72rem;
-      color: var(--text-muted);
-      font-variant-numeric: tabular-nums;
-    }
-
-    .tempo-row strong { color: var(--text-secondary); font-weight: 600; }
-
-    .tempo-track {
-      width: 100%;
-      height: 5px;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.07);
-      overflow: hidden;
-    }
-
-    .tempo-fill {
-      height: 100%;
-      width: 0%;
-      border-radius: 999px;
-      background: linear-gradient(90deg, #38bdf8, var(--accent));
-      transition: width 0.45s var(--ease), background 0.35s var(--ease);
-    }
-
-    .active-rules-bar { display: none; flex-direction: column; gap: 6px; }
-
-    .active-rule-item {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      padding: 9px 12px;
-      border-radius: var(--radius-sm);
-      background: rgba(251, 191, 36, 0.1);
-      border: 1px solid rgba(251, 191, 36, 0.35);
-      font-size: 0.8rem;
-      color: #fef3c7;
-    }
-
-    .active-rule-rounds {
-      font-size: 0.7rem;
-      font-weight: 700;
-      padding: 2px 8px;
-      border-radius: 999px;
-      background: rgba(251, 191, 36, 0.22);
-      color: #fde68a;
-      white-space: nowrap;
-    }
-
-    .choice-panel { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 12px; padding: 8px 0; }
-    .choice-heading { text-align: center; font-size: 1rem; font-weight: 500; color: var(--text-secondary); margin-bottom: 4px; }
-
-    .choice-btn {
-      padding: 20px;
-      border-radius: var(--radius-md);
-      border: 1px solid var(--border);
-      background: var(--surface);
-      backdrop-filter: blur(12px);
-      color: var(--text);
-      font-family: inherit;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      transition: transform 0.2s var(--ease), border-color 0.2s var(--ease), background 0.2s var(--ease), box-shadow 0.2s var(--ease);
-    }
-
-    .choice-btn:hover { background: var(--surface-hover); border-color: var(--border-hover); transform: translateY(-2px); box-shadow: 0 12px 26px -14px rgba(0, 0, 0, 0.8); }
-    .choice-btn:active { transform: scale(0.98); }
-    .choice-left { text-align: left; }
-    .choice-title { font-size: 1.15rem; font-weight: 600; letter-spacing: 0.04em; }
-    .choice-sub { font-size: 0.8rem; color: var(--text-muted); margin-top: 2px; }
-    .choice-emoji { font-size: 1.75rem; }
-
-    .card-stage {
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      gap: 16px;
-      min-height: 445px;
-    }
-
-    .card-scene {
-      width: 100%;
-      max-width: 404px;
-      min-height: 445px;
-      height: 445px;
-      perspective: 1400px;
-      cursor: pointer;
-      transform-style: preserve-3d;
-    }
-
-    .card-tilt-wrap { width: 100%; height: 100%; transition: transform 0.18s ease-out; transform-style: preserve-3d; }
-
-    .card-inner {
-      position: relative;
-      width: 100%;
-      height: 100%;
-      transition: transform 0.7s cubic-bezier(0.2, 0.85, 0.25, 1);
-      transform-style: preserve-3d;
-    }
-
-    .card-inner.flipped { transform: rotateY(180deg); }
-
-    .card-face {
-      position: absolute;
-      inset: 0;
-      -webkit-backface-visibility: hidden;
-      backface-visibility: hidden;
-      border-radius: 24px;
-      border: 1.5px solid var(--accent);
-      box-shadow:
-        0 24px 56px -18px rgba(0, 0, 0, 0.92),
-        0 0 34px -10px var(--accent-glow),
-        inset 0 1px 0 rgba(255, 255, 255, 0.18);
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-    }
-
-    .card-face::after {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(125deg, transparent 22%, rgba(255, 255, 255, 0.08) 48%, transparent 72%);
-      background-size: 220% 220%;
-      background-position: 100% 0%;
-      pointer-events: none;
-      transition: background-position 0.8s var(--ease);
-    }
-
-    .card-scene:hover .card-face::after { background-position: 0% 100%; }
-
-    .card-back {
-      background:
-        radial-gradient(circle at 50% 28%, var(--accent-soft), transparent 62%),
-        repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.018) 0 10px, transparent 10px 20px),
-        linear-gradient(165deg, #131622 0%, #090b11 100%);
-      align-items: center;
-      justify-content: center;
-      padding: 20px;
-      text-align: center;
-    }
-
-    .card-back-frame {
-      position: relative;
-      width: 100%;
-      height: 100%;
-      border: 1px dashed rgba(255, 255, 255, 0.2);
-      border-radius: 16px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 12px;
-      padding: 20px;
-      background: rgba(8, 9, 14, 0.32);
-    }
-
-    .back-age-tag { position: absolute; top: 12px; right: 12px; display: none; }
-
-    .back-secret-pill {
-      position: absolute;
-      top: 12px;
-      left: 12px;
-      display: none;
-      padding: 3px 8px;
-      border-radius: 999px;
-      font-size: 0.66rem;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      background: rgba(168, 85, 247, 0.2);
-      border: 1px solid rgba(192, 132, 252, 0.5);
-      color: #e9d5ff;
-    }
-
-    .back-emblem {
-      width: 86px;
-      height: 86px;
-      border-radius: 22px;
-      background: radial-gradient(circle at 30% 30%, var(--accent-soft), rgba(8, 9, 14, 0.85));
-      border: 1.5px solid var(--accent);
-      box-shadow: 0 0 28px -6px var(--accent-glow);
-      display: grid;
-      place-items: center;
-      font-size: 2.5rem;
-      animation: floatEmblem 3.2s ease-in-out infinite;
-    }
-
-    .back-deck-name {
-      font-size: 1.2rem;
-      font-weight: 700;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--accent);
-      text-shadow: 0 0 18px var(--accent-glow);
-    }
-
-    .back-type-pill {
-      padding: 5px 15px;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.07);
-      border: 1px solid var(--border);
-      font-size: 0.74rem;
-      font-weight: 600;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--text);
-    }
-
-    .tap-hint { margin-top: 6px; font-size: 0.8rem; color: var(--text-muted); animation: pulseHint 2.2s ease-in-out infinite; }
-
-    .card-front {
-      transform: rotateY(180deg);
-      background:
-        radial-gradient(circle at 50% 0%, var(--accent-soft), transparent 58%),
-        linear-gradient(170deg, #161a26 0%, #0a0c12 100%);
-      padding: 20px;
-      justify-content: space-between;
-    }
-
-    .card-front::before {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: 16%;
-      right: 16%;
-      height: 2px;
-      background: linear-gradient(90deg, transparent, var(--accent), transparent);
-      opacity: 0.85;
-    }
-
-    .card-header { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
-    .card-header-left { display: flex; align-items: center; gap: 6px; }
-
-    .pill {
-      padding: 5px 11px;
-      border-radius: 999px;
-      font-size: 0.7rem;
-      font-weight: 600;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-    }
-
-    .pill-deck { background: var(--accent-soft); color: var(--accent); border: 1px solid var(--accent); }
-    .pill-type-P { background: rgba(59, 130, 246, 0.14); color: #93c5fd; border: 1px solid rgba(59, 130, 246, 0.35); }
-    .pill-type-W { background: rgba(244, 63, 94, 0.14); color: #fda4af; border: 1px solid rgba(244, 63, 94, 0.35); }
-    .pill-type-E { background: rgba(251, 191, 36, 0.16); color: #fde68a; border: 1px solid rgba(251, 191, 36, 0.45); }
-
-    .card-body {
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 12px 4px;
-      gap: 12px;
-      overflow-y: auto;
-    }
-
-    .card-text { font-size: 1.18rem; font-weight: 500; line-height: 1.44; color: var(--text); }
-
-    .reroll-target-btn {
+      padding: 11px 14px;
+      border-radius: 12px;
       background: rgba(251, 191, 36, 0.08);
-      border: 1px solid rgba(251, 191, 36, 0.32);
-      color: #fde68a;
-      border-radius: 999px;
-      padding: 4px 11px;
-      font-family: inherit;
-      font-size: 0.73rem;
-      font-weight: 500;
-      cursor: pointer;
-      transition: all 0.2s var(--ease);
+      border: 1px solid rgba(251, 191, 36, 0.34);
+      color: #fef3c7;
+      font-size: 0.79rem;
+      line-height: 1.45;
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
     }
-
-    .reroll-target-btn:hover { background: rgba(251, 191, 36, 0.18); border-color: rgba(251, 191, 36, 0.6); }
-
-    .secret-shield {
-      display: none;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      gap: 10px;
-      padding: 14px;
-      border-radius: 14px;
-      background: rgba(168, 85, 247, 0.1);
-      border: 1px dashed rgba(192, 132, 252, 0.45);
-      width: 100%;
-    }
-
-    .secret-shield-icon { font-size: 2.2rem; line-height: 1; }
-    .secret-shield-title { font-size: 0.96rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #e9d5ff; }
-    .secret-shield-desc { font-size: 0.82rem; color: var(--text-secondary); line-height: 1.4; }
-
-    .secret-btn {
-      margin-top: 4px;
-      padding: 9px 18px;
-      border-radius: 999px;
-      background: #c084fc;
-      color: #08090c;
-      border: none;
+    .blocker-bar.visible { display: flex; }
+    body.in-game .blocker-bar { display: none !important; }
+    .blocker-bar-text strong { color: #ffffff; font-weight: 600; }
+    .blocker-bar-btn {
+      background: rgba(251, 191, 36, 0.18);
+      border: 1px solid rgba(251, 191, 36, 0.45);
+      color: #fef3c7;
+      border-radius: 8px;
+      padding: 6px 12px;
       font-family: inherit;
-      font-size: 0.84rem;
-      font-weight: 700;
-      cursor: pointer;
-    }
-
-    .secret-hide-btn {
-      display: none;
-      padding: 5px 12px;
-      border-radius: 999px;
-      background: rgba(192, 132, 252, 0.14);
-      border: 1px solid rgba(192, 132, 252, 0.35);
-      color: #e9d5ff;
-      font-family: inherit;
-      font-size: 0.74rem;
+      font-size: 0.75rem;
       font-weight: 600;
       cursor: pointer;
-    }
-
-    .event-widget { width: 100%; display: none; flex-direction: column; align-items: center; gap: 8px; }
-    .ev-options-grid { width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-
-    .ev-opt-btn {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      text-align: left;
-      padding: 9px 10px;
-      border-radius: 10px;
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid var(--border);
-      color: var(--text);
-      font-family: inherit;
-      font-size: 0.8rem;
-      cursor: pointer;
-      transition: all 0.2s var(--ease);
-    }
-
-    .ev-opt-btn:hover { border-color: var(--accent); background: rgba(255, 255, 255, 0.08); }
-    .ev-opt-btn.picked { background: var(--accent-soft); border-color: var(--accent); color: #ffffff; box-shadow: 0 0 16px -6px var(--accent-glow); }
-
-    .ev-opt-letter {
-      width: 22px;
-      height: 22px;
-      border-radius: 6px;
-      background: rgba(255, 255, 255, 0.08);
-      color: var(--accent);
-      font-weight: 700;
-      font-size: 0.74rem;
-      display: grid;
-      place-items: center;
+      white-space: nowrap;
       flex-shrink: 0;
     }
+    .blocker-bar-btn:hover { background: rgba(251, 191, 36, 0.3); }
 
-    .ev-vote-grid { width: 100%; display: flex; flex-wrap: wrap; justify-content: center; gap: 7px; }
-
-    .ev-vote-btn {
-      padding: 7px 13px;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid var(--border);
-      color: var(--text);
-      font-family: inherit;
-      font-size: 0.82rem;
-      font-weight: 500;
-      cursor: pointer;
-      transition: all 0.2s var(--ease);
-    }
-
-    .ev-vote-btn:hover { border-color: var(--accent); }
-    .ev-vote-btn.picked { background: var(--accent); color: #08090c; border-color: var(--accent); font-weight: 700; }
-
-    .ev-action-btn {
-      padding: 10px 18px;
-      border-radius: 999px;
-      background: var(--accent-soft);
-      border: 1px solid var(--accent);
-      color: var(--text);
-      font-family: inherit;
-      font-size: 0.84rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.2s var(--ease);
-    }
-
-    .ev-action-btn:hover:not(:disabled) { background: var(--accent); color: #08090c; }
-    .ev-action-btn.done { background: rgba(16, 185, 129, 0.2); border-color: #10b981; color: #6ee7b7; }
-    .ev-action-btn.ticking { background: #fb923c; color: #08090c; animation: pulseHint 0.55s ease-in-out infinite; }
-    .ev-action-btn.exploded { background: #ef4444; border-color: #ef4444; color: #ffffff; }
-
-    .ev-info-chip {
-      padding: 6px 12px;
-      border-radius: 999px;
-      font-size: 0.75rem;
-      font-weight: 500;
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid var(--border);
-      color: var(--text-secondary);
-    }
-
-    .ev-info-danger { background: rgba(239, 68, 68, 0.14); border-color: rgba(239, 68, 68, 0.4); color: #fca5a5; }
-    .ev-info-gold { background: rgba(245, 158, 11, 0.14); border-color: rgba(245, 158, 11, 0.4); color: #fde68a; }
-
-    .hl-player {
-      display: inline-block;
-      padding: 1px 8px;
-      border-radius: 7px;
-      background: var(--accent-soft);
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      color: var(--accent);
-      font-weight: 600;
-    }
-
-    .hl-target {
-      display: inline-block;
-      padding: 1px 8px;
-      border-radius: 7px;
-      background: rgba(251, 191, 36, 0.12);
-      border: 1px solid rgba(251, 191, 36, 0.32);
-      color: #fcd34d;
-      font-weight: 600;
-    }
-
-    .timer-wrap { display: none; flex-direction: column; align-items: center; gap: 6px; width: 100%; max-width: 220px; }
-
-    .timer-btn {
-      background: rgba(255, 255, 255, 0.06);
-      border: 1px solid var(--accent);
-      color: var(--text);
-      padding: 8px 18px;
-      border-radius: 999px;
-      font-family: inherit;
-      font-size: 0.9rem;
-      font-weight: 600;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      transition: transform 0.15s var(--ease), background 0.2s var(--ease);
-    }
-
-    .timer-btn.running { background: var(--accent); color: #08090c; }
-    .timer-btn.urgent { transform: scale(1.06); border-color: #fb923c; }
-    .timer-btn.done { background: var(--danger); border-color: var(--danger); color: #fff; }
-
-    .timer-bar-track { width: 100%; height: 4px; border-radius: 999px; background: rgba(255, 255, 255, 0.08); overflow: hidden; }
-    .timer-bar-fill { height: 100%; width: 100%; background: var(--accent); transition: width 0.25s linear, background 0.25s ease; }
-
-    .card-footer-note {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 0.7rem;
-      color: var(--text-muted);
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      padding-top: 10px;
-      border-top: 1px solid rgba(255, 255, 255, 0.06);
-    }
-
-    .card-scene.enter-chill { animation: enterChill 0.55s var(--ease) both; }
-    .card-scene.enter-impreza { animation: enterImpreza 0.55s cubic-bezier(0.34, 1.56, 0.64, 1) both; }
-    .card-scene.enter-szczere { animation: enterSzczere 0.65s var(--ease) both; }
-    .card-scene.enter-pary { animation: enterPary 0.55s var(--ease) both; }
-    .card-scene.enter-hardcore { animation: enterHardcore 0.58s var(--ease) both; }
-    .card-scene.enter-dorosli { animation: enterDorosli 0.65s var(--ease) both; }
-    .card-scene.enter-event { animation: enterEvent 0.62s cubic-bezier(0.34, 1.4, 0.64, 1) both; }
-
-    .card-scene.reveal-hardcore .card-front { animation: pulseHardcore 2.2s ease-in-out infinite; }
-    .card-scene.reveal-dorosli .card-front { animation: pulseDorosli 1.9s ease-in-out infinite; }
-
-    .action-bar {
-      width: 100%;
-      max-width: 404px;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-      opacity: 0;
-      pointer-events: none;
-      transform: translateY(10px);
-      transition: all 0.3s var(--ease);
-    }
-
-    .action-bar.visible { opacity: 1; pointer-events: auto; transform: translateY(0); }
-    .action-bar.single { grid-template-columns: 1fr; }
-
-    .act-btn {
-      padding: 13px 14px;
-      border-radius: var(--radius-sm);
-      font-family: inherit;
-      font-size: 0.9rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: transform 0.15s var(--ease), border-color 0.2s var(--ease), background 0.2s var(--ease);
-    }
-
-    .act-btn:active { transform: scale(0.97); }
-    .act-done, .act-next { background: var(--text); color: #08090c; border: 1px solid var(--text); }
-    .act-skip { background: var(--surface); color: var(--text-secondary); border: 1px solid var(--border); }
-    .act-skip:hover { border-color: var(--border-hover); color: var(--text); }
-
-    /* === ROZBUDOWANE PODSUMOWANIE PARTII === */
-    .summary-stats {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 8px;
-      margin: 16px 0;
-      text-align: center;
-    }
-
-    .summary-box {
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
-      padding: 10px 6px;
-    }
-
-    .summary-val { font-size: 1rem; font-weight: 700; color: var(--text); font-variant-numeric: tabular-nums; }
-    .summary-lbl { font-size: 0.66rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.06em; margin-top: 2px; }
-
-    .summary-winner {
-      margin-bottom: 14px;
-      padding: 12px 14px;
-      border-radius: var(--radius-md);
-      background: linear-gradient(135deg, rgba(251, 191, 36, 0.15), rgba(245, 158, 11, 0.06));
-      border: 1px solid rgba(251, 191, 36, 0.42);
-      color: #fde68a;
-      font-size: 0.92rem;
-      font-weight: 600;
-      display: none;
-    }
-
-    .awards-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-      margin-bottom: 16px;
-      text-align: left;
-    }
-
-    .award-card {
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 12px;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-    }
-
-    .award-top { display: flex; align-items: center; gap: 7px; font-size: 0.74rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #fde68a; }
-    .award-player { font-size: 1rem; font-weight: 700; color: var(--text); }
-    .award-reason { font-size: 0.76rem; color: var(--text-secondary); line-height: 1.35; }
-
-    .summary-ranking {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-      margin-bottom: 18px;
-      text-align: left;
-    }
-
-    .summary-actions {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-    }
-
-    /* Historia kart */
-    .history-item {
-      background: var(--bg);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
-      padding: 10px 12px;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-    }
-
-    .history-top { display: flex; justify-content: space-between; align-items: center; font-size: 0.72rem; color: var(--text-muted); }
-    .history-text { font-size: 0.86rem; color: var(--text); }
-
-    /* MODALE I WYSUWANY PANEL USTAWIEŃ */
-    .modal-backdrop {
+    .script-guard-backdrop {
       position: fixed;
       inset: 0;
-      background: rgba(5, 6, 9, 0.85);
-      backdrop-filter: blur(8px);
-      z-index: 50;
+      z-index: 120;
+      background: rgba(5, 6, 10, 0.92);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
       display: none;
       align-items: center;
       justify-content: center;
       padding: 16px;
     }
-
-    .modal-backdrop.open { display: flex; animation: fadeIn 0.2s ease; }
-
-    .modal {
+    .script-guard-backdrop.open { display: flex; }
+    .script-guard-card {
       width: 100%;
-      max-width: 580px;
-      max-height: 90dvh;
-      overflow-y: auto;
-      background: var(--surface-solid);
-      border: 1px solid var(--border-hover);
-      border-radius: var(--radius-lg);
-      padding: 20px;
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-
-    /* Wysuwane okienko ustawień w trakcie gry (drawer z prawej) */
-    .drawer-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(5, 6, 9, 0.75);
-      backdrop-filter: blur(6px);
-      z-index: 60;
-      display: none;
-      justify-content: flex-end;
-    }
-
-    .drawer-backdrop.open { display: flex; animation: fadeIn 0.2s ease; }
-
-    .drawer-panel {
-      width: 100%;
-      max-width: 400px;
-      height: 100dvh;
-      overflow-y: auto;
-      background: var(--surface-solid);
-      border-left: 1px solid var(--border-hover);
+      max-width: 480px;
+      background: #101218;
+      border: 1px solid rgba(251, 191, 36, 0.42);
+      border-radius: 18px;
       padding: 22px 20px;
+      color: #f3f4f6;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
       display: flex;
       flex-direction: column;
-      gap: 14px;
-      animation: slideInRight 0.28s var(--ease) both;
+      gap: 13px;
+      box-shadow: 0 28px 64px -18px rgba(0, 0, 0, 0.95);
     }
-
-    .modal-head { display: flex; justify-content: space-between; align-items: center; }
-    .modal-title { font-size: 1.05rem; font-weight: 600; }
-
-    .score-row {
-      display: flex;
-      justify-content: space-between;
+    .script-guard-badge {
+      display: inline-flex;
       align-items: center;
-      background: var(--bg);
-      padding: 10px 14px;
-      border-radius: var(--radius-sm);
-      border: 1px solid var(--border);
-      font-size: 0.88rem;
-    }
-
-    .score-pts { font-size: 0.96rem; font-weight: 600; color: var(--text); }
-
-    .tabs { display: flex; gap: 6px; flex-wrap: wrap; }
-
-    .tab-btn {
-      flex: 1;
-      min-width: 96px;
-      padding: 8px;
-      border-radius: var(--radius-sm);
-      background: var(--bg);
-      border: 1px solid var(--border);
-      color: var(--text-muted);
-      font-family: inherit;
-      font-size: 0.78rem;
-      font-weight: 500;
-      cursor: pointer;
-    }
-
-    .tab-btn.active { background: rgba(255, 255, 255, 0.08); color: var(--text); border-color: var(--border-hover); }
-
-    .quick-add-box {
-      background: var(--bg);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 12px;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
-    .quick-row { display: flex; gap: 6px; flex-wrap: wrap; }
-
-    .select-input {
-      background: var(--surface-solid);
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
-      padding: 7px 10px;
-      font-family: inherit;
-      font-size: 0.8rem;
-    }
-
-    .tag-chip {
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid var(--border);
-      color: var(--text-secondary);
-      border-radius: var(--radius-sm);
-      padding: 6px 9px;
-      font-size: 0.76rem;
-      font-weight: 500;
-      cursor: pointer;
-    }
-
-    .tag-chip:hover { color: var(--text); border-color: var(--border-hover); }
-    .tag-chip.secret-chip { border-color: rgba(192, 132, 252, 0.4); color: #e9d5ff; }
-
-    textarea.code-area {
-      width: 100%;
-      min-height: 200px;
-      background: #06070a;
-      color: #e5e7eb;
-      border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
-      padding: 12px;
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 0.8rem;
-      line-height: 1.5;
-      resize: vertical;
-      outline: none;
-    }
-
-    .btn-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-
-    .btn-outline {
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid var(--border);
-      color: var(--text-secondary);
-      padding: 10px;
-      border-radius: var(--radius-sm);
-      font-family: inherit;
-      font-weight: 500;
-      font-size: 0.82rem;
-      cursor: pointer;
-    }
-
-    .btn-outline:hover { border-color: var(--border-hover); color: var(--text); }
-
-    .info-banner {
-      font-size: 0.76rem;
-      color: var(--text-secondary);
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
-      padding: 10px 12px;
-      line-height: 1.48;
-    }
-
-    .site-footer {
-      position: relative;
-      z-index: 1;
-      width: 100%;
-      border-top: 1px solid var(--border);
-      background: rgba(10, 11, 15, 0.85);
-      backdrop-filter: blur(10px);
-      margin-top: auto;
-    }
-
-    .footer-inner { max-width: 980px; margin: 0 auto; padding: 16px 24px; text-align: center; font-size: 0.78rem; color: var(--text-muted); }
-
-    .toast {
-      position: fixed;
-      bottom: 24px;
-      left: 50%;
-      transform: translateX(-50%) translateY(60px);
-      background: #171920;
-      color: var(--text);
-      border: 1px solid var(--border-hover);
-      padding: 10px 18px;
+      gap: 6px;
+      width: fit-content;
+      padding: 4px 11px;
       border-radius: 999px;
+      background: rgba(251, 191, 36, 0.14);
+      border: 1px solid rgba(251, 191, 36, 0.42);
+      color: #fde68a;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .script-guard-title { font-size: 1.08rem; font-weight: 700; line-height: 1.3; }
+    .script-guard-desc { font-size: 0.84rem; color: #a1a7b5; line-height: 1.5; }
+    .script-guard-desc strong { color: #f3f4f6; }
+    .script-guard-list {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.76rem;
+      color: #fca5a5;
+      background: rgba(239, 68, 68, 0.08);
+      border: 1px solid rgba(239, 68, 68, 0.28);
+      border-radius: 10px;
+      padding: 9px 11px;
+      display: none;
+    }
+    .script-guard-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin-top: 2px; }
+    .script-guard-btn-main {
+      background: #f3f4f6;
+      color: #07080c;
+      border: 1px solid #f3f4f6;
+      border-radius: 10px;
+      padding: 11px 14px;
+      font-family: inherit;
+      font-size: 0.84rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .script-guard-btn-sub {
+      background: rgba(255, 255, 255, 0.04);
+      color: #a1a7b5;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 10px;
+      padding: 11px 14px;
+      font-family: inherit;
       font-size: 0.84rem;
       font-weight: 500;
-      z-index: 90;
-      opacity: 0;
-      pointer-events: none;
-      transition: transform 0.3s var(--ease), opacity 0.3s var(--ease);
-      max-width: 92vw;
-      text-align: center;
+      cursor: pointer;
     }
-
-    .toast.show { transform: translateX(-50%) translateY(0); opacity: 1; }
-
-    /* TRYB OGRANICZONYCH ANIMACJI */
-    html.reduced-motion .card-scene,
-    html.reduced-motion .card-scene .card-front,
-    html.reduced-motion .back-emblem,
-    html.reduced-motion .tap-hint,
-    html.reduced-motion .ev-action-btn.ticking,
-    html.reduced-motion .drawer-panel {
-      animation: none !important;
-    }
-    html.reduced-motion .card-inner { transition: transform 0.12s linear !important; }
-    html.reduced-motion .card-tilt-wrap { transform: none !important; }
-    html.reduced-motion .card-face::after { display: none !important; }
-
-    @keyframes fadeUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
-    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
-    @keyframes slideInRight { from { transform: translateX(100%); } to { transform: translateX(0); } }
-    @keyframes floatEmblem { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
-    @keyframes pulseHint { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
-
-    @keyframes enterChill { from { opacity: 0; transform: translateY(24px) scale(0.95); } to { opacity: 1; transform: translateY(0) scale(1); } }
-    @keyframes enterImpreza {
-      0% { opacity: 0; transform: translateY(34px) scale(0.86) rotate(-4deg); }
-      70% { opacity: 1; transform: translateY(-5px) scale(1.03) rotate(1.2deg); }
-      100% { opacity: 1; transform: translateY(0) scale(1) rotate(0); }
-    }
-    @keyframes enterSzczere { from { opacity: 0; transform: scale(0.92); filter: blur(6px); } to { opacity: 1; transform: scale(1); filter: blur(0); } }
-    @keyframes enterPary { 0% { opacity: 0; transform: translateX(-32px) rotate(-3deg) scale(0.94); } 100% { opacity: 1; transform: translateX(0) rotate(0) scale(1); } }
-    @keyframes enterHardcore {
-      0% { opacity: 0; transform: scale(1.12); }
-      35% { opacity: 1; transform: scale(0.98) translate(-5px, 2px); }
-      55% { transform: scale(1.01) translate(5px, -2px); }
-      75% { transform: translate(-3px, 1px); }
-      100% { opacity: 1; transform: scale(1) translate(0, 0); }
-    }
-    @keyframes enterDorosli {
-      0% { opacity: 0; transform: scale(1.16) rotate(-2deg); filter: brightness(1.4); }
-      30% { opacity: 1; transform: scale(0.97) translate(6px, -3px) rotate(1deg); }
-      50% { transform: translate(-6px, 2px) rotate(-1deg); }
-      72% { transform: translate(3px, -1px); }
-      100% { opacity: 1; transform: scale(1) translate(0, 0) rotate(0); filter: brightness(1); }
-    }
-    @keyframes enterEvent {
-      0% { opacity: 0; transform: scale(0.82) rotate(-5deg); filter: brightness(1.3); }
-      65% { opacity: 1; transform: scale(1.04) rotate(1.5deg); }
-      100% { opacity: 1; transform: scale(1) rotate(0); filter: brightness(1); }
-    }
-    @keyframes pulseHardcore {
-      0%, 100% { box-shadow: 0 24px 56px -18px rgba(0, 0, 0, 0.92), 0 0 28px -8px rgba(251, 146, 60, 0.35); }
-      50% { box-shadow: 0 24px 56px -18px rgba(0, 0, 0, 0.92), 0 0 46px -4px rgba(251, 146, 60, 0.65); }
-    }
-    @keyframes pulseDorosli {
-      0%, 100% { box-shadow: 0 24px 56px -18px rgba(0, 0, 0, 0.92), 0 0 32px -6px rgba(251, 113, 133, 0.42); }
-      50% { box-shadow: 0 24px 56px -18px rgba(0, 0, 0, 0.92), 0 0 54px -2px rgba(225, 29, 72, 0.78); }
-    }
-
-    @media (max-width: 820px) { .lobby-grid { grid-template-columns: 1fr; } }
-    @media (max-width: 560px) {
-      .app { padding: 14px 16px 28px; gap: 14px; }
-      .page-header, .panel-box { padding: 16px; }
-      .decks-grid, .ev-options-grid, .awards-grid, .summary-actions { grid-template-columns: 1fr; gap: 10px; }
-      .summary-stats { grid-template-columns: 1fr 1fr; }
-      .setting-row { flex-direction: column; align-items: flex-start; }
-      .meta-pill.leader-pill { margin-left: 0; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+    @media (max-width: 640px) {
+      .blocker-bar { flex-direction: column; align-items: flex-start; gap: 8px; }
+      .script-guard-actions { grid-template-columns: 1fr; }
     }
   </style>
+
+  <script>
+    window.__KARCIANKA_FAILED_SCRIPTS__ = [];
+    window.__karciankaScriptFailed = function (fileName) {
+      if (window.__KARCIANKA_FAILED_SCRIPTS__.indexOf(fileName) === -1) {
+        window.__KARCIANKA_FAILED_SCRIPTS__.push(fileName);
+      }
+    };
+  </script>
 </head>
 <body>
+  <!-- Ekran dla przeglądarek z całkowicie wyłączonym JavaScriptem -->
+  <noscript>
+    <div style="position:fixed;inset:0;z-index:999;background:#07080c;color:#f3f4f6;display:flex;align-items:center;justify-content:center;padding:20px;font-family:system-ui,-apple-system,sans-serif;">
+      <div style="max-width:460px;background:#101218;border:1px solid rgba(251,191,36,0.45);border-radius:18px;padding:24px;line-height:1.55;">
+        <div style="font-size:0.74rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#fde68a;margin-bottom:8px;">Wymagany JavaScript</div>
+        <h1 style="font-size:1.15rem;margin:0 0 10px 0;">Wyłącz blokowanie skryptów dla tej strony</h1>
+        <p style="font-size:0.88rem;color:#a1a7b5;margin:0 0 10px 0;">
+          <strong style="color:#f3f4f6;">Na tej stronie nie ma żadnych reklam ani trackerów.</strong> Karcianka działa w całości lokalnie w przeglądarce i korzysta z wielu własnych skryptów (karty, dźwięki, animacje, kary i zdarzenia).
+        </p>
+        <p style="font-size:0.84rem;color:#a1a7b5;margin:0;">
+          Włącz obsługę JavaScript lub dodaj stronę do wyjątków w blokerze skryptów, a następnie odśwież kartę.
+        </p>
+      </div>
+    </div>
+  </noscript>
+
   <canvas id="spaceCanvas" aria-hidden="true"></canvas>
-  <div class="ambient-glow"></div>
-  <div class="drama-vignette" id="dramaVignette" aria-hidden="true"></div>
+  <div class="ambient-glow" aria-hidden="true"></div>
+  <div id="dramaVignette" class="drama-vignette" aria-hidden="true"></div>
 
   <div class="app">
-    <header class="topbar">
-      <a href="https://mecepy.github.io/" class="home-link">
-        <span>←</span>
-        <span>Strona główna</span>
-      </a>
+    <!-- GÓRNY PASEK NARZĘDZI -->
+    <nav class="topbar" aria-label="Nawigacja gry">
+      <a class="home-link" href="/">← Strona główna</a>
+
+      <div class="topbar-brand-mini" aria-hidden="true">
+        <span class="topbar-brand-dot"></span>
+        <span>KARCIANKA</span>
+      </div>
 
       <div class="icon-actions">
-        <button class="icon-btn" id="btnSound" title="Dźwięk" aria-label="Dźwięk">
-          <svg id="soundIcon" viewBox="0 0 24 24"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+        <button id="btnSound" class="icon-btn" type="button" title="Wycisz dźwięk" aria-label="Wycisz dźwięk">
+          <svg id="soundIcon" viewBox="0 0 24 24" aria-hidden="true">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
+          </svg>
+          <span class="btn-lbl">Dźwięk</span>
         </button>
-        <button class="icon-btn" id="btnHistory" style="display:none;" title="Historia kart">
-          <span>🕒</span>
-          <span>Historia</span>
+
+        <button id="btnFullscreen" class="icon-btn" type="button" title="Pełny ekran" aria-label="Pełny ekran">
+          <svg id="fullscreenIcon" viewBox="0 0 24 24" aria-hidden="true">
+            <polyline points="15 3 21 3 21 9"/>
+            <polyline points="9 21 3 21 3 15"/>
+            <line x1="21" y1="3" x2="14" y2="10"/>
+            <line x1="3" y1="21" x2="10" y2="14"/>
+          </svg>
+          <span class="btn-lbl">Pełny ekran</span>
         </button>
-        <button class="icon-btn" id="btnScore" style="display:none;" title="Wyniki">
-          <svg viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
-          <span>Wyniki</span>
+
+        <button id="btnHistory" class="icon-btn" type="button" style="display:none;" title="Historia ostatnich kart" aria-label="Historia ostatnich kart">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/>
+            <polyline points="12 7 12 12 15.5 14"/>
+          </svg>
+          <span class="btn-lbl">Historia</span>
         </button>
-        <button class="icon-btn" id="btnInGameSettings" style="display:none;" title="Ustawienia partii">
-          <span>⚙️</span>
-          <span>Ustawienia</span>
+
+        <button id="btnScore" class="icon-btn" type="button" style="display:none;" title="Tabela wyników" aria-label="Tabela wyników">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/>
+            <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/>
+            <path d="M4 22h16"/>
+            <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/>
+            <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/>
+            <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/>
+          </svg>
+          <span class="btn-lbl">Wyniki</span>
         </button>
-        <button class="icon-btn" id="btnPanel" title="Panel kart">
-          <svg viewBox="0 0 24 24"><line x1="4" y1="7" x2="20" y2="7"/><circle cx="9" cy="7" r="2"/><line x1="4" y1="12" x2="20" y2="12"/><circle cx="15" cy="12" r="2"/><line x1="4" y1="17" x2="20" y2="17"/><circle cx="10" cy="17" r="2"/></svg>
-          <span>Karty</span>
+
+        <button id="btnInGameSettings" class="icon-btn" type="button" style="display:none;" title="Ustawienia rozgrywki" aria-label="Ustawienia rozgrywki">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="3"/>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/>
+          </svg>
+          <span class="btn-lbl">Ustawienia</span>
         </button>
-        <button class="icon-btn hold-end-btn" id="btnHoldEnd" style="display:none;" title="Przytrzymaj, aby zakończyć partię">
+
+        <button id="btnPanel" class="icon-btn" type="button" title="Edytor kart .txt" aria-label="Edytor kart">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="4" y="3" width="14" height="18" rx="2"/>
+            <path d="M8 7h6"/>
+            <path d="M8 11h6"/>
+            <path d="M8 15h4"/>
+          </svg>
+          <span class="btn-lbl">Karty</span>
+        </button>
+
+        <button id="btnHoldEnd" class="icon-btn hold-end-btn" type="button" style="display:none;" title="Przytrzymaj 1,2 s, aby zakończyć partię" aria-label="Przytrzymaj, aby zakończyć partię">
           <span class="hold-end-fill"></span>
-          <span class="hold-end-label">🏁 Zakończ (przytrzymaj)</span>
+          <span class="hold-end-label">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/>
+              <line x1="4" y1="22" x2="4" y2="15"/>
+            </svg>
+            <span class="btn-lbl">Zakończ</span>
+          </span>
         </button>
+      </div>
+    </nav>
+
+    <!-- Dyskretny pasek informacyjny (pokazywany wyłącznie po wykryciu aktywnego blokera) -->
+    <div id="blockerNoticeBar" class="blocker-bar" role="status" aria-live="polite">
+      <div class="blocker-bar-text">
+        🛡️ <strong>Wykryto aktywny bloker skryptów lub reklam.</strong> Na tej stronie <strong>nie ma żadnych reklam</strong> — dodaj ją do wyjątków, żeby wielowarstwowe skrypty, animacje i dźwięki gry nie zacinały się podczas rozgrywki.
+      </div>
+      <button id="btnDismissBlockerBar" class="blocker-bar-btn" type="button">Rozumiem</button>
+    </div>
+
+    <!-- NAGŁÓWEK LOBBY (automatycznie ukrywany podczas gry) -->
+    <header class="page-header">
+      <div class="page-header-left">
+        <div class="page-eyebrow">
+          <span class="page-eyebrow-dot"></span>
+          <span>MECEPY • GRA TOWARZYSKA</span>
+        </div>
+        <h1 class="page-title">KARCIANKA</h1>
+        <p class="page-subtitle">Pytania, wyzwania, karty zdarzeń, kary za odrzucenie i przerwy etapowe</p>
+      </div>
+      <div class="page-header-meta">
+        <span id="headerTotalCards" class="header-stat-pill">🃏 0 kart w puli</span>
+        <span id="headerPlayerCount" class="header-stat-pill">👥 0 osób</span>
       </div>
     </header>
 
-    <div class="page-header">
-      <h1 class="page-title">KARCIANKA</h1>
-      <p class="page-subtitle">Pytania, wyzwania i losowe karty zdarzeń specjalnych — wybierz zasady i graj.</p>
-    </div>
-
-    <!-- EKRAN 1: MENU / USTAWIENIA -->
+    <!-- ==================== EKRAN 1: LOBBY ==================== -->
     <main id="screenLobby" class="screen active">
       <div class="lobby-grid">
+        <!-- LEWA KOLUMNA: KATEGORIE KART -->
         <div class="lobby-col">
-          <section class="panel-box">
-            <div class="section-title">
-              <span>Kategorie kart</span>
+          <section class="panel-box" aria-labelledby="headingDecks">
+            <div class="section-title" id="headingDecks">
+              <span>1. Kategorie kart</span>
               <span id="totalSelectedCards">0 kart</span>
             </div>
-            <div class="age-filter-bar" id="ageFilterBar">
-              <button type="button" class="age-filter-btn active" data-age-filter="all">Wszystkie</button>
-              <button type="button" class="age-filter-btn" data-age-filter="no18">Bez 18+</button>
-              <button type="button" class="age-filter-btn" data-age-filter="safe">Tylko bez 16+ i 18+</button>
+
+            <div class="help-hint-strip">
+              <span>ℹ️ Kliknij strzałkę <b>▾</b> albo przytrzymaj kafelek lub ustawienie, aby rozwinąć pełny opis.</span>
             </div>
-            <div class="decks-grid" id="decksGrid"></div>
+
+            <div id="ageFilterBar" class="age-filter-bar" role="group" aria-label="Szybki filtr kategorii wiekowych">
+              <button type="button" class="age-filter-btn" data-age-filter="all">Wszystkie</button>
+              <button type="button" class="age-filter-btn" data-age-filter="no18">Bez 18+</button>
+              <button type="button" class="age-filter-btn" data-age-filter="safe">Bez 16+ i 18+</button>
+            </div>
+
+            <div id="decksGrid" class="decks-grid"></div>
           </section>
         </div>
 
+        <!-- PRAWA KOLUMNA: GRACZE + USTAWIENIA + START -->
         <div class="lobby-col">
-          <section class="panel-box">
-            <div class="section-title">
-              <span>Gracze</span>
-              <span id="playerCountLabel">0 osób</span>
+          <!-- GRACZE -->
+          <section class="panel-box" aria-labelledby="headingPlayers">
+            <div class="section-title" id="headingPlayers">
+              <span>2. Gracze</span>
+              <div class="section-title-right">
+                <span id="playerCountLabel">0 osób</span>
+                <button id="btnAdvancedPlayers" type="button" class="btn-link-subtle">✨ Zaawansowane</button>
+              </div>
             </div>
+
             <div class="player-input-row">
-              <input type="text" id="playerInput" class="text-input" placeholder="Wpisz imię gracza..." maxlength="20" />
-              <button class="btn-small" id="btnAddPlayer">Dodaj</button>
+              <input id="playerInput" class="text-input" type="text" maxlength="20" placeholder="Wpisz imię lub nick..." autocomplete="off">
+              <button id="btnAddPlayer" class="btn-small" type="button">Dodaj</button>
             </div>
-            <div class="chips" id="playerChips"></div>
-            <div id="noPlayersHint" style="font-size:0.78rem; color:var(--text-muted);">
-              Możesz dodać imiona lub zagrać od razu bez wpisywania.
+
+            <div id="playerChips" class="chips"></div>
+            <p id="noPlayersHint" style="font-size:0.76rem;color:var(--text-muted);margin-top:8px;">
+              Bez dodanych graczy gracie bez imion. Kliknij <b>Zaawansowane</b> lub nick gracza, aby dodać emoji, kolor i czcionkę.
+            </p>
+          </section>
+
+          <!-- USTAWIENIA -->
+          <section class="panel-box" aria-labelledby="headingSettings">
+            <div class="section-title" id="headingSettings">
+              <span>3. Ustawienia partii</span>
+            </div>
+
+            <!-- Tryb karty -->
+            <div class="setting-item">
+              <div class="setting-row">
+                <div class="setting-meta">
+                  <button type="button" class="info-trigger" aria-label="Opis opcji Tryb karty" aria-expanded="false">
+                    <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                  </button>
+                  <div>
+                    <div class="setting-label">Tryb karty</div>
+                    <div class="setting-sub">Ręczny wybór P/W albo pełny los</div>
+                  </div>
+                </div>
+                <div class="setting-controls-wrap">
+                  <div class="seg-control" data-setting="cardMode">
+                    <button type="button" class="seg-btn active" data-val="choose">Wybór P/W</button>
+                    <button type="button" class="seg-btn" data-val="random">Losowo</button>
+                  </div>
+                </div>
+              </div>
+              <div class="expand-desc">
+                <div class="expand-desc-inner">
+                  <div class="expand-desc-body">
+                    <strong>Wybór P/W:</strong> w każdej turze gracz sam wybiera, czy bierze <strong>Pytanie</strong>, <strong>Wyzwanie</strong> czy <strong>Los w ciemno</strong>.<br>
+                    <strong>Losowo:</strong> gra natychmiast kładzie losową kartę na stół bez ekranu wyboru.
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Kolejność graczy -->
+            <div class="setting-item">
+              <div class="setting-row">
+                <div class="setting-meta">
+                  <button type="button" class="info-trigger" aria-label="Opis opcji Kolejność graczy" aria-expanded="false">
+                    <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                  </button>
+                  <div>
+                    <div class="setting-label">Kolejność graczy</div>
+                    <div class="setting-sub">Stała rotacja lub losowy wybór</div>
+                  </div>
+                </div>
+                <div class="setting-controls-wrap">
+                  <div class="seg-control" data-setting="turnMode">
+                    <button type="button" class="seg-btn active" data-val="order">Po kolei</button>
+                    <button type="button" class="seg-btn" data-val="random">Losowo</button>
+                  </div>
+                </div>
+              </div>
+              <div class="expand-desc">
+                <div class="expand-desc-inner">
+                  <div class="expand-desc-body">
+                    <strong>Po kolei:</strong> tury idą dokładnie według listy graczy (automatycznie omijając osoby na pauzie).<br>
+                    <strong>Losowo:</strong> każdą kolejną osobę losuje gra (nigdy ta sama osoba dwa razy pod rząd przy 2+ graczach).
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Punktacja -->
+            <div class="setting-item">
+              <div class="setting-row">
+                <div class="setting-meta">
+                  <button type="button" class="info-trigger" aria-label="Opis opcji Punktacja" aria-expanded="false">
+                    <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                  </button>
+                  <div>
+                    <div class="setting-label">Punktacja (+1 pkt)</div>
+                    <div class="setting-sub">Ranking i lider na żywo</div>
+                  </div>
+                </div>
+                <div class="setting-controls-wrap">
+                  <div class="seg-control" data-setting="scoring">
+                    <button type="button" class="seg-btn active" data-val="on">Wł.</button>
+                    <button type="button" class="seg-btn" data-val="off">Wył.</button>
+                  </div>
+                </div>
+              </div>
+              <div class="expand-desc">
+                <div class="expand-desc-inner">
+                  <div class="expand-desc-body">
+                    Naliczanie <strong>+1 pkt</strong> za wykonane karty (+2 / -1 przy podwójnej stawce), podgląd lidera 👑, tabela wyników oraz klasyfikacja w podsumowaniu partii.
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Karty zdarzeń (4 poziomy) -->
+            <div class="setting-item">
+              <div class="setting-row">
+                <div class="setting-meta">
+                  <button type="button" class="info-trigger" aria-label="Opis opcji Karty zdarzeń" aria-expanded="false">
+                    <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                  </button>
+                  <div>
+                    <div class="setting-label">Karty zdarzeń ⚡</div>
+                    <div id="eventsSubLabel" class="setting-sub">Karty specjalne w trakcie gry</div>
+                  </div>
+                </div>
+                <div class="setting-controls-wrap">
+                  <div class="seg-control" data-setting="eventsMode">
+                    <button type="button" class="seg-btn" data-val="off">Wył.</button>
+                    <button type="button" class="seg-btn" data-val="low">Mało</button>
+                    <button type="button" class="seg-btn active" data-val="medium">Średnio</button>
+                    <button type="button" class="seg-btn" data-val="high">Dużo</button>
+                  </div>
+                </div>
+              </div>
+              <div class="expand-desc">
+                <div class="expand-desc-inner">
+                  <div class="expand-desc-body">
+                    Specjalne karty akcji (Bomba, Ankieta A–D, Głosowanie, Kradzież punktu, Zasada globalna, Blokada, Podwójna stawka):<br>
+                    <strong>Wył. (0%)</strong> — same zwykłe pytania i wyzwania.<br>
+                    <strong>Mało (~15%)</strong> — sporadyczne urozmaicenie raz na kilka rund.<br>
+                    <strong>Średnio (~28%)</strong> — zbalansowany miks zwykłych kart i akcji.<br>
+                    <strong>Dużo (~45%)</strong> — bardzo częste zwroty akcji (nigdy dwa zdarzenia pod rząd).
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Wyrównanie szans -->
+            <div class="setting-item">
+              <div class="setting-row">
+                <div class="setting-meta">
+                  <button type="button" class="info-trigger" aria-label="Opis opcji Wyrównanie szans" aria-expanded="false">
+                    <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                  </button>
+                  <div>
+                    <div class="setting-label">Wyrównanie szans 🛡️</div>
+                    <div class="setting-sub">Łatwiejsze karty dla ostatniego gracza</div>
+                  </div>
+                </div>
+                <div class="setting-controls-wrap">
+                  <div class="seg-control" data-setting="assistLowest">
+                    <button type="button" class="seg-btn active" data-val="off">Wył.</button>
+                    <button type="button" class="seg-btn" data-val="on">Wł.</button>
+                  </div>
+                </div>
+              </div>
+              <div class="expand-desc">
+                <div class="expand-desc-inner">
+                  <div class="expand-desc-body">
+                    Wymaga <strong>włączonej punktacji</strong>, min. <strong>3 graczy</strong> oraz min. <strong>2 wybranych kategorii</strong>. Gracz z najmniejszą liczbą punktów dostaje karty z najniższego dostępnego poziomu trudności, dopóki nie odrobi straty.
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Kary za odrzucenie -->
+            <div class="setting-item">
+              <div class="setting-row">
+                <div class="setting-meta">
+                  <button type="button" class="info-trigger" aria-label="Opis opcji Kary za odrzucenie" aria-expanded="false">
+                    <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                  </button>
+                  <div>
+                    <div class="setting-label">Kary za odrzucenie 🎲</div>
+                    <div id="penaltiesSubLabel" class="setting-sub">Losowana kara za pominięcie karty</div>
+                  </div>
+                </div>
+                <div class="setting-controls-wrap">
+                  <div class="seg-control" data-setting="penaltiesEnabled">
+                    <button type="button" class="seg-btn active" data-val="off">Wył.</button>
+                    <button type="button" class="seg-btn" data-val="on">Wł.</button>
+                  </div>
+                </div>
+              </div>
+              <div class="setting-config-bar">
+                <span style="font-size:0.73rem;color:var(--text-muted);">Gotowe presety + własne kary i poziomy</span>
+                <button id="btnOpenPenaltyConfig" type="button" class="btn-link-subtle">⚙️ Konfiguruj kary</button>
+              </div>
+              <div class="expand-desc">
+                <div class="expand-desc-inner">
+                  <div class="expand-desc-body">
+                    Gdy gracz kliknie <strong>Odrzucam</strong> (działa także przy wyłączonej punktacji!), otwiera się losowanie kary. W konfiguratorze możesz wybrać gotowe paczki (Uniwersalne, W domu, Plener, Impreza), ustawić skalowanie kar pod trudność karty (Lekkie / Średnie / Mocne) oraz dopisać własne kary.
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Przerwy w grze -->
+            <div class="setting-item">
+              <div class="setting-row">
+                <div class="setting-meta">
+                  <button type="button" class="info-trigger" aria-label="Opis opcji Przerwy w grze" aria-expanded="false">
+                    <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                  </button>
+                  <div>
+                    <div class="setting-label">Przerwy w grze ☕</div>
+                    <div id="breaksSubLabel" class="setting-sub">Mini-podsumowania między etapami</div>
+                  </div>
+                </div>
+                <div class="setting-controls-wrap">
+                  <div class="seg-control" data-setting="breakMode">
+                    <button type="button" class="seg-btn" data-val="off">Wył.</button>
+                    <button type="button" class="seg-btn active" data-val="auto">Auto</button>
+                    <button type="button" class="seg-btn" data-val="10">10m</button>
+                    <button type="button" class="seg-btn" data-val="15">15m</button>
+                    <button type="button" class="seg-btn" data-val="20">20m</button>
+                  </div>
+                </div>
+              </div>
+              <div class="expand-desc">
+                <div class="expand-desc-inner">
+                  <div class="expand-desc-body">
+                    Dzieli długą partię na etapy z krótką przerwą i podsumowaniem na żywo (zawsze <strong>między turami</strong>, nigdy w trakcie karty). Zegar partii automatycznie się pauzuje, żeby nie psuć średniego tempa. Tryb <strong>Auto</strong> dobiera długość etapu do wielkości wybranej puli.
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Animacje i efekty (3 tryby — wyłącznie w głównym menu) -->
+            <div class="setting-item">
+              <div class="setting-row">
+                <div class="setting-meta">
+                  <button type="button" class="info-trigger" aria-label="Opis opcji Animacje i efekty" aria-expanded="false">
+                    <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                  </button>
+                  <div>
+                    <div class="setting-label">Animacje i efekty 🎬</div>
+                    <div class="setting-sub">Poziom oprawy graficznej i cząsteczek</div>
+                  </div>
+                </div>
+                <div class="setting-controls-wrap">
+                  <div class="seg-control" data-setting="animMode">
+                    <button type="button" class="seg-btn active" data-val="full">Włączone</button>
+                    <button type="button" class="seg-btn" data-val="reduced">Ograniczone</button>
+                    <button type="button" class="seg-btn" data-val="off">Wyłączone</button>
+                  </div>
+                </div>
+              </div>
+              <div class="expand-desc">
+                <div class="expand-desc-inner">
+                  <div class="expand-desc-body">
+                    <strong>Włączone:</strong> pełne 3D, holograficzny połysk, cząsteczki (konfetti, żar, eksplozje), fale uderzeniowe, wstrząsy i paralaksa tła.<br>
+                    <strong>Ograniczone:</strong> płynny lekki obrót karty i statyczne tło, bez wstrząsów, błysków i 3D tilt (oszczędza baterię).<br>
+                    <strong>Wyłączone:</strong> natychmiastowe przełączenia (0 ms), zero animacji i zero efektów cząsteczkowych.
+                  </div>
+                </div>
+              </div>
             </div>
           </section>
 
-          <section class="panel-box">
-            <div class="section-title"><span>Ustawienia</span></div>
-
-            <div class="setting-row">
-              <div>
-                <div class="setting-label">Wybór karty</div>
-                <div class="setting-sub">Czy gracz wybiera Pytanie / Wyzwanie</div>
-              </div>
-              <div class="seg-control" data-setting="cardMode">
-                <button class="seg-btn active" data-val="choose">Wybór</button>
-                <button class="seg-btn" data-val="random">Losowo</button>
-              </div>
-            </div>
-
-            <div class="setting-row">
-              <div>
-                <div class="setting-label">Kolejność graczy</div>
-                <div class="setting-sub">Po kolei czy losowa osoba</div>
-              </div>
-              <div class="seg-control" data-setting="turnMode">
-                <button class="seg-btn active" data-val="order">Po kolei</button>
-                <button class="seg-btn" data-val="random">Losowo</button>
-              </div>
-            </div>
-
-            <div class="setting-row">
-              <div>
-                <div class="setting-label">Punktacja</div>
-                <div class="setting-sub">+1 pkt za wykonane zadanie</div>
-              </div>
-              <div class="seg-control" data-setting="scoring">
-                <button class="seg-btn active" data-val="on">Wł.</button>
-                <button class="seg-btn" data-val="off">Wył.</button>
-              </div>
-            </div>
-
-            <div class="setting-row">
-              <div>
-                <div class="setting-label">Karty zdarzeń ⚡</div>
-                <div class="setting-sub" id="eventsSubLabel">Ankiety, zasady, bomba, akcje dla wszystkich</div>
-              </div>
-              <div class="seg-control" data-setting="eventsMode">
-                <button class="seg-btn" data-val="off">Wył.</button>
-                <button class="seg-btn active" data-val="normal">Czasem</button>
-                <button class="seg-btn" data-val="often">Często</button>
-              </div>
-            </div>
-
-            <div class="setting-row">
-              <div>
-                <div class="setting-label">Wyrównanie szans 🛡️</div>
-                <div class="setting-sub">Łatwiejsze karty dla ostatniego gracza (min. 3 graczy i 2+ kategorie)</div>
-              </div>
-              <div class="seg-control" data-setting="assistLowest">
-                <button class="seg-btn active" data-val="off">Wył.</button>
-                <button class="seg-btn" data-val="on">Wł.</button>
-              </div>
-            </div>
-
-            <div class="setting-row">
-              <div>
-                <div class="setting-label">Ogranicz animacje 🎬</div>
-                <div class="setting-sub">Wyłącza ruch gwiazd, 3D i animacje kart</div>
-              </div>
-              <div class="seg-control" data-setting="reducedMotion">
-                <button class="seg-btn active" data-val="off">Wył.</button>
-                <button class="seg-btn" data-val="on">Wł.</button>
-              </div>
-            </div>
-          </section>
-
-          <button class="btn-primary" id="btnStart">Rozpocznij grę</button>
+          <button id="btnStart" class="btn-primary" type="button">Rozpocznij grę</button>
         </div>
       </div>
     </main>
 
-    <!-- EKRAN 2: ROZGRYWKA -->
-    <main id="screenGame" class="screen">
+    <!-- ==================== EKRAN 2: ROZGRYWKA ==================== -->
+    <section id="screenGame" class="screen" aria-label="Ekran rozgrywki">
       <div class="game-container">
+        <!-- KOMPAKTOWY PASEK STATUSU TURY -->
         <div class="game-status">
           <div class="game-status-top">
-            <div>
+            <div class="turn-block">
               <div class="turn-label">Tura gracza</div>
-              <div class="turn-player" id="activePlayerName">Gracz</div>
+              <div id="activePlayerName" class="turn-player">Gracz</div>
             </div>
             <div class="deck-progress">
-              <div id="cardsLeftLabel">Pozostało: 0</div>
-              <div id="roundLabel" style="font-weight:400; font-size:0.76rem; color:var(--text-muted);">Runda 1</div>
+              <div id="roundLabel">Runda 1</div>
+              <div id="cardsLeftLabel" class="deck-progress-sub">Pozostało: 0</div>
             </div>
           </div>
 
           <div class="game-meta-bar">
-            <span class="meta-pill" id="sessionTimerPill">⏱ 00:00</span>
-            <span class="meta-pill" id="streakPill">🔥 Seria: 0</span>
-            <span class="meta-pill assist-pill" id="assistPill" style="display:none;">🛡️ Łatwiejsza karta</span>
-            <span class="meta-pill leader-pill" id="leaderPill" style="display:none;">👑 Lider: —</span>
+            <span id="sessionTimerPill" class="meta-pill">⏱ 00:00</span>
+            <span id="streakPill" class="meta-pill">🔥 Seria: 0</span>
+            <span id="stagePill" class="meta-pill stage-pill" style="display:none;">☕ Etap 1</span>
+            <span id="assistPill" class="meta-pill assist-pill" style="display:none;">🛡️ Łatwiejsza karta</span>
+            <span id="leaderPill" class="meta-pill leader-pill" style="display:none;">👑 Lider: brak</span>
           </div>
 
-          <!-- Pasek tempa rozgrywki -->
           <div class="tempo-box">
             <div class="tempo-row">
-              <span>Tempo: <strong id="tempoAvgLabel">—</strong></span>
-              <span>Szacowany koniec: <strong id="tempoEtaLabel">—</strong></span>
+              <span>Tempo: <strong id="tempoAvgLabel">rozgrzewka...</strong></span>
+              <span>Szac. koniec: <strong id="tempoEtaLabel">—</strong></span>
             </div>
             <div class="tempo-track">
-              <div class="tempo-fill" id="deckProgressFill"></div>
+              <div id="deckProgressFill" class="tempo-fill"></div>
             </div>
           </div>
         </div>
 
-        <div class="active-rules-bar" id="activeRulesBar"></div>
+        <!-- AKTYWNE ZASADY GLOBALNE -->
+        <div id="activeRulesBar" class="active-rules-bar"></div>
 
+        <!-- WYBÓR: PYTANIE / WYZWANIE / LOSUJ -->
         <div id="choicePanel" class="choice-panel" style="display:none;">
-          <div class="choice-heading">Co wybierasz?</div>
-          <button class="choice-btn" id="btnPickP">
+          <div class="choice-heading">Co wybierasz na tę turę?</div>
+
+          <button id="btnPickP" class="choice-btn" type="button">
             <div class="choice-left">
               <div class="choice-title">Pytanie</div>
-              <div class="choice-sub" id="countP">Dostępnych: 0</div>
+              <div id="countP" class="choice-sub">Dostępnych: 0</div>
             </div>
-            <div class="choice-emoji">💬</div>
+            <span class="choice-emoji" aria-hidden="true">💬</span>
           </button>
-          <button class="choice-btn" id="btnPickW">
+
+          <button id="btnPickW" class="choice-btn" type="button">
             <div class="choice-left">
               <div class="choice-title">Wyzwanie</div>
-              <div class="choice-sub" id="countW">Dostępnych: 0</div>
+              <div id="countW" class="choice-sub">Dostępnych: 0</div>
             </div>
-            <div class="choice-emoji">⚡</div>
+            <span class="choice-emoji" aria-hidden="true">⚡</span>
           </button>
-          <button class="choice-btn" id="btnPickAny">
+
+          <button id="btnPickAny" class="choice-btn" type="button">
             <div class="choice-left">
               <div class="choice-title">Losuj w ciemno</div>
               <div class="choice-sub">Zaskocz mnie</div>
             </div>
-            <div class="choice-emoji">🎲</div>
+            <span class="choice-emoji" aria-hidden="true">🎲</span>
           </button>
         </div>
 
+        <!-- SCENA KARTY 3D + PRZYCISKI AKCJI -->
         <div id="cardStage" class="card-stage" style="display:none;">
-          <div class="card-scene" id="cardScene">
-            <div class="card-tilt-wrap" id="cardTiltWrap">
-              <div class="card-inner" id="cardInner">
+          <div id="cardScene" class="card-scene">
+            <div id="cardTiltWrap" class="card-tilt-wrap">
+              <div id="cardInner" class="card-inner">
+                <!-- REWERS -->
                 <div class="card-face card-back">
                   <div class="card-back-frame">
-                    <span class="back-secret-pill" id="backSecretPill">🤫 TAJNE</span>
-                    <span class="deck-age back-age-tag" id="backAgeTag"></span>
-                    <div class="back-emblem" id="backEmblem">🧊</div>
-                    <div class="back-deck-name" id="backDeckName">Na rozgrzewkę</div>
-                    <div class="back-type-pill" id="backTypePill">Wyzwanie</div>
-                    <div class="tap-hint" id="backTapHint">Dotknij kartę, aby odkryć</div>
+                    <span id="backSecretPill" class="back-secret-pill">🔒 TAJNE</span>
+                    <span id="backAgeTag" class="deck-age back-age-tag"></span>
+                    <div id="backEmblem" class="back-emblem">🧊</div>
+                    <div id="backDeckName" class="back-deck-name">Kategoria</div>
+                    <div id="backTypePill" class="back-type-pill">Pytanie</div>
+                    <div id="backTapHint" class="tap-hint">Dotknij kartę, aby odkryć</div>
                   </div>
                 </div>
+
+                <!-- AWERS -->
                 <div class="card-face card-front">
                   <div class="card-header">
                     <div class="card-header-left">
-                      <span class="pill pill-deck" id="frontDeckPill">Na rozgrzewkę</span>
-                      <span class="deck-age" id="frontAgeTag" style="display:none;"></span>
+                      <span id="frontDeckPill" class="pill pill-deck">Kategoria</span>
+                      <span id="frontAgeTag" class="deck-age" style="display:none;"></span>
                     </div>
-                    <span class="pill pill-type-P" id="frontTypePill">Pytanie</span>
+                    <span id="frontTypePill" class="pill pill-type-P">Pytanie</span>
                   </div>
+
                   <div class="card-body">
-                    <div class="secret-shield" id="secretShield">
-                      <div class="secret-shield-icon">🤫</div>
+                    <div id="secretShield" class="secret-shield">
+                      <div class="secret-shield-icon">🙈</div>
                       <div class="secret-shield-title">Tajna karta</div>
-                      <div class="secret-shield-desc" id="secretShieldDesc">
-                        Nie pokazuj ekranu innym i nie czytaj na głos! Tylko gracz bierze telefon.
-                      </div>
-                      <button type="button" class="secret-btn" id="btnRevealSecret">👁️ Pokaż mi treść</button>
+                      <div id="secretShieldDesc" class="secret-shield-desc">Nie pokazuj ekranu innym i nie czytaj na głos!</div>
+                      <button id="btnRevealSecret" class="secret-btn" type="button">👁️ Odkryj tylko dla siebie</button>
                     </div>
 
-                    <div class="card-text" id="frontCardText">Treść karty...</div>
-                    <button type="button" class="reroll-target-btn" id="btnRerollTarget" style="display:none;">🔄 Zmień {cel}</button>
-                    <div class="event-widget" id="eventWidget"></div>
+                    <div id="frontCardText" class="card-text">Treść karty...</div>
+                    <button id="btnHideSecret" class="secret-hide-btn" type="button">🙈 Ukryj z powrotem</button>
+                    <button id="btnRerollTarget" class="reroll-target-btn" type="button" style="display:none;">🔄 Zmień {cel}</button>
 
-                    <div class="timer-wrap" id="timerWrap">
-                      <button type="button" class="timer-btn" id="cardTimerBtn">⏱️ 30s — Start</button>
+                    <div id="eventWidget" class="event-widget"></div>
+
+                    <div id="timerWrap" class="timer-wrap">
+                      <button id="cardTimerBtn" class="timer-btn" type="button">⏱️ 30s — Start</button>
                       <div class="timer-bar-track">
-                        <div class="timer-bar-fill" id="timerBarFill"></div>
+                        <div id="timerBarFill" class="timer-bar-fill"></div>
                       </div>
                     </div>
-
-                    <button type="button" class="secret-hide-btn" id="btnHideSecret">🙈 Ukryj treść ponownie</button>
                   </div>
+
                   <div class="card-footer-note">
-                    <span id="frontFooterLeft">Karcianka • Poziom 1</span>
+                    <span id="frontFooterLeft">Karcianka</span>
                     <span id="frontRoundTag">#1</span>
                   </div>
                 </div>
@@ -1710,1819 +695,574 @@
             </div>
           </div>
 
-          <div class="action-bar" id="actionBar">
-            <button class="act-btn act-skip" id="btnSkip">Odrzucam</button>
-            <button class="act-btn act-done" id="btnDone">Wykonane +1</button>
+          <div id="actionBar" class="action-bar">
+            <button id="btnSkip" class="act-btn act-skip" type="button">Odrzucam</button>
+            <button id="btnDone" class="act-btn act-done" type="button">Wykonane +1</button>
           </div>
         </div>
 
-        <!-- EKRAN PODSUMOWANIA PARTII -->
-        <div id="emptyDeckPanel" class="panel-box" style="display:none; text-align:center; padding:26px 20px;">
-          <h2 id="summaryHeading" style="margin-bottom:4px; font-size:1.25rem;">Podsumowanie partii</h2>
-          <p id="summarySub" style="color:var(--text-secondary); font-size:0.84rem;">Świetna robota! Zobaczcie, jak poszła ta rozgrywka.</p>
+        <!-- EKRAN PRZERWY ETAPOWEJ (MINI-PODSUMOWANIE) -->
+        <div id="breakPanel" class="panel-box break-panel" style="display:none;">
+          <div id="breakBadge" class="break-badge">☕ Etap 1 ukończony</div>
+          <h2 id="breakHeading" style="font-size:1.25rem;margin-bottom:4px;">Krótka przerwa w rozgrywce</h2>
+          <p id="breakSub" style="color:var(--text-secondary);font-size:0.84rem;"></p>
 
           <div class="summary-stats">
             <div class="summary-box">
-              <div class="summary-val" id="sumTime">00:00</div>
+              <div id="breakTime" class="summary-val">00:00</div>
               <div class="summary-lbl">Czas gry</div>
             </div>
             <div class="summary-box">
-              <div class="summary-val" id="sumPlayed">0</div>
-              <div class="summary-lbl">Karty</div>
+              <div id="breakStageCards" class="summary-val">0/0</div>
+              <div class="summary-lbl">Zaliczone w etapie</div>
             </div>
             <div class="summary-box">
-              <div class="summary-val" id="sumPace">—</div>
-              <div class="summary-lbl">Śr. tempo</div>
+              <div id="breakPace" class="summary-val">—</div>
+              <div class="summary-lbl">Śr. / kartę</div>
             </div>
             <div class="summary-box">
-              <div class="summary-val" id="sumStreak">0</div>
-              <div class="summary-lbl">Najl. seria</div>
+              <div id="breakProgress" class="summary-val">0%</div>
+              <div class="summary-lbl">Postęp talii</div>
             </div>
           </div>
 
-          <div class="summary-winner" id="summaryWinner"></div>
-          <div class="awards-grid" id="awardsGrid"></div>
-          <div class="summary-ranking" id="summaryRanking"></div>
+          <div class="break-highlight-card">
+            <div id="breakHighlightIcon" class="break-highlight-icon">☕</div>
+            <div>
+              <div id="breakHighlightTitle" class="break-highlight-title">Chwila oddechu</div>
+              <div id="breakHighlightText" class="break-highlight-text"></div>
+            </div>
+          </div>
+
+          <div id="breakRanking" class="summary-ranking"></div>
 
           <div class="summary-actions">
-            <button class="btn-outline" id="btnSummaryMenu" style="padding:14px;">Wróć do menu</button>
-            <button class="btn-primary" id="btnReshuffle">Zagraj jeszcze raz</button>
+            <button id="btnBreakEnd" class="btn-outline" type="button">Zakończ partię</button>
+            <button id="btnBreakContinue" class="btn-primary" type="button" style="padding:12px 16px;">Kontynuuj dalej →</button>
+          </div>
+        </div>
+
+        <!-- PODSUMOWANIE KOŃCOWE PARTII -->
+        <div id="emptyDeckPanel" class="panel-box summary-panel" style="display:none;">
+          <h2 id="summaryHeading" style="font-size:1.3rem;margin-bottom:4px;">Podsumowanie partii</h2>
+          <p id="summarySub" style="color:var(--text-secondary);font-size:0.85rem;"></p>
+
+          <div class="summary-stats">
+            <div class="summary-box">
+              <div id="sumTime" class="summary-val">00:00</div>
+              <div class="summary-lbl">Czas gry</div>
+            </div>
+            <div class="summary-box">
+              <div id="sumPlayed" class="summary-val">0</div>
+              <div class="summary-lbl">Kart</div>
+            </div>
+            <div class="summary-box">
+              <div id="sumPace" class="summary-val">—</div>
+              <div class="summary-lbl">Śr. / kartę</div>
+            </div>
+            <div class="summary-box">
+              <div id="sumStreak" class="summary-val">0</div>
+              <div class="summary-lbl">Max seria</div>
+            </div>
+          </div>
+
+          <div id="summaryWinner" class="summary-winner"></div>
+          <div id="awardsGrid" class="awards-grid"></div>
+          <div id="summaryRanking" class="summary-ranking"></div>
+
+          <div class="summary-actions">
+            <button id="btnSummaryMenu" class="btn-outline" type="button">Wróć do menu</button>
+            <button id="btnReshuffle" class="btn-primary" type="button" style="padding:12px 16px;">Zagraj jeszcze raz</button>
           </div>
         </div>
       </div>
-    </main>
+    </section>
   </div>
 
-  <!-- WYSUWANY PANEL USTAWIEŃ PODCZAS PARTII -->
-  <div class="drawer-backdrop" id="drawerSettings">
+  <!-- STOPKA (ukrywana w trakcie gry) -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      © 2026 Mecepy. Wszelkie prawa zastrzeżone. Strona wolna od reklam i trackerów.
+    </div>
+  </footer>
+
+  <!-- ==================== WYSUWANY PANEL USTAWIEŃ W TRAKCIE GRY ==================== -->
+  <div id="drawerSettings" class="drawer-backdrop">
     <div class="drawer-panel">
       <div class="modal-head">
-        <div class="modal-title">Ustawienia w trakcie partii</div>
-        <button class="icon-btn" onclick="closeDrawer('drawerSettings')">✕</button>
+        <div class="modal-title">⚙️ Ustawienia w trakcie gry</div>
+        <button class="icon-btn" type="button" onclick="closeDrawer('drawerSettings')" aria-label="Zamknij">✕</button>
       </div>
-      <div class="info-banner">Zmiany działają od razu lub od kolejnej tury — bez przerywania gry.</div>
+      <div class="info-banner">Zmiany wchodzą w życie od razu bez przerywania trwającej partii.</div>
 
-      <div class="setting-row">
-        <div>
-          <div class="setting-label">Wybór karty</div>
-          <div class="setting-sub">Ręczny wybór czy losowo</div>
+      <div class="setting-item">
+        <div class="setting-row">
+          <div class="setting-meta">
+            <button type="button" class="info-trigger" aria-label="Opis Trybu karty" aria-expanded="false">
+              <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="setting-label">Tryb karty</div>
+          </div>
+          <div class="seg-control" data-setting="cardMode">
+            <button type="button" class="seg-btn" data-val="choose">Wybór P/W</button>
+            <button type="button" class="seg-btn" data-val="random">Losowo</button>
+          </div>
         </div>
-        <div class="seg-control" data-setting="cardMode">
-          <button class="seg-btn active" data-val="choose">Wybór</button>
-          <button class="seg-btn" data-val="random">Losowo</button>
-        </div>
-      </div>
-
-      <div class="setting-row">
-        <div>
-          <div class="setting-label">Kolejność graczy</div>
-          <div class="setting-sub">Po kolei czy losowo</div>
-        </div>
-        <div class="seg-control" data-setting="turnMode">
-          <button class="seg-btn active" data-val="order">Po kolei</button>
-          <button class="seg-btn" data-val="random">Losowo</button>
-        </div>
+        <div class="expand-desc"><div class="expand-desc-inner"><div class="expand-desc-body">Przełącza ręczny wybór (Pytanie / Wyzwanie) na automatyczne losowanie kolejnej karty.</div></div></div>
       </div>
 
-      <div class="setting-row">
-        <div>
-          <div class="setting-label">Punktacja</div>
-          <div class="setting-sub">Naliczanie punktów i lider</div>
+      <div class="setting-item">
+        <div class="setting-row">
+          <div class="setting-meta">
+            <button type="button" class="info-trigger" aria-label="Opis Kolejności graczy" aria-expanded="false">
+              <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="setting-label">Kolejność graczy</div>
+          </div>
+          <div class="seg-control" data-setting="turnMode">
+            <button type="button" class="seg-btn" data-val="order">Po kolei</button>
+            <button type="button" class="seg-btn" data-val="random">Losowo</button>
+          </div>
         </div>
-        <div class="seg-control" data-setting="scoring">
-          <button class="seg-btn active" data-val="on">Wł.</button>
-          <button class="seg-btn" data-val="off">Wył.</button>
+        <div class="expand-desc"><div class="expand-desc-inner"><div class="expand-desc-body">Decyduje, czy tury idą po liście, czy losowo po każdym graczu.</div></div></div>
+      </div>
+
+      <div class="setting-item">
+        <div class="setting-row">
+          <div class="setting-meta">
+            <button type="button" class="info-trigger" aria-label="Opis Punktacji" aria-expanded="false">
+              <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="setting-label">Punktacja (+1 pkt)</div>
+          </div>
+          <div class="seg-control" data-setting="scoring">
+            <button type="button" class="seg-btn" data-val="on">Wł.</button>
+            <button type="button" class="seg-btn" data-val="off">Wył.</button>
+          </div>
+        </div>
+        <div class="expand-desc"><div class="expand-desc-inner"><div class="expand-desc-body">Włącza lub wyłącza liczenie punktów, tabelę wyników i lidera.</div></div></div>
+      </div>
+
+      <div class="setting-item">
+        <div class="setting-row">
+          <div class="setting-meta">
+            <button type="button" class="info-trigger" aria-label="Opis Kart zdarzeń" aria-expanded="false">
+              <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="setting-label">Karty zdarzeń ⚡</div>
+          </div>
+          <div class="seg-control" data-setting="eventsMode">
+            <button type="button" class="seg-btn" data-val="off">Wył.</button>
+            <button type="button" class="seg-btn" data-val="low">Mało</button>
+            <button type="button" class="seg-btn" data-val="medium">Średnio</button>
+            <button type="button" class="seg-btn" data-val="high">Dużo</button>
+          </div>
+        </div>
+        <div class="expand-desc"><div class="expand-desc-inner"><div class="expand-desc-body"><strong>Wył. (0%)</strong>, <strong>Mało (15%)</strong>, <strong>Średnio (28%)</strong>, <strong>Dużo (45%)</strong> — szansa na kartę specjalną między turami.</div></div></div>
+      </div>
+
+      <div class="setting-item">
+        <div class="setting-row">
+          <div class="setting-meta">
+            <button type="button" class="info-trigger" aria-label="Opis Wyrównania szans" aria-expanded="false">
+              <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="setting-label">Wyrównanie szans 🛡️</div>
+          </div>
+          <div class="seg-control" data-setting="assistLowest">
+            <button type="button" class="seg-btn" data-val="off">Wył.</button>
+            <button type="button" class="seg-btn" data-val="on">Wł.</button>
+          </div>
+        </div>
+        <div class="expand-desc"><div class="expand-desc-inner"><div class="expand-desc-body">Przy 3+ graczach i 2+ kategoriach daje łatwiejsze karty graczowi z najmniejszą liczbą punktów.</div></div></div>
+      </div>
+
+      <div class="setting-item">
+        <div class="setting-row">
+          <div class="setting-meta">
+            <button type="button" class="info-trigger" aria-label="Opis Kar za odrzucenie" aria-expanded="false">
+              <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="setting-label">Kary za odrzucenie 🎲</div>
+          </div>
+          <div class="seg-control" data-setting="penaltiesEnabled">
+            <button type="button" class="seg-btn" data-val="off">Wył.</button>
+            <button type="button" class="seg-btn" data-val="on">Wł.</button>
+          </div>
+        </div>
+        <div class="setting-config-bar">
+          <button id="btnOpenPenaltyConfigDrawer" type="button" class="btn-link-subtle">⚙️ Konfiguruj pulę kar</button>
+        </div>
+        <div class="expand-desc"><div class="expand-desc-inner"><div class="expand-desc-body">Po kliknięciu „Odrzucam” losuje karę dla gracza z wybranej puli presetów i własnych kar.</div></div></div>
+      </div>
+
+      <div class="setting-item">
+        <div class="setting-row">
+          <div class="setting-meta">
+            <button type="button" class="info-trigger" aria-label="Opis Przerw w grze" aria-expanded="false">
+              <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="setting-label">Przerwy w grze ☕</div>
+          </div>
+          <div class="seg-control" data-setting="breakMode">
+            <button type="button" class="seg-btn" data-val="off">Wył.</button>
+            <button type="button" class="seg-btn" data-val="auto">Auto</button>
+            <button type="button" class="seg-btn" data-val="10">10m</button>
+            <button type="button" class="seg-btn" data-val="15">15m</button>
+            <button type="button" class="seg-btn" data-val="20">20m</button>
+          </div>
+        </div>
+        <div class="expand-desc"><div class="expand-desc-inner"><div class="expand-desc-body">Krótkie mini-podsumowania między etapami z automatyczną pauzą zegara.</div></div></div>
+      </div>
+
+      <button class="btn-primary" type="button" style="margin-top:auto;" onclick="closeDrawer('drawerSettings')">Wróć do gry</button>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: ZAAWANSOWANI GRACZE ==================== -->
+  <div id="modalPlayersAdv" class="modal-backdrop">
+    <div class="modal modal-wide">
+      <div class="modal-head">
+        <div class="modal-title">✨ Zaawansowana personalizacja graczy</div>
+        <button class="icon-btn" type="button" onclick="closeModal('modalPlayersAdv')" aria-label="Zamknij">✕</button>
+      </div>
+
+      <div class="player-preview-box">
+        <span class="player-preview-label">Podgląd na żywo</span>
+        <div id="advPlayerPreview" class="player-preview-val">Przykładowy nick</div>
+      </div>
+
+      <div id="advFormTitle" style="font-size:0.84rem;font-weight:600;color:var(--text-secondary);">Dodaj nowego gracza</div>
+
+      <div class="editor-field">
+        <label class="editor-field-label" for="advPlayerName">Imię lub nick</label>
+        <input id="advPlayerName" class="text-input" type="text" maxlength="20" placeholder="Wpisz imię lub nick..." autocomplete="off">
+      </div>
+
+      <div class="editor-field">
+        <label class="editor-field-label" for="advCustomEmoji">Emoji (wybierz z palety lub wpisz własne)</label>
+        <div id="advEmojiGrid" class="emoji-grid"></div>
+        <input id="advCustomEmoji" class="text-input" type="text" maxlength="6" placeholder="Lub wklej własne emoji..." autocomplete="off">
+      </div>
+
+      <div class="editor-field">
+        <span class="editor-field-label">Kolor nicku</span>
+        <div class="color-grid">
+          <div id="advColorGrid" class="color-grid"></div>
+          <label class="color-custom-wrap">
+            <span>Własny:</span>
+            <input id="advCustomColor" type="color" value="#f3f4f6">
+          </label>
         </div>
       </div>
 
-      <div class="setting-row">
-        <div>
-          <div class="setting-label">Karty zdarzeń ⚡</div>
-          <div class="setting-sub">Częstotliwość zdarzeń specjalnych</div>
-        </div>
-        <div class="seg-control" data-setting="eventsMode">
-          <button class="seg-btn" data-val="off">Wył.</button>
-          <button class="seg-btn active" data-val="normal">Czasem</button>
-          <button class="seg-btn" data-val="often">Często</button>
-        </div>
+      <div class="editor-field">
+        <span class="editor-field-label">Styl czcionki</span>
+        <div id="advFontGrid" class="font-grid"></div>
       </div>
 
-      <div class="setting-row">
-        <div>
-          <div class="setting-label">Wyrównanie szans 🛡️</div>
-          <div class="setting-sub">Łatwiejsze kategorie dla ostatniego gracza (3+ graczy, 2+ kategorie)</div>
-        </div>
-        <div class="seg-control" data-setting="assistLowest">
-          <button class="seg-btn active" data-val="off">Wył.</button>
-          <button class="seg-btn" data-val="on">Wł.</button>
-        </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button id="btnAdvSavePlayer" class="btn-primary" type="button" style="flex:1;padding:12px 16px;">Dodaj gracza</button>
+        <button id="btnAdvCancelEdit" class="btn-outline" type="button" style="display:none;">Anuluj edycję</button>
+      </div>
+
+      <div class="editor-field" style="padding-top:10px;border-top:1px solid var(--border);">
+        <span class="editor-field-label">Lista dodanych graczy (kliknij Edytuj, aby zmienić styl)</span>
+        <div id="advPlayersList" class="player-manage-list"></div>
       </div>
     </div>
   </div>
 
-  <!-- MODAL: POTWIERDZENIE ZAKOŃCZENIA PARTII -->
-  <div class="modal-backdrop" id="modalEndConfirm">
-    <div class="modal" style="max-width:420px;">
+  <!-- ==================== MODAL: KONFIGURATOR KAR ==================== -->
+  <div id="modalPenaltyConfig" class="modal-backdrop">
+    <div class="modal modal-wide">
       <div class="modal-head">
-        <div class="modal-title">Zakończyć partię teraz?</div>
-        <button class="icon-btn" onclick="closeModal('modalEndConfirm')">✕</button>
+        <div class="modal-title">🎲 Konfigurator kar za odrzucenie</div>
+        <button class="icon-btn" type="button" onclick="closeModal('modalPenaltyConfig')" aria-label="Zamknij">✕</button>
       </div>
-      <p style="font-size:0.88rem; color:var(--text-secondary);">
-        Zostanie wyświetlone pełne podsumowanie gry, statystyki i wyróżnienia dla graczy.
+
+      <div id="penaltyConfigSummary" class="info-banner">Aktywne kary: 0</div>
+
+      <div class="setting-row" style="gap:10px;">
+        <div>
+          <div class="setting-label">Skalowanie kar do trudności karty</div>
+          <div class="setting-sub">Wspólna pula albo osobne kary (Lekkie / Średnie / Mocne)</div>
+        </div>
+        <div id="penaltyTierSeg" class="seg-control">
+          <button type="button" class="seg-btn active" data-val="shared">Wspólna pula</button>
+          <button type="button" class="seg-btn" data-val="tiered">Wg trudności</button>
+        </div>
+      </div>
+
+      <div class="setting-row" style="gap:10px;">
+        <div>
+          <div class="setting-label">Możliwość przelosowania kary</div>
+          <div class="setting-sub">Przycisk „Przelosuj” na ekranie wylosowanej kary</div>
+        </div>
+        <div id="penaltyRerollSeg" class="seg-control">
+          <button type="button" class="seg-btn active" data-val="on">Pozwól</button>
+          <button type="button" class="seg-btn" data-val="off">Blokuj</button>
+        </div>
+      </div>
+
+      <!-- WŁASNE KARY -->
+      <div class="quick-add-box">
+        <div style="font-size:0.78rem;font-weight:600;color:var(--text);">Dodaj własne kary (pojedynczo albo po przecinku / w osobnych liniach)</div>
+        <div class="quick-row">
+          <select id="customPenaltyTier" class="select-input" aria-label="Poziom własnej kary">
+            <option value="all">Wszystkie poziomy</option>
+            <option value="light">🧊 Lekkie (Rozgrzewka / Domówka)</option>
+            <option value="medium">⚡ Średnie (Szczere / Pary)</option>
+            <option value="heavy">🔥 Mocne (16+ / 18+)</option>
+          </select>
+        </div>
+        <div class="player-input-row" style="margin-bottom:0;">
+          <input id="customPenaltyInput" class="text-input" type="text" placeholder="Np. Zrób 15 przysiadów, Wypij dużego łyka..." autocomplete="off">
+          <button id="btnAddCustomPenalty" class="btn-small" type="button">Dodaj</button>
+        </div>
+        <div style="font-size:0.7rem;color:var(--text-muted);">
+          Działa znacznik <b>{cel}</b>. Filtr blokuje wulgaryzmy i wyzwiska, ale pozwala na kary imprezowe i alkoholowe.
+        </div>
+        <div id="customPenaltyList" class="custom-penalty-list"></div>
+      </div>
+
+      <!-- SZYBKIE AKCJE PRESETÓW -->
+      <div style="display:flex;gap:6px;flex-wrap:wrap;justify-content:space-between;align-items:center;">
+        <span class="editor-field-label">Gotowe presety kar</span>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;">
+          <button id="btnPresetsDefaults" class="btn-outline" type="button" style="padding:5px 10px;font-size:0.72rem;">Domyślne (Uniwersalne)</button>
+          <button id="btnPresetsAll" class="btn-outline" type="button" style="padding:5px 10px;font-size:0.72rem;">Zaznacz wszystkie</button>
+          <button id="btnPresetsNone" class="btn-outline" type="button" style="padding:5px 10px;font-size:0.72rem;">Wyczyść</button>
+        </div>
+      </div>
+
+      <div id="penaltyGroupsContainer" style="display:flex;flex-direction:column;gap:10px;"></div>
+
+      <button class="btn-primary" type="button" onclick="closeModal('modalPenaltyConfig')">Gotowe</button>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: WYLOSOWANA KARA ==================== -->
+  <div id="modalPenaltyReveal" class="modal-backdrop">
+    <div class="modal modal-narrow penalty-modal">
+      <div id="penaltyTierBadge" class="penalty-tier-badge">🎲 Kara za odrzucenie</div>
+      <div id="penaltyPlayerLine" class="penalty-player-line">Kara dla gracza</div>
+
+      <div id="penaltyBox" class="penalty-box">
+        <div id="penaltyRevealText" class="penalty-text">Losowanie kary...</div>
+      </div>
+
+      <div class="btn-row">
+        <button id="btnRerollPenalty" class="btn-outline" type="button">🔄 Przelosuj</button>
+        <button id="btnAcceptPenalty" class="btn-primary" type="button" style="padding:11px 14px;">Wykonano →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: WYNIKI ==================== -->
+  <div id="modalScore" class="modal-backdrop">
+    <div class="modal modal-narrow">
+      <div class="modal-head">
+        <div class="modal-title">🏆 Tabela wyników</div>
+        <button class="icon-btn" type="button" onclick="closeModal('modalScore')" aria-label="Zamknij">✕</button>
+      </div>
+      <div id="scoreList" style="display:flex;flex-direction:column;gap:8px;"></div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: HISTORIA ==================== -->
+  <div id="modalHistory" class="modal-backdrop">
+    <div class="modal modal-narrow">
+      <div class="modal-head">
+        <div class="modal-title">🕒 Ostatnie karty</div>
+        <button class="icon-btn" type="button" onclick="closeModal('modalHistory')" aria-label="Zamknij">✕</button>
+      </div>
+      <div id="historyList" style="display:flex;flex-direction:column;gap:8px;"></div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: POTWIERDZENIE ZAKOŃCZENIA ==================== -->
+  <div id="modalEndConfirm" class="modal-backdrop">
+    <div class="modal modal-narrow" style="text-align:center;">
+      <div style="font-size:1.8rem;">🏁</div>
+      <div class="modal-title">Zakończyć tę partię?</div>
+      <p style="font-size:0.84rem;color:var(--text-secondary);line-height:1.45;">
+        Zakończenie otworzy pełne podsumowanie partii z czasem gry, rankingiem i wyróżnieniami dla graczy.
       </p>
       <div class="btn-row">
-        <button class="btn-outline" onclick="closeModal('modalEndConfirm')">Graj dalej</button>
-        <button class="btn-danger" id="btnConfirmEndNow">Tak, zakończ i pokaż podsumowanie</button>
+        <button class="btn-outline" type="button" onclick="closeModal('modalEndConfirm')">Wróć do gry</button>
+        <button id="btnConfirmEndNow" class="btn-danger" type="button">Zakończ i podsumuj</button>
       </div>
     </div>
   </div>
 
-  <!-- MODAL: HISTORIA KART -->
-  <div class="modal-backdrop" id="modalHistory">
-    <div class="modal">
+  <!-- ==================== MODAL: EDYTOR PLIKÓW .TXT ==================== -->
+  <div id="modalPanel" class="modal-backdrop">
+    <div class="modal modal-wide">
       <div class="modal-head">
-        <div class="modal-title">Ostatnie karty w partii</div>
-        <button class="icon-btn" onclick="closeModal('modalHistory')">✕</button>
-      </div>
-      <div id="historyList" style="display:flex; flex-direction:column; gap:8px;"></div>
-    </div>
-  </div>
-
-  <!-- MODAL: WYNIKI -->
-  <div class="modal-backdrop" id="modalScore">
-    <div class="modal">
-      <div class="modal-head">
-        <div class="modal-title">Tabela wyników</div>
-        <button class="icon-btn" onclick="closeModal('modalScore')">✕</button>
-      </div>
-      <div id="scoreList" style="display:flex; flex-direction:column; gap:8px;"></div>
-    </div>
-  </div>
-
-  <!-- MODAL: PANEL ZARZĄDZANIA KARTAMI -->
-  <div class="modal-backdrop" id="modalPanel">
-    <div class="modal">
-      <div class="modal-head">
-        <div class="modal-title">Panel kart (.txt)</div>
-        <button class="icon-btn" onclick="closeModal('modalPanel')">✕</button>
+        <div class="modal-title">Edytor kart (.txt)</div>
+        <button class="icon-btn" type="button" onclick="closeModal('modalPanel')" aria-label="Zamknij">✕</button>
       </div>
 
-      <div class="info-banner" id="panelInfoBanner">
-        Jedna linijka = jedna karta. Zacznij od <b>P |</b> (Pytanie) lub <b>W |</b> (Wyzwanie).<br>
-        Znaczniki: <b>{gracz}</b>, <b>{cel}</b>, <b>[30s]</b> (stoper) oraz <b>[tajne]</b> (ukrywa ekran przed resztą graczy, np. do kalamburów).
-      </div>
-
-      <div class="tabs" id="panelTabs"></div>
+      <div id="panelTabs" class="tabs"></div>
+      <div id="panelInfoBanner" class="info-banner"></div>
 
       <div class="quick-add-box">
+        <div style="font-size:0.76rem;color:var(--text-secondary);font-weight:500;">Szybkie dodawanie karty</div>
         <div class="quick-row">
-          <select id="qaType" class="select-input">
-            <option value="P">P | Pytanie</option>
-            <option value="W">W | Wyzwanie</option>
-          </select>
-          <select id="qaTimer" class="select-input">
+          <select id="qaType" class="select-input" aria-label="Typ karty"></select>
+          <select id="qaTimer" class="select-input" aria-label="Stoper">
             <option value="">Bez stopera</option>
-            <option value="[15s] ">Stoper 15s</option>
-            <option value="[30s] ">Stoper 30s</option>
-            <option value="[60s] ">Stoper 60s</option>
+            <option value="[15s] ">⏱ 15s</option>
+            <option value="[20s] ">⏱ 20s</option>
+            <option value="[30s] ">⏱ 30s</option>
+            <option value="[60s] ">⏱ 60s</option>
           </select>
           <button type="button" class="tag-chip" onclick="insertTag('{gracz}')">+ {gracz}</button>
           <button type="button" class="tag-chip" onclick="insertTag('{cel}')">+ {cel}</button>
           <button type="button" class="tag-chip secret-chip" onclick="insertTag('[tajne]')">+ [tajne]</button>
         </div>
         <div class="player-input-row" style="margin-bottom:0;">
-          <input type="text" id="qaText" class="text-input" placeholder="Wpisz treść nowej karty..." />
-          <button class="btn-small" id="btnQaAdd">Dodaj</button>
+          <input id="qaText" class="text-input" type="text" placeholder="Wpisz treść nowej karty..." autocomplete="off">
+          <button id="btnQaAdd" class="btn-small" type="button">Dodaj</button>
         </div>
       </div>
 
       <textarea id="panelTextarea" class="code-area" spellcheck="false"></textarea>
 
       <div class="btn-row">
-        <button class="btn-small" style="padding:11px;" id="btnSaveLocal">Zapisz u siebie</button>
-        <button class="btn-outline" id="btnCopyTxt">Kopiuj na GitHuba</button>
-        <button class="btn-outline" id="btnDownloadTxt">Pobierz .txt</button>
-        <button class="btn-outline" id="btnResetDeck">Przywróć z serwera</button>
+        <button id="btnSaveLocal" class="btn-small" type="button">Zapisz u siebie</button>
+        <button id="btnCopyTxt" class="btn-outline" type="button">Kopiuj na GitHuba</button>
+      </div>
+      <div class="btn-row">
+        <button id="btnDownloadTxt" class="btn-outline" type="button">Pobierz .txt</button>
+        <button id="btnResetDeck" class="btn-outline" type="button" style="color:#fca5a5;">Przywróć z serwera</button>
       </div>
     </div>
   </div>
 
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <span>© 2026 Mecepy • Wszelkie prawa zastrzeżone. Zakaz kopiowania oraz wykorzystywania plików, grafik i treści w celach komercyjnych i marketingowych.</span>
+  <!-- ==================== MODAL STRAŻNIKA ZABLOKOWANYCH SKRYPTÓW ==================== -->
+  <div id="scriptGuardModal" class="script-guard-backdrop" role="alertdialog" aria-modal="true" aria-labelledby="scriptGuardTitle">
+    <div class="script-guard-card">
+      <div class="script-guard-badge">🛡️ Wykryto blokowanie skryptów</div>
+      <div id="scriptGuardTitle" class="script-guard-title">Wyłącz bloker skryptów / reklam dla tej strony</div>
+      <p class="script-guard-desc">
+        <strong>Na tej stronie nie ma żadnych reklam, wyskakujących okienek ani skryptów śledzących.</strong> Gra korzysta jednak z kilku lokalnych modułów (karty, animacje, dźwięki Web Audio, kary i zdarzenia), a blokery skryptów mogą je zatrzymywać lub zacinać rozgrywkę.
+      </p>
+      <div id="scriptGuardList" class="script-guard-list"></div>
+      <p class="script-guard-desc">
+        Dodaj tę stronę do wyjątków w swoim blokerze (np. uBlock, Brave Shields, NoScript, AdGuard) i odśwież kartę.
+      </p>
+      <div class="script-guard-actions">
+        <button id="btnGuardReload" class="script-guard-btn-main" type="button">Odśwież stronę</button>
+        <button id="btnGuardDismiss" class="script-guard-btn-sub" type="button">Spróbuj mimo to</button>
+      </div>
     </div>
-  </footer>
+  </div>
 
-  <div class="toast" id="toast"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <script src="zdarzenia.js"></script>
-  <script>
-    const DECKS = [
-      {
-        id: 'chill',
-        file: 'chill.txt',
-        level: 1,
-        age: null,
-        name: 'Na rozgrzewkę',
-        desc: 'Luźne pytania i proste zadania na początek spotkania, bez presji.',
-        icon: '🧊',
-        color: '#2dd4bf',
-        glow: 'rgba(45, 212, 191, 0.25)',
-        soft: 'rgba(45, 212, 191, 0.1)',
-        fallback: `P | Jaki był najbardziej absurdalny zakup w Twoim życiu?\nW | [30s] {gracz}, wymień 8 rzeczy, które zabrałbyś na bezludną wyspę.\nW | [tajne] [30s] {gracz}, pokaż bez słów, że próbujesz otworzyć bardzo oporny słoik!`
-      },
-      {
-        id: 'impreza',
-        file: 'impreza.txt',
-        level: 2,
-        age: null,
-        name: 'Domówka',
-        desc: 'Klasyczne wyzwania, śmiech i rozkręcenie towarzystwa.',
-        icon: '⚡',
-        color: '#c084fc',
-        glow: 'rgba(192, 132, 252, 0.26)',
-        soft: 'rgba(192, 132, 252, 0.1)',
-        fallback: `P | Kto przy tym stole najgorzej kłamie i dlaczego?\nW | {gracz}, zamień się miejscem z {cel} na 2 rundy.`
-      },
-      {
-        id: 'szczere',
-        file: 'szczere.txt',
-        level: 3,
-        age: null,
-        name: 'Szczere rozmowy',
-        desc: 'Pytania, które wyciągają prawdziwe opinie i ciekawe historie.',
-        icon: '👁️',
-        color: '#60a5fa',
-        glow: 'rgba(96, 165, 250, 0.25)',
-        soft: 'rgba(96, 165, 250, 0.1)',
-        fallback: `P | Jaką jedną rzecz w sobie najbardziej chciałbyś zmienić?\nP | Czego najbardziej żałujesz, że nie powiedziałeś komuś na czas?`
-      },
-      {
-        id: 'pary',
-        file: 'pary.txt',
-        level: 4,
-        age: null,
-        name: 'W parach i duetach',
-        desc: 'Zadania i pytania w dwójkach — wspólne akcje albo mały pojedynek.',
-        icon: '🤝',
-        color: '#38bdf8',
-        glow: 'rgba(56, 189, 248, 0.25)',
-        soft: 'rgba(56, 189, 248, 0.1)',
-        fallback: `P | {gracz} i {cel}: kto z was lepiej zna drugą osobę i dlaczego?\nW | [20s] {gracz} i {cel}, wymieńcie się miejscami i zróbcie identyczną minę.`
-      },
-      {
-        id: 'hardcore',
-        file: 'hardcore.txt',
-        level: 5,
-        age: '16+',
-        name: 'Mocne akcje',
-        desc: 'Bardziej odważne wyzwania i ostrzejsze pytania dla zgranej ekipy.',
-        icon: '🔥',
-        color: '#fb923c',
-        glow: 'rgba(251, 146, 60, 0.3)',
-        soft: 'rgba(251, 146, 60, 0.12)',
-        fallback: `P | Jaka była Twoja najbardziej ryzykowna decyzja w tym roku?\nW | {gracz}, oddaj telefon {cel} na 60 sekund bez żadnego tłumaczenia.`
-      },
-      {
-        id: 'dorosli',
-        file: 'dorosli.txt',
-        level: 6,
-        age: '18+',
-        name: 'Tylko dla dorosłych',
-        desc: 'Najostrzejsze karty i odważne tematy wyłącznie dla pełnoletnich graczy.',
-        icon: '🔞',
-        color: '#fb7185',
-        glow: 'rgba(251, 113, 133, 0.34)',
-        soft: 'rgba(251, 113, 133, 0.14)',
-        fallback: `P | Jaka jest najbardziej nieprzyzwoita rzecz, jaką kiedykolwiek zrobiłeś?\nW | {gracz}, wybierz {cel} i odpowiedz szczerze na jedno dowolne pytanie.`
-      }
-    ];
-
-    const state = {
-      players: JSON.parse(localStorage.getItem('karcianka_players') || '[]'),
-      selectedDecks: new Set(['chill', 'impreza']),
-      settings: {
-        cardMode: 'choose',
-        turnMode: 'order',
-        scoring: 'on',
-        eventsMode: 'normal',
-        assistLowest: 'off',
-        reducedMotion: localStorage.getItem('karcianka_reduced_motion') === '1' ? 'on' : 'off'
-      },
-      sound: true,
-      rawDecks: {},
-      parsedDecks: {},
-      rawEvents: '',
-      parsedEvents: [],
-      pool: [],
-      eventPool: [],
-      initialPoolSize: 0,
-      playedCount: 0,
-      history: [],
-      scores: {},
-      playerStats: {},
-      pausedPlayers: {},
-      activeRules: [],
-      lastTurnWasEvent: false,
-      currentPlayerIndex: 0,
-      round: 1,
-      streak: 0,
-      bestStreak: 0,
-      currentCard: null,
-      currentTarget: null,
-      isFlipped: false,
-      secretRevealed: false,
-      activePanelDeck: 'chill',
-      timerIntervals: [],
-      sessionStart: null,
-      sessionInterval: null
-    };
-
-    function isReducedMotion() {
-      return state.settings.reducedMotion === 'on';
-    }
-
-    function syncAllSettingsUI() {
-      document.documentElement.classList.toggle('reduced-motion', isReducedMotion());
-      document.querySelectorAll('.seg-control').forEach(ctrl => {
-        const key = ctrl.dataset.setting;
-        const val = state.settings[key];
-        ctrl.querySelectorAll('.seg-btn').forEach(btn => {
-          btn.classList.toggle('active', btn.dataset.val === val);
-        });
-      });
-
-      const inGame = document.getElementById('screenGame').classList.contains('active');
-      if (inGame) {
-        document.getElementById('btnScore').style.display =
-          (state.settings.scoring === 'on' && state.players.length > 0) ? 'inline-flex' : 'none';
-        updateMetaBar();
-      }
-    }
-
-    /* === PAKIET DŹWIĘKÓW (WEB AUDIO API) === */
-    let audioCtx = null;
-    function getAudio() {
-      if (!state.sound) return null;
-      try {
-        if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-        if (audioCtx.state === 'suspended') audioCtx.resume();
-        return audioCtx;
-      } catch (e) { return null; }
-    }
-
-    function playNote(freq, delay = 0, duration = 0.18, type = 'sine', vol = 0.08, endFreq = null, cutoff = null) {
-      const ctx = getAudio();
-      if (!ctx) return;
-      const t = ctx.currentTime + delay;
-      const osc = ctx.createOscillator();
-      const gain = ctx.createGain();
-      osc.type = type;
-      osc.frequency.setValueAtTime(freq, t);
-      if (endFreq) osc.frequency.exponentialRampToValueAtTime(Math.max(20, endFreq), t + duration);
-
-      gain.gain.setValueAtTime(0.0001, t);
-      gain.gain.linearRampToValueAtTime(vol, t + 0.015);
-      gain.gain.exponentialRampToValueAtTime(0.0008, t + duration);
-
-      if (cutoff) {
-        const filter = ctx.createBiquadFilter();
-        filter.type = 'lowpass';
-        filter.frequency.setValueAtTime(cutoff, t);
-        osc.connect(filter);
-        filter.connect(gain);
-      } else {
-        osc.connect(gain);
-      }
-      gain.connect(ctx.destination);
-      osc.start(t);
-      osc.stop(t + duration + 0.02);
-    }
-
-    function sfxClick() { playNote(480, 0, 0.055, 'sine', 0.045, 540); }
-    function sfxDrawWhoosh() { playNote(240, 0, 0.09, 'triangle', 0.045, 420); }
-    function sfxStartGame() {
-      playNote(392, 0, 0.12, 'triangle', 0.06);
-      playNote(523.25, 0.09, 0.14, 'triangle', 0.065);
-      playNote(659.25, 0.18, 0.22, 'sine', 0.07);
-    }
-
-    function sfxRevealByDeck(deckId) {
-      switch (deckId) {
-        case 'chill':
-          playNote(523.25, 0, 0.26, 'sine', 0.065);
-          playNote(659.25, 0.08, 0.3, 'sine', 0.055);
-          playNote(783.99, 0.16, 0.36, 'sine', 0.045);
-          break;
-        case 'impreza':
-          playNote(440, 0, 0.09, 'triangle', 0.07);
-          playNote(554.37, 0.06, 0.09, 'triangle', 0.07);
-          playNote(659.25, 0.12, 0.12, 'triangle', 0.075);
-          playNote(880, 0.18, 0.2, 'sine', 0.065);
-          break;
-        case 'szczere':
-          playNote(293.66, 0, 0.42, 'sine', 0.07);
-          playNote(440, 0.09, 0.38, 'triangle', 0.045);
-          playNote(523.25, 0.18, 0.45, 'sine', 0.04);
-          break;
-        case 'pary':
-          playNote(392, 0, 0.2, 'triangle', 0.06);
-          playNote(493.88, 0.02, 0.2, 'sine', 0.06);
-          playNote(587.33, 0.13, 0.24, 'triangle', 0.065);
-          playNote(783.99, 0.15, 0.28, 'sine', 0.055);
-          break;
-        case 'hardcore':
-          playNote(130.81, 0, 0.32, 'sawtooth', 0.08, 92, 620);
-          playNote(261.63, 0.05, 0.18, 'square', 0.045, 246, 900);
-          playNote(311.13, 0.14, 0.28, 'sawtooth', 0.06, null, 1100);
-          break;
-        case 'dorosli':
-          playNote(98, 0, 0.48, 'sawtooth', 0.095, 65, 420);
-          playNote(146.83, 0.06, 0.4, 'sawtooth', 0.06, 138, 650);
-          playNote(233.08, 0.16, 0.44, 'triangle', 0.065, 220);
-          playNote(466.16, 0.24, 0.32, 'sine', 0.045);
-          break;
-        default:
-          playNote(440, 0, 0.16, 'sine', 0.06);
-      }
-    }
-
-    function sfxOutcome(cardType, success) {
-      if (cardType === 'W' || cardType === 'E') {
-        if (success) {
-          playNote(523.25, 0, 0.1, 'triangle', 0.075);
-          playNote(659.25, 0.08, 0.1, 'triangle', 0.075);
-          playNote(783.99, 0.16, 0.12, 'triangle', 0.08);
-          playNote(1046.5, 0.24, 0.28, 'sine', 0.08);
-        } else {
-          playNote(293.66, 0, 0.16, 'sawtooth', 0.055, 260, 750);
-          playNote(246.94, 0.16, 0.16, 'sawtooth', 0.055, 215, 650);
-          playNote(196, 0.32, 0.34, 'sawtooth', 0.06, 145, 520);
-        }
-      } else {
-        if (success) {
-          playNote(587.33, 0, 0.11, 'sine', 0.065);
-          playNote(880, 0.09, 0.18, 'sine', 0.065);
-        } else {
-          playNote(340, 0, 0.11, 'triangle', 0.05, 270);
-          playNote(250, 0.11, 0.16, 'triangle', 0.05, 195);
-        }
-      }
-    }
-
-    function sfxAlarm() {
-      playNote(880, 0, 0.14, 'square', 0.055);
-      playNote(660, 0.16, 0.22, 'square', 0.055);
-      playNote(880, 0.38, 0.18, 'square', 0.055);
-    }
-
-    function showToast(msg) {
-      const el = document.getElementById('toast');
-      el.textContent = msg;
-      el.classList.add('show');
-      clearTimeout(el._t);
-      el._t = setTimeout(() => el.classList.remove('show'), 2800);
-    }
-
-    function escapeHtml(str) {
-      return str.replace(/[&<>"']/g, m => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));
-    }
-
-    function parseDeckText(text, deckId) {
-      const lines = text.split(/\r?\n/);
-      const cards = [];
-      for (let line of lines) {
-        line = line.trim();
-        if (!line || line.startsWith('#')) continue;
-        let type = 'P';
-        let content = line;
-        const match = line.match(/^([PWpw])\s*\|\s*(.+)$/);
-        if (match) {
-          type = match[1].toUpperCase();
-          content = match[2].trim();
-        }
-        let secret = false;
-        if (/\[tajne\]/i.test(content)) {
-          secret = true;
-          content = content.replace(/\[tajne\]/gi, '').trim();
-        }
-        let timer = 0;
-        const tMatch = content.match(/\[(\d+)s\]/i);
-        if (tMatch) {
-          timer = parseInt(tMatch[1], 10);
-          content = content.replace(tMatch[0], '').trim();
-        }
-        if (content) cards.push({ deckId, type, text: content, timer, secret, isEvent: false });
-      }
-      return cards;
-    }
-
-    async function loadAllDecks(ignoreLocal = false) {
-      await Promise.all(DECKS.map(async (deck) => {
-        const localKey = 'karcianka_deck_' + deck.id;
-        const localSaved = !ignoreLocal ? localStorage.getItem(localKey) : null;
-        if (localSaved !== null) {
-          state.rawDecks[deck.id] = localSaved;
-        } else {
-          try {
-            const res = await fetch(deck.file + '?v=' + Date.now());
-            if (!res.ok) throw new Error('Brak pliku');
-            state.rawDecks[deck.id] = await res.text();
-          } catch (e) {
-            state.rawDecks[deck.id] = deck.fallback;
-          }
-        }
-        state.parsedDecks[deck.id] = parseDeckText(state.rawDecks[deck.id], deck.id);
-      }));
-
-      const evLocal = !ignoreLocal ? localStorage.getItem('karcianka_deck_zdarzenia') : null;
-      if (evLocal !== null) {
-        state.rawEvents = evLocal;
-      } else {
-        try {
-          const res = await fetch('zdarzenia.txt?v=' + Date.now());
-          if (!res.ok) throw new Error('Brak zdarzenia.txt');
-          state.rawEvents = await res.text();
-        } catch (e) {
-          state.rawEvents = window.KarciankaEvents ? window.KarciankaEvents.FALLBACK_EVENTS : '';
-        }
-      }
-      state.parsedEvents = window.KarciankaEvents ? window.KarciankaEvents.parseEventsText(state.rawEvents) : [];
-      document.getElementById('eventsSubLabel').textContent =
-        `Ankiety, zasady, bomba, akcje dla wszystkich (${state.parsedEvents.length} kart)`;
-
-      renderDecksGrid();
-    }
-
-    document.querySelectorAll('#ageFilterBar .age-filter-btn').forEach(btn => {
-      btn.onclick = () => {
-        sfxClick();
-        document.querySelectorAll('#ageFilterBar .age-filter-btn').forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        const mode = btn.dataset.ageFilter;
-
-        if (mode === 'all') {
-          DECKS.forEach(d => state.selectedDecks.add(d.id));
-        } else if (mode === 'no18') {
-          DECKS.forEach(d => {
-            if (d.age === '18+') state.selectedDecks.delete(d.id);
-            else state.selectedDecks.add(d.id);
-          });
-        } else if (mode === 'safe') {
-          DECKS.forEach(d => {
-            if (d.age) state.selectedDecks.delete(d.id);
-            else state.selectedDecks.add(d.id);
-          });
-        }
-        renderDecksGrid();
-      };
-    });
-
-    function renderPlayers() {
-      const chips = document.getElementById('playerChips');
-      const hint = document.getElementById('noPlayersHint');
-      const label = document.getElementById('playerCountLabel');
-      chips.innerHTML = '';
-      label.textContent = state.players.length + (state.players.length === 1 ? ' osoba' : ' osób');
-      hint.style.display = state.players.length ? 'none' : 'block';
-
-      state.players.forEach((name, idx) => {
-        const chip = document.createElement('div');
-        chip.className = 'chip';
-        chip.innerHTML = `<span>${escapeHtml(name)}</span><button aria-label="Usuń">×</button>`;
-        chip.querySelector('button').onclick = () => {
-          state.players.splice(idx, 1);
-          localStorage.setItem('karcianka_players', JSON.stringify(state.players));
-          renderPlayers();
-        };
-        chips.appendChild(chip);
-      });
-    }
-
-    function renderDecksGrid() {
-      const grid = document.getElementById('decksGrid');
-      grid.innerHTML = '';
-      let totalSelected = 0;
-
-      DECKS.forEach(deck => {
-        const count = (state.parsedDecks[deck.id] || []).length;
-        const selected = state.selectedDecks.has(deck.id);
-        if (selected) totalSelected += count;
-
-        const ageClass = deck.age === '18+' ? 'deck-age-18' : 'deck-age-16';
-        const ageBadge = deck.age ? `<span class="deck-age ${ageClass}">${escapeHtml(deck.age)}</span>` : '';
-
-        const el = document.createElement('div');
-        el.className = 'deck-card' + (selected ? ' selected' : '');
-        el.style.setProperty('--d-color', deck.color);
-        el.style.setProperty('--d-glow', deck.glow);
-        el.style.setProperty('--d-soft', deck.soft);
-        el.innerHTML = `
-          <div class="deck-top">
-            <span class="deck-icon">${deck.icon}</span>
-            <span class="deck-check">${selected ? '✓' : ''}</span>
-          </div>
-          <div class="deck-name">${escapeHtml(deck.name)}</div>
-          <div class="deck-desc">${escapeHtml(deck.desc)}</div>
-          <div class="deck-badges">
-            <span class="deck-count">${count} kart</span>
-            ${ageBadge}
-          </div>
-        `;
-        el.onclick = () => {
-          sfxClick();
-          if (state.selectedDecks.has(deck.id)) state.selectedDecks.delete(deck.id);
-          else state.selectedDecks.add(deck.id);
-          renderDecksGrid();
-        };
-        grid.appendChild(el);
-      });
-
-      document.getElementById('totalSelectedCards').textContent = totalSelected + ' kart';
-      document.getElementById('btnStart').disabled = totalSelected === 0;
-    }
-
-    function shuffle(arr) {
-      for (let i = arr.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        [arr[i], arr[j]] = [arr[j], arr[i]];
-      }
-      return arr;
-    }
-
-    function setTheme(themeObj, vignetteClass = '') {
-      const r = document.documentElement.style;
-      const vig = document.getElementById('dramaVignette');
-      vig.className = 'drama-vignette';
-
-      if (!themeObj) {
-        r.setProperty('--accent', '#e5e7eb');
-        r.setProperty('--accent-glow', 'rgba(229, 231, 235, 0.14)');
-        r.setProperty('--accent-soft', 'rgba(255, 255, 255, 0.06)');
-        return;
-      }
-      r.setProperty('--accent', themeObj.color);
-      r.setProperty('--accent-glow', themeObj.glow);
-      r.setProperty('--accent-soft', themeObj.soft);
-      if (vignetteClass && !isReducedMotion()) vig.classList.add(vignetteClass);
-    }
-
-    function formatElapsed(ms) {
-      const totalSec = Math.floor(ms / 1000);
-      const hrs = Math.floor(totalSec / 3600);
-      const mins = Math.floor((totalSec % 3600) / 60).toString().padStart(2, '0');
-      const secs = (totalSec % 60).toString().padStart(2, '0');
-      return hrs > 0 ? `${hrs}:${mins}:${secs}` : `${mins}:${secs}`;
-    }
-
-    function updateTempoBar() {
-      const avgEl = document.getElementById('tempoAvgLabel');
-      const etaEl = document.getElementById('tempoEtaLabel');
-      const elapsedSec = state.sessionStart ? Math.max(1, Math.floor((Date.now() - state.sessionStart) / 1000)) : 0;
-
-      if (state.playedCount === 0) {
-        avgEl.textContent = 'rozgrzewka...';
-        etaEl.textContent = `${state.pool.length} kart`;
-        return;
-      }
-
-      const secPerCard = Math.max(1, Math.round(elapsedSec / state.playedCount));
-      avgEl.textContent = `${secPerCard}s / kartę`;
-
-      const estSecLeft = secPerCard * state.pool.length;
-      if (state.pool.length === 0) {
-        etaEl.textContent = '0 min';
-      } else if (estSecLeft < 60) {
-        etaEl.textContent = `< 1 min`;
-      } else {
-        const mins = Math.round(estSecLeft / 60);
-        if (mins >= 60) {
-          const h = Math.floor(mins / 60);
-          const m = mins % 60;
-          etaEl.textContent = `~${h}h ${m}m`;
-        } else {
-          etaEl.textContent = `~${mins} min`;
-        }
-      }
-    }
-
-    function startSessionClock() {
-      stopSessionClock();
-      state.sessionStart = Date.now();
-      const pill = document.getElementById('sessionTimerPill');
-      pill.textContent = '⏱ 00:00';
-      updateTempoBar();
-      state.sessionInterval = setInterval(() => {
-        pill.textContent = '⏱ ' + formatElapsed(Date.now() - state.sessionStart);
-        updateTempoBar();
-      }, 1000);
-    }
-
-    function stopSessionClock() {
-      if (state.sessionInterval) {
-        clearInterval(state.sessionInterval);
-        state.sessionInterval = null;
-      }
-    }
-
-    function renderActiveRules() {
-      const bar = document.getElementById('activeRulesBar');
-      if (state.activeRules.length === 0) {
-        bar.style.display = 'none';
-        bar.innerHTML = '';
-        return;
-      }
-      bar.style.display = 'flex';
-      bar.innerHTML = state.activeRules.map(r => `
-        <div class="active-rule-item">
-          <span>📜 ${escapeHtml(r.text)}</span>
-          <span class="active-rule-rounds">${r.left} r.</span>
-        </div>
-      `).join('');
-    }
-
-    /* Sprawdza czy aktywny gracz kwalifikuje się do wyrównania szans */
-    function isLowestPlayerAssisted(playerName) {
-      if (state.settings.assistLowest !== 'on') return false;
-      if (state.settings.scoring !== 'on') return false;
-      if (state.players.length < 3 || state.selectedDecks.size < 2) return false;
-      const vals = state.players.map(p => state.scores[p] || 0);
-      const minScore = Math.min(...vals);
-      const maxScore = Math.max(...vals);
-      if (minScore === maxScore) return false;
-      return (state.scores[playerName] || 0) === minScore;
-    }
-
-    function updateMetaBar(popStreak = false) {
-      const played = Math.max(0, state.initialPoolSize - state.pool.length);
-      const pct = state.initialPoolSize > 0 ? Math.min(100, (played / state.initialPoolSize) * 100) : 0;
-      document.getElementById('deckProgressFill').style.width = pct + '%';
-
-      const streakPill = document.getElementById('streakPill');
-      streakPill.textContent = `🔥 Seria: ${state.streak}`;
-      streakPill.classList.toggle('streak-hot', state.streak >= 3);
-      if (popStreak && !isReducedMotion()) {
-        streakPill.classList.add('streak-pop');
-        setTimeout(() => streakPill.classList.remove('streak-pop'), 220);
-      }
-
-      const assistPill = document.getElementById('assistPill');
-      assistPill.style.display = isLowestPlayerAssisted(getActivePlayer()) ? 'inline-flex' : 'none';
-
-      const leaderPill = document.getElementById('leaderPill');
-      if (state.settings.scoring === 'on' && state.players.length > 0) {
-        const sorted = [...state.players].sort((a, b) => (state.scores[b] || 0) - (state.scores[a] || 0));
-        const topName = sorted[0];
-        const topScore = state.scores[topName] || 0;
-        leaderPill.style.display = 'inline-flex';
-        leaderPill.textContent = topScore > 0 ? `👑 ${topName} (${topScore} pkt)` : '👑 Lider: brak';
-      } else {
-        leaderPill.style.display = 'none';
-      }
-
-      updateTempoBar();
-    }
-
-    function ensurePlayerStat(name) {
-      if (!state.playerStats[name]) {
-        state.playerStats[name] = { doneW: 0, doneP: 0, eventsDone: 0, skipped: 0, courageScore: 0, hardDone: 0, totalDone: 0 };
-      }
-      return state.playerStats[name];
-    }
-
-    /* === ROZBUDOWANE PODSUMOWANIE PARTII === */
-    function showSummaryScreen(endedEarly = false) {
-      stopCardTimers();
-      stopSessionClock();
-      document.getElementById('choicePanel').style.display = 'none';
-      document.getElementById('cardStage').style.display = 'none';
-      document.getElementById('emptyDeckPanel').style.display = 'block';
-      document.getElementById('btnHoldEnd').style.display = 'none';
-      setTheme(null);
-
-      document.getElementById('summaryHeading').textContent = endedEarly ? 'Partia zakończona!' : 'Koniec talii — podsumowanie!';
-      document.getElementById('summarySub').textContent = endedEarly
-        ? `Zakończono wcześniej — w talii zostało jeszcze ${state.pool.length} kart.`
-        : 'Wszystkie karty z wybranej puli zostały rozegrane!';
-
-      const elapsedMs = state.sessionStart ? (Date.now() - state.sessionStart) : 0;
-      const elapsedSec = Math.max(1, Math.floor(elapsedMs / 1000));
-      document.getElementById('sumTime').textContent = formatElapsed(elapsedMs);
-      document.getElementById('sumPlayed').textContent = String(state.playedCount);
-      document.getElementById('sumPace').textContent = state.playedCount > 0 ? `${Math.max(1, Math.round(elapsedSec / state.playedCount))}s` : '—';
-      document.getElementById('sumStreak').textContent = String(state.bestStreak);
-
-      const winnerEl = document.getElementById('summaryWinner');
-      const rankingEl = document.getElementById('summaryRanking');
-      const awardsEl = document.getElementById('awardsGrid');
-      rankingEl.innerHTML = '';
-      awardsEl.innerHTML = '';
-
-      if (state.players.length > 0) {
-        const sorted = [...state.players].sort((a, b) => (state.scores[b] || 0) - (state.scores[a] || 0));
-        const bestPts = state.scores[sorted[0]] || 0;
-
-        if (state.settings.scoring === 'on') {
-          const winners = sorted.filter(p => (state.scores[p] || 0) === bestPts);
-          winnerEl.style.display = 'block';
-          winnerEl.textContent = bestPts > 0
-            ? `👑 Zwycięzca partii: ${winners.join(', ')} (${bestPts} pkt)`
-            : '👑 Remis — nikt nie zdobył jeszcze punktów.';
-
-          sorted.forEach((p, idx) => {
-            const st = ensurePlayerStat(p);
-            const row = document.createElement('div');
-            row.className = 'score-row';
-            const medal = idx === 0 && bestPts > 0 ? '🥇' : (idx === 1 ? '🥈' : (idx === 2 ? '🥉' : `${idx + 1}.`));
-            row.innerHTML = `
-              <span>${medal} <b>${escapeHtml(p)}</b> <small style="color:var(--text-muted);">(${st.totalDone} zalicz. / ${st.skipped} odrzuc.)</small></span>
-              <span class="score-pts">${state.scores[p] || 0} pkt</span>
-            `;
-            rankingEl.appendChild(row);
-          });
-        } else {
-          winnerEl.style.display = 'none';
-        }
-
-        // Generowanie wyróżnień / tytułów
-        const awards = [];
-        const statsEntries = state.players.map(p => ({ name: p, ...ensurePlayerStat(p) }));
-
-        const bravest = [...statsEntries].sort((a, b) => b.courageScore - a.courageScore)[0];
-        if (bravest && bravest.courageScore > 0) {
-          awards.push({
-            icon: '🦁',
-            title: 'Najbardziej odważny',
-            player: bravest.name,
-            reason: bravest.hardDone > 0
-              ? `Zaliczył ${bravest.hardDone} trudnych kart (16+/18+) i zdobył najwyższy wskaźnik odwagi.`
-              : `Najchętniej podejmował się trudniejszych wyzwań i pytań (${bravest.totalDone} zaliczonych).`
-          });
-        }
-
-        const champW = [...statsEntries].sort((a, b) => b.doneW - a.doneW)[0];
-        if (champW && champW.doneW > 0) {
-          awards.push({
-            icon: '⚡',
-            title: 'Mistrz Wyzwań',
-            player: champW.name,
-            reason: `Wykonał najwięcej wyzwań w tej partii (${champW.doneW}).`
-          });
-        }
-
-        const champP = [...statsEntries].sort((a, b) => b.doneP - a.doneP)[0];
-        if (champP && champP.doneP > 0) {
-          awards.push({
-            icon: '💬',
-            title: 'Szczery do bólu',
-            player: champP.name,
-            reason: `Odpowiedział na najwięcej pytań (${champP.doneP}).`
-          });
-        }
-
-        const cautious = [...statsEntries].sort((a, b) => b.skipped - a.skipped)[0];
-        if (cautious && cautious.skipped > 0) {
-          awards.push({
-            icon: '🛡️',
-            title: 'Najbardziej ostrożny',
-            player: cautious.name,
-            reason: `Odrzucił najwięcej kart w trakcie gry (${cautious.skipped}).`
-          });
-        }
-
-        awards.forEach(a => {
-          const card = document.createElement('div');
-          card.className = 'award-card';
-          card.innerHTML = `
-            <div class="award-top"><span>${a.icon}</span><span>${escapeHtml(a.title)}</span></div>
-            <div class="award-player">${escapeHtml(a.player)}</div>
-            <div class="award-reason">${escapeHtml(a.reason)}</div>
-          `;
-          awardsEl.appendChild(card);
-        });
-      } else {
-        winnerEl.style.display = 'none';
-      }
-    }
-
-    function buildPool() {
-      const list = [];
-      state.selectedDecks.forEach(id => {
-        (state.parsedDecks[id] || []).forEach(c => list.push({ ...c }));
-      });
-      state.pool = shuffle(list);
-      state.initialPoolSize = state.pool.length;
-      state.eventPool = shuffle(state.parsedEvents.map(e => ({ ...e })));
-    }
-
-    function startGame() {
-      sfxStartGame();
-      buildPool();
-      state.scores = {};
-      state.playerStats = {};
-      state.pausedPlayers = {};
-      state.activeRules = [];
-      state.history = [];
-      state.playedCount = 0;
-      state.lastTurnWasEvent = false;
-      state.players.forEach(p => {
-        state.scores[p] = 0;
-        ensurePlayerStat(p);
-      });
-      state.currentPlayerIndex = 0;
-      state.round = 1;
-      state.streak = 0;
-      state.bestStreak = 0;
-
-      document.getElementById('screenLobby').classList.remove('active');
-      document.getElementById('screenGame').classList.add('active');
-      document.getElementById('btnHoldEnd').style.display = 'inline-flex';
-      document.getElementById('btnInGameSettings').style.display = 'inline-flex';
-      document.getElementById('btnHistory').style.display = 'inline-flex';
-      document.getElementById('btnScore').style.display = (state.settings.scoring === 'on' && state.players.length > 0) ? 'inline-flex' : 'none';
-
-      renderActiveRules();
-      startSessionClock();
-      nextTurn(true);
-    }
-
-    function exitToMenu() {
-      stopCardTimers();
-      stopSessionClock();
-      setTheme(null);
-      document.getElementById('screenGame').classList.remove('active');
-      document.getElementById('screenLobby').classList.add('active');
-      document.getElementById('btnHoldEnd').style.display = 'none';
-      document.getElementById('btnInGameSettings').style.display = 'none';
-      document.getElementById('btnHistory').style.display = 'none';
-      document.getElementById('btnScore').style.display = 'none';
-    }
-
-    function getActivePlayer() {
-      if (state.players.length === 0) return 'Gracz';
-      return state.players[state.currentPlayerIndex];
-    }
-
-    function getRandomTarget(activeName, excludeName = null) {
-      let others = state.players.filter(p => p !== activeName);
-      if (others.length > 1 && excludeName) {
-        const filtered = others.filter(p => p !== excludeName);
-        if (filtered.length > 0) others = filtered;
-      }
-      if (others.length === 0) return 'osoba po Twojej lewej';
-      return others[Math.floor(Math.random() * others.length)];
-    }
-
-    function stopCardTimers() {
-      state.timerIntervals.forEach(id => clearInterval(id));
-      state.timerIntervals = [];
-    }
-
-    function advancePlayerIndex() {
-      if (state.players.length === 0) return;
-      if (state.settings.turnMode === 'random') {
-        let nextIdx = Math.floor(Math.random() * state.players.length);
-        if (state.players.length > 1 && nextIdx === state.currentPlayerIndex) {
-          nextIdx = (nextIdx + 1) % state.players.length;
-        }
-        state.currentPlayerIndex = nextIdx;
-      } else {
-        state.currentPlayerIndex = (state.currentPlayerIndex + 1) % state.players.length;
-      }
-    }
-
-    function nextTurn(isFirst = false) {
-      stopCardTimers();
-      state.isFlipped = false;
-      state.secretRevealed = false;
-
-      if (!isFirst) {
-        state.activeRules.forEach(r => r.left--);
-        const expired = state.activeRules.filter(r => r.left <= 0);
-        state.activeRules = state.activeRules.filter(r => r.left > 0);
-        if (expired.length > 0) showToast('📜 Jedna z globalnych zasad właśnie wygasła!');
-        renderActiveRules();
-
-        advancePlayerIndex();
-        state.round++;
-
-        if (state.players.length > 1) {
-          let guard = 0;
-          while (guard < state.players.length) {
-            const pName = getActivePlayer();
-            if (state.pausedPlayers[pName] > 0) {
-              state.pausedPlayers[pName]--;
-              showToast(`⏸️ ${pName} pauzuje tę turę!`);
-              advancePlayerIndex();
-              guard++;
-            } else {
-              break;
-            }
-          }
-          if (guard >= state.players.length) state.pausedPlayers = {};
-        }
-      }
-
-      document.getElementById('activePlayerName').textContent = getActivePlayer();
-      document.getElementById('roundLabel').textContent = 'Runda ' + state.round;
-      document.getElementById('cardsLeftLabel').textContent = 'Pozostało: ' + state.pool.length;
-      updateMetaBar();
-
-      if (state.pool.length === 0) {
-        showSummaryScreen(false);
-        return;
-      }
-
-      document.getElementById('emptyDeckPanel').style.display = 'none';
-
-      const evMode = state.settings.eventsMode;
-      const chance = evMode === 'often' ? 0.42 : (evMode === 'normal' ? 0.24 : 0);
-      if (!isFirst && chance > 0 && !state.lastTurnWasEvent && state.parsedEvents.length > 0 && Math.random() < chance) {
-        if (state.eventPool.length === 0) {
-          state.eventPool = shuffle(state.parsedEvents.map(e => ({ ...e })));
-        }
-        state.lastTurnWasEvent = true;
-        drawEventCard();
-        return;
-      }
-
-      state.lastTurnWasEvent = false;
-
-      if (state.settings.cardMode === 'choose') {
-        const pCount = state.pool.filter(c => c.type === 'P').length;
-        const wCount = state.pool.filter(c => c.type === 'W').length;
-        document.getElementById('countP').textContent = 'Dostępnych: ' + pCount;
-        document.getElementById('countW').textContent = 'Dostępnych: ' + wCount;
-        document.getElementById('btnPickP').disabled = pCount === 0;
-        document.getElementById('btnPickP').style.opacity = pCount === 0 ? 0.35 : 1;
-        document.getElementById('btnPickW').disabled = wCount === 0;
-        document.getElementById('btnPickW').style.opacity = wCount === 0 ? 0.35 : 1;
-
-        document.getElementById('choicePanel').style.display = 'flex';
-        document.getElementById('cardStage').style.display = 'none';
-        setTheme(null);
-      } else {
-        drawCard('ANY');
-      }
-    }
-
-    function renderFormattedCardText(card, player, target) {
-      const formatted = escapeHtml(card.text)
-        .replace(/\{gracz\}/gi, `<span class="hl-player">${escapeHtml(player)}</span>`)
-        .replace(/\{cel\}/gi, `<span class="hl-target">${escapeHtml(target)}</span>`);
-      document.getElementById('frontCardText').innerHTML = formatted;
-
-      const rerollBtn = document.getElementById('btnRerollTarget');
-      const hasCel = /\{cel\}/i.test(card.text);
-      const canReroll = hasCel && state.players.filter(p => p !== player).length > 1;
-      rerollBtn.style.display = canReroll ? 'inline-block' : 'none';
-    }
-
-    function applySecretState(card, player) {
-      const shield = document.getElementById('secretShield');
-      const textEl = document.getElementById('frontCardText');
-      const rerollBtn = document.getElementById('btnRerollTarget');
-      const evWidget = document.getElementById('eventWidget');
-      const timerWrap = document.getElementById('timerWrap');
-      const hideBtn = document.getElementById('btnHideSecret');
-
-      if (card.secret && !state.secretRevealed) {
-        document.getElementById('secretShieldDesc').textContent =
-          `Nie pokazuj ekranu innym i nie czytaj na głos! Tylko ${player} patrzy na treść.`;
-        shield.style.display = 'flex';
-        textEl.style.display = 'none';
-        rerollBtn.style.display = 'none';
-        evWidget.style.display = 'none';
-        timerWrap.style.display = 'none';
-        hideBtn.style.display = 'none';
-      } else {
-        shield.style.display = 'none';
-        textEl.style.display = 'block';
-        renderFormattedCardText(card, player, state.currentTarget);
-        if (card.isEvent && evWidget.children.length > 0) evWidget.style.display = 'flex';
-        if (card.timer > 0 && card.eventType !== 'BOMB') timerWrap.style.display = 'flex';
-        hideBtn.style.display = card.secret ? 'inline-block' : 'none';
-      }
-    }
-
-    function prepareCardView(card, themeObj, meta) {
-      state.currentCard = card;
-      const player = getActivePlayer();
-      const target = getRandomTarget(player);
-      state.currentTarget = target;
-
-      setTheme(themeObj, meta.vignette);
-      sfxDrawWhoosh();
-
-      document.getElementById('cardsLeftLabel').textContent = 'Pozostało: ' + state.pool.length;
-      updateMetaBar();
-
-      document.getElementById('choicePanel').style.display = 'none';
-      document.getElementById('cardStage').style.display = 'flex';
-
-      const scene = document.getElementById('cardScene');
-      scene.className = 'card-scene';
-      if (!isReducedMotion()) {
-        void scene.offsetWidth;
-        scene.classList.add(meta.enterClass);
-      }
-
-      document.getElementById('cardInner').classList.remove('flipped');
-      document.getElementById('actionBar').classList.remove('visible');
-
-      document.getElementById('backSecretPill').style.display = card.secret ? 'inline-block' : 'none';
-      document.getElementById('backEmblem').textContent = meta.icon;
-      document.getElementById('backDeckName').textContent = meta.backTitle;
-      document.getElementById('backTypePill').textContent = meta.typeLabel;
-      document.getElementById('backTapHint').textContent = card.secret
-        ? `Podaj telefon: ${player} — dotknij, aby otworzyć`
-        : 'Dotknij kartę, aby odkryć';
-
-      const backAge = document.getElementById('backAgeTag');
-      const frontAge = document.getElementById('frontAgeTag');
-      if (meta.badgeText) {
-        backAge.className = `deck-age ${meta.badgeClass} back-age-tag`;
-        backAge.textContent = meta.badgeText;
-        backAge.style.display = 'inline-block';
-        frontAge.className = `deck-age ${meta.badgeClass}`;
-        frontAge.textContent = meta.badgeText;
-        frontAge.style.display = 'inline-block';
-      } else {
-        backAge.style.display = 'none';
-        frontAge.style.display = 'none';
-      }
-
-      document.getElementById('frontDeckPill').textContent = meta.icon + ' ' + meta.frontDeckLabel;
-      const typePill = document.getElementById('frontTypePill');
-      typePill.textContent = meta.typeLabel;
-      typePill.className = 'pill pill-type-' + card.type;
-      document.getElementById('frontFooterLeft').textContent = meta.footerLeft;
-      document.getElementById('frontRoundTag').textContent = '#' + state.round;
-
-      renderFormattedCardText(card, player, target);
-
-      const evWidget = document.getElementById('eventWidget');
-      if (card.isEvent && window.KarciankaEvents) {
-        window.KarciankaEvents.renderEventWidget(card, evWidget, {
-          players: state.players,
-          activePlayer: player,
-          targetPlayer: target,
-          scores: state.scores,
-          scoringOn: state.settings.scoring === 'on',
-          playNote,
-          showToast,
-          escapeHtml,
-          registerTimer: (id) => state.timerIntervals.push(id),
-          onScoresChanged: () => updateMetaBar()
-        });
-      } else {
-        evWidget.innerHTML = '';
-        evWidget.style.display = 'none';
-      }
-
-      const timerWrap = document.getElementById('timerWrap');
-      const timerBtn = document.getElementById('cardTimerBtn');
-      const timerBar = document.getElementById('timerBarFill');
-      timerBtn.className = 'timer-btn';
-      timerBar.style.width = '100%';
-      timerBar.style.background = 'var(--accent)';
-
-      if (card.timer > 0 && card.eventType !== 'BOMB') {
-        timerWrap.style.display = 'flex';
-        timerBtn.textContent = `⏱️ ${card.timer}s — Start`;
-        timerBtn.dataset.sec = card.timer;
-        timerBtn.dataset.running = '0';
-      } else {
-        timerWrap.style.display = 'none';
-      }
-
-      const actionBar = document.getElementById('actionBar');
-      const btnSkip = document.getElementById('btnSkip');
-      const btnDone = document.getElementById('btnDone');
-      const scoringActive = state.settings.scoring === 'on' && state.players.length > 0;
-
-      if (card.isEvent) {
-        if (card.eventType === 'LOCK') {
-          actionBar.classList.add('single');
-          btnSkip.style.display = 'none';
-          btnDone.textContent = scoringActive ? 'Wykonane +1' : 'Wykonane →';
-        } else if (card.eventType === 'DOUBLE' && scoringActive) {
-          actionBar.classList.remove('single');
-          btnSkip.style.display = 'block';
-          btnSkip.textContent = 'Odrzucam (-1 pkt)';
-          btnDone.textContent = 'Wykonane (+2 pkt)';
-        } else if (card.eventType === 'RULE') {
-          actionBar.classList.add('single');
-          btnSkip.style.display = 'none';
-          btnDone.textContent = `Aktywuj zasadę (${card.rounds} r.) →`;
-        } else if (card.eventType === 'PAUSE') {
-          actionBar.classList.add('single');
-          btnSkip.style.display = 'none';
-          btnDone.textContent = `Pauzuj gracza (${card.rounds} tury) →`;
-        } else {
-          actionBar.classList.add('single');
-          btnSkip.style.display = 'none';
-          btnDone.textContent = 'Gotowe — następna karta →';
-        }
-      } else if (scoringActive) {
-        actionBar.classList.remove('single');
-        btnSkip.style.display = 'block';
-        btnSkip.textContent = 'Odrzucam';
-        btnDone.textContent = card.type === 'W' ? 'Wykonane +1' : 'Odpowiedziane +1';
-      } else {
-        actionBar.classList.add('single');
-        btnSkip.style.display = 'none';
-        btnDone.textContent = 'Następna karta →';
-      }
-
-      applySecretState(card, player);
-    }
-
-    document.getElementById('btnRerollTarget').addEventListener('click', (e) => {
-      e.stopPropagation();
-      if (!state.currentCard) return;
-      const player = getActivePlayer();
-      state.currentTarget = getRandomTarget(player, state.currentTarget);
-      sfxClick();
-      renderFormattedCardText(state.currentCard, player, state.currentTarget);
-    });
-
-    function drawCard(wantedType) {
-      let idx = -1;
-      const activePlayer = getActivePlayer();
-
-      // Wyrównanie szans: dobierz kartę z najniższego dostępnego poziomu trudności
-      if (isLowestPlayerAssisted(activePlayer)) {
-        let bestLevel = Infinity;
-        state.pool.forEach((c, i) => {
-          if (wantedType !== 'ANY' && c.type !== wantedType) return;
-          const deck = DECKS.find(d => d.id === c.deckId);
-          const lvl = deck ? deck.level : 99;
-          if (lvl < bestLevel) {
-            bestLevel = lvl;
-            idx = i;
-          }
-        });
-      }
-
-      if (idx === -1) {
-        idx = wantedType === 'ANY' ? 0 : state.pool.findIndex(c => c.type === wantedType);
-      }
-      if (idx === -1) return;
-
-      const card = state.pool.splice(idx, 1)[0];
-      const deck = DECKS.find(d => d.id === card.deckId) || DECKS[0];
-
-      prepareCardView(card, deck, {
-        icon: deck.icon,
-        backTitle: deck.name,
-        frontDeckLabel: deck.name,
-        typeLabel: card.type === 'P' ? 'Pytanie' : 'Wyzwanie',
-        badgeText: deck.age || '',
-        badgeClass: deck.age === '18+' ? 'deck-age-18' : 'deck-age-16',
-        enterClass: 'enter-' + deck.id,
-        vignette: deck.id === 'hardcore' ? 'fx-hardcore' : (deck.id === 'dorosli' ? 'fx-dorosli' : ''),
-        footerLeft: `Karcianka • Poziom ${deck.level}`
-      });
-    }
-
-    function drawEventCard() {
-      const card = state.eventPool.shift();
-      const evMeta = window.KarciankaEvents.EVENT_TYPES[card.eventType];
-      prepareCardView(card, evMeta, {
-        icon: evMeta.icon,
-        backTitle: 'Karta Zdarzenia',
-        frontDeckLabel: evMeta.name,
-        typeLabel: evMeta.badge,
-        badgeText: 'SPECJALNA',
-        badgeClass: 'deck-age-ev',
-        enterClass: 'enter-event',
-        vignette: 'fx-event',
-        footerLeft: `Zdarzenie • ${evMeta.name}`
-      });
-    }
-
-    /* Przytrzymanie guzika zakończenia partii (1.2s) -> okno potwierdzenia */
-    (function initHoldToEnd() {
-      const btn = document.getElementById('btnHoldEnd');
-      let holdTimer = null;
-
-      function startHold(e) {
-        if (e.type === 'mousedown' && e.button !== 0) return;
-        btn.classList.add('holding');
-        clearTimeout(holdTimer);
-        holdTimer = setTimeout(() => {
-          btn.classList.remove('holding');
-          sfxClick();
-          openModal('modalEndConfirm');
-        }, 1200);
-      }
-
-      function cancelHold() {
-        btn.classList.remove('holding');
-        clearTimeout(holdTimer);
-        holdTimer = null;
-      }
-
-      btn.addEventListener('mousedown', startHold);
-      btn.addEventListener('mouseup', cancelHold);
-      btn.addEventListener('mouseleave', cancelHold);
-      btn.addEventListener('touchstart', (e) => { e.preventDefault(); startHold(e); }, { passive: false });
-      btn.addEventListener('touchend', cancelHold);
-      btn.addEventListener('touchcancel', cancelHold);
-    })();
-
-    document.getElementById('btnConfirmEndNow').onclick = () => {
-      closeModal('modalEndConfirm');
-      sfxStartGame();
-      showSummaryScreen(true);
-    };
-
-    const cardSceneEl = document.getElementById('cardScene');
-    const cardTiltEl = document.getElementById('cardTiltWrap');
-    cardSceneEl.addEventListener('mousemove', (e) => {
-      if (isReducedMotion()) return;
-      const rect = cardSceneEl.getBoundingClientRect();
-      const x = (e.clientX - rect.left) / rect.width - 0.5;
-      const y = (e.clientY - rect.top) / rect.height - 0.5;
-      cardTiltEl.style.transform = `rotateX(${(-y * 8).toFixed(2)}deg) rotateY(${(x * 8).toFixed(2)}deg)`;
-    });
-    cardSceneEl.addEventListener('mouseleave', () => {
-      cardTiltEl.style.transform = 'rotateX(0deg) rotateY(0deg)';
-    });
-
-    cardSceneEl.addEventListener('click', () => {
-      if (state.isFlipped) return;
-      state.isFlipped = true;
-      const card = state.currentCard;
-
-      if (card && card.isEvent && window.KarciankaEvents) {
-        window.KarciankaEvents.playEventRevealSound(card.eventType, playNote);
-      } else {
-        sfxRevealByDeck(card ? card.deckId : 'chill');
-      }
-
-      if (!isReducedMotion() && navigator.vibrate) {
-        if (card && (card.deckId === 'dorosli' || card.isEvent)) navigator.vibrate([40, 35, 65]);
-        else if (card && card.deckId === 'hardcore') navigator.vibrate([35, 25, 45]);
-        else navigator.vibrate(20);
-      }
-
-      document.getElementById('cardInner').classList.add('flipped');
-      if (!isReducedMotion() && card && card.deckId === 'hardcore') cardSceneEl.classList.add('reveal-hardcore');
-      if (!isReducedMotion() && card && card.deckId === 'dorosli') cardSceneEl.classList.add('reveal-dorosli');
-
-      if (!card || !card.secret) {
-        setTimeout(() => document.getElementById('actionBar').classList.add('visible'), isReducedMotion() ? 40 : 260);
-      }
-    });
-
-    document.getElementById('btnRevealSecret').addEventListener('click', (e) => {
-      e.stopPropagation();
-      state.secretRevealed = true;
-      sfxClick();
-      applySecretState(state.currentCard, getActivePlayer());
-      document.getElementById('actionBar').classList.add('visible');
-    });
-
-    document.getElementById('btnHideSecret').addEventListener('click', (e) => {
-      e.stopPropagation();
-      state.secretRevealed = false;
-      sfxClick();
-      applySecretState(state.currentCard, getActivePlayer());
-    });
-
-    document.getElementById('cardTimerBtn').addEventListener('click', (e) => {
-      e.stopPropagation();
-      const btn = e.currentTarget;
-      const barFill = document.getElementById('timerBarFill');
-      if (btn.dataset.running === '1') return;
-      const total = parseInt(btn.dataset.sec, 10);
-      let left = total;
-      btn.dataset.running = '1';
-      btn.classList.add('running');
-      btn.textContent = `⏱️ ${left}s`;
-      sfxClick();
-
-      const iv = setInterval(() => {
-        left--;
-        const pct = Math.max(0, (left / total) * 100);
-        barFill.style.width = pct + '%';
-
-        if (left > 0) {
-          btn.textContent = `⏱️ ${left}s`;
-          if (left <= 5) {
-            btn.classList.add('urgent');
-            barFill.style.background = '#fb923c';
-            playNote(680, 0, 0.06, 'sine', 0.055);
-          }
-        } else {
-          clearInterval(iv);
-          btn.classList.remove('running', 'urgent');
-          btn.classList.add('done');
-          barFill.style.width = '0%';
-          barFill.style.background = '#ef4444';
-          btn.textContent = 'Koniec czasu';
-          sfxAlarm();
-          if (!isReducedMotion() && navigator.vibrate) navigator.vibrate([120, 60, 120]);
-        }
-      }, 1000);
-      state.timerIntervals.push(iv);
-    });
-
-    function recordHistory(card, player, statusLabel) {
-      if (!card) return;
-      const plainText = card.text
-        .replace(/\{gracz\}/gi, player)
-        .replace(/\{cel\}/gi, state.currentTarget || 'ktoś inny');
-      state.history.unshift({
-        round: state.round,
-        player,
-        text: plainText,
-        status: statusLabel
-      });
-      if (state.history.length > 8) state.history.pop();
-    }
-
-    document.getElementById('btnDone').onclick = () => {
-      const card = state.currentCard;
-      const p = getActivePlayer();
-      const scoringActive = state.settings.scoring === 'on' && state.players.length > 0;
-      const pStat = state.players.length > 0 ? ensurePlayerStat(p) : null;
-      let burstColor = '#f3f4f6';
-
-      state.playedCount++;
-      state.streak++;
-      if (state.streak > state.bestStreak) state.bestStreak = state.streak;
-
-      if (card && card.isEvent) {
-        const evMeta = window.KarciankaEvents.EVENT_TYPES[card.eventType];
-        burstColor = evMeta ? evMeta.color : '#fbbf24';
-        if (pStat) {
-          pStat.eventsDone++;
-          pStat.totalDone++;
-          pStat.courageScore += (card.eventType === 'DOUBLE' || card.eventType === 'LOCK') ? 5 : 3;
-        }
-
-        if (card.eventType === 'RULE') {
-          state.activeRules.push({ text: card.text, left: card.rounds });
-          renderActiveRules();
-          showToast(`📜 Globalna zasada aktywna przez ${card.rounds} rundy!`);
-        } else if (card.eventType === 'PAUSE' && state.players.length > 1) {
-          state.pausedPlayers[p] = (state.pausedPlayers[p] || 0) + card.rounds;
-          showToast(`⏸️ ${p} pauzuje przez ${card.rounds} tury!`);
-        } else if (card.eventType === 'DOUBLE' && scoringActive) {
-          state.scores[p] = (state.scores[p] || 0) + 2;
-        } else if (card.eventType === 'LOCK' && scoringActive) {
-          state.scores[p] = (state.scores[p] || 0) + 1;
-        }
-        recordHistory(card, p, 'Wykonane');
-        sfxOutcome('E', true);
-      } else {
-        const deck = card ? DECKS.find(d => d.id === card.deckId) : null;
-        burstColor = deck ? deck.color : '#f3f4f6';
-        if (scoringActive) state.scores[p] = (state.scores[p] || 0) + 1;
-        if (pStat && card) {
-          pStat.totalDone++;
-          if (card.type === 'W') pStat.doneW++;
-          else pStat.doneP++;
-          const lvl = deck ? deck.level : 1;
-          pStat.courageScore += lvl + (card.type === 'W' ? 1 : 0);
-          if (lvl >= 5) pStat.hardDone++;
-        }
-        recordHistory(card, p, 'Wykonane');
-        sfxOutcome(card ? card.type : 'P', true);
-      }
-
-      updateMetaBar(true);
-      if (!isReducedMotion() && window.spawnCardBurst) {
-        window.spawnCardBurst(burstColor, card && (card.type === 'W' || card.isEvent) ? 32 : 18);
-      }
-      nextTurn();
-    };
-
-    document.getElementById('btnSkip').onclick = () => {
-      const card = state.currentCard;
-      const p = getActivePlayer();
-      state.playedCount++;
-      state.streak = 0;
-
-      if (state.players.length > 0) {
-        ensurePlayerStat(p).skipped++;
-      }
-
-      if (card && card.isEvent && card.eventType === 'DOUBLE' && state.settings.scoring === 'on' && state.players.length > 0) {
-        state.scores[p] = Math.max(0, (state.scores[p] || 0) - 1);
-        showToast(`${p} traci 1 punkt za odrzucenie podwójnej stawki!`);
-      }
-      recordHistory(card, p, 'Odrzucone');
-      updateMetaBar();
-      sfxOutcome(card ? card.type : 'P', false);
-      nextTurn();
-    };
-
-    document.getElementById('btnPickP').onclick = () => { sfxClick(); drawCard('P'); };
-    document.getElementById('btnPickW').onclick = () => { sfxClick(); drawCard('W'); };
-    document.getElementById('btnPickAny').onclick = () => { sfxClick(); drawCard('ANY'); };
-
-    document.getElementById('btnReshuffle').onclick = () => {
-      startGame();
-    };
-
-    document.getElementById('btnSummaryMenu').onclick = exitToMenu;
-
-    function openModal(id) { document.getElementById(id).classList.add('open'); }
-    function closeModal(id) { document.getElementById(id).classList.remove('open'); }
-    function openDrawer(id) { document.getElementById(id).classList.add('open'); }
-    function closeDrawer(id) { document.getElementById(id).classList.remove('open'); }
-
-    document.getElementById('btnInGameSettings').onclick = () => {
-      sfxClick();
-      syncAllSettingsUI();
-      openDrawer('drawerSettings');
-    };
-
-    document.getElementById('btnHistory').onclick = () => {
-      const list = document.getElementById('historyList');
-      list.innerHTML = '';
-      if (state.history.length === 0) {
-        list.innerHTML = '<div style="font-size:0.84rem;color:var(--text-muted);">Brak rozegranych kart w tej partii.</div>';
-      } else {
-        state.history.forEach(item => {
-          const div = document.createElement('div');
-          div.className = 'history-item';
-          div.innerHTML = `
-            <div class="history-top">
-              <span>Runda #${item.round} • <b>${escapeHtml(item.player)}</b></span>
-              <span>${escapeHtml(item.status)}</span>
-            </div>
-            <div class="history-text">${escapeHtml(item.text)}</div>
-          `;
-          list.appendChild(div);
-        });
-      }
-      openModal('modalHistory');
-    };
-
-    document.getElementById('btnScore').onclick = () => {
-      const list = document.getElementById('scoreList');
-      list.innerHTML = '';
-      const sorted = [...state.players].sort((a, b) => (state.scores[b] || 0) - (state.scores[a] || 0));
-      sorted.forEach((p, i) => {
-        const row = document.createElement('div');
-        row.className = 'score-row';
-        const medal = i === 0 && (state.scores[p] || 0) > 0 ? '👑 ' : `${i + 1}. `;
-        const pausedTag = state.pausedPlayers[p] > 0 ? ` <small style="color:var(--text-muted);">(pauza: ${state.pausedPlayers[p]}r)</small>` : '';
-        row.innerHTML = `<span>${medal}<b>${escapeHtml(p)}</b>${pausedTag}</span><span class="score-pts">${state.scores[p] || 0} pkt</span>`;
-        list.appendChild(row);
-      });
-      openModal('modalScore');
-    };
-
-    function updatePanelEditorUI() {
-      const isEv = state.activePanelDeck === 'zdarzenia';
-      const qaType = document.getElementById('qaType');
-      const banner = document.getElementById('panelInfoBanner');
-
-      if (isEv) {
-        qaType.innerHTML = `
-          <option value="ALL">ALL | Dla wszystkich</option>
-          <option value="LOCK">LOCK | Bez odrzucenia</option>
-          <option value="ABCD">ABCD | Ankieta (|| A ; B ; C)</option>
-          <option value="VOTE">VOTE | Głosowanie</option>
-          <option value="RULE">RULE | Zasada ([3r])</option>
-          <option value="PAUSE">PAUSE | Pauza ([2r])</option>
-          <option value="STEAL">STEAL | Kradzież pkt</option>
-          <option value="DOUBLE">DOUBLE | Podwójna stawka</option>
-          <option value="BOMB">BOMB | Bomba ([18s])</option>
-        `;
-        banner.innerHTML = `Format <b>zdarzenia.txt</b>: <b>TYP | Treść</b> (np. <b>RULE | [3r] ...</b> albo <b>ABCD | Pytanie || A ; B ; C ; D</b>). Działają też znaczniki <b>{gracz}</b>, <b>{cel}</b>, <b>[20s]</b> i <b>[tajne]</b>.`;
-        document.getElementById('panelTextarea').value = state.rawEvents || '';
-      } else {
-        qaType.innerHTML = `
-          <option value="P">P | Pytanie</option>
-          <option value="W">W | Wyzwanie</option>
-        `;
-        banner.innerHTML = `Jedna linijka = jedna karta. Zacznij od <b>P |</b> (Pytanie) lub <b>W |</b> (Wyzwanie).<br>Znaczniki: <b>{gracz}</b>, <b>{cel}</b>, <b>[30s]</b> (stoper) oraz <b>[tajne]</b> (ukrywa ekran przed resztą graczy, np. do kalamburów).`;
-        document.getElementById('panelTextarea').value = state.rawDecks[state.activePanelDeck] || '';
-      }
-    }
-
-    function renderPanelTabs() {
-      const tabs = document.getElementById('panelTabs');
-      tabs.innerHTML = '';
-      const allTabs = [
-        ...DECKS.map(d => ({ id: d.id, label: `${d.icon} ${d.name}` })),
-        { id: 'zdarzenia', label: '⚡ Zdarzenia' }
-      ];
-      allTabs.forEach(t => {
-        const btn = document.createElement('button');
-        btn.className = 'tab-btn' + (state.activePanelDeck === t.id ? ' active' : '');
-        btn.textContent = t.label;
-        btn.onclick = () => {
-          state.activePanelDeck = t.id;
-          renderPanelTabs();
-          updatePanelEditorUI();
-        };
-        tabs.appendChild(btn);
-      });
-    }
-
-    function insertTag(tag) {
-      const inp = document.getElementById('qaText');
-      inp.value = (inp.value ? inp.value + ' ' : '') + tag + ' ';
-      inp.focus();
-    }
-
-    document.getElementById('btnPanel').onclick = () => {
-      renderPanelTabs();
-      updatePanelEditorUI();
-      openModal('modalPanel');
-    };
-
-    document.getElementById('btnQaAdd').onclick = () => {
-      const text = document.getElementById('qaText').value.trim();
-      if (!text) return;
-      const type = document.getElementById('qaType').value;
-      const timer = document.getElementById('qaTimer').value;
-      const line = `${type} | ${timer}${text}`;
-      const ta = document.getElementById('panelTextarea');
-      ta.value = (ta.value.trim() ? ta.value.trim() + '\n' : '') + line;
-      document.getElementById('qaText').value = '';
-      ta.scrollTop = ta.scrollHeight;
-      sfxClick();
-      showToast('Dodano na dół listy — kliknij „Zapisz u siebie”');
-    };
-
-    document.getElementById('btnSaveLocal').onclick = () => {
-      const id = state.activePanelDeck;
-      const content = document.getElementById('panelTextarea').value;
-      if (id === 'zdarzenia') {
-        state.rawEvents = content;
-        state.parsedEvents = window.KarciankaEvents ? window.KarciankaEvents.parseEventsText(content) : [];
-        localStorage.setItem('karcianka_deck_zdarzenia', content);
-        document.getElementById('eventsSubLabel').textContent =
-          `Ankiety, zasady, bomba, akcje dla wszystkich (${state.parsedEvents.length} kart)`;
-      } else {
-        state.rawDecks[id] = content;
-        state.parsedDecks[id] = parseDeckText(content, id);
-        localStorage.setItem('karcianka_deck_' + id, content);
-        renderDecksGrid();
-      }
-      sfxOutcome('P', true);
-      showToast('Zapisano — nowe karty działają od razu.');
-    };
-
-    document.getElementById('btnCopyTxt').onclick = async () => {
-      const content = document.getElementById('panelTextarea').value;
-      const fileName = state.activePanelDeck === 'zdarzenia'
-        ? 'zdarzenia.txt'
-        : (DECKS.find(d => d.id === state.activePanelDeck)?.file || 'karty.txt');
-      try {
-        await navigator.clipboard.writeText(content);
-        showToast(`Skopiowano zawartość pliku ${fileName}.`);
-      } catch (e) {
-        document.getElementById('panelTextarea').select();
-        document.execCommand('copy');
-        showToast(`Skopiowano zawartość pliku ${fileName}.`);
-      }
-    };
-
-    document.getElementById('btnDownloadTxt').onclick = () => {
-      const fileName = state.activePanelDeck === 'zdarzenia'
-        ? 'zdarzenia.txt'
-        : (DECKS.find(d => d.id === state.activePanelDeck)?.file || 'karty.txt');
-      const blob = new Blob([document.getElementById('panelTextarea').value], { type: 'text/plain;charset=utf-8' });
-      const a = document.createElement('a');
-      a.href = URL.createObjectURL(blob);
-      a.download = fileName;
-      a.click();
-      URL.revokeObjectURL(a.href);
-    };
-
-    document.getElementById('btnResetDeck').onclick = async () => {
-      const id = state.activePanelDeck;
-      localStorage.removeItem('karcianka_deck_' + id);
-      await loadAllDecks(false);
-      updatePanelEditorUI();
-      showToast('Przywrócono oryginalny plik z serwera.');
-    };
-
-    function addPlayerFromInput() {
-      const inp = document.getElementById('playerInput');
-      const name = inp.value.trim();
-      if (!name) return;
-      if (state.players.includes(name)) { showToast('Taki gracz już jest na liście.'); return; }
-      state.players.push(name);
-      localStorage.setItem('karcianka_players', JSON.stringify(state.players));
-      inp.value = '';
-      sfxClick();
-      renderPlayers();
-    }
-
-    document.getElementById('btnAddPlayer').onclick = addPlayerFromInput;
-    document.getElementById('playerInput').addEventListener('keydown', e => {
-      if (e.key === 'Enter') addPlayerFromInput();
-    });
-
-    document.querySelectorAll('.seg-control').forEach(ctrl => {
-      const key = ctrl.dataset.setting;
-      ctrl.querySelectorAll('.seg-btn').forEach(btn => {
-        btn.onclick = () => {
-          sfxClick();
-          state.settings[key] = btn.dataset.val;
-          if (key === 'reducedMotion') {
-            localStorage.setItem('karcianka_reduced_motion', btn.dataset.val === 'on' ? '1' : '0');
-          }
-          syncAllSettingsUI();
-        };
-      });
-    });
-
-    document.getElementById('btnSound').onclick = (e) => {
-      state.sound = !state.sound;
-      e.currentTarget.classList.toggle('off-state', !state.sound);
-      if (state.sound) sfxClick();
-    };
-
-    document.getElementById('btnStart').onclick = startGame;
-
-    document.querySelectorAll('.modal-backdrop').forEach(bg => {
-      bg.addEventListener('click', e => { if (e.target === bg) bg.classList.remove('open'); });
-    });
-
-    document.querySelectorAll('.drawer-backdrop').forEach(bg => {
-      bg.addEventListener('click', e => { if (e.target === bg) bg.classList.remove('open'); });
-    });
-
-    (function initSpace() {
-      const canvas = document.getElementById('spaceCanvas');
-      if (!canvas) return;
-      const ctx = canvas.getContext('2d');
-      const systemReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      let w = 0, h = 0, stars = [], bursts = [];
-
-      window.spawnCardBurst = function (color, count = 24) {
-        if (systemReduced || isReducedMotion()) return;
-        const cx = w / 2, cy = h * 0.48;
-        for (let i = 0; i < count; i++) {
-          const ang = Math.random() * Math.PI * 2;
-          const spd = 2.2 + Math.random() * 5.2;
-          bursts.push({ x: cx, y: cy, vx: Math.cos(ang) * spd, vy: Math.sin(ang) * spd - 1.5, r: 2 + Math.random() * 2.5, life: 1, color });
-        }
-      };
-
-      function resize() {
-        const dpr = Math.min(window.devicePixelRatio || 1, 2);
-        w = window.innerWidth;
-        h = window.innerHeight;
-        canvas.width = Math.floor(w * dpr);
-        canvas.height = Math.floor(h * dpr);
-        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-        const count = Math.min(150, Math.max(60, Math.floor((w * h) / 11000)));
-        stars = Array.from({ length: count }, () => ({
-          x: Math.random() * w, y: Math.random() * h,
-          r: Math.random() * 1.1 + 0.35, base: Math.random() * 0.5 + 0.14,
-          phase: Math.random() * Math.PI * 2, speed: Math.random() * 0.007 + 0.003,
-          dy: -(Math.random() * 0.07 + 0.02)
-        }));
-      }
-
-      window.addEventListener('resize', resize);
-      function draw() {
-        ctx.clearRect(0, 0, w, h);
-        const freezeMotion = systemReduced || isReducedMotion();
-        for (const s of stars) {
-          if (!freezeMotion) {
-            s.phase += s.speed; s.y += s.dy;
-            if (s.y < -5) { s.y = h + 5; s.x = Math.random() * w; }
-          }
-          const a = Math.max(0.08, Math.min(0.8, s.base + Math.sin(s.phase) * 0.2));
-          ctx.fillStyle = `rgba(226, 232, 245, ${a})`;
-          ctx.beginPath(); ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2); ctx.fill();
-        }
-        for (let i = bursts.length - 1; i >= 0; i--) {
-          const b = bursts[i];
-          if (!freezeMotion) {
-            b.x += b.vx; b.y += b.vy; b.vy += 0.11; b.vx *= 0.98; b.life -= 0.02;
-          } else {
-            b.life -= 0.08;
-          }
-          if (b.life <= 0) { bursts.splice(i, 1); continue; }
-          ctx.globalAlpha = Math.max(0, b.life); ctx.fillStyle = b.color;
-          ctx.beginPath(); ctx.arc(b.x, b.y, b.r, 0, Math.PI * 2); ctx.fill();
-          ctx.globalAlpha = 1;
-        }
-        requestAnimationFrame(draw);
-      }
-      resize();
-      draw();
-    })();
-
-    syncAllSettingsUI();
-    renderPlayers();
-    loadAllDecks();
-  </script>
+  <!-- MOTYWY SEZONOWE ZE STRONY GŁÓWNEJ (opcjonalne) -->
   <script src="/motywy.js" defer></script>
+
+  <!-- MODUŁY KARCIANKI (Etapy 1–7) -->
+  <script src="players.js" defer onerror="window.__karciankaScriptFailed('players.js')"></script>
+  <script src="audio.js" defer onerror="window.__karciankaScriptFailed('audio.js')"></script>
+  <script src="fx.js" defer onerror="window.__karciankaScriptFailed('fx.js')"></script>
+  <script src="penalties.js" defer onerror="window.__karciankaScriptFailed('penalties.js')"></script>
+  <script src="zdarzenia.js" defer onerror="window.__karciankaScriptFailed('zdarzenia.js')"></script>
+  <script src="app.js" defer onerror="window.__karciankaScriptFailed('app.js')"></script>
+
+  <!-- WEWNĘTRZNY STRAŻNIK BLOKERÓW SKRYPTÓW I REKLAM -->
+  <script>
+    (function () {
+      'use strict';
+
+      var ACK_KEY = 'karcianka_blocker_ack_v1';
+
+      function checkMissingModules() {
+        var missing = [];
+        if (!window.KarciankaPlayers) missing.push('players.js');
+        if (!window.KarciankaAudio) missing.push('audio.js');
+        if (!window.KarciankaFX) missing.push('fx.js');
+        if (!window.KarciankaPenalties) missing.push('penalties.js');
+        if (!window.KarciankaEvents) missing.push('zdarzenia.js');
+        if (!window.__KARCIANKA_APP_READY__) missing.push('app.js');
+
+        var failed = Array.isArray(window.__KARCIANKA_FAILED_SCRIPTS__) ? window.__KARCIANKA_FAILED_SCRIPTS__ : [];
+        for (var i = 0; i < failed.length; i++) {
+          if (missing.indexOf(failed[i]) === -1) missing.push(failed[i]);
+        }
+        return missing;
+      }
+
+      function detectCosmeticBlocker() {
+        try {
+          var bait = document.createElement('div');
+          bait.className = 'adsbox ad-banner pub_300x250 text-ad';
+          bait.style.cssText = 'position:absolute;left:-9999px;top:-9999px;width:1px;height:1px;pointer-events:none;';
+          bait.innerHTML = '&nbsp;';
+          document.body.appendChild(bait);
+
+          var style = window.getComputedStyle ? window.getComputedStyle(bait) : null;
+          var blocked = (
+            bait.offsetHeight === 0 ||
+            bait.offsetParent === null ||
+            (style && (style.display === 'none' || style.visibility === 'hidden' || style.opacity === '0'))
+          );
+          if (bait.parentNode) bait.parentNode.removeChild(bait);
+          return blocked;
+        } catch (e) {
+          return false;
+        }
+      }
+
+      window.addEventListener('load', function () {
+        var btnReload = document.getElementById('btnGuardReload');
+        var btnDismiss = document.getElementById('btnGuardDismiss');
+        var guardModal = document.getElementById('scriptGuardModal');
+        var guardList = document.getElementById('scriptGuardList');
+        var noticeBar = document.getElementById('blockerNoticeBar');
+        var btnDismissBar = document.getElementById('btnDismissBlockerBar');
+
+        if (btnReload) {
+          btnReload.addEventListener('click', function () {
+            window.location.reload();
+          });
+        }
+        if (btnDismiss && guardModal) {
+          btnDismiss.addEventListener('click', function () {
+            guardModal.classList.remove('open');
+          });
+        }
+        if (btnDismissBar && noticeBar) {
+          btnDismissBar.addEventListener('click', function () {
+            noticeBar.classList.remove('visible');
+            try { localStorage.setItem(ACK_KEY, '1'); } catch (e) {}
+          });
+        }
+
+        // Po pełnym załadowaniu sprawdzamy stan wszystkich modułów
+        setTimeout(function () {
+          var missing = checkMissingModules();
+          if (missing.length > 0 && guardModal) {
+            if (guardList) {
+              guardList.style.display = 'block';
+              guardList.textContent = 'Niezaładowane moduły: ' + missing.join(', ');
+            }
+            guardModal.classList.add('open');
+            return;
+          }
+
+          // Jeśli wszystkie skrypty działają, ale wykryto aktywny bloker, pokaż dyskretny pasek w lobby
+          var alreadyAck = false;
+          try { alreadyAck = localStorage.getItem(ACK_KEY) === '1'; } catch (e) {}
+          if (!alreadyAck && noticeBar && detectCosmeticBlocker()) {
+            noticeBar.classList.add('visible');
+          }
+        }, 700);
+      });
+    })();
+  </script>
 </body>
 </html>
