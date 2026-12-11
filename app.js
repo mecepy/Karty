@@ -1,5 +1,5 @@
 /* ==========================================================================
-   KARCIANKA — Etap 7A: Główny kontroler aplikacji
+   KARCIANKA — Krok 3: Główny kontroler aplikacji
    Plik: app.js
    Spina moduły:
    - KarciankaPlayers  (players.js)
@@ -107,12 +107,23 @@
     }
   ];
 
+  const SEASON_LABELS = {
+    christmas: '🎅 Wesołych Świąt!',
+    winter: '❄️ Zimowy klimat',
+    newyear: '🥂 Szczęśliwego Nowego Roku!',
+    valentine: '✨ Walentynki',
+    spring: '🌿 Wiosenny klimat',
+    summer: '☀️ Letni klimat',
+    autumn: '🍂 Jesienny klimat',
+    halloween: '🎃 Halloween'
+  };
+
   function loadSavedSettings() {
     const defaults = {
       cardMode: 'choose',
       turnMode: 'order',
       scoring: 'on',
-      eventsMode: 'medium', // off | low | medium | high
+      eventsMode: 'medium',
       assistLowest: 'off'
     };
     try {
@@ -157,13 +168,17 @@
     bestStreak: 0,
     currentCard: null,
     currentTarget: null,
+    currentThemeSnapshot: { themeObj: null, vignette: '', moodId: 'lobby' },
     isFlipped: false,
     isExitingCard: false,
     secretRevealed: false,
+    isSummaryOpen: false,
+    isBreakOpen: false,
+    isManualPause: false,
+    pausedFromView: null, // 'choice' | 'card'
     activePanelDeck: 'chill',
     timerIntervals: [],
     clockInterval: null,
-    // Zaawansowany edytor graczy
     advDraft: {
       editingId: null,
       name: '',
@@ -171,7 +186,6 @@
       color: Players ? Players.COLOR_PALETTE[0] : '#f3f4f6',
       font: 'default'
     },
-    // Aktywna kara
     pendingPenalty: null,
     penaltySpinHandle: null
   };
@@ -252,6 +266,90 @@
   }
 
   /* ========================================================================
+     SYNCHRONIZACJA Z MOTYWAMI ZE STRONY GŁÓWNEJ (/motywy.js)
+     Nie wymaga żadnych zmian w plikach strony głównej.
+     ======================================================================== */
+
+  function normalizeSeasonId(raw) {
+    const s = String(raw || '').toLowerCase().trim();
+    if (!s || s === 'none' || s === 'off' || s === 'default') return '';
+    if (s.includes('christ') || s.includes('swiet') || s.includes('święt') || s.includes('xmas') || s.includes('mikolaj') || s.includes('mikołaj')) return 'christmas';
+    if (s.includes('newyear') || s.includes('sylwest') || s.includes('nowy')) return 'newyear';
+    if (s.includes('winter') || s.includes('zim') || s.includes('snieg') || s.includes('śnieg')) return 'winter';
+    if (s.includes('hallow') || s.includes('dyni')) return 'halloween';
+    if (s.includes('autumn') || s.includes('jesie')) return 'autumn';
+    if (s.includes('valentin') || s.includes('walent')) return 'valentine';
+    if (s.includes('spring') || s.includes('wiosn') || s.includes('easter') || s.includes('wielkanoc')) return 'spring';
+    if (s.includes('summer') || s.includes('lat') || s.includes('wakacj')) return 'summer';
+    return '';
+  }
+
+  function detectSeasonFromCalendar() {
+    const now = new Date();
+    const m = now.getMonth() + 1;
+    const d = now.getDate();
+    if (m === 12 && d >= 1 && d <= 26) return 'christmas';
+    if (m === 12 && d >= 27) return 'newyear';
+    if (m === 1 && d <= 3) return 'newyear';
+    if (m === 2 && d >= 10 && d <= 16) return 'valentine';
+    if (m === 10 && d >= 24) return 'halloween';
+    if (m === 11 && d <= 2) return 'halloween';
+    if (m === 1 || m === 2 || m === 12) return 'winter';
+    if (m >= 3 && m <= 5) return 'spring';
+    if (m >= 6 && m <= 8) return 'summer';
+    return 'autumn';
+  }
+
+  function syncSeasonalTheme() {
+    const root = document.documentElement;
+    const attrSeason = root.getAttribute('data-season') || document.body.getAttribute('data-season');
+    let seasonId = '';
+    let customLabel = '';
+
+    if (attrSeason !== null) {
+      seasonId = normalizeSeasonId(attrSeason);
+    } else {
+      // Sprawdź ewentualny baner wstrzyknięty przez /motywy.js
+      const banner = document.querySelector('#season-banner, #motyw-banner, #theme-banner, .season-banner, .motyw-banner, .theme-banner, .seasonal-banner, [data-season-banner], [data-motyw-banner]');
+      if (banner && banner.textContent) {
+        const txt = banner.textContent.trim();
+        seasonId = normalizeSeasonId(txt);
+        if (txt.length > 0 && txt.length <= 36) customLabel = txt;
+      }
+      if (!seasonId) {
+        seasonId = detectSeasonFromCalendar();
+      }
+    }
+
+    if (seasonId) {
+      root.setAttribute('data-karcianka-season', seasonId);
+    } else {
+      root.removeAttribute('data-karcianka-season');
+    }
+
+    const badge = $('seasonPillBadge');
+    if (badge) {
+      const label = customLabel || SEASON_LABELS[seasonId] || '';
+      if (label) {
+        badge.textContent = label;
+        badge.classList.add('visible');
+      } else {
+        badge.classList.remove('visible');
+      }
+    }
+  }
+
+  function observeExternalThemes() {
+    syncSeasonalTheme();
+    if (typeof MutationObserver !== 'undefined') {
+      const obs = new MutationObserver(() => syncSeasonalTheme());
+      obs.observe(document.documentElement, { attributes: true, attributeFilter: ['data-season', 'class'] });
+      obs.observe(document.body, { childList: true, attributes: true, attributeFilter: ['data-season', 'class'] });
+    }
+    setTimeout(syncSeasonalTheme, 650);
+  }
+
+  /* ========================================================================
      MODALE I DRAWERY
      ======================================================================== */
 
@@ -285,7 +383,7 @@
   global.closeDrawer = closeDrawer;
 
   /* ========================================================================
-     PEŁNY EKRAN (Fullscreen API + podpowiedź dla iOS Safari)
+     PEŁNY EKRAN, DŹWIĘK I PRZYCISK PAUZY
      ======================================================================== */
 
   function isFullscreenActive() {
@@ -312,7 +410,7 @@
     const exit = document.exitFullscreen || document.webkitExitFullscreen;
 
     if (!req) {
-      showToast('Twoja przeglądarka blokuje pełny ekran — użyj „Dodaj do ekranu głównego” (Udostępnij).');
+      showToast('Twoja przeglądarka blokuje pełny ekran — użyj „Dodaj do ekranu głównego”.');
       return;
     }
 
@@ -331,10 +429,6 @@
   document.addEventListener('fullscreenchange', updateFullscreenUI);
   document.addEventListener('webkitfullscreenchange', updateFullscreenUI);
 
-  /* ========================================================================
-     DŹWIĘK (IKONA I SYNCHRONIZACJA)
-     ======================================================================== */
-
   function updateSoundUI() {
     const btn = $('btnSound');
     const icon = $('soundIcon');
@@ -346,6 +440,22 @@
     icon.innerHTML = on
       ? '<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>'
       : '<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/>';
+  }
+
+  function updatePauseButtonUI() {
+    const btn = $('btnPause');
+    const icon = $('pauseIcon');
+    const lbl = $('pauseLabel');
+    if (!btn || !icon) return;
+
+    const paused = state.isBreakOpen;
+    btn.classList.toggle('is-paused', paused);
+    btn.title = paused ? 'Wznów rozgrywkę' : 'Pauza — zatrzymaj grę i zegar';
+    btn.setAttribute('aria-label', btn.title);
+    if (lbl) lbl.textContent = paused ? 'Wznów' : 'Pauza';
+    icon.innerHTML = paused
+      ? '<polygon points="6 4 20 12 6 20 6 4"/>'
+      : '<rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/>';
   }
 
   /* ========================================================================
@@ -385,7 +495,6 @@
 
     targetEl.addEventListener('pointerdown', (e) => {
       if (e.button !== undefined && e.button !== 0) return;
-      // Nie przechwytuj przytrzymania na przyciskach segmentowych lub wejściach
       if (e.target.closest('button, input, select, textarea, a')) return;
       startX = e.clientX;
       startY = e.clientY;
@@ -444,7 +553,6 @@
       });
     });
 
-    // Podpisy dynamiczne
     const evLabel = $('eventsSubLabel');
     if (evLabel) {
       const freqMeta = Events && Events.EVENT_FREQUENCIES[state.settings.eventsMode];
@@ -467,7 +575,6 @@
       brLabel.textContent = m ? m.desc : 'Krótkie mini-podsumowania między etapami';
     }
 
-    // Aktualizacja widoczności elementów w trakcie gry
     const inGame = document.body.classList.contains('in-game');
     if (inGame) {
       const btnScore = $('btnScore');
@@ -724,7 +831,6 @@
     if (customEmojiInp) customEmojiInp.value = state.advDraft.emoji;
     if (customColorInp) customColorInp.value = state.advDraft.color;
 
-    // Paleta emoji
     const emojiGrid = $('advEmojiGrid');
     if (emojiGrid) {
       emojiGrid.innerHTML = '';
@@ -744,7 +850,6 @@
       });
     }
 
-    // Paleta kolorów
     const colorGrid = $('advColorGrid');
     if (colorGrid) {
       colorGrid.innerHTML = '';
@@ -764,7 +869,6 @@
       });
     }
 
-    // Style czcionki
     const fontGrid = $('advFontGrid');
     if (fontGrid) {
       fontGrid.innerHTML = '';
@@ -786,7 +890,6 @@
       });
     }
 
-    // Lista graczy do edycji / usunięcia
     const listEl = $('advPlayersList');
     if (listEl) {
       listEl.innerHTML = '';
@@ -898,7 +1001,6 @@
         `(Lekkie: ${summary.byTier.light} • Średnie: ${summary.byTier.medium} • Mocne: ${summary.byTier.heavy})`;
     }
 
-    // Przełącznik trybu skali i przelosowania
     document.querySelectorAll('#penaltyTierSeg .seg-btn').forEach(btn => {
       btn.classList.toggle('active', btn.dataset.val === cfg.scaleMode);
     });
@@ -906,7 +1008,6 @@
       btn.classList.toggle('active', btn.dataset.val === (cfg.allowReroll ? 'on' : 'off'));
     });
 
-    // Grupy gotowych presetów
     const groupsWrap = $('penaltyGroupsContainer');
     if (groupsWrap) {
       groupsWrap.innerHTML = '';
@@ -958,7 +1059,6 @@
       });
     }
 
-    // Lista własnych kar
     const customList = $('customPenaltyList');
     if (customList) {
       customList.innerHTML = '';
@@ -1016,14 +1116,15 @@
     syncAllSettingsUI();
   }
 
-  function triggerPenaltyFlow(card, playerObj, targetObj, afterDoneCb) {
+  function triggerPenaltyFlow(card, playerObj, targetObj, afterDoneCb, opts) {
     if (!Penalties || !Penalties.isEnabled()) {
       afterDoneCb(false);
       return;
     }
 
-    const tier = Penalties.getTierForCard(card, DECKS);
-    const poolInfo = Penalties.getPoolForTier(tier);
+    const forceTiered = Boolean(opts && opts.forceTiered);
+    const tier = (opts && opts.forceTier) || Penalties.getTierForCard(card, DECKS);
+    const poolInfo = Penalties.getPoolForTier(tier, forceTiered);
     if (poolInfo.items.length === 0) {
       showToast('Kary są włączone, ale wszystkie presety zostały odznaczone.');
       afterDoneCb(false);
@@ -1032,6 +1133,7 @@
 
     state.pendingPenalty = {
       tier,
+      forceTiered,
       playerObj,
       targetObj,
       currentId: null,
@@ -1070,6 +1172,7 @@
     if (btnAccept) btnAccept.disabled = true;
 
     state.penaltySpinHandle = Penalties.runRevealSpin(pp.tier, pp.currentId, {
+      forceTiered: pp.forceTiered,
       onTick: (sampleText) => {
         if (textEl) textEl.textContent = sampleText;
       },
@@ -1087,7 +1190,9 @@
         const meta = result.tierMeta;
 
         if (badgeEl) {
-          const modeNote = Penalties.getConfig().scaleMode === 'tiered' ? `Poziom: ${meta.label}` : 'Kara za odrzucenie';
+          const modeNote = (Penalties.getConfig().scaleMode === 'tiered' || pp.forceTiered)
+            ? `Poziom: ${meta.label}`
+            : 'Kara za odrzucenie';
           badgeEl.textContent = `${meta.icon} ${modeNote}`;
           badgeEl.style.color = meta.color;
           badgeEl.style.borderColor = meta.color;
@@ -1114,10 +1219,13 @@
   }
 
   /* ========================================================================
-     MOTYWY, TEMPO, STATYSTYKI I PRZERWY ETAPOWE
+     MOTYWY KARTY, TEMPO, STATYSTYKI, PRZERWY I RĘCZNA PAUZA
      ======================================================================== */
 
-  function setTheme(themeObj, vignetteClass = '', moodId = 'lobby') {
+  function setTheme(themeObj, vignetteClass = '', moodId = 'lobby', saveSnapshot = true) {
+    if (saveSnapshot) {
+      state.currentThemeSnapshot = { themeObj, vignette: vignetteClass, moodId };
+    }
     const r = document.documentElement.style;
     const vig = $('dramaVignette');
     if (vig) vig.className = 'drama-vignette';
@@ -1281,17 +1389,33 @@
   }
 
   /* ========================================================================
-     EKRAN PRZERWY ETAPOWEJ (MINI-PODSUMOWANIE)
+     EKRAN PRZERWY ETAPOWEJ ORAZ RĘCZNEJ PAUZY
      ======================================================================== */
 
-  function showBreakScreen() {
+  function openBreakOrPauseScreen(isManual) {
     if (!Breaks) {
-      nextTurn();
+      if (!isManual) nextTurn();
       return;
     }
-    stopCardTimers();
-    Breaks.enterBreak();
+
+    if (isManual) {
+      // Zapamiętaj aktualny widok i NIE zatrzymuj interwałów karty (zamarzają przez Breaks.isPaused())
+      const choiceVisible = $('choicePanel') && $('choicePanel').style.display !== 'none';
+      state.pausedFromView = choiceVisible ? 'choice' : 'card';
+      state.isManualPause = true;
+      Breaks.enterManualPause();
+    } else {
+      stopCardTimers();
+      state.pausedFromView = null;
+      state.isManualPause = false;
+      Breaks.enterBreak();
+    }
+
+    state.isBreakOpen = true;
+    updatePauseButtonUI();
+
     document.body.classList.add('game-scrollable');
+    if ($('gameWorkspace')) $('gameWorkspace').classList.add('is-centered-panel');
 
     if ($('choicePanel')) $('choicePanel').style.display = 'none';
     if ($('cardStage')) $('cardStage').style.display = 'none';
@@ -1299,6 +1423,7 @@
     if ($('breakPanel')) $('breakPanel').style.display = 'block';
 
     const sum = Breaks.buildStageSummary({
+      isManualPause: isManual,
       totalPlayed: state.playedCount,
       remainingCards: state.pool.length,
       scoringOn: state.settings.scoring === 'on',
@@ -1308,11 +1433,24 @@
       currentStreak: state.streak
     });
 
-    if ($('breakBadge')) $('breakBadge').textContent = `☕ Etap ${sum.stageNumber} ukończony`;
-    if ($('breakHeading')) $('breakHeading').textContent = 'Krótka przerwa w rozgrywce';
-    if ($('breakSub')) {
-      $('breakSub').textContent = `Zegar zatrzymany — rozegrano ${sum.stageCards} kart w tym etapie (${sum.progressPct}% całej puli).`;
+    const badge = $('breakBadge');
+    if (badge) {
+      badge.classList.toggle('is-manual', isManual);
+      badge.textContent = isManual ? '⏸️ Pauza ręczna' : `☕ Etap ${sum.stageNumber} ukończony`;
     }
+
+    if ($('breakHeading')) {
+      $('breakHeading').textContent = isManual ? 'Gra wstrzymana' : 'Krótka przerwa w rozgrywce';
+    }
+    if ($('breakSub')) {
+      $('breakSub').textContent = isManual
+        ? `Zegar partii i stoper na karcie są zatrzymane • Runda ${state.round} (${sum.progressPct}% puli).`
+        : `Zegar zatrzymany — rozegrano ${sum.stageCards} kart w tym etapie (${sum.progressPct}% całej puli).`;
+    }
+    if ($('btnBreakContinue')) {
+      $('btnBreakContinue').textContent = isManual ? 'Wznów grę →' : 'Kontynuuj dalej →';
+    }
+
     if ($('breakTime')) $('breakTime').textContent = formatElapsed(sum.totalDurationMs);
     if ($('breakStageCards')) $('breakStageCards').textContent = `${sum.stageDone}/${sum.stageCards}`;
     if ($('breakPace')) $('breakPace').textContent = sum.avgSecPerCard ? `${sum.avgSecPerCard}s` : '—';
@@ -1339,17 +1477,57 @@
       }
     }
 
+    const pill = $('sessionTimerPill');
+    if (pill) pill.textContent = '⏸ ' + formatElapsed(sum.totalDurationMs);
+
     if (FX) {
-      FX.cascadeReveal(document.querySelectorAll('#breakPanel .summary-box, #breakPanel .score-row'), 55);
+      FX.cascadeReveal(document.querySelectorAll('#breakPanel .summary-box, #breakPanel .score-row'), 50);
     }
   }
 
-  function resumeFromBreak() {
+  function resumeFromBreakOrPause() {
+    if (!state.isBreakOpen) return;
     if (Audio) Audio.click();
-    if (Breaks) Breaks.resumeNextStage();
+
+    const wasManual = state.isManualPause;
+    state.isBreakOpen = false;
+    state.isManualPause = false;
+    updatePauseButtonUI();
+
     document.body.classList.remove('game-scrollable');
+    if ($('gameWorkspace')) $('gameWorkspace').classList.remove('is-centered-panel');
     if ($('breakPanel')) $('breakPanel').style.display = 'none';
-    nextTurn();
+
+    if (wasManual) {
+      if (Breaks) Breaks.resumeManualPause();
+      const snap = state.currentThemeSnapshot;
+      setTheme(snap.themeObj, snap.vignette, snap.moodId, false);
+      if (state.pausedFromView === 'choice') {
+        if ($('choicePanel')) $('choicePanel').style.display = 'flex';
+        if ($('cardStage')) $('cardStage').style.display = 'none';
+      } else {
+        if ($('choicePanel')) $('choicePanel').style.display = 'none';
+        if ($('cardStage')) $('cardStage').style.display = 'flex';
+      }
+      state.pausedFromView = null;
+      const pill = $('sessionTimerPill');
+      if (pill && Breaks) pill.textContent = '⏱ ' + formatElapsed(Breaks.getActiveElapsedMs());
+      updateMetaBar();
+    } else {
+      if (Breaks) Breaks.resumeNextStage();
+      nextTurn();
+    }
+  }
+
+  function toggleManualPause() {
+    if (!document.body.classList.contains('in-game') || state.isSummaryOpen || state.isExitingCard) return;
+    if (state.pendingPenalty) return;
+
+    if (state.isBreakOpen) {
+      resumeFromBreakOrPause();
+    } else {
+      openBreakOrPauseScreen(true);
+    }
   }
 
   /* ========================================================================
@@ -1360,13 +1538,21 @@
     stopCardTimers();
     stopSessionClock();
     if (Breaks) Breaks.pauseClock();
+
+    state.isSummaryOpen = true;
+    state.isBreakOpen = false;
+    state.isManualPause = false;
+    updatePauseButtonUI();
+
     document.body.classList.add('game-scrollable');
+    if ($('gameWorkspace')) $('gameWorkspace').classList.add('is-centered-panel');
 
     if ($('choicePanel')) $('choicePanel').style.display = 'none';
     if ($('cardStage')) $('cardStage').style.display = 'none';
     if ($('breakPanel')) $('breakPanel').style.display = 'none';
     if ($('emptyDeckPanel')) $('emptyDeckPanel').style.display = 'block';
     if ($('btnHoldEnd')) $('btnHoldEnd').style.display = 'none';
+    if ($('btnPause')) $('btnPause').style.display = 'none';
 
     setTheme(null, '', 'summary');
     if (Audio) Audio.summaryFanfare();
@@ -1404,7 +1590,7 @@
           winnerEl.style.display = 'block';
           winnerEl.innerHTML = bestPts > 0
             ? `👑 Zwycięzca partii: ${winners.map(w => renderPlayerHTML(w, 'inline')).join(', ')} (${bestPts} pkt)`
-            : '👑 Remis — nikt nie zdobył jeszcze punktów.';
+            : '👑 Remis — nikt nie zakończył partii na plusie.';
         }
 
         sorted.forEach((p, idx) => {
@@ -1522,6 +1708,10 @@
     state.playedCount = 0;
     state.lastTurnWasEvent = false;
     state.isExitingCard = false;
+    state.isSummaryOpen = false;
+    state.isBreakOpen = false;
+    state.isManualPause = false;
+    state.pausedFromView = null;
 
     state.players.forEach(p => {
       state.scores[p.name] = 0;
@@ -1535,17 +1725,20 @@
 
     document.body.classList.add('in-game');
     document.body.classList.remove('game-scrollable');
+    if ($('gameWorkspace')) $('gameWorkspace').classList.remove('is-centered-panel');
     if ($('screenLobby')) $('screenLobby').classList.remove('active');
     if ($('screenGame')) $('screenGame').classList.add('active');
     if ($('breakPanel')) $('breakPanel').style.display = 'none';
     if ($('emptyDeckPanel')) $('emptyDeckPanel').style.display = 'none';
 
+    if ($('btnPause')) $('btnPause').style.display = 'inline-flex';
     if ($('btnHoldEnd')) $('btnHoldEnd').style.display = 'inline-flex';
     if ($('btnInGameSettings')) $('btnInGameSettings').style.display = 'inline-flex';
     if ($('btnHistory')) $('btnHistory').style.display = 'inline-flex';
     if ($('btnScore')) {
       $('btnScore').style.display = (state.settings.scoring === 'on' && state.players.length > 0) ? 'inline-flex' : 'none';
     }
+    updatePauseButtonUI();
 
     renderActiveRules();
     startSessionClock();
@@ -1560,16 +1753,24 @@
       state.penaltySpinHandle = null;
     }
     state.pendingPenalty = null;
+    state.isSummaryOpen = false;
+    state.isBreakOpen = false;
+    state.isManualPause = false;
+    state.pausedFromView = null;
+
     closeModal('modalPenaltyReveal');
     setTheme(null, '', 'lobby');
 
     document.body.classList.remove('in-game', 'game-scrollable');
+    if ($('gameWorkspace')) $('gameWorkspace').classList.remove('is-centered-panel');
     if ($('screenGame')) $('screenGame').classList.remove('active');
     if ($('screenLobby')) $('screenLobby').classList.add('active');
+    if ($('btnPause')) $('btnPause').style.display = 'none';
     if ($('btnHoldEnd')) $('btnHoldEnd').style.display = 'none';
     if ($('btnInGameSettings')) $('btnInGameSettings').style.display = 'none';
     if ($('btnHistory')) $('btnHistory').style.display = 'none';
     if ($('btnScore')) $('btnScore').style.display = 'none';
+    updatePauseButtonUI();
   }
 
   function stopCardTimers() {
@@ -1592,7 +1793,7 @@
 
   function proceedAfterTurn() {
     if (state.pool.length > 0 && Breaks && Breaks.shouldTriggerBreak(state.pool.length)) {
-      showBreakScreen();
+      openBreakOrPauseScreen(false);
       return;
     }
     nextTurn();
@@ -1681,7 +1882,7 @@
   }
 
   /* ========================================================================
-     RENDEROWANIE KARTY, TAJNYCH KART I PRZYCISKÓW AKCJI
+     RENDEROWANIE KARTY, TAJNYCH KART I PRZYCISKÓW AKCJI (W TYM LOCK -3 PKT)
      ======================================================================== */
 
   function renderFormattedCardText(card, playerObj, targetObj) {
@@ -1740,11 +1941,25 @@
 
     const scoringActive = state.settings.scoring === 'on' && state.players.length > 0;
     const penaltiesActive = Penalties && Penalties.isEnabled();
+    const lockCost = (Events && Events.LOCK_PENALTY_POINTS) || 3;
+
+    btnSkip.classList.remove('act-skip-danger');
 
     if (card.isEvent) {
       if (card.eventType === 'LOCK') {
-        actionBar.classList.add('single');
-        btnSkip.style.display = 'none';
+        // Wyzwanie wysokiego ryzyka — można odrzucić za dużą karę (-3 pkt + mocna kara)
+        actionBar.classList.remove('single');
+        btnSkip.style.display = 'block';
+        btnSkip.classList.add('act-skip-danger');
+        if (scoringActive && penaltiesActive) {
+          btnSkip.textContent = `Odrzucam (-${lockCost} pkt + kara)`;
+        } else if (scoringActive) {
+          btnSkip.textContent = `Odrzucam (-${lockCost} pkt)`;
+        } else if (penaltiesActive) {
+          btnSkip.textContent = 'Odrzucam (Mocna kara)';
+        } else {
+          btnSkip.textContent = 'Odrzucam';
+        }
         btnDone.textContent = scoringActive ? 'Wykonane +1' : 'Wykonane →';
       } else if (card.eventType === 'DOUBLE') {
         if (scoringActive || penaltiesActive) {
@@ -2094,6 +2309,9 @@
     const targetObj = state.currentTarget;
     const p = pObj.name;
     const scene = $('cardScene');
+    const scoringActive = state.settings.scoring === 'on' && state.players.length > 0;
+    const isLock = Boolean(card.isEvent && card.eventType === 'LOCK');
+    const lockCost = (Events && Events.LOCK_PENALTY_POINTS) || 3;
 
     state.playedCount++;
     state.streak = 0;
@@ -2102,27 +2320,48 @@
       ensurePlayerStat(p).skipped++;
     }
 
-    if (card.isEvent && card.eventType === 'DOUBLE' && state.settings.scoring === 'on' && state.players.length > 0) {
-      state.scores[p] = Math.max(0, (state.scores[p] || 0) - 1);
+    let historyStatus = Penalties && Penalties.isEnabled() ? 'Odrzucone (Kara)' : 'Odrzucone';
+
+    if (isLock) {
+      if (scoringActive) {
+        state.scores[p] = (state.scores[p] || 0) - lockCost;
+        if (FX) {
+          FX.floatText(`-${lockCost} pkt 🔒`, '#ef4444', $('btnSkip'));
+          FX.shake('medium');
+        }
+        showToast(`🔒 ${p} odrzuca wyzwanie wysokiego ryzyka (-${lockCost} pkt)!`);
+        historyStatus = `Odrzucone (-${lockCost} pkt)`;
+      } else {
+        showToast(`🔒 ${p} odrzuca wyzwanie wysokiego ryzyka!`);
+      }
+    } else if (card.isEvent && card.eventType === 'DOUBLE' && scoringActive) {
+      state.scores[p] = (state.scores[p] || 0) - 1;
       if (FX) FX.floatText('-1 pkt', '#ef4444', $('btnSkip'));
       showToast(`${p} traci 1 punkt za odrzucenie podwójnej stawki!`);
+      historyStatus = 'Odrzucone (-1 pkt)';
     }
 
-    recordHistory(card, p, Penalties && Penalties.isEnabled() ? 'Odrzucone (Kara)' : 'Odrzucone');
+    recordHistory(card, p, historyStatus);
     updateMetaBar();
-    if (Audio) Audio.outcome(card.type, false, 0);
-    if (FX) FX.cardOutcome(false, '#ef4444', false, scene);
+    if (Audio) Audio.outcome(isLock ? 'W' : card.type, false, 0);
+    if (FX) FX.cardOutcome(false, '#ef4444', isLock, scene);
 
     const finalizeSkip = () => {
-      triggerPenaltyFlow(card, pObj, targetObj, (penaltyTaken) => {
-        if (penaltyTaken && state.players.length > 0) {
-          ensurePlayerStat(p).penalties++;
-        }
-        if (Breaks) {
-          Breaks.recordTurn({ playerName: p, accepted: false, isEvent: card.isEvent, penaltyTaken });
-        }
-        proceedAfterTurn();
-      });
+      triggerPenaltyFlow(
+        card,
+        pObj,
+        targetObj,
+        (penaltyTaken) => {
+          if (penaltyTaken && state.players.length > 0) {
+            ensurePlayerStat(p).penalties++;
+          }
+          if (Breaks) {
+            Breaks.recordTurn({ playerName: p, accepted: false, isEvent: card.isEvent, penaltyTaken });
+          }
+          proceedAfterTurn();
+        },
+        isLock ? { forceTiered: true, forceTier: 'heavy' } : null
+      );
     };
 
     if (FX) {
@@ -2146,7 +2385,7 @@
     if (isEv) {
       qaType.innerHTML = `
         <option value="ALL">ALL | Dla wszystkich</option>
-        <option value="LOCK">LOCK | Bez odrzucenia</option>
+        <option value="LOCK">LOCK | Wysokie ryzyko (-3 pkt za odrzucenie)</option>
         <option value="ABCD">ABCD | Ankieta (|| A ; B ; C)</option>
         <option value="VOTE">VOTE | Głosowanie</option>
         <option value="RULE">RULE | Zasada ([3r])</option>
@@ -2201,7 +2440,6 @@
      ======================================================================== */
 
   function bindAllEvents() {
-    // Filtry wieku
     document.querySelectorAll('#ageFilterBar .age-filter-btn').forEach(btn => {
       btn.onclick = () => {
         if (Audio) Audio.click();
@@ -2225,7 +2463,6 @@
       };
     });
 
-    // Gracze
     if ($('btnAddPlayer')) $('btnAddPlayer').onclick = addPlayerFromQuickInput;
     if ($('playerInput')) {
       $('playerInput').addEventListener('keydown', e => {
@@ -2239,7 +2476,6 @@
       };
     }
 
-    // Pola modalu zaawansowanych graczy
     if ($('advPlayerName')) {
       $('advPlayerName').addEventListener('input', e => {
         state.advDraft.name = e.target.value;
@@ -2270,7 +2506,6 @@
       };
     }
 
-    // Przełączniki ustawień (Lobby + Drawer w trakcie gry)
     document.querySelectorAll('.seg-control').forEach(ctrl => {
       const key = ctrl.dataset.setting;
       if (!key) return;
@@ -2293,7 +2528,6 @@
       });
     });
 
-    // Konfigurator kar
     if ($('btnOpenPenaltyConfig')) {
       $('btnOpenPenaltyConfig').onclick = () => { if (Audio) Audio.click(); openPenaltyConfigurator(); };
     }
@@ -2338,7 +2572,6 @@
       });
     }
 
-    // Modal wylosowanej kary
     if ($('btnRerollPenalty')) {
       $('btnRerollPenalty').onclick = () => {
         if (Audio) Audio.rerollTarget();
@@ -2355,7 +2588,6 @@
       };
     }
 
-    // Topbar: dźwięk, pełny ekran, historia, wyniki, ustawienia, karty
     if ($('btnSound')) {
       $('btnSound').onclick = () => {
         if (Audio) Audio.toggleEnabled();
@@ -2363,6 +2595,8 @@
       };
     }
     if ($('btnFullscreen')) $('btnFullscreen').onclick = toggleFullscreen;
+    if ($('btnPause')) $('btnPause').onclick = toggleManualPause;
+    if ($('btnSidebarPause')) $('btnSidebarPause').onclick = toggleManualPause;
     if ($('btnStart')) $('btnStart').onclick = startGame;
 
     if ($('btnInGameSettings')) {
@@ -2422,7 +2656,6 @@
       };
     }
 
-    // Przytrzymanie zakończenia (1,2 s — Pointer Events, brak podwójnego wyzwalania)
     const holdBtn = $('btnHoldEnd');
     if (holdBtn) {
       let holdTimer = null;
@@ -2462,7 +2695,6 @@
       };
     }
 
-    // Rozgrywka: wybór typu, karta, tajne, przelosowanie celu, stoper, akcje
     if ($('btnPickP')) $('btnPickP').onclick = () => { if (Audio) Audio.click(); drawCard('P'); };
     if ($('btnPickW')) $('btnPickW').onclick = () => { if (Audio) Audio.click(); drawCard('W'); };
     if ($('btnPickAny')) $('btnPickAny').onclick = () => { if (Audio) Audio.click(); drawCard('ANY'); };
@@ -2504,6 +2736,7 @@
       });
     }
 
+    // Stoper karty — automatycznie zamarza podczas ręcznej pauzy
     if ($('cardTimerBtn')) {
       $('cardTimerBtn').addEventListener('click', (e) => {
         e.stopPropagation();
@@ -2518,6 +2751,7 @@
         if (Audio) Audio.click();
 
         const iv = setInterval(() => {
+          if (Breaks && Breaks.isPaused()) return;
           left--;
           if (barFill) barFill.style.width = Math.max(0, (left / total) * 100) + '%';
 
@@ -2549,8 +2783,7 @@
     if ($('btnDone')) $('btnDone').onclick = handleDone;
     if ($('btnSkip')) $('btnSkip').onclick = handleSkip;
 
-    // Przerwa i podsumowanie
-    if ($('btnBreakContinue')) $('btnBreakContinue').onclick = resumeFromBreak;
+    if ($('btnBreakContinue')) $('btnBreakContinue').onclick = resumeFromBreakOrPause;
     if ($('btnBreakEnd')) {
       $('btnBreakEnd').onclick = () => {
         if (Audio) Audio.click();
@@ -2560,7 +2793,6 @@
     if ($('btnReshuffle')) $('btnReshuffle').onclick = startGame;
     if ($('btnSummaryMenu')) $('btnSummaryMenu').onclick = exitToMenu;
 
-    // Panel edytora .txt
     if ($('btnPanel')) {
       $('btnPanel').onclick = () => {
         if (Audio) Audio.click();
@@ -2638,7 +2870,6 @@
       };
     }
 
-    // Zamykanie modali kliknięciem tła (poza aktywną karą)
     document.querySelectorAll('.modal-backdrop').forEach(bg => {
       bg.addEventListener('click', e => {
         if (e.target === bg && bg.id !== 'modalPenaltyReveal') {
@@ -2652,7 +2883,7 @@
       });
     });
 
-    // Klawiatura na komputerze (Esc zamyka modale, Spacja odkrywa kartę)
+    // Skróty klawiszowe na komputerze: Esc (zamknij modal), Spacja (odkryj kartę), P (pauza)
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') {
         document.querySelectorAll('.modal-backdrop.open, .drawer-backdrop.open').forEach(el => {
@@ -2660,26 +2891,29 @@
         });
         return;
       }
-      if (e.code === 'Space' && !hasAnyModalOpen() && !e.target.closest('input, textarea, select, button')) {
+      if (hasAnyModalOpen() || e.target.closest('input, textarea, select, button')) return;
+
+      if (e.code === 'Space') {
         const stage = $('cardStage');
-        if (stage && stage.style.display !== 'none' && !state.isFlipped) {
+        if (stage && stage.style.display !== 'none' && !state.isFlipped && !state.isBreakOpen) {
           e.preventDefault();
           flipCurrentCard();
         }
+      } else if ((e.key === 'p' || e.key === 'P') && document.body.classList.contains('in-game') && !state.isSummaryOpen) {
+        e.preventDefault();
+        toggleManualPause();
       }
     });
   }
 
-  /* ========================================================================
-     START APLIKACJI
-     ======================================================================== */
-
   function boot() {
+    observeExternalThemes();
     if (FX) FX.init();
     bindAllEvents();
     bindAllSettingDescriptions();
     updateSoundUI();
     updateFullscreenUI();
+    updatePauseButtonUI();
     syncAllSettingsUI();
     renderPlayers();
     loadAllDecks();
