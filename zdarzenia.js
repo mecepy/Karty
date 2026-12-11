@@ -1,15 +1,15 @@
 /* ==========================================================================
-   KARCIANKA — Etap 5: Silnik Kart Zdarzeń Specjalnych
+   KARCIANKA — Silnik Kart Zdarzeń Specjalnych
    Plik: zdarzenia.js
    Eksportuje: window.KarciankaEvents
-   Zgodność:
-   - Obsługuje dotychczasowy format zdarzenia.txt bez żadnych zmian w .txt
-   - Wspiera 4-stopniową częstotliwość: off / low / medium / high
-   - Automatycznie korzysta z KarciankaAudio, KarciankaFX i KarciankaPlayers
-     (z pełnym fallbackiem dla obecnego index.html przed Etapem 7)
+   Aktualizacja:
+   - Karty LOCK pozwalają na odrzucenie za wysoką karę (-3 pkt + mocna kara)
+   - Lont bomby (BOMB) automatycznie zamraża się podczas ręcznej pauzy gry
    ========================================================================== */
 (function (global) {
   'use strict';
+
+  const LOCK_PENALTY_POINTS = 3;
 
   const EVENT_FREQUENCIES = {
     off:    { id: 'off',    label: 'Wył.',    chance: 0,    desc: 'Same zwykłe pytania i wyzwania (0% zdarzeń specjalnych).' },
@@ -37,13 +37,13 @@
     },
     LOCK: {
       id: 'LOCK',
-      name: 'Bez odrzucenia',
-      badge: 'Obowiązkowe',
+      name: 'Wysokie ryzyko',
+      badge: 'Kara -3 pkt',
       icon: '🔒',
       color: '#ef4444',
       glow: 'rgba(239, 68, 68, 0.38)',
       soft: 'rgba(239, 68, 68, 0.15)',
-      desc: 'Tego zadania nie można odrzucić — przycisk pominięcia znika.'
+      desc: 'Wyzwanie podwyższonego ryzyka — odrzucenie kosztuje -3 pkt (oraz mocną karę, jeśli kary są włączone).'
     },
     ABCD: {
       id: 'ABCD',
@@ -119,7 +119,7 @@
 
   const FALLBACK_EVENTS = [
     'ALL | Wszyscy gracze: na trzy wskazujecie palcem osobę, która najczęściej się spóźnia.',
-    'LOCK | {gracz}, nie ma odwrotu! Powiedz szczerze, jakie było Twoje pierwsze wrażenie o {cel}.',
+    'LOCK | {gracz}, trudne wyzwanie! Powiedz szczerze, jakie było Twoje pierwsze wrażenie o {cel}.',
     'ABCD | Gdybyś musiał zrezygnować na rok z jednej rzeczy, co wybierasz? || Telefon bez internetu ; Słodycze i fast food ; Słuchanie muzyki ; Spotkania na żywo',
     'VOTE | Głosowanie: kto z tej ekipy najlepiej poradziłby sobie na bezludnej wyspie?',
     'RULE | [3r] Zakaz używania słów „tak” i „nie” — każdy, kto się pomyli, robi 5 przysiadów.',
@@ -128,10 +128,6 @@
     'DOUBLE | {gracz}, podwójna stawka! Wymień w 15 sekund 6 rzeczy, których nigdy nie zrobiłbyś nawet za duże pieniądze. [15s]',
     'BOMB | [18s] Gorący ziemniak! Wymieniajcie na zmianę polskie miasta i podawajcie telefon dalej, zanim bomba wybuchnie!'
   ].join('\n');
-
-  /* ------------------------------------------------------------------------
-     PARSER zdarzenia.txt
-     ------------------------------------------------------------------------ */
 
   function parseEventsText(text) {
     const lines = String(text || '').split(/\r?\n/);
@@ -204,10 +200,6 @@
     return events;
   }
 
-  /* ------------------------------------------------------------------------
-     HELPERY KOMPATYBILNOŚCI (obsługa zarówno stringów, jak i obiektów graczy)
-     ------------------------------------------------------------------------ */
-
   function getPlayerName(p) {
     if (!p) return '';
     return typeof p === 'string' ? p : (p.name || '');
@@ -261,10 +253,6 @@
     }
   }
 
-  /* ------------------------------------------------------------------------
-     RENDERER INTERAKTYWNYCH WIDŻETÓW ZDARZEŃ
-     ------------------------------------------------------------------------ */
-
   function renderEventWidget(card, container, ctx) {
     if (!container) return;
     container.innerHTML = '';
@@ -276,6 +264,7 @@
     const esc = (s) => safeEscape(s, c);
     const audio = global.KarciankaAudio || null;
     const fx = global.KarciankaFX || null;
+    const penalties = global.KarciankaPenalties || null;
     const toast = typeof c.showToast === 'function' ? c.showToast : () => {};
     const regTimer = typeof c.registerTimer === 'function' ? c.registerTimer : () => {};
     const onScoresChanged = typeof c.onScoresChanged === 'function' ? c.onScoresChanged : () => {};
@@ -401,7 +390,6 @@
       const others = rawPlayers.filter(p => getPlayerName(p) !== activeName);
       const richOthers = others.filter(p => (c.scores[getPlayerName(p)] || 0) > 0);
 
-      // Jeśli wylosowany cel ma 0 pkt, ale ktoś inny ma punkty — pozwól wybrać ofiarę z punktami
       let victimName = targetName;
       if ((c.scores[victimName] || 0) <= 0 && richOthers.length > 0) {
         victimName = getPlayerName(richOthers[0]);
@@ -426,7 +414,6 @@
       }
       refreshStealBtn();
 
-      // Gdy więcej niż 1 gracz ma punkty, dodaj szybki przełącznik ofiary
       if (richOthers.length > 1) {
         const pickRow = document.createElement('div');
         pickRow.className = 'ev-vote-grid ev-steal-targets';
@@ -461,7 +448,7 @@
         }
 
         stolen = true;
-        c.scores[victimName] = Math.max(0, currentTargetPts - 1);
+        c.scores[victimName] = currentTargetPts - 1;
         c.scores[activeName] = (c.scores[activeName] || 0) + 1;
 
         btn.disabled = true;
@@ -488,7 +475,7 @@
       return;
     }
 
-    // === 4. TYKAJĄCA BOMBA (GORĄCY ZIEMNIAK) ===
+    // === 4. TYKAJĄCA BOMBA (Z OBSŁUGĄ RĘCZNEJ PAUZY) ===
     if (card.eventType === 'BOMB') {
       const wrap = document.createElement('div');
       wrap.className = 'ev-bomb-wrap';
@@ -516,20 +503,23 @@
         running = true;
 
         const baseSec = Math.max(8, Number(card.timer) || 18);
-        // Losowy ukryty lont: 65% – 120% czasu bazowego, żeby nikt nie policzył sekund w głowie
         const fuseMs = Math.round(baseSec * (0.65 + Math.random() * 0.55) * 1000);
-        const startAt = Date.now();
-        let nextTickAt = startAt;
+        let elapsed = 0;
+        let nextTickAt = 0;
 
         btn.classList.add('ticking');
         btn.textContent = '💣 TYKA... PODAWAJ DALEJ!';
         statusChip.className = 'ev-info-chip ev-info-danger ev-bomb-status';
         statusChip.textContent = '🔥 Lont płonie — nie zatrzymuj telefonu!';
 
-        // Pojedynczy interwał 40 ms (100% pewne czyszczenie przez clearInterval w każdym index.html)
+        const STEP_MS = 40;
         const iv = setInterval(() => {
-          const now = Date.now();
-          const elapsed = now - startAt;
+          // Ręczna pauza zamraża lont bez utraty stanu
+          if (global.KarciankaBreaks && typeof global.KarciankaBreaks.isPaused === 'function' && global.KarciankaBreaks.isPaused()) {
+            return;
+          }
+
+          elapsed += STEP_MS;
           const progress = Math.min(1, elapsed / fuseMs);
 
           if (elapsed >= fuseMs) {
@@ -560,10 +550,9 @@
             return;
           }
 
-          if (now >= nextTickAt) {
-            // Przyspieszające tykanie od ~720 ms na starcie do ~120 ms tuż przed wybuchem
+          if (elapsed >= nextTickAt) {
             const intervalMs = Math.round(720 - Math.pow(progress, 1.45) * 600);
-            nextTickAt = now + Math.max(115, intervalMs);
+            nextTickAt = elapsed + Math.max(115, intervalMs);
 
             if (audio && audio.bombTick) {
               audio.bombTick(progress);
@@ -581,7 +570,7 @@
               if (animFull && navigator.vibrate) navigator.vibrate(25);
             }
           }
-        }, 40);
+        }, STEP_MS);
 
         regTimer(iv);
       });
@@ -593,11 +582,23 @@
       return;
     }
 
-    // === 5. OBOWIĄZKOWE (LOCK) ===
+    // === 5. WYSOKIE RYZYKO (LOCK — MOŻNA ODRZUCIĆ ZA DUŻĄ KARĘ) ===
     if (card.eventType === 'LOCK') {
+      const hasScoring = Boolean(c.scoringOn && rawPlayers.length > 0);
+      const hasPenalties = Boolean(penalties && penalties.isEnabled());
       const chip = document.createElement('div');
       chip.className = 'ev-info-chip ev-info-danger';
-      chip.textContent = '🔒 Blokada pominięcia — zadanie trzeba wykonać!';
+
+      if (hasScoring && hasPenalties) {
+        chip.textContent = `🔒 Odrzucenie kosztuje -${LOCK_PENALTY_POINTS} pkt oraz mocną karę!`;
+      } else if (hasScoring) {
+        chip.textContent = `🔒 Odrzucenie tego wyzwania kosztuje aż -${LOCK_PENALTY_POINTS} pkt!`;
+      } else if (hasPenalties) {
+        chip.textContent = '🔒 Wysokie ryzyko — odrzucenie losuje mocną karę!';
+      } else {
+        chip.textContent = '🔒 Wyzwanie wysokiego ryzyka — lepiej podjąć rękawicę!';
+      }
+
       container.appendChild(chip);
       container.style.display = 'flex';
       return;
@@ -648,6 +649,7 @@
   }
 
   global.KarciankaEvents = {
+    LOCK_PENALTY_POINTS,
     EVENT_FREQUENCIES,
     EVENT_TYPES,
     FALLBACK_EVENTS,
