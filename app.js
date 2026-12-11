@@ -108,13 +108,12 @@
   ];
 
   const SEASON_LABELS = {
-    christmas: '❄️ Wesołych Świąt!',
-    winter: '❄️ Zimowy klimat',
-    newyear: '🥂 Szczęśliwego Nowego Roku!',
+    winter: '❄️ Zima',
+    newyear: '🥂 Nowy Rok',
     valentine: '✨ Walentynki',
-    spring: '🌿 Wiosenny klimat',
-    summer: '☀️ Letni klimat',
-    autumn: '🍂 Jesienny klimat',
+    spring: '🌿 Wiosna',
+    summer: '☀️ Lato',
+    autumn: '🍂 Jesień',
     halloween: '🎃 Halloween'
   };
 
@@ -175,7 +174,7 @@
     isSummaryOpen: false,
     isBreakOpen: false,
     isManualPause: false,
-    pausedFromView: null, // 'choice' | 'card'
+    pausedFromView: null,
     activePanelDeck: 'chill',
     timerIntervals: [],
     clockInterval: null,
@@ -267,37 +266,19 @@
 
   /* ========================================================================
      SYNCHRONIZACJA Z MOTYWAMI ZE STRONY GŁÓWNEJ (/motywy.js)
-     Nie wymaga żadnych zmian w plikach strony głównej.
      ======================================================================== */
 
   function normalizeSeasonId(raw) {
     const s = String(raw || '').toLowerCase().trim();
     if (!s || s === 'none' || s === 'off' || s === 'default') return '';
-    if (s.includes('christ') || s.includes('swiet') || s.includes('święt') || s.includes('xmas') || s.includes('mikolaj') || s.includes('mikołaj')) return 'christmas';
     if (s.includes('newyear') || s.includes('sylwest') || s.includes('nowy')) return 'newyear';
-    if (s.includes('winter') || s.includes('zim') || s.includes('snieg') || s.includes('śnieg')) return 'winter';
     if (s.includes('hallow') || s.includes('dyni')) return 'halloween';
     if (s.includes('autumn') || s.includes('jesie')) return 'autumn';
     if (s.includes('valentin') || s.includes('walent')) return 'valentine';
     if (s.includes('spring') || s.includes('wiosn') || s.includes('easter') || s.includes('wielkanoc')) return 'spring';
     if (s.includes('summer') || s.includes('lat') || s.includes('wakacj')) return 'summer';
+    if (s.includes('winter') || s.includes('zim') || s.includes('snieg') || s.includes('śnieg') || s.includes('christ') || s.includes('swiet') || s.includes('święt') || s.includes('xmas')) return 'winter';
     return '';
-  }
-
-  function detectSeasonFromCalendar() {
-    const now = new Date();
-    const m = now.getMonth() + 1;
-    const d = now.getDate();
-    if (m === 12 && d >= 1 && d <= 26) return 'christmas';
-    if (m === 12 && d >= 27) return 'newyear';
-    if (m === 1 && d <= 3) return 'newyear';
-    if (m === 2 && d >= 10 && d <= 16) return 'valentine';
-    if (m === 10 && d >= 24) return 'halloween';
-    if (m === 11 && d <= 2) return 'halloween';
-    if (m === 1 || m === 2 || m === 12) return 'winter';
-    if (m >= 3 && m <= 5) return 'spring';
-    if (m >= 6 && m <= 8) return 'summer';
-    return 'autumn';
   }
 
   function syncSeasonalTheme() {
@@ -308,15 +289,15 @@
 
     if (attrSeason !== null) {
       seasonId = normalizeSeasonId(attrSeason);
-    } else {
-      const banner = document.querySelector('#season-banner, #motyw-banner, #theme-banner, .season-banner, .motyw-banner, .theme-banner, .seasonal-banner, [data-season-banner], [data-motyw-banner]');
-      if (banner && banner.textContent) {
-        const txt = banner.textContent.trim();
-        seasonId = normalizeSeasonId(txt);
-        if (txt.length > 0 && txt.length <= 36) customLabel = txt;
-      }
-      if (!seasonId) {
-        seasonId = detectSeasonFromCalendar();
+    }
+
+    const banner = document.querySelector('#season-banner, #motyw-banner, #theme-banner, .season-banner, .motyw-banner, .theme-banner, .seasonal-banner, [data-season-banner], [data-motyw-banner]');
+    if (banner && banner.textContent) {
+      const txt = banner.textContent.trim();
+      if (!seasonId) seasonId = normalizeSeasonId(txt);
+      // Odfiltruj ewentualny tekst świąteczny, jeśli nie pochodzi z aktywnego motywu
+      if (txt.length > 0 && txt.length <= 36 && !/wesołych świąt/i.test(txt)) {
+        customLabel = txt;
       }
     }
 
@@ -328,7 +309,7 @@
 
     const badge = $('seasonPillBadge');
     if (badge) {
-      const label = customLabel || SEASON_LABELS[seasonId] || '';
+      const label = customLabel || (seasonId ? SEASON_LABELS[seasonId] : '') || '';
       if (label) {
         badge.textContent = label;
         badge.classList.add('visible');
