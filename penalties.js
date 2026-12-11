@@ -1,23 +1,15 @@
 /* ==========================================================================
-   KARCIANKA — Etap 4: System kar za odrzucenie + Przerwy etapowe i zegar sesji
+   KARCIANKA — System kar za odrzucenie + Przerwy etapowe i ręczna pauza
    Plik: penalties.js
    Eksportuje:
-   - window.KarciankaPenalties (presety kar, tryb wspólny/poziomowy, własne
-     kary z filtrem z players.js, ruletka losowania z audio.js i fx.js)
-   - window.KarciankaBreaks (przerwy czasowe i tryb Auto, zegar sesji z pauzą,
-     statystyki etapowe i dane mini-podsumowania)
+   - window.KarciankaPenalties
+   - window.KarciankaBreaks (przerwy automatyczne + ręczna pauza bez utraty karty)
    ========================================================================== */
 (function (global) {
   'use strict';
 
   const STORAGE_PENALTIES_KEY = 'karcianka_penalties_v1';
   const STORAGE_BREAK_KEY = 'karcianka_break_mode_v1';
-
-  /* ------------------------------------------------------------------------
-     KONFIGURACJA POZIOMÓW TRUDNOŚCI KAR I GRUP PRESETÓW
-     (Podział na grupy służy wyłącznie do wygodnego wyboru w konfiguratorze;
-      w samej rozgrywce wyświetla się czysta treść wylosowanej kary)
-     ------------------------------------------------------------------------ */
 
   const TIERS = {
     light: {
@@ -73,7 +65,6 @@
     }
   ];
 
-  // Rozbudowana baza 41 gotowych, uniwersalnych i grywalnych kar
   const PRESETS = [
     // === UNIWERSALNE ===
     { id: 'u_l1', group: 'universal', tier: 'light', text: 'Przez 2 kolejne tury mówisz o sobie wyłącznie w trzeciej osobie.' },
@@ -91,7 +82,7 @@
     { id: 'u_h1', group: 'universal', tier: 'heavy', text: 'Grupa wymyśla dla Ciebie nowe przezwisko — musisz na nie reagować do końca partii.' },
     { id: 'u_h2', group: 'universal', tier: 'heavy', text: 'Wyślij na czat ze znajomymi samo zdanie „Musimy poważnie porozmawiać” i nie tłumacz tego przez 3 minuty.' },
     { id: 'u_h3', group: 'universal', tier: 'heavy', text: 'Przez 3 rundy mówisz wyłącznie szeptem — każda głośna wpadka resetuje licznik.' },
-    { id: 'u_h4', group: 'universal', tier: 'heavy', text: 'Pokaż grupie ostatnie 3 zdjęcia z galerii w telefonie (z pominięciem prywatnych dokumentów).' },
+    { id: 'u_h4', group: 'universal', tier: 'heavy', text: 'Pokaż grupie ostatnie 3 zdjęcia z galerii w telefonie (z pominiciem prywatnych dokumentów).' },
 
     // === W DOMU ===
     { id: 'h_l1', group: 'home', tier: 'light', text: 'Przynieś wszystkim chętnym coś do picia albo uzupełnij puste szklanki.' },
@@ -133,15 +124,14 @@
     { id: 'p_h3', group: 'party', tier: 'heavy', text: 'Wypij łyka swojego napoju bez użycia rąk (w bezpieczny sposób ustalony przez ekipę).' }
   ];
 
-  // Domyślny pakiet startowy — wszystkie uniwersalne, żeby po włączeniu od razu działało sensownie wszędzie
   const DEFAULT_PRESET_IDS = PRESETS.filter(p => p.group === 'universal').map(p => p.id);
 
   let config = {
     enabled: false,
-    scaleMode: 'shared', // 'shared' | 'tiered'
+    scaleMode: 'shared',
     allowReroll: true,
     selectedPresets: [...DEFAULT_PRESET_IDS],
-    customPenalties: [] // { id, text, tier: 'all' | 'light' | 'medium' | 'heavy' }
+    customPenalties: []
   };
 
   let recentPenaltyIds = [];
@@ -192,9 +182,7 @@
         selectedPresets: selected,
         customPenalties: custom
       };
-    } catch (e) {
-      // Zostaw domyślne ustawienia
-    }
+    } catch (e) {}
     return config;
   }
 
@@ -204,43 +192,17 @@
     } catch (e) {}
   }
 
-  function getConfig() {
-    return config;
-  }
-
-  function setEnabled(val) {
-    config.enabled = Boolean(val);
-    saveConfig();
-    return config.enabled;
-  }
-
-  function isEnabled() {
-    return config.enabled;
-  }
-
-  function setScaleMode(mode) {
-    config.scaleMode = mode === 'tiered' ? 'tiered' : 'shared';
-    saveConfig();
-    return config.scaleMode;
-  }
-
-  function setAllowReroll(val) {
-    config.allowReroll = Boolean(val);
-    saveConfig();
-    return config.allowReroll;
-  }
-
-  function isPresetSelected(presetId) {
-    return config.selectedPresets.includes(presetId);
-  }
+  function getConfig() { return config; }
+  function isEnabled() { return config.enabled; }
+  function setEnabled(val) { config.enabled = Boolean(val); saveConfig(); return config.enabled; }
+  function setScaleMode(mode) { config.scaleMode = mode === 'tiered' ? 'tiered' : 'shared'; saveConfig(); return config.scaleMode; }
+  function setAllowReroll(val) { config.allowReroll = Boolean(val); saveConfig(); return config.allowReroll; }
+  function isPresetSelected(presetId) { return config.selectedPresets.includes(presetId); }
 
   function togglePreset(presetId) {
     const idx = config.selectedPresets.indexOf(presetId);
-    if (idx >= 0) {
-      config.selectedPresets.splice(idx, 1);
-    } else if (PRESETS.some(p => p.id === presetId)) {
-      config.selectedPresets.push(presetId);
-    }
+    if (idx >= 0) config.selectedPresets.splice(idx, 1);
+    else if (PRESETS.some(p => p.id === presetId)) config.selectedPresets.push(presetId);
     saveConfig();
     return idx === -1;
   }
@@ -267,15 +229,8 @@
     };
   }
 
-  function selectAllPresets() {
-    config.selectedPresets = PRESETS.map(p => p.id);
-    saveConfig();
-  }
-
-  function clearAllPresets() {
-    config.selectedPresets = [];
-    saveConfig();
-  }
+  function selectAllPresets() { config.selectedPresets = PRESETS.map(p => p.id); saveConfig(); }
+  function clearAllPresets() { config.selectedPresets = []; saveConfig(); }
 
   function resetToDefaults() {
     config.selectedPresets = [...DEFAULT_PRESET_IDS];
@@ -304,12 +259,8 @@
       return { added: [], rejected: [{ text: '', reason: 'Wpisz treść przynajmniej jednej kary.' }], duplicates: [] };
     }
 
-    // Podział po nowych liniach i średnikach; dodatkowo po przecinkach jeśli włączony
     const splitter = splitCommas ? /[\r\n;,]+/ : /[\r\n;]+/;
-    const chunks = source
-      .split(splitter)
-      .map(s => s.trim())
-      .filter(Boolean);
+    const chunks = source.split(splitter).map(s => s.trim()).filter(Boolean);
 
     const existingTexts = new Set([
       ...config.customPenalties.map(c => c.text.toLowerCase()),
@@ -331,11 +282,7 @@
         duplicates.push(chunk);
         return;
       }
-      const item = {
-        id: makeCustomId(),
-        text: chunk,
-        tier: targetTier
-      };
+      const item = { id: makeCustomId(), text: chunk, tier: targetTier };
       config.customPenalties.push(item);
       existingTexts.add(key);
       added.push(item);
@@ -361,24 +308,16 @@
     return true;
   }
 
-  function clearCustomPenalties() {
-    config.customPenalties = [];
-    saveConfig();
-  }
+  function clearCustomPenalties() { config.customPenalties = []; saveConfig(); }
 
   function getAllActiveItems() {
     const selectedSet = new Set(config.selectedPresets);
     const fromPresets = PRESETS
       .filter(p => selectedSet.has(p.id))
       .map(p => ({ id: p.id, text: p.text, tier: p.tier, isCustom: false }));
-
     const fromCustom = config.customPenalties.map(c => ({
-      id: c.id,
-      text: c.text,
-      tier: c.tier,
-      isCustom: true
+      id: c.id, text: c.text, tier: c.tier, isCustom: true
     }));
-
     return [...fromPresets, ...fromCustom];
   }
 
@@ -387,9 +326,7 @@
     const byTier = { light: 0, medium: 0, heavy: 0 };
     all.forEach(item => {
       if (item.tier === 'all') {
-        byTier.light++;
-        byTier.medium++;
-        byTier.heavy++;
+        byTier.light++; byTier.medium++; byTier.heavy++;
       } else if (byTier[item.tier] !== undefined) {
         byTier[item.tier]++;
       }
@@ -417,13 +354,13 @@
     return 'heavy';
   }
 
-  function getPoolForTier(tier) {
+  function getPoolForTier(tier, forceTiered) {
     const all = getAllActiveItems();
     if (all.length === 0) {
       return { items: [], effectiveTier: tier || 'medium', fallbackUsed: false };
     }
 
-    if (config.scaleMode !== 'tiered') {
+    if (config.scaleMode !== 'tiered' && !forceTiered) {
       return { items: all, effectiveTier: tier || 'medium', fallbackUsed: false };
     }
 
@@ -433,7 +370,6 @@
       return { items: direct, effectiveTier: wanted, fallbackUsed: false };
     }
 
-    // Inteligentny fallback na najbliższy niepusty poziom, jeśli w danym poziomie nic nie zaznaczono
     const fallbackOrder = wanted === 'light'
       ? ['medium', 'heavy']
       : (wanted === 'heavy' ? ['medium', 'light'] : ['light', 'heavy']);
@@ -449,8 +385,8 @@
     return { items: all, effectiveTier: wanted, fallbackUsed: true };
   }
 
-  function drawPenalty(tier, excludeId) {
-    const resolved = getPoolForTier(tier);
+  function drawPenalty(tier, excludeId, forceTiered) {
+    const resolved = getPoolForTier(tier, forceTiered);
     const pool = resolved.items;
     if (pool.length === 0) {
       return { ok: false, empty: true, poolSize: 0 };
@@ -462,7 +398,6 @@
       if (noSame.length > 0) candidates = noSame;
     }
 
-    // Anty-powtórka z ostatnich losowań
     if (candidates.length > 1 && recentPenaltyIds.length > 0) {
       const fresh = candidates.filter(p => !recentPenaltyIds.includes(p.id));
       if (fresh.length > 0) candidates = fresh;
@@ -502,19 +437,19 @@
       .replace(/\{cel\}/gi, targetHtml);
   }
 
-  // Ruletka losowania kary zsynchronizowana z KarciankaAudio i KarciankaFX
   function runRevealSpin(tier, excludeId, hooks) {
     const cb = hooks || {};
     const onTick = typeof cb.onTick === 'function' ? cb.onTick : () => {};
     const onComplete = typeof cb.onComplete === 'function' ? cb.onComplete : () => {};
+    const forceTiered = Boolean(cb.forceTiered);
 
-    const finalPick = drawPenalty(tier, excludeId);
+    const finalPick = drawPenalty(tier, excludeId, forceTiered);
     if (!finalPick.ok) {
       onComplete(finalPick);
       return { cancel: () => {} };
     }
 
-    const pool = getPoolForTier(tier).items;
+    const pool = getPoolForTier(tier, forceTiered).items;
     const fx = global.KarciankaFX;
     const audio = global.KarciankaAudio;
     const animMode = fx && typeof fx.getMode === 'function' ? fx.getMode() : 'full';
@@ -540,7 +475,6 @@
         const sample = pool[Math.floor(Math.random() * pool.length)];
         onTick(sample.text, ratio);
         if (audio && audio.penaltySpinTick) audio.penaltySpinTick(ratio);
-        // Zwalniający rytm ruletki (od 55 ms do 170 ms)
         const nextDelay = Math.round(52 + Math.pow(ratio, 2) * 125);
         timerId = setTimeout(tick, nextDelay);
       } else {
@@ -561,11 +495,11 @@
   }
 
   /* ========================================================================
-     PRZERWY ETAPOWE I ZEGAR SESJI Z PAUZĄ (KarciankaBreaks)
+     PRZERWY ETAPOWE, RĘCZNA PAUZA I ZEGAR SESJI (KarciankaBreaks)
      ======================================================================== */
 
   const BREAK_MODES = [
-    { id: 'off', label: 'Wył.', desc: 'Gra toczy się bez przerw aż do końca talii lub ręcznego zakończenia.' },
+    { id: 'off', label: 'Wył.', desc: 'Gra toczy się bez automatycznych przerw (pauza ręczna nadal działa).' },
     { id: 'auto', label: 'Auto', desc: 'Automatycznie dzieli partię na równe etapy dopasowane do wielkości wybranej puli i czasu.' },
     { id: '10', label: 'Co 10 min', desc: 'Krótka przerwa z mini-podsumowaniem co 10 minut aktywnej gry (zawsze między turami).' },
     { id: '15', label: 'Co 15 min', desc: 'Krótka przerwa z mini-podsumowaniem co 15 minut aktywnej gry (zawsze między turami).' },
@@ -583,6 +517,7 @@
     startedAt: 0,
     pausedAt: 0,
     totalPausedMs: 0,
+    manualPauseActive: false,
     initialPoolSize: 0,
     stageNumber: 1,
     stageStartedActiveMs: 0,
@@ -598,16 +533,12 @@
     breaksTaken: 0
   };
 
-  function getBreakMode() {
-    return breakMode;
-  }
+  function getBreakMode() { return breakMode; }
 
   function setBreakMode(mode) {
     if (!BREAK_MODES.some(m => m.id === mode)) return breakMode;
     breakMode = mode;
-    try {
-      localStorage.setItem(STORAGE_BREAK_KEY, breakMode);
-    } catch (e) {}
+    try { localStorage.setItem(STORAGE_BREAK_KEY, breakMode); } catch (e) {}
     return breakMode;
   }
 
@@ -623,6 +554,7 @@
     session.startedAt = Date.now();
     session.pausedAt = 0;
     session.totalPausedMs = 0;
+    session.manualPauseActive = false;
     session.initialPoolSize = Math.max(0, Number(initialPoolSize) || 0);
     session.stageNumber = 1;
     session.stageStartedActiveMs = 0;
@@ -643,9 +575,8 @@
     session.stageCurrentStreak = 0;
   }
 
-  function isPaused() {
-    return session.pausedAt > 0;
-  }
+  function isPaused() { return session.pausedAt > 0; }
+  function isManualPauseActive() { return session.manualPauseActive; }
 
   function pauseClock() {
     if (!session.startedAt || session.pausedAt > 0) return;
@@ -694,7 +625,6 @@
 
   function shouldTriggerBreak(remainingPoolCount) {
     if (breakMode === 'off') return false;
-    // Nie robimy przerwy, gdy została 1–2 karty do pełnego końca partii
     if (remainingPoolCount < 3) return false;
 
     const stageMs = getStageElapsedMs();
@@ -702,19 +632,16 @@
     if (breakMode === 'auto') {
       const th = getAutoThreshold(session.initialPoolSize);
       if (session.stageCards < 4) return false;
-      const hitCards = session.stageCards >= th.cards;
-      const hitTime = stageMs >= th.minutes * 60 * 1000;
-      return hitCards || hitTime;
+      return session.stageCards >= th.cards || stageMs >= th.minutes * 60 * 1000;
     }
 
     const targetMin = parseInt(breakMode, 10);
-    if (!targetMin || targetMin <= 0) return false;
-    if (session.stageCards < 2) return false;
+    if (!targetMin || targetMin <= 0 || session.stageCards < 2) return false;
     return stageMs >= targetMin * 60 * 1000;
   }
 
   function getNextBreakHint(remainingPoolCount) {
-    if (breakMode === 'off' || remainingPoolCount < 3) return '';
+    if (breakMode === 'off' || remainingPoolCount < 3) return 'Ręczna pauza dostępna w pasku górnym';
     if (breakMode === 'auto') {
       const th = getAutoThreshold(session.initialPoolSize);
       const cardsLeft = Math.max(1, th.cards - session.stageCards);
@@ -726,8 +653,15 @@
     return `Etap ${session.stageNumber} • przerwa za ~${minsLeft} min`;
   }
 
-  function buildStageHighlight() {
+  function buildStageHighlight(isManual) {
     const doneEntries = Object.entries(session.stagePlayerDone).sort((a, b) => b[1] - a[1]);
+    if (isManual && session.stageCards === 0) {
+      return {
+        icon: '⏸️',
+        title: 'Zegar i stoper wstrzymane',
+        text: 'Gra czeka dokładnie w miejscu, w którym ją zatrzymano. Kliknij „Wznów grę”, aby wrócić do aktywnej tury.'
+      };
+    }
     if (session.stageSkipped === 0 && session.stageCards >= 4) {
       return {
         icon: '🔥',
@@ -757,14 +691,17 @@
       };
     }
     return {
-      icon: '☕',
-      title: 'Chwila oddechu',
-      text: 'Zegar partii jest zatrzymany — uzupełnijcie napoje i kliknijcie „Kontynuuj”, gdy będziecie gotowi.'
+      icon: isManual ? '⏸️' : '☕',
+      title: isManual ? 'Gra wstrzymana na żądanie' : 'Chwila oddechu',
+      text: isManual
+        ? 'Zegar partii oraz ewentualny stoper na karcie są zatrzymane. Wrócicie dokładnie do przerwanej karty.'
+        : 'Zegar partii jest zatrzymany — uzupełnijcie napoje i kliknijcie „Kontynuuj dalej”, gdy będziecie gotowi.'
     };
   }
 
   function buildStageSummary(context) {
     const ctx = context || {};
+    const isManual = Boolean(ctx.isManualPause);
     const totalMs = getActiveElapsedMs();
     const stageMs = getStageElapsedMs();
     const totalPlayed = Number(ctx.totalPlayed) || session.stageCards;
@@ -785,6 +722,7 @@
     }
 
     return {
+      isManualPause: isManual,
       stageNumber: session.stageNumber,
       stageDurationMs: stageMs,
       totalDurationMs: totalMs,
@@ -800,13 +738,14 @@
       avgSecPerCard: avgSec,
       bestStreak: Number(ctx.bestStreak) || session.stageBestStreak,
       currentStreak: Number(ctx.currentStreak) || 0,
-      highlight: buildStageHighlight(),
+      highlight: buildStageHighlight(isManual),
       miniRanking
     };
   }
 
   function enterBreak() {
     pauseClock();
+    session.manualPauseActive = false;
     session.breaksTaken++;
     if (global.KarciankaAudio && global.KarciankaAudio.breakChime) {
       global.KarciankaAudio.breakChime();
@@ -816,13 +755,29 @@
     }
   }
 
+  function enterManualPause() {
+    pauseClock();
+    session.manualPauseActive = true;
+    if (global.KarciankaAudio && global.KarciankaAudio.breakChime) {
+      global.KarciankaAudio.breakChime();
+    }
+    if (global.KarciankaFX && global.KarciankaFX.breakTransition) {
+      global.KarciankaFX.breakTransition();
+    }
+  }
+
+  function resumeManualPause() {
+    session.manualPauseActive = false;
+    resumeClock();
+  }
+
   function resumeNextStage() {
+    session.manualPauseActive = false;
     resumeClock();
     session.stageNumber++;
     resetStageCounters();
   }
 
-  // Inicjalizacja zapisanych ustawień
   loadConfig();
 
   const BreaksAPI = {
@@ -834,6 +789,7 @@
     pauseClock,
     resumeClock,
     isPaused,
+    isManualPauseActive,
     getActiveElapsedMs,
     getStageElapsedMs,
     recordTurn,
@@ -841,6 +797,8 @@
     getNextBreakHint,
     buildStageSummary,
     enterBreak,
+    enterManualPause,
+    resumeManualPause,
     resumeNextStage,
     getStageNumber: () => session.stageNumber
   };
