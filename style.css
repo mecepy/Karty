@@ -1,9 +1,9 @@
 /* ==========================================================================
-   KARCIANKA — Krok 2: Architektura 16:9 (Desktop) + dedykowany Mobile + Motywy
+   KARCIANKA — Architektura 16:9 (Desktop) + dedykowany Mobile + Motywy
    Plik: style.css
    - Brak ucinania przycisków przy dowolnym powiększeniu (zoom 50%–200%)
    - Osobny poziomy układ 16:9 dla komputera i pionowy układ dla telefonu
-   - Elegancki, bezramkowy nagłówek w lobby + delikatne akcenty sezonowe
+   - Elegancki, bezramkowy nagłówek w lobby + minimalistyczne akcenty sezonowe
    ========================================================================== */
 
 :root {
@@ -76,7 +76,7 @@
   --season-border: rgba(251, 191, 36, 0.22);
   --season-glow: rgba(248, 113, 113, 0.2);
   --season-progress-start: #f87171;
-  --season-ornament: '🎅';
+  --season-ornament: '❄️';
 }
 
 :root[data-season="autumn"],
@@ -411,7 +411,6 @@ body.in-game .topbar-brand-mini {
   background: var(--surface-hover);
 }
 
-/* Nigdy overflow: hidden/auto — na desktopie przyciski mieszczą się z zapasem i bezpiecznie dopasowują */
 .icon-actions {
   display: flex;
   align-items: center;
@@ -525,7 +524,6 @@ body.in-game .topbar-brand-mini {
   gap: 5px;
 }
 
-/* Przy węższym oknie desktop / powiększeniu (zoom) etykiety dyskretnie przechodzą w ikony — nic nie wyjeżdża */
 @media (max-width: 1120px) {
   body.in-game .icon-btn {
     padding: 0 9px;
@@ -581,7 +579,6 @@ body.in-game .topbar-brand-mini {
   line-height: 1.05;
 }
 
-/* Delikatny sezonowy akcent (np. 🎅 lub ❄️ przy tytule w zimie/święta) */
 .page-title::after {
   content: var(--season-ornament);
   font-size: 0.62em;
@@ -1242,7 +1239,7 @@ body.in-game .topbar-brand-mini {
 .btn-danger:hover { background: #ef4444; color: #ffffff; }
 
 /* ==========================================================================
-   PRZEPROJEKTOWANY EKRAN ROZGRYWKI:
+   EKRAN ROZGRYWKI:
    - DESKTOP (16:9): POZIOMY KOKPIT (LEWY PANEL STATUSU + PRAWA SCENA KARTY)
    - TELEFON: KOMPAKTOWY PIONOWY UKŁAD (KARTA W CENTRUM EKRANU)
    ========================================================================== */
@@ -1257,7 +1254,6 @@ body.in-game .topbar-brand-mini {
   align-items: center;
 }
 
-/* Gdy otwarta jest przerwa etapowa lub podsumowanie — czysta wyśrodkowana kolumna */
 .game-workspace.is-centered-panel {
   grid-template-columns: minmax(0, 660px);
   justify-content: center;
@@ -1286,7 +1282,6 @@ body.in-game .topbar-brand-mini {
   min-width: 0;
 }
 
-/* Panel statusu tury (na desktopie elegancki kokpit z boku) */
 .game-status {
   display: flex;
   flex-direction: column;
@@ -1435,7 +1430,6 @@ body.in-game .topbar-brand-mini {
   transition: width 0.45s var(--ease), background 0.35s var(--ease);
 }
 
-/* Szybki przycisk pauzy w lewym panelu na komputerze */
 .sidebar-pause-btn {
   width: 100%;
   padding: 10px 14px;
@@ -1467,7 +1461,6 @@ body.in-game .topbar-brand-mini {
   padding: 0 4px;
 }
 
-/* Aktywne zasady globalne */
 .active-rules-bar {
   display: none;
   flex-direction: column;
@@ -1499,7 +1492,6 @@ body.in-game .topbar-brand-mini {
   white-space: nowrap;
 }
 
-/* Wybór Pytanie / Wyzwanie / Losuj — na desktopie 16:9 w 3 eleganckich kolumnach */
 .choice-panel {
   width: 100%;
   max-width: 720px;
@@ -1552,21 +1544,9 @@ body.in-game .topbar-brand-mini {
 }
 
 .choice-btn:active:not(:disabled) { transform: scale(0.98); }
-
 .choice-left { text-align: center; }
-
-.choice-title {
-  font-size: 1.08rem;
-  font-weight: 600;
-  letter-spacing: 0.03em;
-}
-
-.choice-sub {
-  font-size: 0.77rem;
-  color: var(--text-muted);
-  margin-top: 4px;
-}
-
+.choice-title { font-size: 1.08rem; font-weight: 600; letter-spacing: 0.03em; }
+.choice-sub { font-size: 0.77rem; color: var(--text-muted); margin-top: 4px; }
 .choice-emoji { font-size: 2.2rem; line-height: 1; }
 
 /* ==========================================================================
@@ -1670,14 +1650,17 @@ body.in-game .topbar-brand-mini {
   background: rgba(8, 9, 14, 0.34);
 }
 
-/* Subtelny znak sezonowy w dolnym rogu rewersu karty */
+/* Subtelny, minimalistyczny akcent w rogu rewersu karty (bez kolorowych emoji) */
 .card-back-frame::after {
-  content: var(--season-ornament);
+  content: '✦';
   position: absolute;
-  bottom: 10px;
-  right: 12px;
-  font-size: 0.9rem;
-  opacity: 0.52;
+  bottom: 11px;
+  right: 13px;
+  font-size: 0.88rem;
+  line-height: 1;
+  color: var(--season-color);
+  opacity: 0.45;
+  text-shadow: 0 0 10px var(--season-glow);
   pointer-events: none;
 }
 
@@ -1834,19 +1817,48 @@ body.in-game .topbar-brand-mini {
 }
 
 .reroll-target-btn {
-  background: rgba(251, 191, 36, 0.08);
-  border: 1px solid rgba(251, 191, 36, 0.32);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.045);
+  border: 1px solid rgba(251, 191, 36, 0.34);
   color: #fde68a;
   border-radius: 999px;
-  padding: 4px 11px;
+  padding: 6px 13px;
   font-family: inherit;
-  font-size: 0.72rem;
-  font-weight: 500;
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
   cursor: pointer;
-  transition: all 0.2s var(--ease);
+  transition: transform 0.16s var(--ease), background 0.2s var(--ease), border-color 0.2s var(--ease), box-shadow 0.2s var(--ease);
 }
 
-.reroll-target-btn:hover { background: rgba(251, 191, 36, 0.18); border-color: rgba(251, 191, 36, 0.6); }
+.reroll-target-btn svg {
+  width: 13px;
+  height: 13px;
+  stroke: currentColor;
+  stroke-width: 2;
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex-shrink: 0;
+  transition: transform 0.35s var(--ease);
+}
+
+.reroll-target-btn:hover {
+  background: rgba(251, 191, 36, 0.14);
+  border-color: rgba(251, 191, 36, 0.65);
+  box-shadow: 0 0 18px -8px rgba(251, 191, 36, 0.5);
+}
+
+.reroll-target-btn:hover svg {
+  transform: rotate(180deg);
+}
+
+.reroll-target-btn:active {
+  transform: scale(0.96);
+}
 
 /* Tajna karta */
 .secret-shield {
@@ -1942,7 +1954,6 @@ body.in-game .topbar-brand-mini {
 .act-skip { background: var(--surface); color: var(--text-secondary); border: 1px solid var(--border); }
 .act-skip:hover { border-color: var(--border-hover); color: var(--text); }
 
-/* Wyróżnienie wysokiej kary odrzucenia na kartach LOCK (-3 pkt) */
 .act-skip.act-skip-danger {
   background: rgba(239, 68, 68, 0.12);
   border-color: rgba(239, 68, 68, 0.5);
@@ -2226,7 +2237,6 @@ html.anim-off .card-inner.flipped .card-front { display: flex; }
     gap: 10px;
   }
 
-  /* W trakcie gry na telefonie/tablecie: pionowy układ z kartą w centrum */
   body.in-game .app {
     max-width: 620px;
     padding: calc(8px + var(--safe-top)) 10px calc(10px + var(--safe-bottom));
@@ -2242,7 +2252,6 @@ html.anim-off .card-inner.flipped .card-front { display: flex; }
     display: none;
   }
 
-  /* Równy dok ikon 100% szerokości — każdy przycisk ZAWSZE się mieści (w tym Karty, Pauza, Zakończ) */
   body.in-game .icon-actions {
     width: 100%;
     margin-left: 0;
@@ -2320,7 +2329,6 @@ html.anim-off .card-inner.flipped .card-front { display: flex; }
     width: 100%;
   }
 
-  /* Na telefonie 3 przyciski wyboru P/W w wygodnym pionowym stosie */
   .choice-cards-grid {
     grid-template-columns: 1fr;
     gap: 10px;
