@@ -16,6 +16,10 @@
 
   <!-- Krytyczne style strażnika blokerów (działają nawet przy zablokowanym style.css) -->
   <style>
+    html.mecepy-guard-lock,
+    body.mecepy-guard-lock {
+      overflow: hidden !important;
+    }
     .blocker-bar {
       display: none;
       align-items: center;
@@ -52,10 +56,10 @@
     .script-guard-backdrop {
       position: fixed;
       inset: 0;
-      z-index: 120;
-      background: rgba(5, 6, 10, 0.92);
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
+      z-index: 250;
+      background: rgba(5, 6, 10, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
       display: none;
       align-items: center;
       justify-content: center;
@@ -66,7 +70,7 @@
       width: 100%;
       max-width: 480px;
       background: #101218;
-      border: 1px solid rgba(251, 191, 36, 0.42);
+      border: 1px solid rgba(239, 68, 68, 0.42);
       border-radius: 18px;
       padding: 22px 20px;
       color: #f3f4f6;
@@ -83,9 +87,9 @@
       width: fit-content;
       padding: 4px 11px;
       border-radius: 999px;
-      background: rgba(251, 191, 36, 0.14);
-      border: 1px solid rgba(251, 191, 36, 0.42);
-      color: #fde68a;
+      background: rgba(239, 68, 68, 0.12);
+      border: 1px solid rgba(239, 68, 68, 0.38);
+      color: #fca5a5;
       font-size: 0.72rem;
       font-weight: 700;
       letter-spacing: 0.06em;
@@ -104,8 +108,13 @@
       padding: 9px 11px;
       display: none;
     }
-    .script-guard-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin-top: 2px; }
+    .script-guard-actions { display: grid; grid-template-columns: 1fr 1.45fr; gap: 9px; margin-top: 2px; }
     .script-guard-btn-main {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      text-decoration: none;
       background: #f3f4f6;
       color: #07080c;
       border: 1px solid #f3f4f6;
@@ -116,7 +125,13 @@
       font-weight: 700;
       cursor: pointer;
     }
+    .script-guard-btn-main:hover { background: #ffffff; }
     .script-guard-btn-sub {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      text-decoration: none;
       background: rgba(255, 255, 255, 0.04);
       color: #a1a7b5;
       border: 1px solid rgba(255, 255, 255, 0.14);
@@ -127,9 +142,14 @@
       font-weight: 500;
       cursor: pointer;
     }
+    .script-guard-btn-sub:hover {
+      background: rgba(255, 255, 255, 0.09);
+      color: #f3f4f6;
+    }
     @media (max-width: 640px) {
       .blocker-bar { flex-direction: column; align-items: flex-start; gap: 8px; }
       .script-guard-actions { grid-template-columns: 1fr; }
+      .script-guard-btn-main { order: -1; }
     }
   </style>
 
@@ -145,16 +165,20 @@
 <body>
   <!-- Ekran dla przeglądarek z całkowicie wyłączonym JavaScriptem -->
   <noscript>
-    <div style="position:fixed;inset:0;z-index:999;background:#07080c;color:#f3f4f6;display:flex;align-items:center;justify-content:center;padding:20px;font-family:system-ui,-apple-system,sans-serif;">
-      <div style="max-width:460px;background:#101218;border:1px solid rgba(251,191,36,0.45);border-radius:18px;padding:24px;line-height:1.55;">
-        <div style="font-size:0.74rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#fde68a;margin-bottom:8px;">Wymagany JavaScript</div>
+    <div style="position:fixed;inset:0;z-index:9999;background:#07080c;color:#f3f4f6;display:flex;align-items:center;justify-content:center;padding:20px;font-family:system-ui,-apple-system,sans-serif;">
+      <div style="max-width:460px;background:#101218;border:1px solid rgba(239,68,68,0.45);border-radius:18px;padding:24px;line-height:1.55;">
+        <div style="font-size:0.74rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#fca5a5;margin-bottom:8px;">Wymagany JavaScript</div>
         <h1 style="font-size:1.15rem;margin:0 0 10px 0;">Wyłącz blokowanie skryptów dla tej strony</h1>
         <p style="font-size:0.88rem;color:#a1a7b5;margin:0 0 10px 0;">
-          <strong style="color:#f3f4f6;">Na tej stronie nie ma żadnych reklam ani trackerów.</strong> Karcianka działa w całości lokalnie w przeglądarce i korzysta z wielu własnych skryptów (karty, dźwięki, animacje, kary i zdarzenia).
+          <strong style="color:#f3f4f6;">Na tej stronie nie ma żadnych reklam ani trackerów.</strong> Karcianka działa w całości lokalnie w przeglądarce i korzysta z własnych skryptów (karty, dźwięki, animacje, kary, regulamin i licencja).
         </p>
-        <p style="font-size:0.84rem;color:#a1a7b5;margin:0;">
-          Włącz obsługę JavaScript lub dodaj stronę do wyjątków w blokerze skryptów, a następnie odśwież kartę.
+        <p style="font-size:0.84rem;color:#a1a7b5;margin:0 0 16px 0;">
+          Włącz obsługę JavaScript lub dodaj <strong style="color:#f3f4f6;">mecepy.github.io</strong> do wyjątków w blokerze skryptów, a następnie odśwież kartę.
         </p>
+        <div style="display:grid;grid-template-columns:1fr 1.4fr;gap:9px;">
+          <a href="https://www.google.com" style="display:inline-flex;align-items:center;justify-content:center;text-decoration:none;background:rgba(255,255,255,0.04);color:#a1a7b5;border:1px solid rgba(255,255,255,0.14);border-radius:10px;padding:11px 14px;font-size:0.84rem;font-weight:500;">Wyjdź ze strony</a>
+          <a href="" style="display:inline-flex;align-items:center;justify-content:center;text-decoration:none;background:#f3f4f6;color:#07080c;border:1px solid #f3f4f6;border-radius:10px;padding:11px 14px;font-size:0.84rem;font-weight:700;">Wyłączyłem bloker — odśwież</a>
+        </div>
       </div>
     </div>
   </noscript>
@@ -252,7 +276,7 @@
       </div>
     </nav>
 
-    <!-- Dyskretny pasek informacyjny (pokazywany wyłącznie po wykryciu aktywnego blokera) -->
+    <!-- Dyskretny pasek informacyjny (pokazywany wyłącznie po wykryciu aktywnego blokera reklam) -->
     <div id="blockerNoticeBar" class="blocker-bar" role="status" aria-live="polite">
       <div class="blocker-bar-text">
         🛡️ <strong>Wykryto aktywny bloker skryptów lub reklam.</strong> Na tej stronie <strong>nie ma żadnych reklam</strong> — dodaj ją do wyjątków, żeby wielowarstwowe skrypty, animacje i dźwięki gry nie zacinały się podczas rozgrywki.
@@ -811,7 +835,7 @@
   <!-- STOPKA (ukrywana w trakcie gry) -->
   <footer class="site-footer">
     <div class="footer-inner">
-      © 2026 Mecepy. Wszelkie prawa zastrzeżone. Strona wolna od reklam i trackerów.
+      © 2026 Mecepy • Wszelkie prawa zastrzeżone. Strona wolna od reklam i trackerów. Zakaz kopiowania oraz wykorzystywania plików, grafik i treści w celach komercyjnych i marketingowych.
     </div>
   </footer>
 
@@ -1174,25 +1198,27 @@
   <div id="scriptGuardModal" class="script-guard-backdrop" role="alertdialog" aria-modal="true" aria-labelledby="scriptGuardTitle">
     <div class="script-guard-card">
       <div class="script-guard-badge">🛡️ Wykryto blokowanie skryptów</div>
-      <div id="scriptGuardTitle" class="script-guard-title">Wyłącz bloker skryptów / reklam dla tej strony</div>
+      <div id="scriptGuardTitle" class="script-guard-title">Wyłącz bloker skryptów, aby korzystać ze strony</div>
       <p class="script-guard-desc">
-        <strong>Na tej stronie nie ma żadnych reklam, wyskakujących okienek ani skryptów śledzących.</strong> Gra korzysta jednak z kilku lokalnych modułów (karty, animacje, dźwięki Web Audio, kary i zdarzenia), a blokery skryptów mogą je zatrzymywać lub zacinać rozgrywkę.
+        <strong>Na tej stronie nie ma żadnych reklam, wyskakujących okienek ani skryptów śledzących.</strong> Wymagane skrypty (karty, animacje, dźwięki, regulamin i licencja) zostały jednak zablokowane, przez co akceptacja regulaminu została zresetowana.
       </p>
       <div id="scriptGuardList" class="script-guard-list"></div>
       <p class="script-guard-desc">
-        Dodaj tę stronę do wyjątków w swoim blokerze (np. uBlock, Brave Shields, NoScript, AdGuard) i odśwież kartę.
+        Dodaj <strong>mecepy.github.io</strong> do wyjątków w swoim blokerze (np. uBlock, Brave Shields, NoScript, AdGuard), odśwież stronę i zaakceptuj regulamin ponownie.
       </p>
       <div class="script-guard-actions">
-        <button id="btnGuardReload" class="script-guard-btn-main" type="button">Odśwież stronę</button>
-        <button id="btnGuardDismiss" class="script-guard-btn-sub" type="button">Spróbuj mimo to</button>
+        <button id="btnGuardExit" class="script-guard-btn-sub" type="button">Wyjdź ze strony</button>
+        <button id="btnGuardReload" class="script-guard-btn-main" type="button">Wyłączyłem bloker — odśwież</button>
       </div>
     </div>
   </div>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <!-- MOTYWY SEZONOWE ZE STRONY GŁÓWNEJ (opcjonalne) -->
+  <!-- MOTYWY SEZONOWE, LICENCJA I REGULAMIN ZE STRONY GŁÓWNEJ -->
   <script src="/motywy.js" defer></script>
+  <script src="/licencja.js?v=2" defer onerror="window.__karciankaScriptFailed('licencja.js')"></script>
+  <script src="/regulamin.js?v=2" defer onerror="window.__karciankaScriptFailed('regulamin.js')"></script>
 
   <!-- MODUŁY KARCIANKI -->
   <script src="players.js?v=3" defer onerror="window.__karciankaScriptFailed('players.js')"></script>
@@ -1208,6 +1234,26 @@
       'use strict';
 
       var ACK_KEY = 'karcianka_blocker_ack_v1';
+      var TERMS_STORAGE_KEY = 'mecepy_terms_accepted_v1';
+      var DECLINE_URL = 'https://www.google.com';
+
+      function resetTermsAcceptance() {
+        try {
+          window.localStorage.removeItem(TERMS_STORAGE_KEY);
+        } catch (e) {}
+      }
+
+      function canUseLocalStorage() {
+        try {
+          var key = '__mecepy_karcianka_storage_test__';
+          window.localStorage.setItem(key, '1');
+          var ok = window.localStorage.getItem(key) === '1';
+          window.localStorage.removeItem(key);
+          return ok;
+        } catch (e) {
+          return false;
+        }
+      }
 
       function checkMissingModules() {
         var missing = [];
@@ -1217,6 +1263,8 @@
         if (!window.KarciankaPenalties) missing.push('penalties.js');
         if (!window.KarciankaEvents) missing.push('zdarzenia.js');
         if (!window.__KARCIANKA_APP_READY__) missing.push('app.js');
+        if (typeof window.MecepyLicense === 'undefined') missing.push('licencja.js');
+        if (typeof window.MecepyTerms === 'undefined') missing.push('regulamin.js');
 
         var failed = Array.isArray(window.__KARCIANKA_FAILED_SCRIPTS__) ? window.__KARCIANKA_FAILED_SCRIPTS__ : [];
         for (var i = 0; i < failed.length; i++) {
@@ -1248,7 +1296,7 @@
 
       window.addEventListener('load', function () {
         var btnReload = document.getElementById('btnGuardReload');
-        var btnDismiss = document.getElementById('btnGuardDismiss');
+        var btnExit = document.getElementById('btnGuardExit');
         var guardModal = document.getElementById('scriptGuardModal');
         var guardList = document.getElementById('scriptGuardList');
         var noticeBar = document.getElementById('blockerNoticeBar');
@@ -1256,12 +1304,14 @@
 
         if (btnReload) {
           btnReload.addEventListener('click', function () {
+            resetTermsAcceptance();
             window.location.reload();
           });
         }
-        if (btnDismiss && guardModal) {
-          btnDismiss.addEventListener('click', function () {
-            guardModal.classList.remove('open');
+        if (btnExit) {
+          btnExit.addEventListener('click', function () {
+            resetTermsAcceptance();
+            window.location.replace(DECLINE_URL);
           });
         }
         if (btnDismissBar && noticeBar) {
@@ -1273,11 +1323,21 @@
 
         setTimeout(function () {
           var missing = checkMissingModules();
-          if (missing.length > 0 && guardModal) {
+          var storageBlocked = !canUseLocalStorage();
+
+          if ((missing.length > 0 || storageBlocked) && guardModal) {
+            resetTermsAcceptance();
+
             if (guardList) {
+              var notes = [];
+              if (missing.length > 0) notes.push('Niezaładowane moduły: ' + missing.join(', '));
+              if (storageBlocked) notes.push('Zablokowana pamięć przeglądarki (localStorage)');
               guardList.style.display = 'block';
-              guardList.textContent = 'Niezaładowane moduły: ' + missing.join(', ');
+              guardList.textContent = notes.join(' • ');
             }
+
+            document.documentElement.classList.add('mecepy-guard-lock');
+            document.body.classList.add('mecepy-guard-lock');
             guardModal.classList.add('open');
             return;
           }
@@ -1287,7 +1347,7 @@
           if (!alreadyAck && noticeBar && detectCosmeticBlocker()) {
             noticeBar.classList.add('visible');
           }
-        }, 700);
+        }, 900);
       });
     })();
   </script>
