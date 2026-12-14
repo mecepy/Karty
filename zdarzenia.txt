@@ -571,3 +571,503 @@ BOMB | [15s] Przekazujcie telefon dalej! Każdy podaje słowo mające dokładnie
 BOMB | [18s] Przekazujcie telefon dalej! Każdy podaje rzecz, która zawsze jest zimna albo mroźna!
 BOMB | [20s] Przekazujcie telefon dalej! Każdy podaje prezent, który nadaje się na urodziny znajomego!
 BOMB | [18s] Przekazujcie telefon dalej! Każdy podaje zwierzę żyjące w wodzie, dżungli lub na sawannie!
+ALL | TELEFONICZNA RULETKA! Wszyscy kładą odblokowane telefony ekranem do góry na środku stołu — czyj ekran jako pierwszy zaświeci się od powiadomienia, ten robi 15 przysiadów!
+ALL | SĄD OSTATECZNY! Na 3, 2, 1 każdy wskazuje palcem osobę, którą najchętniej wyrzuciłby ze statku kosmicznego — kto zbierze najwięcej głosów, oddaje 1 punkt albo robi 10 pompek!
+ALL | LICYTACJA HARDCORE! {gracz} wymyśla jedną mocną karę, a stół licytuje, kto zrobi więcej przysiadów, żeby uniknąć jej wykonania — kto odpuści pierwszy, przyjmuje karę!
+ALL | ALARM BUDZIKOWY! Wszyscy odpalają na sekundę swój domyślny dźwięk budzika z telefonu — {gracz} wskazuje osobę z najbardziej irytującym alarmem, a ta traci 1 punkt lub robi 10 pajacyków!
+ALL | CZYSTY BLEF! Każdy mówi po kolei jedno szokujące zdanie o sobie (prawdę albo zmyślone). Na koniec głosujecie, kto skłamał najgorzej — przegrany robi 10 przysiadów!
+ALL | BITWA NA SCREENY! Wszyscy pokazują jednocześnie ostatni zapisany zrzut ekranu z telefonu. Osoba z najbardziej losowym lub podejrzanym screenem (wybiera {cel}) pije karną kolejkę albo robi 10 pompek!
+ALL | STARCIE SNAJPERÓW! Wszyscy zamykają oczy. Na hasło {gracz} „OTWÓRZ” każdy patrzy na jedną wybraną osobę — jeśli dwie osoby złapią kontakt wzrokowy, obie robią 10 przysiadów!
+ALL | TEST LOJALNOŚCI! Wszyscy piszą w tajemnicy na telefonie imię osoby ze stołu, której NIE pożyczyliby 500 zł. Na 3, 2, 1 pokazujecie ekrany!
+ALL | WYŚCIG PO KREW! Kto najszybciej wyśle na główną grupę znajomych samą emotkę 🚔 (bez tłumaczenia przez 2 minuty), dostaje nietykalność na następną rundę — kto ostatni, robi 10 przysiadów!
+ALL | PARANOJA W POKOJU! Każdy bez wstawania musi w 4 sekundy schować coś małego z kieszeni lub ze stołu pod ubraniem albo za plecami. {gracz} wskazuje dwie osoby do „rewizji” — kto wpadnie, przegrywa!
+ALL | POKER FACE 18+! Wszyscy biorą łyk wody do ust i nie połykają. {gracz} przez 20 sekund czyta najbardziej absurdalne lub nieprzyzwoite zdania — kto pierwszy parsknie, sprząta stół po grze!
+ALL | CZARNA LISTA! Wszyscy sprawdzają, ile dokładnie mają zablokowanych osób na Instagramie, Messengerze albo w telefonie. Rekordzista wybiera ofiarę 15 przysiadów!
+ALL | BRUTALNY RANKING! Na 3, 2, 1 wszyscy wstają i w 10 sekund ustawiają się w rzędzie od osoby, która ma dzisiaj najwięcej za uszami, do największego aniołka — dyskusja dozwolona!
+ALL | DARMOWY ROAST! Każdy po kolei ma 5 sekund, żeby rzucić jeden krótki, złośliwy (ale zabawny) docinek osobie po swojej lewej — kto się zatnie, robi 10 przysiadów!
+ALL | ZBIOROWA SPOWIEDŹ! Wszyscy podnoszą 5 palców. {gracz} mówi jedno mocne „Nigdy przenigdy” — kto to robił, opuszcza palec i bierze łyk napoju (lub 5 przysiadów)!
+ALL | WOJNA NA TAPETY! Wszyscy jednocześnie pokazują swoje tapety ekranu głównego (nie blokady!). Osoba z najbardziej nudną domyślną tapetą robi 10 pajacyków!
+ALL | KTO PIERWSZY PĘKNIE! Cały stół siada w pozycji „niewidzialnego krzesła” bez oparcia albo robi deskę (plank) jednocześnie — ostatnia osoba, która wytrzyma, może ukarać dowolnego gracza!
+ALL | PRZESŁUCHANIE! Każdy przy stole podaje w 3 sekundy swoją najgorszą wadę charakteru — bez słodzenia typu „jestem zbyt miły”. Kto ściemnia, dostaje weto od stołu i robi 10 przysiadów!
+ALL | TAJNE GŁOSOWANIE KCIUKAMI! Wszyscy zamykają oczy. {gracz} zadaje niewygodne pytanie „Kto z nas...”, a każdy podnosi rękę, jeśli to o nim — tylko {gracz} widzi, kto się przyznał!
+ALL | KONTROLA PORTFELA! Kto przy stole ma na koncie w aplikacji (albo w portfelu) najmniej końcówek w groszach / najmniej banknotów, ten wymyśla brutalną zasadę na następną rundę!
+ALL | SZYBKI DISSTRACK! Idziecie w kółko: każdy musi w 4 sekundy rzucić jeden rymujący się wers atakujący osobę po prawej. Kto wypadnie z rytmu, odpada z rundy z karą!
+ALL | CZAS PRZED EKRANEM — SĄD! Wszyscy odpalają w ustawieniach dzienny czas przed ekranem z wczoraj. Osoba z największym wynikiem dostaje zakaz dotykania telefonu przez 4 rundy!
+ALL | GŁOSY Z OTCHŁANI! Wszyscy zamykają oczy, {gracz} cicho klepie jedną osobę w ramię — ta osoba udaje zmienionym głosem „Jestem zdrajcą”. Reszta ma 1 strzał, żeby zgadnąć, kto to!
+ALL | ZAMIANA TOŻSAMOŚCI! Na najbliższe 2 minuty cały stół przesuwa swoje imiona o jedno miejsce w prawo — jeśli ktoś zareaguje na swoje prawdziwe imię, robi 5 przysiadów!
+ALL | EKSPRESOWE ALIBI! {gracz} rzuca przestępstwo (np. „Kradzież 50 paczek chipsów z Żabki”), a każdy ma 5 sekund na podanie przekonującego alibi — najgorsze alibi przegrywa!
+ALL | TEST ODWAGI! Wszyscy otwierają kamerę przednią w najgorszym kącie od dołu i na 3, 2, 1 robią zdjęcie — {cel} wybiera najbrzydsze, a jego autor pokazuje je przez 5 sekund całemu stołowi!
+ALL | ZDRADA W BIAŁY DZIEŃ! Wszyscy trzymają pod stołem dłoń: pięść = „współpraca”, otwarta dłoń = „zdrada”. Na 3, 2, 1 wyciągacie ręce — jeśli zdradziła tylko 1 osoba, reszta robi 10 przysiadów; jeśli więcej, zdrajcy robią 15!
+ALL | KTO MA NAJSTARSZE ZDJĘCIE! Kto w 10 sekund znajdzie w swoim telefonie zdjęcie sprzed najdłuższego czasu i pokaże je grupie, wygrywa immunitet na jedno wyzwanie!
+ALL | SPRAWDZAM HISTORIĘ! Wszyscy otwierają aplikację muzyczną i pokazują ostatnio odtworzony utwór. Osoba z najbardziej obciachowym lub dziwnym tytułem śpiewa jego fragment!
+ALL | GŁUCHY TELEFON 18+/CHAOS! {gracz} wymyśla maksymalnie absurdalne, pokręcone zdanie i puszcza szeptem w kółko — jeśli na końcu wyjdzie zupełnie co innego, cały stół robi po 5 przysiadów!
+ALL | POLOWANIE NA CZAROWNICE! Każdy przez 10 sekund patrzy podejrzliwie na dowolną osobę i oskarża ją o zmyśloną zbrodnię z tego tygodnia — najlepszy aktor zgarnia brawa, najgorszy robi 8 pompek!
+ALL | BITWA NA NAJSTARSZY KONTAKT! Wszyscy przewijają listę czatów na sam dół (albo wpisują w szukajkę „2021”) i czytają pierwszą losową wiadomość, która wyskoczy!
+ALL | MASOWY DETOKS! Wszystkie telefony lecą na jedną kupkę na środku stołu na najbliższe 3 rundy. Kto nie wytrzyma i sięgnie po swój, oddaje hasło do następnego zdjęcia profilowego!
+ALL | SYMULATOR FREAK FIGHTU! Wszyscy wstają, dobierają się w pary (jeśli nieparzyście, jedna trójka) i przez 10 sekund robią jak najbardziej wściekły face-to-face bez dotykania — kto pierwszy parsknie, przegrywa!
+ALL | ANONIMOWA BRUTALNOŚĆ! Każdy zapisuje w telefonie jedno szczere zdanie krytyki pod adresem całego stołu i czyta je głosem lektora z telewizji!
+ALL | NAJSZYBSZY PALEC NA ZACHODZIE! {gracz} rzuca losowe słowo — kto jako ostatni wyśle je w wiadomości na Waszą wspólną grupę (albo napisze w notatniku i pokaże ekran), robi 10 przysiadów!
+ALL | WOJNA NA BUDŻET! Wszyscy wpisują w kalkulatorze kwotę, za którą zgodziliby się ogolić brwi jeszcze dzisiaj. Na 3, 2, 1 pokazujecie ekrany — kto podał najmniej, dostaje tytuł „Najtańszej Godności”!
+ALL | KONTROLA PLECAKÓW I KIESZENI! Każdy musi w 5 sekund wyciągnąć z kieszeni, torby albo otoczenia najdziwniejszą rzecz, jaką ma przy sobie — właściciel najnudniejszej rzeczy przegrywa!
+ALL | ZBIOROWY TEST RÓWNOWAGI! Wszyscy stają na lewej nodze, zamykają oczy i dotykają prawym palcem wskazującym nosa — ostatnia osoba, która utrzyma pozycję, rozdaje 10 przysiadów!
+ALL | PRZEKAZANIE KLĄTWY! {gracz} rzuca wyimaginowany granat do wybranej osoby, ta do kolejnej — po 5 sekundach {gracz} krzyczy „BOOM!”, a osoba, na którą akurat padło, odpowiada na pytanie bez filtra!
+ALL | BITWA NA MEMY! Każdy ma 15 sekund, żeby znaleźć w galerii najbardziej chorego albo śmiesznego mema i pokazać go stołowi — kto wywoła najmniej śmiechu, robi 10 pajacyków!
+ALL | SZYBKI SĄD NAD {gracz}! Każdy gracz po kolei rzuca jedną rzecz, którą {gracz} robi źle albo za często — {gracz} ma zakaz bronienia się i musi tylko mówić „Przyjmuję wyrok”!
+ALL | ZMIANA GRAWITACJI! Przez następną minutę nikt nie może siedzieć na krześle ani kanapie — cały stół przenosi się na podłogę albo stoi!
+ALL | KTO PIERWSZY SPALI TEMAT! Na 3, 2, 1 każdy wykrzykuje jedną rzecz, której nienawidzi w polskiej szkole, pracy albo komunikacji miejskiej — kto powtórzy cudze hasło, przegrywa!
+ALL | BITWA NA RIPOSTY! {gracz} rzuca prowokacyjny tekst osobie po lewej, ta musi w 4 sekundy rzucić ripostę i zaatakować kolejną osobę — kto się zatnie, odpada z karą!
+ALL | TEST PAMIĘCI O EKIPIE! Wszyscy zamykają oczy. {gracz} zadaje 3 pytania o to, co kto ma dziś na sobie (np. kto ma białe buty?). Kto popełni błąd, robi 5 przysiadów za każdą wpadkę!
+ALL | KONTROLA JAKOŚCI SNAKÓW! Wszyscy na 3, 2, 1 pokazują palcem na osobę, która ich zdaniem przyniosła dzisiaj najmniej do stołu (albo zjadła najwięcej) — wskazany stawia następny toast!
+ALL | REWOLUCJA MIEJSC! Na hasło „CHAOS” każdy musi w 5 sekund usiąść w zupełnie innej części pokoju i przybrać możliwie najdziwniejszą pozę — ostatni gracz robi 10 przysiadów!
+ALL | GŁOSOWANIE W CIEMNO! Wszyscy kładą głowy na stole z zamkniętymi oczami. {gracz} pyta „Kto przy tym stole kłamał dzisiaj przynajmniej raz?”, a każdy podnosi kciuk w górę (tak) lub w dół (nie)!
+ALL | POLOWANIE NA BATERIĘ! Wszyscy sprawdzają, ile procent baterii zjadła im dzisiaj aplikacja numer 1. Kto ma najwyższy wynik uzależnienia od ekranu, robi 15 pajacyków!
+ALL | AKCJA ABORDAŻ! Każdy ma 5 sekund, żeby ukraść jakikolwiek bezpieczny drobny przedmiot ze stołu przed sobą — kto zostanie z pustymi rękami, oddaje fant na 2 rundy!
+ALL | SYMULATOR KOMISARIATU! Każdy po kolei ma 5 sekund, żeby wymyślić powód, za jaki osoba po jego prawej stronie trafiłaby na dołek w sobotnią noc!
+ALL | CISZA PRZED BURZĄ! Przez najbliższe 30 sekund absolutnie nikt nie może się poruszyć ani wydać dźwięku — pierwsza osoba, która drgnie albo parsknie, dostaje karę od reszty!
+ALL | RANKING PRZETRWANIA! Na 3, 2, 1 wszyscy wskazują osobę, która pierwsza umarłaby w horrorze, bo poszłaby sprawdzić dziwny hałas w piwnicy!
+ALL | ZAKŁAD O GODZINĘ! Wszyscy bez patrzenia na zegarki i telefony mówią na głos dokładną godzinę co do minuty. Osoba najdalej od prawdy robi 10 przysiadów!
+ALL | MASOWY PLAYBACK! {gracz} puszcza na 15 sekund znany hit z telefonu — wszyscy muszą udawać, że są zespołem rockowym na wielkim koncercie, a najsłabszy aktor robi karę!
+ALL | KOLEJKA ZDRADY! Każdy gracz szepcze osobie po swojej lewej jedno mocne, wstydliwe słowo — potem każdy na głos układa z otrzymanego słowa normalne, poważne zdanie!
+ALL | BITWA NA AKCENTY! Każdy gracz po kolei musi powiedzieć zdanie „Znam wszystkie wasze brudne sekrety” z zupełnie innym, przerysowanym akcentem — najgorsza próba przegrywa!
+ALL | TEST NA PSYCHOPATĘ! Wszyscy otwierają notatki w telefonie i pokazują wyłącznie LICZBĘ zapisanych notatek. Rekordzista czyta tytuł swojej najnowszej notatki!
+ALL | WIELKI RESET! Wszyscy wstają, zamieniają się miejscami całkowicie losowo i przybijają z nowym sąsiadem po lewej piątkę z hasłem „Zaczynamy prawdziwą grę!”!
+LOCK | {gracz}, pokaż całemu stołowi swoje 3 ostatnie wyszukiwania w Google albo na TikToku — bez usuwania i bez litości!
+LOCK | [20s] {gracz}, zrób 15 pełnych pompek albo 25 szybkich przysiadów — nie ma żadnego zmiłuj!
+LOCK | {gracz}, otwórz swój komunikator i wyślij do 4. osoby z listy ostatnich czatów wiadomość: „Muszę Ci coś w końcu przyznać, nie mogłem dłużej udawać...” — zero wyjaśnień przez 3 minuty!
+LOCK | {gracz}, oddaj odblokowany telefon {cel} na 15 sekund — może przejrzeć wyłącznie Twoje 10 ostatnich zdjęć w galerii i wybrać jedno do pokazania reszcie (bez nudesów)!
+LOCK | [30s] {gracz}, utrzymaj idealną deskę (plank) przez pół minuty, odpowiadając jednocześnie na 3 szybkie, wredne pytania od {cel}!
+LOCK | {gracz}, zadzwoń na głośnomówiącym do znajomego spoza gry i przez 15 sekund błagaj go śmiertelnie poważnym głosem o alibi na wczorajszy wieczór!
+LOCK | {gracz}, przeczytaj na głos z maksymalnym dramatyzmem swoją najstarszą lub najdziwniejszą notatkę w telefonie — wybiera {cel} na ślepo po dacie!
+LOCK | [20s] {gracz}, wyjdź na środek pokoju i zrób 20-sekundowe „face-to-face” z wyimaginowanym rywalem na gali freak fightowej — z wyzwiskami (bez ostrych wulgaryzmów), krzykiem i przewróceniem wyimaginowanego stołu!
+LOCK | {gracz}, wypij pół szklanki wody lub swojego napoju z zamkniętymi oczami i rękami splecionymi za plecami — poi Cię wyłącznie {cel}!
+LOCK | {gracz}, zrób teraz najbrzydsze możliwe selfie z podwójnym podbródkiem z lampą błyskową i wrzuć je na 10 minut na swoją relację z podpisem „Ktoś chętny na kawę?”!
+LOCK | [20s] {gracz}, wskaż bez żadnej dyplomacji jedną osobę przy stole, której najbardziej nie ufasz w kryzysowej sytuacji, i wyjaśnij dlaczego!
+LOCK | {gracz}, pozwól {cel} wysłać jedną całkowicie absurdalną, ale nieszkodliwą głosówkę (lub SMS) z Twojego telefonu do wybranego przez Ciebie kumpla spoza pokoju!
+LOCK | [25s] {gracz}, odegraj parodię youtubera przepraszającego za wielką aferę — musisz w trakcie wycisnąć z siebie choć jedną dramatyczną łzę lub głębokie westchnienie!
+LOCK | {gracz}, pokaż grupie ostatnią rzecz, którą kupiłeś lub wrzuciłeś do koszyka w internecie, i wytłumacz się z jej ceny!
+LOCK | [30s] {gracz}, zrób krzesełko przy ścianie (wall sit) bez podpierania dłońmi o uda aż do końca czasu — jeśli zjedziesz wcześniej, {cel} wymyśla Ci dodatkowe zadanie!
+LOCK | {gracz}, odtwórz na głośniku ostatnią wysłaną przez siebie wiadomość głosową dłuższą niż 5 sekund — zero przewijania!
+LOCK | {gracz}, zdejmij oba buty (albo bluzę) i oddaj je {cel} jako zastaw na 3 pełne rundy — zero dyskusji!
+LOCK | [20s] {gracz}, przeprowadź bezlitosny, ale celny 20-sekundowy roast osoby {cel} prosto w oczy — na koniec bez żadnego komplementu na osłodę!
+LOCK | {gracz}, zjedz łyżeczkę musztardy, ketchupu, soku z cytryny albo ostrego sosu z kuchni bez popijania przez 30 sekund!
+LOCK | [15s] {gracz}, wymień 5 rzeczy, których najbardziej się w sobie wstydzisz albo które totalnie zawaliłeś w tym roku — bez uników!
+LOCK | {gracz}, pozwól osobie po Twojej lewej wybrać jedną aplikację z Twojego telefonu, której czas spędzony w tym tygodniu musisz głośno ogłosić całemu stołowi!
+LOCK | [20s] {gracz}, zaśpiewaj na całe gardło refren najbardziej żenującej piosenki disco polo, jaką znasz, patrząc głęboko w oczy {cel}!
+LOCK | {gracz}, wyślij do losowego znajomego z ostatnich 5 czatów zdjęcie swojej stopy w skarpetce z podpisem „Masz darmową próbkę, reszta za przelewem”!
+LOCK | [30s] {gracz}, przez pół minuty stół zadaje Ci szybkie pytania „tak/nie” o Twoje grzeszki i tajemnice — nie masz prawa skłamać ani przemilczeć żadnego!
+LOCK | {gracz}, zamień się z {cel} miejscem ORAZ górną częścią ubioru (bluzą, swetrem albo koszulą) na najbliższe 3 rundy!
+LOCK | [20s] {gracz}, weź kostkę lodu w dłoń i zaciśnij pięść aż do końca czasu, opowiadając w międzyczasie o swojej najgorszej wpadce z przeszłości!
+LOCK | {gracz}, otwórz listę „Ostatnio usunięte” w swojej galerii i pokaż ekran wyłącznie osobie {cel} na równe 10 sekund!
+LOCK | [20s] {gracz}, udawaj rozwścieczonego gracza CS-a albo LoL-a, któremu w 90. minucie padł internet — 20 sekund czystej aktorskiej furii bez niszczenia mebli!
+LOCK | {gracz}, przez 3 kolejne rundy musisz siedzieć na podłodze dokładnie pod krzesłem {cel} jak jego osobisty giermek!
+LOCK | [15s] {gracz}, powiedz bez zająknięcia i w pełni szczerze, kogo przy tym stole uważasz za najbardziej dwulicowego w grach towarzyskich i dlaczego!
+LOCK | {gracz}, wyślij na główną grupę znajomych wiadomość „Oficjalnie potwierdzam, że {cel} miał rację we wszystkim od samego początku” i nie kasuj jej przez godzinę!
+LOCK | [20s] {gracz}, zrób 10 burpees (padnij-powstań) albo wypij pełną szklankę zimnej wody duszkiem bez odrywania ust!
+LOCK | {gracz}, pozwól {cel} ustawić Ci na 24 godziny dowolny bezpieczny pseudonim na Waszym głównym czacie!
+LOCK | [25s] {gracz}, zadzwoń na wyimaginowaną policję i zgłoś z absolutną powagą, że {cel} ukradł Ci dzisiaj całą godność i pół paczki przekąsek!
+LOCK | {gracz}, pokaż grupie swoje najstarsze zdjęcie profilowe z Facebooka, Instagrama albo legitymacji szkolnej — zero zasłaniania twarzy!
+LOCK | [20s] {gracz}, ustaw wszystkie osoby siedzące przy tym stole w ścisłym rankingu od najbardziej atrakcyjnej charyzmą do największego zamulacza!
+LOCK | {gracz}, włóż kostkę lodu za kołnierz swojej koszulki z tyłu na plecy i nie wyciągaj jej, dopóki nie spadnie na sam dół!
+LOCK | [20s] {gracz}, włącz na telefonie pierwszą piosenkę z historii YouTube lub Spotify i zatańcz do niej na środku pokoju z pełną powagą jak w teledysku!
+LOCK | {gracz}, pozwól {cel} narysować zmywalnym długopisem mały napis lub symbol (np. „VIP” albo wąsy) na Twoim policzku lub dłoni — nie zmywasz do końca gry!
+LOCK | [15s] {gracz}, zakręć się w miejscu 10 razy w szybkim tempie, a potem przejdź prostą linią przez pokój i przybij piątkę {cel}!
+LOCK | {gracz}, wyznaj jedną rzecz, którą skłamałeś wcześniej dzisiejszego wieczoru (albo przyznaj się do największego kłamstwa z ostatniego miesiąca)!
+LOCK | [20s] {gracz}, odegraj parodię polskiego polityka odpowiadającego na niewygodne pytanie {cel} — nie wolno Ci odpowiedzieć na temat, ale musisz krzyczeć i gestykulować!
+LOCK | {gracz}, otwórz na telefonie lupkę wyszukiwania na Instagramie lub TikToku i pokaż wszystkim, jakie 3 pierwsze profile lub hasła tam wiszą!
+LOCK | [20s] {gracz}, zrób na środku pokoju najbardziej komiczny, przerysowany striptiz samej kurtki, bluzy lub skarpetki do muzyki z telefonu!
+LOCK | {gracz}, zadzwoń do znajomego spoza pokoju i na głośnomówiącym poproś go w 10 sekund, żeby pożyczył Ci „pilnie trzy kaczki albo drabinę, nie pytaj po co”!
+LOCK | [15s] {gracz}, wytrzymaj w bezruchu z kamienną twarzą przez 15 sekund, podczas gdy cały stół ma prawo mówić cokolwiek, żeby Cię rozśmieszyć!
+LOCK | {gracz}, oddaj swój telefon osobie {cel} na 10 sekund — może wysłać jedną samą losową emotkę (np. 🍆, 🤡 lub 🦆) do trzeciej osoby z Twoich ostatnich czatów!
+LOCK | [25s] {gracz}, wygłoś płomienną mowę obrończą dla samego siebie, tłumacząc grupie, dlaczego mimo wszystkich Twoich wpadek nadal warto się z Tobą zadawać!
+LOCK | {gracz}, załóż na obie dłonie skarpetki jak rękawiczki i siedź w nich przez 2 pełne rundy — w tym czasie pijesz i obsługujesz telefon wyłącznie w skarpetkach!
+LOCK | [20s] {gracz}, wciel się w niezwykle toksycznego szefa („Panie Areczku...”) i w 20 sekund wyjaśnij {cel}, dlaczego dzisiaj nie dostanie ani punktu, ani premii!
+LOCK | {gracz}, przyznaj się głośno przed całym stołem, na kogo z obecnych tutaj osób byłeś kiedyś szczerze wkurzony, ale nic nie powiedziałeś!
+LOCK | [15s] {gracz}, spróbuj zjeść suchego krakersa lub ciastko i natychmiast wyraźnie zagwizdać melodię „Sto lat” przed końcem czasu!
+LOCK | {gracz}, wyślij do swojego rodzeństwa lub bliskiego kumpla wiadomość „Ej, to normalne, że od wczoraj słyszę w pokoju ciche tykanie z kaloryfera?” i przeczytaj odpowiedź!
+LOCK | [20s] {gracz}, wykonaj 20 szybkich dotknięć barków w pozycji deski (plank shoulder taps) na środku pokoju!
+LOCK | {gracz}, pokaż grupie ostatnią wysłaną przez siebie wiadomość na Messengerze lub WhatsAppie (wystarczy sam tekst bez pokazywania imienia odbiorcy)!
+LOCK | [tajne] {gracz}, w ciągu dwóch kolejnych rund wpleć naturalnie w rozmowę słowo „komisariat” albo „alibi” tak, żeby nikt się nie zorientował — jak Cię przyłapią, tracisz 1 pkt!
+LOCK | [tajne] {gracz}, zanim miną dwie kolejne rundy, spraw dyskretnie, żeby {cel} powiedział słowo „pieniądze” albo „kasa” — sam nie możesz użyć tych słów!
+LOCK | [tajne] {gracz}, przez dwie kolejne rundy za każdym razem, gdy {cel} coś powie, spójrz na niego z miną pełną podejrzliwości i cicho mruknij „Jasne, jasne...”!
+LOCK | [tajne] {gracz}, w ciągu następnej rundy wstań nagle bez słowa, podejdź do okna lub drzwi, spójrz poważnie przez 3 sekundy, powiedz „Czysto” i wróć na miejsce!
+LOCK | [tajne] {gracz}, do swojej kolejnej tury przemyć naturalnie w rozmowie zdanie o całkowicie zmyślonej kłótni z sąsiadem albo kierowcą autobusu — sprawdź, czy stół uwierzy!
+LOCK | [tajne] {gracz}, w ciągu dwóch kolejnych rund wpleć w dowolną wypowiedź wyrażenie „na czarno” z absolutnie kamienną twarzą!
+LOCK | [tajne] {gracz}, zanim minie następna kolejka, dyskretnie zamień miejscami dwa przedmioty na stole dokładnie w chwili, gdy ktoś inny czyta kartę!
+LOCK | [tajne] {gracz}, przez dwie kolejne rundy za każdym razem, gdy padnie czyjeś imię, skrzyżuj palce jednej ręki pod stołem albo wyraźnie popraw włosy — bez zdradzania zadania!
+LOCK | [tajne] {gracz}, w ciągu następnej rundy rzuć w losowym momencie śmiertelnie poważne „Pamiętajcie, że mikrofony w telefonach wszystko nagrywają” i wróć do gry jakby nigdy nic!
+LOCK | [tajne] {gracz}, przed swoją kolejną turą wpleć naturalnie w rozmowę słowo „kryptowaluty” albo „piramida”!
+LOCK | [tajne] {gracz}, w ciągu dwóch kolejnych rund spraw bez bezpośredniego pytania, żeby ktokolwiek przy stole podniósł rękę do góry!
+LOCK | [tajne] {gracz}, zanim miną dwie kolejki, powiedz {cel} raz złym imieniem i brnij przez 3 sekundy w to, że zawsze tak się nazywał!
+LOCK | [tajne] {gracz}, przez najbliższą rundę za każdym razem, gdy ktoś się zaśmieje, spójrz na podłogę z głębokim rozczarowaniem i pokręć głową!
+LOCK | [tajne] {gracz}, w ciągu dwóch kolejnych tur wpleć naturalnie w wypowiedź słowo „egzorcysta” albo „szaman”!
+LOCK | [tajne] {gracz}, przed swoją kolejną turą nachyl się do ucha osoby po lewej i szepnij jej całkowicie losowe słowo (np. „ziemniak”), po czym uśmiechnij się diabolicznie do reszty stołu!
+ABCD | {gracz}, w jakim polskim programie telewizyjnym zrobiłbyś największą karierę i memy? || Trudne Sprawy jako główny czarny charakter ; Kuchenne Rewolucje jako kucharz z brudną patelnią ; Chłopaki do wzięcia ; Konferencja przed walką na gali freak fightowej
+ABCD | {gracz}, dostajesz 500 000 zł, ale musisz wybrać jeden haczyk na cały rok. Co bierzesz? || Cały stół widzi moją lokalizację i ekran 24/7 ; Zakaz wychodzenia z domu po 20:00 ; Noszę codziennie jaskrawy dres z napisem SCAM ; Przez rok jem wyłącznie parówki z Żabki
+ABCD | {gracz}, zostajesz przyłapany przez policję na głupim wybryku o 3 w nocy z ekipą. Co robisz? || Biorę wszystko na siebie i negocjuję mandat ; Wymyślam najbardziej bezczelne kłamstwo życia ; Uciekam sprintem w krzaki bez oglądania się ; Zwalam całą winę na {cel}, bo wygląda podejrzanie
+ABCD | {gracz}, gdybyś musiał opublikować jedną rzecz ze swojego telefonu na głównym profilu na 24 godziny, co najmniejszy przypał? || Pełna lista wyszukiwań w Google z miesiąca ; Ostatnie 5 notatek z telefonu ; 10 ostatnich zdjęć z galerii ; Ostatnia rozmowa z najlepszym znajomym
+ABCD | {gracz}, wygrywasz 10 milionów, ale warunkiem jest publiczna walka w klatce 1 na 1. Kogo wybierasz na rywala? || {cel} po trzech energetykach ; Wielkiego, wkurzonego gąsiora z parku ; Pudziana, ale z jedną ręką związaną ; Profesjonalnego 60-kilogramowego zawodnika MMA
+ABCD | {gracz}, jaki rodzaj internetowego skandalu najbardziej pasowałby do Ciebie, gdybyś został celebrytą? || Reklamowanie podejrzanego krypto-scamu z Dubaju ; Wyciek toksycznego nagrania z Discorda ; Pyskówka na żywo z prowadzącym wywiad ; Oszustwo w grze na turnieju charytatywnym
+ABCD | {gracz}, w środku nocy na domówce ktoś rozbił drogą rzecz gospodarza. Jak reagujesz? || Zrzucamy się wszyscy po cichu i odkupujemy ; Znikam po angielsku w 30 sekund ; Uruchamiam tryb detektywa i przesłuchuję stół ; Zgłaszam, że „to już tak było przed nami”
+ABCD | {gracz}, gdybyś musiał przez miesiąc pracować w jednym z tych miejsc za potrójną stawkę, co wybierasz? || Kasjer w Żabce w noc sylwestrową ; Kontroler biletów w nocnym autobusie ; Bramkarz przed wiejską dyskoteką ; Konsultant na infolinii z wściekłymi klientami
+ABCD | {gracz}, w jakim momencie Twojej gry w CS-a, LoL-a albo inną grę online puszczają Ci nerwy najszybciej? || Gdy mam ping 400 w kluczowej akcji ; Gdy sojusznik z 0/15 wyzywa mnie na czacie ; Gdy wywala prąd w trakcie rankeda ; Gdy przegrywam przez oczywistego cheatera
+ABCD | {gracz}, jaka jest Twoja najgorsza wada na imprezach, do której wstyd się przyznać? || Znikam bez słowa i wracam sam do domu ; Zamieniam się w natrętnego filozofa w kuchni ; Nagrywam wszystkim kompromitujące filmiki ; Puszczam swoją muzykę, której nikt inny nie chce
+ABCD | {gracz}, gdyby cały ten stół trafił na 10 lat do więzienia za głupi pomysł, jaką rolę przejmujesz w celi? || Szef handlu przemycanymi przekąskami ; Ten, kto rysuje plan ucieczki na ścianie ; Najgłośniejszy adwokat krzyczący „Jestem niewinny!” ; Ten, kto po tygodniu dogaduje się ze strażnikami
+ABCD | {gracz}, za jaką minimalną kwotę zgodziłbyś się, żeby {cel} przez 48 godzin odpisywał za Ciebie na każdą wiadomość? || 500 zł i biorę ryzyko ; 5000 zł, bo będzie co sprzątać ; 50 000 zł — tylko wtedy warto stracić znajomych ; Nawet za milion nie oddaję telefonu!
+ABCD | {gracz}, odkrywasz, że Twój bliski znajomy spotyka się potajemnie z Twoim byłym/byłą. Co robisz? || Mówię mu prosto w twarz, że to koniec znajomości ; Zaczynam udawać, że nic mnie to nie rusza ; Zbieram screeny i szykuję chłodną zemstę ; Śmieję się i życzę mu powodzenia z tym chaosem
+ABCD | {gracz}, co jest absolutnym szczytem polskiego horroru codzienności? || Opóźnienie PKP 180 minut w pociągu bez klimy ; Sąsiad z wiertarką w sobotę o 7:01 ; Kolejka na NFZ z emerytami „tylko po receptę” ; Zablokowana kasa samoobsługowa z komunikatem „Wezwij obsługę”
+ABCD | {gracz}, gdybyś mógł wymazać z internetu jedną rzecz raz na zawsze, co leci do kosza jako pierwsze? || Gale freak fightowe i konferencje ; Fałszywi guru biznesu z Dubaju ; Krótkie filmiki z głośnymi prankami w galeriach ; Komentarze anonimowych ekspertów od wszystkiego
+ABCD | {gracz}, dostajesz magiczny przycisk: naciśnięcie daje Ci 100 000 zł, ale jedna losowa osoba przy tym stole traci dostęp do internetu na pół roku. Co robisz? || Naciskam od razu bez mrugnięcia okiem ; Naciskam 5 razy i dzielę się kasą z ofiarą ; Negocjuję ze stołem przed naciśnięciem ; Odmawiam — lojalność przede wszystkim
+ABCD | {gracz}, która z tych ekstremalnych wpadek w miejscu publicznym wywołałaby u Ciebie największą chęć przeprowadzki na inny kontynent? || Głośne rozdarcie spodni w pełnym autobusie ; Wysłanie prywatnego zdjęcia na czat klasowy/firmowy ; Połączenie telefonu z głośnikiem na korytarzu z dziwnym filmem ; Spektakularna gleba na środku pełnej galerii handlowej
+ABCD | {gracz}, gdybyś mógł bez żadnych konsekwencji prawnych podejrzeć jedną rzecz na świecie przez 5 minut, co wybierasz? || Tajne archiwa rządowe i UFO ; Prywatne rozmowy, w których ktoś wspominał moje imię ; Wyniki wszystkich meczów z następnego roku ; Historię konta i czatów wybranego celebryty
+ABCD | {gracz}, w jakim momencie relacji z drugą osobą zrywasz kontakt natychmiast bez słowa wyjaśnienia? || Gdy dowiaduję się, że obgaduje mnie za plecami ; Gdy kłamie mi w żywe oczy w ważnej sprawie ; Gdy przypomina sobie o mnie tylko, jak czegoś potrzebuje ; Gdy próbuje mną manipulować i gra ofiarę
+ABCD | {gracz}, co wybierasz na przetrwanie najgorszego niedzielnego kaca w historii ludzkości? || Tłusty rosół i trzy litry wody ; Kebab na ostro z podwójnym sosem ; Zimny prysznic i sen do poniedziałku ; Klin klinem i udawanie, że niedziela nie istnieje
+ABCD | {gracz}, gdybyś miał przez tydzień mieszkać w jednym pokoju z wybraną postacią z polskiej popkultury, kogo bierzesz? || Ferdek Kiepski z fotela przed telewizorem ; Kapitan Bomba z pełnym uzbrojeniem ; Jan Paweł Adamczewski ze serialu 1670 ; Robert Makłowicz z mobilną kuchnią
+ABCD | {gracz}, jaka jest Twoja pierwsza szczera reakcja, kiedy ktoś, kogo nie cierpisz, zalicza spektakularną wpadkę? || Udaję współczucie, ale w środku piję szampana ; Natychmiast piszę o tym na czacie do zaufanej osoby ; Śmieję się otwarcie bez ukrywania satysfakcji ; Ignoruję to — karma i tak robi swoje
+ABCD | {gracz}, musisz zniknąć z kraju na rok z nową tożsamością w ciągu 2 godzin. Co bierzesz ze sobą oprócz dokumentów? || Tylko telefon, ładowarkę i gotówkę ; Jednego zaufanego wspólnika z tego stołu ; Laptopa i twardy dysk z danymi ; Pełną torbę sprzętu survivalowego
+ABCD | {gracz}, co bardziej rozwala przyjaźń w jednym wieczorze? || Kłótnia o pieniądze i nieoddany dług ; Zainteresowanie się tą samą osobą ; Brutalna gra w Monopoly albo CS-a ; Zdradzenie tajemnicy po kilku drinkach
+ABCD | {gracz}, gdybyś musiał wybrać jedną permanentną klątwę w życiu towarzyskim, z którą jakoś przeżyjesz? || Zawsze mówię na głos swoją pierwszą myśl o wyglądzie rozmówcy ; Nie potrafię nikomu odmówić, gdy prosi o przysługę ; Zawsze śmieję się głośno w najbardziej poważnych chwilach ; Co tydzień losowa osoba dostaje mój ostatni zrzut ekranu
+ABCD | {gracz}, na wielkiej domówce nagle puka sąsiad z policją za zakłócanie ciszy nocnej. Jaka jest Twoja taktyka? || Błyskawicznie ściszam muzykę i gram idealnego dyplomatę ; Chowam się na balkonie albo w szafie ; Zaczynam udawać, że tu jest właśnie spotkanie koła szachowego ; Wypycham gospodarza przed drzwi i życzę mu powodzenia
+ABCD | {gracz}, jaką jedną brutalną prawdę o naszym pokoleniu uważasz za najbardziej trafną? || Wszyscy mamy mózgi usmażone od krótkich filmików ; Nikt nie umie już zadzwonić bez paniki ; Każdy udaje w sieci bogatszego i szczęśliwszego ; Ludzie wolą ghostować niż powiedzieć jedno szczere zdanie
+ABCD | {gracz}, gdybyś miał założyć tajną organizację z tą ekipą, na czym zarabialibyście pierwszy milion? || Handel rzadkimi memami i kontami w grach ; Nocna dostawa kebaba i napojów dronami ; Produkcja ustawionych dram dla polskiego YouTube'a ; Agencja od wymyślania idealnych alibi na telefon
+ABCD | {gracz}, który z tych „grzechów komunikacyjnych” zasługuje na natychmiastowego bana w prawdziwym życiu? || Wysyłanie pięciu 4-minutowych głosówek z ciszą w tle ; Odczytywanie wiadomości z paska przez 3 dni ; Pisanie „Muszę Ci coś powiedzieć...” i zniknięcie na godzinę ; Dzwonienie bez wcześniejszego uprzedzenia SMS-em
+ABCD | {gracz}, dostajesz od losu jednorazowy „immunitet bez wstydu” na 1 godzinę w centrum miasta. Co odwalasz? || Wbiegam na środek galerii i robię koncert z megafonem ; Podrywam najbardziej niedostępne osoby z bezczelnym tekstem ; Kłócę się z ochroniarzem o wyimaginowaną reklamację ; Wchodzę w garniturze na zamknięte wydarzenie jako „wielki prezes”
+ABCD | {gracz}, gdybyś musiał wybrać jedną rzecz, z której nigdy w życiu nie zrezygnujesz nawet za 100 000 zł? || Muzyka i słuchawki ; Gry komputerowe i PC/konsola ; Imprezy i nocne wyjścia z ekipą ; Podróże i wolność wyjazdów
+ABCD | {gracz}, jak zazwyczaj kończą się Twoje wielkie postanowienia „od poniedziałku zmieniam całe swoje życie”? || Padają w poniedziałek o 14:00 przy pierwszym fast foodzie ; Trzymam się twardo tydzień, potem zapominam ; Robię z tego perfekcyjny plan w Excelu i nigdy nie zaczynam ; Faktycznie dowożę temat do końca jak maszyna
+ABCD | {gracz}, co jest dla Ciebie gorszą torturą psychiczną podczas podróży? || 6 godzin w pociągu obok dziecka puszczającego bajki na maxa ; Brak ładowarki przy 4% baterii bez książki i słuchawek ; Utkniecie w aucie w korku w 35-stopniowym upale bez klimy ; Jazda w nocy z kierowcą, który opowiada nudne historie bez przerwy
+ABCD | {gracz}, gdyby jutro świat zamienił się w serwer GTA Online, jak wyglądałby Twój pierwszy dzień? || Od razu kradnę najszybsze auto i testuję max prędkość ; Składam ekipę z tego stołu na napad na bank ; Zamykam się w bunkrze i obserwuję chaos na kamerach ; Przejmuję lokalny sklep i sprzedaję zapasy za milion
+ABCD | {gracz}, jaki typ kłamstwa zdarza Ci się wciskać ludziom najczęściej bez najmniejszych wyrzutów sumienia? || „Już jestem w drodze, za 5 minut będę!” ; „Nie widziałem Twojej wiadomości, nie przyszło powiadomienie” ; „Świetnie to wygląda, super decyzja!” ; „Źle się dzisiaj czuję, muszę zostać w domu”
+ABCD | {gracz}, gdybyś miał oddać jedną ze swoich rzeczy {cel} na cały miesiąc bez gwarancji, że wróci w jednym kawałku, co poświęcasz? || Moje ulubione buty lub bluzę ; Konsolę, pada albo sprzęt gamingowy ; Moje słuchawki lub głośnik ; Mój zapasowy klucz do pokoju
+ABCD | {gracz}, jaka jest Twoja najczęstsza strategia, kiedy w kłótni nagle orientujesz się, że jednak nie masz racji? || Brnę dalej z czystej dumy aż druga strona się zmęczy ; Obracam wszystko w żart, żeby uciec z tematu ; Przyznaję się wprost, choć boli mnie ego ; Wyciągam stary błąd rozmówcy sprzed pół roku jako kontrę
+ABCD | {gracz}, w jakim najbardziej chorym teleturnieju z nagrodą 1 000 000 zł wziąłbyś udział? || 30 dni w białym pokoju bez okna i bez telefonu ; Tydzień w lesie z losowym wrogiem z podstawówki ; Wykrywacz kłamstw na żywo przed całą rodziną i znajomymi ; Przeżycie miesiąca za równe 200 złotych bez pomocy nikogo
+ABCD | {gracz}, co najbardziej niszczy Twój szacunek do influencera albo celebryty w trzy sekundy? || Reklamowanie oszustw i badziewia dzieciakom ; Udawanie skromnego przy pokazywaniu zegarka za pół miliona ; Przeprosiny po aferze ze łzami i zwalaniem winy na „stres” ; Sprzedawanie prywatnych dramatów dla wyświetleń
+ABCD | {gracz}, gdybyś mógł zaprogramować jeden „cheat code” działający w prawdziwym życiu, co wpisujesz? || Nieskończona stamina — zero zmęczenia i zero kaca ; Motherlode — 50 000 zł na koncie raz na miesiąc ; God mode — brak jakichkolwiek kontuzji i chorób ; Reset reputacji — znika jedna dowolna wpadka z pamięci ludzi
+ABCD | {gracz}, co według Ciebie jest największą ściemą, w którą ludzie wciąż masowo wierzą? || Że „pieniądze szczęścia nie dają” ; Że ciężka praca zawsze wystarczy bez znajomości ; Że w internecie ktokolwiek zmienia zdanie po dyskusji ; Że „jedziemy tylko na jednego drinka i o 22 wracamy”
+ABCD | {gracz}, kiedy siedzisz w aucie albo na domówce i ktoś puszcza absolutnie tragiczną muzykę, co robisz? || Cierpię w ciszy z zaciśniętymi zębami ; Podchodzę bezczelnie do telefonu i przełączam kolejkę ; Zaczynam ironicznie tańczyć, żeby rozbroić cringe ; Wychodzę do kuchni albo zakładam słuchawki
+ABCD | {gracz}, gdybyś musiał spędzić 24 godziny skuty kajdankami z jedną osobą (poza rodziną i partnerem), kogo wybierasz dla maksymalnej rozrywki? || {cel} — przynajmniej będzie się z czego śmiać ; Mojego największego rywala — czas wyjaśnić wszystko ; Losowego milionera — może coś mi odpali po drodze ; Zawodowego magika — rozepnie nas w 10 sekund
+ABCD | {gracz}, jaki jest Twój największy „toksyczny talent”, o którym nie piszesz w CV? || Potrafię znaleźć każdego w internecie w 2 minuty po jednym zdjęciu ; Wyczuwam fałsz u ludzi, zanim powiedzą trzy zdania ; Potrafię wykręcić się z każdego przypału na totalnym blefie ; Pamiętam kompromitujące fakty o ludziach sprzed 5 lat
+ABCD | {gracz}, co bardziej podnosi Ci ciśnienie na siłowni albo w przestrzeni publicznej? || Nagrywanie TikToków zajmując trzy maszyny naraz ; Nieodkładanie ciężarów albo śmiecenie po sobie ; Głośne rozmowy na głośnomówiącym w kolejce ; Zastawianie całego chodnika idąc w cztery osoby rzędem
+ABCD | {gracz}, gdyby Twoje życie miało pasek „Wanted” z GTA (1 do 5 gwiazdek), ile maksymalnie gwiazdek miałeś w swoim najbardziej szalonym dniu? || 0 gwiazdek — wzorowy obywatel z podręcznika ; 1 gwiazdka — drobne przypały i ucieczka pieszo ; 2–3 gwiazdki — konkretny chaos, cudem bez konsekwencji ; 4+ gwiazdki — lepiej nie opowiadać o tym przy włączonym mikrofonie
+ABCD | {gracz}, na jakiej jednej rzeczy nigdy nie oszczędzasz, nawet jak pod koniec miesiąca na koncie hula wiatr? || Dobre jedzenie i kawa/napoje ; Sprzęt, elektronika i internet ; Wyjścia ze znajomymi i dobra zabawa ; Porządne buty i ubrania
+ABCD | {gracz}, gdybyś mógł wysłać anonimową, stuprocentowo szczerą wiadomość do jednej osoby z Twojej przeszłości — do kogo by poleciała? || Do byłej sympatii z podsumowaniem bez filtra ; Do starego znajomego, który okazał się fałszywy ; Do nauczyciela/szefa, który podcinał mi skrzydła ; Do dawnego przyjaciela, z którym kontakt głupio się urwał
+ABCD | {gracz}, co robisz, kiedy w grupie znajomych wybucha potężna drama między dwiema osobami? || Biorę popcorn i czytam wszystkie screeny w ciszy ; Próbuję wejść w środek i ich pogodzić ; Staję twardo po jednej stronie i dolewam oliwy ; Udaję, że nie mam zasięgu, aż burza minie
+ABCD | {gracz}, gdybyś mógł na 24 godziny przejąć pełną władzę nad jednym polskim miastem, od jakiej ustawy zaczynasz? || Darmowa komunikacja i zero opóźnień pociągów ; Zakaz robienia remontów przed godziną 10:00 ; Całodobowe budki z kebabem i hot-dogami co 200 metrów ; Obowiązkowy czterodniowy tydzień pracy i szkoły
+ABCD | {gracz}, jaka jest Twoja ulubiona forma drobnej, nieszkodliwej zemsty na kimś, kto mocno Cię wkurzył? || Zostawianie go na „wyświetlono” w najważniejszych momentach ; Idealnie zimna uprzejmość, która doprowadza do szału ; Podrzucenie złośliwego mema idealnie pasującego do sytuacji ; Wygranie z nim w grze i maksymalna radość na jego oczach
+ABCD | {gracz}, gdyby jutro wyłączono wszystkie serwery gier i media społecznościowe na cały rok, jak szybko byś odżył? || Po dwóch dniach odkryłbym nowe życie i hobby ; Pierwszy tydzień na głodzie, potem pełny chill ; Przez miesiąc chodziłbym po ścianach z nudów ; Od razu założyłbym lokalną sieć LAN z kumplami w piwnicy
+ABCD | {gracz}, co jest najgorszą rzeczą do usłyszenia od przyjaciela o godzinie 23:45 w piątek? || „Słuchaj, zrobiłem coś strasznego, masz auto?” ; „Nie uwierzysz, kogo właśnie spotkałem na mieście” ; „Jednak odwołuję jutrzejszy wyjazd, sory” ; „Wbijamy do Ciebie w 8 osób za 10 minut, ogarnij coś!”
+ABCD | {gracz}, jaką supermoc „z ciemnej strony” wybrałbyś wyłącznie dla własnej wygody? || Zawsze wygrywam każdą kłótnię jednym zdaniem ; Mogę jednym mrugnięciem wyciszyć dowolną gadatliwą osobę ; Wiem od razu, kto mnie obgaduje i co dokładnie mówi ; Mogę raz w tygodniu legalnie pominąć każdą kolejkę i korek
+ABCD | {gracz}, w jakiej dyscyplinie „Polskiej Olimpiady Przetrwania” zdobyłbyś bezkonkurencyjne złoto? || Szybkie rozkładanie parawanu o 6 rano nad Bałtykiem ; Slalom z wózkiem między paletami w Biedronce ; Sprint do Żabki o 22:58 przed zamknięciem ; Wytrzymanie trzech godzin świątecznych pytań cioci bez wybuchu
+ABCD | {gracz}, gdybyś mógł zobaczyć procentowy licznik jednej statystyki nad głową każdego człowieka, co wybierasz? || Procent szczerości wobec mnie w danej sekundzie ; Liczba kłamstw wypowiedzianych przez tę osobę dzisiaj ; Poziom jej sympatii do mnie od 0 do 100% ; Liczba jej najbardziej szalonych tajemnic
+ABCD | {gracz}, co bardziej niszczy klimat w trakcie wspólnego wyjazdu ze znajomymi? || Jedna osoba wiecznie marudząca na wszystko i każdego ; Kłótnie o każdą złotówkę przy podziale rachunków ; Totalny brak planu i 4 godziny siedzenia w pokoju ; Dyktator z budzikiem o 6:30 i tabelką w Excelu
+ABCD | {gracz}, gdybyś miał nagrać jeden wiralowy filmik, który obejrzy cała Polska (10 mln wyświetleń), na co stawiasz? || Szalony eksperyment społeczny na ulicach miasta ; Brutalnie szczery komentarz rozwalający wielkiego influencera ; Przypadkowa, epicka wpadka nagrana na żywo ; Genialny projekt DIY lub mod do gry, o którym mówi świat
+ABCD | {gracz}, w jakim momencie gry karcianej takiej jak ta włącza Ci się tryb maksymalnej bezwzględności? || Gdy ktoś zaczyna mi kraść punkty ; Gdy czuję, że ktoś ściemnia w pytaniach ; Gdy wchodzi karta z podwójną stawką ; Od pierwszej sekundy — nie biorę jeńców!
+ABCD | {gracz}, gdybyś mógł cofnąć jedną swoją finansową głupotę z ostatnich 3 lat i dostać tę kasę z powrotem w gotówce — co wraca do kieszeni? || Kasa wydana na jedzenie na dowóz i fast foody ; Skiny, gry i mikropłatności ; Zbędne gadżety i zakupy pod wpływem impulsu ; Imprezy, bar i nocne taksówki
+ABCD | {gracz}, która z tych ról w drużynie podczas napadu na bank z filmu akcji pasuje do Ciebie w 100%? || Mózg operacji z idealnym planem i planem B ; Haker wyłączający kamery i alarmy ; Kierowca auta do ucieczki jadący na ręcznym ; Człowiek od odwracania uwagi ochrony głupią gadką
+ABCD | {gracz}, jak reagujesz, kiedy widzisz na Instagramie lub TikToku kogoś ze starej szkoły, kto nagle udaje wielkiego biznesmena lub celebrytę? || Oglądam każdy filmik z czystą fascynacją i śmiechem ; Od razu wysyłam link ekipie z komentarzem „Widzieliście to?!” ; Daję unfollow w pół sekundy, szkoda oczu ; W sumie szanuję tupet, niech próbuje
+ABCD | {gracz}, gdybyś miał spędzić miesiąc bez jednego ze swoich codziennych luksusów, z czego zrezygnowałbyś najchętniej? || Ciepła woda pod prysznicem (tylko lodowata) ; Kawa, energetyki i cukier ; Muzyka i wszystkie filmy/seriale ; Własne łóżko (spanie wyłącznie na podłodze w śpiworze)
+ABCD | {gracz}, co najbardziej podkręca adrenalinę w trakcie nocy ze znajomymi? || Szybka jazda albo nocne zwiedzanie opuszczonych miejsc ; Ostra gra na punkty i brutalne wyzwania ; Spontaniczna decyzja „jedziemy teraz 100 km w inne miejsce” ; Głębokie, bezlitosne rozmowy bez żadnej cenzury o 3 rano
+ABCD | {gracz}, gdybyś musiał wybrać jedną osobę ze stołu, która napisze Twoje oficjalne przemówienie pożegnalne na koniec szkoły/pracy, komu zaufasz? || Najbardziej poważnej osobie — będzie z klasą ; Największemu wariatowi — przynajmniej wyjdzie legenda ; {cel} — lubię żyć na krawędzi ; Nikomu stąd, sam bym to pisał w panice!
+ABCD | {gracz}, jaka jest Twoja szczera pierwsza reakcja na hasło „gramy w kategorię 18+ / hardcore bez żadnych limitów”? || Lecimy w to od razu, na to czekałem! ; Wchodzę, ale najpierw patrzę, kto jeszcze gra ; Spoko, dopóki mój telefon zostaje w kieszeni ; Zostaję przy obserwowaniu, jak inni się męczą
+ABCD | {gracz}, za jaką cenę zgodziłbyś się, żeby przez cały jutrzejszy dzień każdy człowiek na ulicy słyszał głośno z głośnika nad Twoją głową to, o czym myślisz? || 10 000 zł i biorę wolne w domu ; 100 000 zł, ale idę tylko po bułki w słuchawkach ; Minimum milion — inaczej nie wyjdę z tego żywy ; Za żadne skarby świata, to wyrok!
+ABCD | {gracz}, co w zachowaniu znajomych na imprezie doprowadza Cię do szybkiego wyjścia po angielsku? || Jak wszyscy siedzą z nosami w swoich telefonach ; Jak ktoś po wypiciu szuka kłótni na siłę ; Jak w kółko puszczają te same trzy piosenki ; Jak robi się sztywna atmosfera jak na imieninach u cioci
+ABCD | {gracz}, gdyby ten wieczór miał się skończyć jedną absolutnie epicką historią, jaką wersję wybierasz? || Wygrywamy razem jakąś szaloną nagrodę lub zakład ; Jedziemy o 4 rano na wschód słońca z gorącą kawą ; Rozkręcamy taką domówkę, o której będą gadać przez rok ; Odkrywamy przy tym stole sekret, który wszystkim opuści szczęki
+ABCD | {gracz}, szczerze — jaką taktykę stosujesz dzisiaj w tej grze, żeby wyjść z niej zwycięsko? || Gram uczciwie i biorę każde wyzwanie na klatę ; Wybieram bezpiecznie i atakuję tylko wtedy, jak się opłaca ; Robię maksymalny chaos i wkopuję {cel} ; Jestem tu wyłącznie po to, żeby wyciągnąć z Was brudy!
+VOTE | Głosowanie: kto przy tym stole jako pierwszy sprzedałby całą ekipę na przesłuchaniu za darmowego kebaba i uniewinnienie?
+VOTE | Głosowanie: kto z obecnych tutaj osób ma największą szansę wejść do klatki na gali freak fightowej wyłącznie dla pieniędzy?
+VOTE | Głosowanie: kto przy stole ma najbardziej podejrzaną historię przeglądania w trybie incognito?
+VOTE | Głosowanie: kto z tego pokoju najprędzej założyłby w tajemnicy drugie konto, żeby obserwować swoich byłych albo wrogów?
+VOTE | Głosowanie: kto przy tym stole ma największy talent do manipulowania ludźmi z niewinnym uśmiechem na twarzy?
+VOTE | Głosowanie: kto z obecnych najczęściej udaje, że nie ma pieniędzy, a potem kupuje sobie najdroższe zachcianki?
+VOTE | Głosowanie: kto przy stole najprędzej wyleciałby z luksusowego hotelu za zorganizowanie zbyt głośnego aftera?
+VOTE | Głosowanie: kto z tej ekipy ma największą szansę wyjechać do Dubaju i zacząć sprzedawać w sieci „kurs na sukces”?
+VOTE | Głosowanie: kto przy tym stole najbardziej przeżywa rage w grach online i rzuciłby padem albo myszką o ścianę?
+VOTE | Głosowanie: kto z obecnych tutaj osób ma w telefonie najwięcej kompromitujących haków i screenów na resztę stołu?
+VOTE | Głosowanie: kto przy stole najprędzej zapomniałby imienia osoby, z którą właśnie poszedł na randkę?
+VOTE | Głosowanie: kto z naszej ekipy ma największe ego ukryte pod pozorem „wyluzowanego luzaka”?
+VOTE | Głosowanie: kto przy tym stole jako pierwszy dałby się wciągnąć w dziwną sektę albo piramidę finansową?
+VOTE | Głosowanie: kto z obecnych najprędzej wysłałby przypadkiem zrzut ekranu z obgadywaniem dokładnie tej osobie, którą obgadywał?
+VOTE | Głosowanie: kto przy stole ma najsłabszą głowę i po dwóch kolejkach zaczyna wyznawać każdemu dozgonną miłość?
+VOTE | Głosowanie: kto z tej grupy najczęściej gra ofiarę, nawet jak sam w stu procentach zawalił sprawę?
+VOTE | Głosowanie: kto przy tym stole ma największą szansę wylądować na YouTube w kompilacji „Największe przypały w Polsce”?
+VOTE | Głosowanie: kto z obecnych potrafi skłamać w żywe oczy z taką pewnością siebie, że sam zaczyna w to wierzyć?
+VOTE | Głosowanie: kto przy stole najprędzej wszedłby w toksyczny związek, mimo że cała ekipa krzyczałaby „Uciekaj!”?
+VOTE | Głosowanie: kto z tego pokoju ma największe szanse zostać wyproszony z restauracji albo klubu przez ochronę?
+VOTE | Głosowanie: kto przy tym stole najczęściej mówi „ja nigdy więcej nie piję”, a w piątek o 20:00 pierwszy polewa?
+VOTE | Głosowanie: kto z obecnych ma największy potencjał, żeby zostać szefem podziemnego kasyna albo gangu?
+VOTE | Głosowanie: kto przy stole najprędzej zgubiłby własny paszport, telefon i buty podczas jednego wyjazdu na wakacje?
+VOTE | Głosowanie: kto z tej ekipy najgorzej znosi krytykę i potrafi strzelić cichego focha na trzy dni?
+VOTE | Głosowanie: kto przy tym stole najbardziej filtruje swoje odpowiedzi w tej grze, bo boi się, że coś się wyda?
+VOTE | Głosowanie: kto z obecnych najczęściej obiecuje, że „zaraz odda blikiem”, i dziwnym trafem zapomina na dwa miesiące?
+VOTE | Głosowanie: kto przy stole najprędzej wdałby się w dziką pyskówkę z kontrolerem biletów w autobusie?
+VOTE | Głosowanie: kto z naszej grupy ma najbardziej mroczne, czarne poczucie humoru, którego nie wolno puszczać przy rodzicach?
+VOTE | Głosowanie: kto przy tym stole jako pierwszy włączyłby tryb „wujka na weselu” i polewał wszystkim na siłę?
+VOTE | Głosowanie: kto z obecnych najprędzej kupiłby używane auto bez sprawdzania i wracał nim do domu na lawecie?
+VOTE | Głosowanie: kto przy stole ma największą szansę założyć konto na OnlyFans ze zdjęciami stóp, gdyby zabrakło na ratę?
+VOTE | Głosowanie: kto z tego pokoju najbardziej udaje twardziela, a przy pierwszym prawdziwym horrorze śpi przy zapalonym świetle?
+VOTE | Głosowanie: kto przy tym stole najczęściej przekręca plotki tak, że po godzinie mała sprzeczka zamienia się w kryminał?
+VOTE | Głosowanie: kto z obecnych najprędzej wyjechałby na wakacje nad Bałtyk i o 5:30 rano wbijał parawan młotkiem?
+VOTE | Głosowanie: kto przy stole ma największy talent do znikania z imprezy „po angielsku” dokładnie przed sprzątaniem?
+VOTE | Głosowanie: kto z tej ekipy najprędzej użyłby cheatów w grze i kłócił się z adminem, że to „czysty talent”?
+VOTE | Głosowanie: kto przy tym stole najczęściej podrywa albo flirtuje czysto dla sportu i podbicia własnego ego?
+VOTE | Głosowanie: kto z obecnych tutaj osób ma największe szanse zostać politykiem i bez mrugnięcia obiecywać cuda?
+VOTE | Głosowanie: kto przy stole najprędzej przypadkiem spaliłby kuchnię, próbując zrobić proste tosty o 2 w nocy?
+VOTE | Głosowanie: kto z naszej paczki najczęściej mówi „nie oceniam”, a dokładnie sekundę później rzuca najostrzejszy osąd?
+VOTE | Głosowanie: kto przy tym stole jako pierwszy złamałby prawo w apokalipsie i przejął lokalną Biedronkę jako swoją twierdzę?
+VOTE | Głosowanie: kto z obecnych ma największy problem z utrzymaniem jakiejkolwiek tajemnicy dłużej niż 24 godziny?
+VOTE | Głosowanie: kto przy stole najprędzej wróciłby do toksycznego byłego po jednej wiadomości o 1:00 w nocy?
+VOTE | Głosowanie: kto z tej grupy najczęściej robi z siebie największego eksperta w temacie, o którym przeczytał wczoraj 3 zdania?
+VOTE | Głosowanie: kto przy tym stole ma największą szansę dostać bana na głównym serwerze Discord za jedno zbyt mocne zdanie?
+VOTE | Głosowanie: kto z obecnych najprędzej rozwaliłby budżet wspólnego wyjazdu pierwszego wieczoru w barze?
+VOTE | Głosowanie: kto przy stole najczęściej ghostuje ludzi, bo po prostu nie chce mu się pisać?
+VOTE | Głosowanie: kto z tego pokoju ma najbardziej dwulicowy uśmiech, kiedy jest na kogoś wściekły?
+VOTE | Głosowanie: kto przy tym stole najprędzej wpadłby na policji przez to, że nagrałby własny wybryk na TikToka?
+VOTE | Głosowanie: kto z obecnych ma największą szansę zakończyć tę noc w zupełnie innym mieście bez żadnego planu?
+VOTE | Głosowanie: kto przy stole najprędzej ukradłby cudze jedzenie ze wspólnej lodówki i patrzył właścicielowi prosto w oczy?
+VOTE | Głosowanie: kto z tej ekipy ma w sobie najwięcej z typowego „Janusza biznesu” i potrafi wytargować rabat nawet w piekarni?
+VOTE | Głosowanie: kto przy tym stole najgorzej poradziłby sobie w programie „Nagi instynkt przetrwania” i poddałby się po 4 godzinach?
+VOTE | Głosowanie: kto z obecnych najczęściej zmienia zdanie wyłącznie dlatego, żeby dopasować się do większości przy stole?
+VOTE | Głosowanie: kto przy stole najprędzej zaspałby na własny ślub albo najważniejszy egzamin w życiu?
+VOTE | Głosowanie: kto z naszej grupy ma największą szansę zostać bohaterem odcinka „Trudnych Spraw”?
+VOTE | Głosowanie: kto przy tym stole najczęściej wysyła w nocy ryzykowne wiadomości, a rano modli się, żeby odbiorca ich nie otworzył?
+VOTE | Głosowanie: kto z obecnych najprędzej zrezygnowałby z diety w 12. minucie po przejściu obok budki z kebabem?
+VOTE | Głosowanie: kto przy stole ma najbardziej niebezpieczną kombinację: brak strachu i mnóstwo głupich pomysłów?
+VOTE | Głosowanie: kto z tego pokoju najprędzej pożyczyłby rzecz od znajomego i po roku szczerze myślał, że jest jego?
+VOTE | Głosowanie: kto przy tym stole jest najbardziej bezlitosnym graczem, który dla +1 punktu sprzedałby własnego sąsiada?
+VOTE | Głosowanie: kto z obecnych najprędzej uciekłby z randki przez okno w łazience, gdyby zrobiło się niezręcznie?
+VOTE | Głosowanie: kto przy stole najczęściej mówi „dobra, ja się nie mieszam”, po czym sam rozkręca największą aferę?
+VOTE | Głosowanie: kto z naszej ekipy ma największy potencjał na bycie głównym złoczyńcą w filmie o naszej paczce?
+VOTE | Głosowanie: kto przy tym stole zasługuje dzisiaj na natychmiastowe, bezlitosne odebranie 1 punktu albo karną rundę (tylko dla śmiechu — decyduje głosowanie)?
+RULE | [3r] TRYB KOMISARIATU! Zanim ktoś odpowie na kartę, musi powiedzieć „Odmawiam składania zeznań, ale...”. Za zapomnienie 5 przysiadów!
+RULE | [3r] PODATEK OD PRZEKLEŃSTW! Każde wulgarne słowo przy stole kosztuje natychmiast 5 pompek albo 1 punkt kary!
+RULE | [4r] KLĄTWA TYKĄCEGO PALCA! Kiedy {gracz} bez zapowiedzi położy kciuk na czole, wszyscy muszą zrobić to samo — kto ostatni, robi 5 przysiadów!
+RULE | [3r] ZAKAZ MÓWIENIA IMION — ZAMIANA! Wszyscy zwracają się do siebie wyłącznie imieniem osoby siedzącej po ich prawej stronie!
+RULE | [2r] TRYB FREAK FIGHTU! Każdą kartę trzeba czytać i komentować agresywnym tonem zawodnika na konferencji prasowej przed walką!
+RULE | [3r] ABSOLUTNA PARANOJA! Zakaz zadawania jakichkolwiek pytań spoza kart (nawet „co?”, „serio?”, „która godzina?”). Kto zada pytanie, robi 5 przysiadów!
+RULE | [3r] BEZ ZĘBÓW! Podczas całej zasady nikt nie może pokazać zębów przy mówieniu ani śmiechu — jak starszy dziadek bez protezy!
+RULE | [2r] TŁUMACZ Z ULICY! Na koniec każdej odpowiedzi gracz musi dodać losowe słowo ze slangu (np. „rel”, „ez”, „sigma”, „essa”, „baza”)!
+RULE | [4r] KRÓL CISZY! Nikt nie może odezwać się ani słowem poza swoją turą, chyba że {gracz} skinie na niego głową. Złamanie = 5 przysiadów!
+RULE | [3r] LEWORĘCZNA DYSCYPLINA! Każdy może dotykać szklanki, jedzenia i telefonu z grą wyłącznie lewą ręką (leworęczni używają prawej)!
+RULE | [3r] ZAKAZ UŻYWANIA LICZB! Nie wolno wypowiedzieć żadnej cyfry ani liczby (np. „jeden”, „dwa”, „sto”). Kto się pomyli, przegrywa 5 pajacyków!
+RULE | [2r] SYMULATOR NPC! Po każdym wypowiedzianym zdaniu gracz musi zastygnąć w bezruchu na 2 sekundy i spojrzeć tępo przed siebie!
+RULE | [3r] KASYNO HARDCORE! Zanim ktokolwiek przeczyta kartę, musi głośno obstawić „Wchodzę w ciemno!” — kto powie inaczej, robi 3 przysiady!
+RULE | [3r] SŁOWO ZAKAZANE: „JA”, „TY”, „MY”, „WY”! Pełny zakaz zaimków osobowych — za każdą wpadkę kara 3 przysiadów!
+RULE | [2r] TRYB DYKTATORA! Osoba {cel} staje się absolutnym władcą stołu — każdy musi kończyć zdanie słowami „...za pozwoleniem {cel}”!
+RULE | [4r] ZAKAZ ŚMIECHU I CHICHOTU! Na stole panuje stypa — kto wyda choćby pół dźwięku śmiechu, robi natychmiast 5 przysiadów!
+RULE | [3r] PODWÓJNA KONTROLA! Przed każdym łykiem napoju gracz musi najpierw zapytać osobę po lewej: „Czy to nie jest zatrute?”.
+RULE | [3r] TYLKO SZEPTEM! Kto przekroczy głośność szeptu (nawet śmiejąc się), dostaje natychmiast 5 przysiadów kary!
+RULE | [2r] EFEKT ECHA! Osoba siedząca po prawej stronie od mówiącego musi zawsze cicho powtórzyć ostatnie dwa słowa jego wypowiedzi!
+RULE | [3r] ZAKAZ PATRZENIA NA TELEFON Z GRĄ! Gdy ktoś czyta kartę, reszta stołu musi patrzeć wyłącznie w sufit albo na swoje buty!
+RULE | [3r] ZASADA SPOWIEDNIKA! Każdy gracz po skończeniu swojej tury musi uderzyć się lekko pięścią w pierś i powiedzieć „Moja wina”!
+RULE | [2r] TRYB TELEZAKUPÓW! Każdą odpowiedź na pytanie trzeba sprzedać entuzjastycznym głosem prowadzącego Mango 24!
+RULE | [4r] ZAKAZ OPUSZCZANIA BRODY! Jeśli ktokolwiek podeprze głowę dłonią albo położy łokieć na stole, natychmiast robi 5 przysiadów!
+RULE | [3r] BRATERSKA KARA! Kiedy jedna osoba złamie dowolną zasadę lub odrzuci kartę, osoba po jej lewej robi połowę kary razem z nią!
+RULE | [3r] ZAKAZ SŁÓW „CO”, „JAK”, „GDZIE”, „KIEDY”! Kto wpadnie na którymś z tych czterech słów, robi 3 przysiady!
+RULE | [2r] DZIWNA POZYCJA! Podczas swojej tury każdy gracz musi trzymać jedną rękę wysoko na czubku własnej głowy!
+RULE | [3r] TRYB SĘDZIEGO! Po każdej odpowiedzi reszta stołu natychmiast pokazuje na palcach ocenę szczerości od 1 do 5!
+RULE | [3r] ZAKAZ WSKAZYWANIA RĘKĄ I GŁOWĄ! Jeśli trzeba kogoś wskazać, wolno użyć wyłącznie stopy albo opisać go bez imienia!
+RULE | [2r] TRYB PODRYWACZA! Absolutnie każde zdanie wypowiadane przy stole musi być powiedziane zmysłowym, niskim głosem z przygryzieniem wargi!
+RULE | [4r] PUŁAPKA NA SŁOWO „ALE”! Kto powie „ale” albo „tylko”, musi natychmiast wstać, zaklaskać raz nad głową i usiąść!
+RULE | [3r] BRAK OPARCIA! Przez 3 rundy nikt nie może opierać pleców o krzesło, fotel ani ścianę — pełna dyscyplina jak w wojsku!
+RULE | [3r] TRYB WUJKA NA WESELU! Zanim ktokolwiek się napije, musi wznieść krótkie, biesiadne „No to cyk, żeby nam się!” w stronę wybranej osoby!
+RULE | [2r] ZAKAZ MRUGANIA PODCZAS MÓWIENIA! Kiedy wymawiasz swoje zdanie, nie wolno Ci mrugnąć ani razu — za mrugnięcie 3 przysiady!
+RULE | [3r] KRYTYK KULINARNY! Za każdym razem, gdy ktoś przy stole coś zje albo się napije, musi w jednym zdaniu zrecenzować smak jak Magda Gessler!
+RULE | [3r] PRZYSPIESZONE TEMPO! Każdy ma maksymalnie 3 sekundy na rozpoczęcie odpowiedzi po przeczytaniu karty — zawahanie = 5 przysiadów!
+RULE | [2r] TRYB ZACINAJĄCEGO SIĘ MIKROFONU! W środku każdej swojej wypowiedzi musisz na sekundę przerwać i powiedzieć „Halo, słychać mnie? Lagi mam!”!
+RULE | [4r] KLĄTWA SKRZYŻOWANYCH STÓP! Kto założy nogę na nogę albo skrzyżuje kostki pod krzesłem, oddaje 1 punkt lub robi 5 przysiadów!
+RULE | [3r] BEZ PRZECZENIA! Przez 3 rundy nie wolno używać słowa „nie” w żadnej odmianie (nawet „nigdy”, „nic”, „nikt”). Złamanie = 5 pajacyków!
+RULE | [3r] TAJNY SOJUSZ! {gracz} i {cel} nie mogą się ze sobą nie zgadzać — cokolwiek powie jeden, drugi musi głośno potwierdzić „Sto procent racji, bracie/siostro!”!
+RULE | [2r] MOWA SPOD WODY! Każdy gracz przed swoją odpowiedzią musi najpierw zrobić 2 sekundy „bulgotania” głosem albo mówić z zatkanym nosem!
+RULE | [3r] ZAKAZ UŻYWANIA LITERY „R” W IMIONACH! Jeśli w czyimś imieniu jest „r”, trzeba je ominąć albo zastąpić ksywką — pomyłka to 3 przysiady!
+RULE | [3r] PŁACISZ ZA ZIEWANIE! Kto ziewnie albo przeciągnie się przy stole, natychmiast robi 10 pajacyków na przebudzenie!
+RULE | [2r] TRYB FILMU NIEMEGO! Każdy gracz podczas mówienia musi wykonywać maksymalnie przesadzoną, dramatyczną gestykulację obiema rękami!
+RULE | [4r] PUŁAPKA NA SŁOWO „W SUMIE” I „JAKBY”! Kto użyje któregokolwiek z tych wypełniaczy, klepie się w czoło i robi 3 przysiady!
+RULE | [3r] SZACUNEK DLA KAPITANA! Gdy mówi {gracz}, wszyscy pozostali muszą siedzieć w bezruchu z dłońmi złożonymi na kolanach!
+RULE | [3r] ODWRÓCONE KCIUKI! Zamiast potakiwania głową trzeba kręcić głową na „nie”, a zamiast przeczenia — kiwać głową na „tak”!
+RULE | [2r] TRYB HORRORU! Każdą kartę trzeba czytać tak, jakby za drzwiami pokoju właśnie stał morderca z siekierą!
+RULE | [3r] ZAKAZ DOTYKANIA STOŁU! Nikt nie może oprzeć rąk, kubka ani łokci o blat stołu (chyba że odkłada rzecz w sekundę) — kara: 5 przysiadów!
+RULE | [3r] SŁOWO-PUŁAPKA „GRA”! Kto wypowie słowo „gra”, „karta” albo „runda”, natychmiast robi szybki obrót wokół własnej osi!
+RULE | [2r] TRYB ADWOKATA! Na każdą kartę za gracza odpowiada najpierw w jednym zdaniu osoba po jego lewej, a dopiero potem sam gracz!
+RULE | [4r] ZAKAZ SPRAWDZANIA GODZINY! Kto zerknie na zegarek albo zablokowany ekran telefonu, dostaje natychmiast 10 przysiadów!
+RULE | [3r] BOKSERSKI RING! Zanim wylosujesz kolejną kartę, musisz przybić żółwika z osobą po lewej i po prawej jak przed rundą bokserską!
+RULE | [3r] ZAKAZ SŁÓW „DOBRZE”, „FAJNIE”, „GIT”! Każda ocena musi brzmieć niezwykle górnolotnie (np. „Zjawiskowo!”, „Wybornie!”)!
+RULE | [2r] TRYB OPEROWY! Ostatnie trzy słowa każdego wypowiedzianego zdania muszą zostać głośno wyśpiewane jak w operze!
+RULE | [3r] KONFISKATA WZROKU! Kiedy odpowiadasz na kartę, musisz przez cały czas patrzeć wyłącznie na buty {cel}!
+RULE | [3r] PODWÓJNE PRZECZUCIE! Po każdej karcie pytającej cały stół najpierw w 3 sekundy zgaduje odpowiedź gracza, zanim ten się odezwie!
+RULE | [2r] TRYB RAPERA! Każde swoje zdanie musisz zacząć od „Ej, słuchaj tego...” i zakończyć rzutem ręki jak na teledysku!
+RULE | [4r] STRAŻNIK NAPOJU! Nikt nie może sam wziąć łyka swojego picia — trzeba najpierw poprosić sąsiada o pozwolenie!
+RULE | [3r] BEZ UŻYCIA RĄK DO ZDJĘCIA WŁOSÓW/OKULARÓW! Kto dotknie swojej głowy, twarzy lub uszu, natychmiast robi 5 przysiadów!
+RULE | [3r] WIELKA PRAWDA! Na czas tej zasady nikt nie może powiedzieć „nie wiem” ani „nie pamiętam” — każda taka wymówka to natychmiastowa kara 8 przysiadów!
+PAUSE | [2r] TRYB DYKTARORA MUZYKI! {gracz} odpada z losowania kart na 2 swoje tury, ale w tym czasie przejmuje pełną władzę nad muzyką w pokoju!
+PAUSE | [1r] WZIĘTY NA PRZESŁUCHANIE! {gracz} omija 1 swoją turę, ale ma prawo zadać po jednym dodatkowym pytaniu doprecyzowującym do kart innych graczy!
+PAUSE | [2r] PROKURATOR STOŁU! {gracz} pauzuje przez 2 swoje tury — nie dostaje kart, ale to on decyduje, czy reszta wykonała wyzwania wystarczająco dobrze!
+PAUSE | [1r] CZARNA DZIURA! {gracz} znika z gry na 1 swoją kolejkę i przez ten czas nie wolno mu się odezwać nawet słowem!
+PAUSE | [2r] BUKMACHER! {gracz} omija 2 swoje tury, ale przed każdą cudzą kartą obstawia na głos, czy gracz ją wykona czy stchórzy!
+PAUSE | [1r] KONTUZJA NA ROZGRZEWCE! {gracz} schodzi z boiska na 1 swoją turę i siedzi na podłodze jak na ławce rezerwowych!
+PAUSE | [2r] SZPIEG W POKOJU! {gracz} nie losuje kart przez 2 swoje tury — jego jedynym zadaniem jest łapanie innych na łamaniu zasad lub kłamstwach!
+PAUSE | [1r] PRZYMUSOWY DETOKS! {gracz} pauzuje przez 1 swoją turę i w tym czasie nie może dotknąć swojego telefonu ani szklanki!
+PAUSE | [2r] KOMENTATOR Z BUDKI! {gracz} omija 2 swoje tury, ale po każdej karcie innego gracza musi rzucić jedno zdanie komentarza jak spiker sportowy!
+PAUSE | [1r] WYSŁANY NA KARNIAKA! {gracz} traci następną kolejkę — wraca do gry dopiero po krótkim odpoczynku z boku!
+PAUSE | [2r] KRÓL PRZESZKADZANIA! {gracz} nie dostaje kart przez 2 tury, ale podczas cudzych wyzwań może próbować rozśmieszać graczy (bez dotykania)!
+PAUSE | [1r] TARCZA PANCERNA! {gracz} włącza nieśmiertelność — omija 1 swoją turę i nikt nie może go w tym czasie wybrać jako celu!
+PAUSE | [2r] SĘDZIA PRZEKUPNY! {gracz} pauzuje przez 2 swoje tury i pełni rolę surowego jurora, który wystawia każdemu ocenę od 1 do 10 za wykonanie karty!
+PAUSE | [1r] ZAMROŻONY W CZASIE! {gracz} traci 1 swoją kolejkę i przez całą kolejkę reszty musi siedzieć w jednej, sztywnej pozie posągu!
+PAUSE | [2r] CZŁOWIEK Z ZA KURTYNY! {gracz} odpada na 2 swoje tury, ale zyskuje prawo do uruchomienia stopera i krzyczenia „CZAS!” innym graczom!
+PAUSE | [1r] URLOP NA ŻĄDANIE! {gracz} bierze wolne na 1 swoją turę — w zamian musi podać lub dolać napój osobie, która poprosi o to pierwsza!
+PAUSE | [2r] KŁÓDKA NA USTA! {gracz} omija 2 swoje tury i w tym czasie może komunikować się ze stołem wyłącznie za pomocą min i gestów!
+PAUSE | [1r] WYPADŁ Z SERWERA! {gracz} ma „utratę pakietów” i omija 1 swoją najbliższą kolejkę!
+PAUSE | [2r] ADWOKAT DIABŁA! {gracz} nie dostaje kart przez 2 tury — zamiast tego po każdym pytaniu musi podważać szczerość odpowiadającego!
+PAUSE | [1r] STREFY VIP! {gracz} omija 1 swoją turę i na czas swojej przerwy przejmuje najbardziej wygodne miejsce w pokoju!
+PAUSE | [2r] PRZEKLEŃSTWO WIDZA! {gracz} pauzuje przez 2 swoje tury, ale za każdym razem, gdy ktoś odrzuci kartę, {gracz} bije mu szydercze brawo!
+PAUSE | [1r] BŁĄD SYSTEMU 404! {gracz} znika z kolejki na 1 turę — idealny moment na złapanie oddechu przed dalszym chaosem!
+PAUSE | [2r] ŁOWCA NAGRÓD NA URLOPIE! {gracz} pauzuje przez 2 tury, obserwując dokładnie, komu najlepiej zabrać punkty po powrocie!
+PAUSE | [1r] CZERWONA KARTKA! {gracz} wylatuje z boiska na 1 swoją turę za „zbyt podejrzany uśmiech”!
+PAUSE | [2r] NAUCZYCIEL NA DYŻURZE! {gracz} omija 2 swoje tury, ale pilnuje, żeby nikt przy stole nie zaglądał w telefon poza grą!
+STEAL | {gracz}, BEZLITOSNY SKOK! Zabierasz 1 punkt od {cel}, chyba że {cel} natychmiast pokaże całemu stołowi swoje ostatnie wyszukiwanie w Google!
+STEAL | {gracz}, POJEDYNEK NA RIPOSTY! Rzuć lekki docinek do {cel} — jeśli {cel} nie odpowie dobrą ripostą w 5 sekund (ocenia stół), kradniesz mu 1 punkt!
+STEAL | {gracz}, HARACZ ZA TELEFON! Jeśli {cel} ma obecnie w telefonie ponad 50% baterii (albo więcej niż Ty), przejmujesz jego 1 punkt bez dyskusji!
+STEAL | {gracz}, ROSYJSKA RULETKA PALCÓW! Na 3, 2, 1 Ty i {cel} pokazujecie od 1 do 5 palców — jeśli suma jest parzysta, kradniesz mu punkt!
+STEAL | {gracz}, KRADZIEŻ NA BLEF! Wyjaw {cel} jedną szokującą rzecz o sobie (prawdę albo kłamstwo) — jeśli {cel} źle zgadnie, zabierasz mu 1 punkt!
+STEAL | {gracz}, PRÓBA SIŁY! Szybkie siłowanie na rękę (albo na kciuki) z {cel} — jeśli wygrasz, punkt przechodzi na Twoje konto!
+STEAL | {gracz}, SZANTAŻ NA ŻYWO! Zabierasz 1 punkt od {cel}, chyba że {cel} w 10 sekund zrobi 10 pełnych pompek lub 15 przysiadów!
+STEAL | {gracz}, QUIZ O OFIERZE! Zgadnij bez podpowiedzi ostatnią aplikację, jaką otwierał {cel} (poza grą) albo jego ulubiony fast food — trafienie = kradzież 1 punktu!
+STEAL | {gracz}, KONTROLA PORTFELA! Kto z Waszej dwójki ma przy sobie więcej fizycznej gotówki (monety też się liczą!), wygrywa — jeśli Ty, zabierasz punkt {cel}!
+STEAL | {gracz}, EGZEKUCJA PAMIĘCI! Jeśli {cel} nie wymieni w 6 sekund 5 marek samochodów z Europy, kradniesz mu 1 punkt!
+STEAL | {gracz}, PODATEK OD LUKSUSU! Jeśli {cel} ma na sobie dzisiaj markowe buty albo zegarek/smartwatcha, bezkarnie zabierasz mu 1 punkt!
+STEAL | {gracz}, WYŚCIG REFLEKSU! Kładziecie na środku długopis lub kartę — osoba trzecia krzyczy „START!”. Jeśli złapiesz pierwszy przed {cel}, kradniesz mu punkt!
+STEAL | {gracz}, WOJNA NA MINY! Masz 10 sekund, żeby za wszelką cenę rozśmieszyć {cel} bez dotykania — jeśli pęknie choćby małym uśmiechem, punkt jest Twój!
+STEAL | {gracz}, KRADZIEŻ W BIAŁYCH RĘKAWICZKACH! Jeśli {cel} nie powie płynnie „Chrząszcz brzmi w trzcinie w Szczebrzeszynie” za pierwszą próbą, przejmujesz jego punkt!
+STEAL | {gracz}, AKCJA KOMORNIK! Zabierasz 1 punkt od {cel}, chyba że {cel} odda Ci swoją bluzę, zegarek lub buta jako zastaw na 2 rundy!
+STEAL | {gracz}, SZYBKI TELETURNIEJ! Osoba po Twojej lewej zadaje Tobie i {cel} jedno pytanie z wiedzy ogólnej — jeśli odpowiesz poprawnie szybciej, kradniesz mu punkt!
+STEAL | {gracz}, CŁO NA KROKI! Porównajcie dzisiejszą liczbę kroków w telefonie (lub aplikacji) — jeśli masz więcej niż {cel}, bezlitośnie zabierasz mu 1 punkt!
+STEAL | {gracz}, WYZWANIE BARKOWE! Kto z Waszej dwójki dłużej utrzyma pozycję deski (plank) — jeśli {cel} padnie pierwszy, kradniesz mu punkt!
+STEAL | {gracz}, PRZEJĘCIE ZA ODWAGĘ! Kradniesz 1 punkt od {cel} natychmiast, jeśli pokażesz całemu stołowi swoje 3. zdjęcie od końca w galerii!
+STEAL | {gracz}, BITWA NA RYMY! Rzucasz dowolne słowo, a {cel} musi w 3 sekundy podać rym — robicie 3 kolejki; jeśli {cel} się zatnie, punkt wędruje do Ciebie!
+STEAL | {gracz}, ZAKŁAD O POWIADOMIENIA! Kto ma obecnie mniej nieodczytanych powiadomień (lub otwartych kart w przeglądarce), wygrywa — jeśli Ty, zabierasz punkt od {cel}!
+STEAL | {gracz}, KRADZIEŻ NA GŁOS! Jeśli w 8 sekund wymienisz 4 wady lub irytujące nawyki {cel} (z przymrużeniem oka), przejmujesz jego 1 punkt!
+STEAL | {gracz}, POJEDYNEK NA STOPER! Oboje zamykacie oczy i liczycie w głowie równe 7 sekund — kto powie „STOP” bliżej 7.00s, wygrywa; jeśli Ty, kradniesz punkt od {cel}!
+STEAL | {gracz}, PODATEK ZA LENISTWO! Jeśli {cel} nie wskaże w 4 sekundy 3 różnych przedmiotów w pokoju na literę „P”, zabierasz mu 1 punkt!
+STEAL | {gracz}, BEZWARUNKOWY NAPAD! Kradniesz 1 punkt od {cel} w biały dzień — jedyny ratunek dla {cel} to wypicie pół szklanki wody duszkiem w 5 sekund!
+STEAL | {gracz}, BITWA NA ALFABET! Kto pierwszy bez błędu powie od tyłu litery od J do A (J, I, H...) — jeśli wygrasz z {cel}, przejmujesz jego punkt!
+STEAL | {gracz}, SĄD ULICZNY! Ty i {cel} rzucacie po jednym argumencie, dlaczego to Wy zasługujecie na ten punkt — reszta stołu głosuje! Jeśli wygrasz, kradniesz punkt!
+STEAL | {gracz}, KRADZIEŻ PRZEZ TELEPATIĘ! Na 3, 2, 1 Ty i {cel} mówicie dowolny kolor — jeśli powiecie RÓŻNE kolory, zabierasz mu 1 punkt!
+STEAL | {gracz}, POJEDYNEK W „KAMIEŃ, PAPIER, NOŻYCE — NA OPAK”! Przegrywający układ wygrywa! Jeśli ograsz {cel} w jednej rundzie, zabierasz mu punkt!
+STEAL | {gracz}, PODATEK ZA STYL! Jeśli {cel} ma na sobie więcej elementów ubioru (łącznie ze skarpetkami i biżuterią) niż Ty, przejmujesz jego 1 punkt!
+STEAL | {gracz}, TEST MATMY POD PRESJĄ! Osoba po prawej rzuca mnożenie dwucyfrowe (np. 13 × 7) — jeśli podasz poprawny wynik szybciej niż {cel}, kradniesz mu punkt!
+STEAL | {gracz}, SZANTAŻ NA TELEFON! Zabierasz 1 punkt od {cel}, chyba że {cel} pozwoli Ci przeczytać na głos tytuł swojej ostatniej notatki w telefonie!
+STEAL | {gracz}, RZUT O WSZYSTKO! Rzucacie po razie zmiętą kulką papieru do kubka lub na środek stołu — jeśli trafisz bliżej niż {cel}, punkt przechodzi na Twoje konto!
+STEAL | {gracz}, BŁYSKAWICZNY SKOK! Jeśli w 5 sekund podasz z pamięci imię mamy, taty albo zwierzaka {cel} (albo jego ulubioną grę/zespół), kradniesz mu 1 punkt!
+STEAL | {gracz}, WYŚCIG NA PISANIE! Kto pierwszy napisze na telefonie i pokaże bez literówki „Oddaję punkt dobrowolnie” — jeśli Ty przed {cel}, zabierasz mu punkt!
+STEAL | {gracz}, KRADZIEŻ ZA ROAST! Rzuć jeden tak celny, zabawny docinek pod adresem {cel}, że przynajmniej połowa stołu się zaśmieje — nagrodą jest jego 1 punkt!
+STEAL | {gracz}, TEST ZAMKNIĘTYCH OCZU! {cel} zamyka oczy — jeśli nie zgadnie w 3 sekundy, jakiego koloru skarpetki albo koszulkę masz dzisiaj na sobie, zabierasz mu punkt!
+STEAL | {gracz}, ZAGADKA PIRACKA! Wymyśl w 5 sekund prostą zagadkę lub pytanie z popkultury dla {cel} — jeśli nie odpowie poprawnie w 5 sekund, kradniesz mu punkt!
+STEAL | {gracz}, PODATEK ZA SPÓŹNIENIE! Kto dzisiaj przyszedł na to spotkanie później: Ty czy {cel}? Jeśli {cel} był później, zabierasz mu 1 punkt!
+STEAL | {gracz}, AKCJA KIESZONKOWIEC! Jeśli {cel} nie wymieni w 5 sekund 4 polskich raperów lub youtuberów, punkt przechodzi do Ciebie!
+STEAL | {gracz}, PRÓBA RÓWNOWAGI! Oboje stajecie na palcach z zamkniętymi oczami — jeśli {cel} pierwszy straci równowagę, zabierasz mu 1 punkt!
+STEAL | {gracz}, WROGI PRZECHWYT! Zabierasz 1 punkt od {cel}, chyba że {cel} natychmiast zaśpiewa 5 sekund dowolnej piosenki na pełen głos!
+STEAL | {gracz}, LOTERIA OSTATNIEJ CYFRY! Sprawdźcie ostatnią cyfrę aktualnego procentu baterii w telefonach — jeśli Twoja jest wyższa niż u {cel}, przejmujesz jego punkt!
+STEAL | {gracz}, KRADZIEŻ Z ZASKOCZENIA! Zabierasz 1 punkt od {cel} bez żadnej walki, ale przez najbliższą rundę musisz mówić do niego z przesadnym szacunkiem per „Mój dobrodzieju”!
+STEAL | {gracz}, OSTROŻNY SKOK! Jeśli {cel} nie poda w 6 sekund 3 powodów, dla których zasługuje na zatrzymanie swojego punktu, bezlitośnie go przejmujesz!
+DOUBLE | [20s] {gracz}, wymień 10 polskich youtuberów, streamerów albo tiktokerów bez powtórzeń! Sukces = +2 pkt, odrzucenie = -1 pkt!
+DOUBLE | [20s] {gracz}, wymień 10 tytułów gier multiplayer, w których ludzie najczęściej tracą nerwy! Sukces = +2 pkt, odrzucenie = -1 pkt!
+DOUBLE | [25s] {gracz}, wymień 12 słynnych polskich memów, cytatów filmowych albo haseł z internetu! Sukces = +2 pkt, odrzucenie = -1 pkt!
+DOUBLE | [20s] {gracz}, wymień 10 rzeczy, których absolutnie nie powinieneś mówić podczas kontroli drogowej policjantowi! Sukces = +2 pkt!
+DOUBLE | [20s] {gracz}, wymień 10 najgorszych możliwych tekstów na podryw albo powodów do zerwania! Sukces = +2 pkt!
+DOUBLE | [25s] {gracz}, wymień 12 sieci sklepów, restauracji lub stacji paliw działających w Polsce! Sukces = +2 pkt!
+DOUBLE | [20s] {gracz}, wymień 10 znanych polskich raperów lub zespołów rockowych/metalowych! Sukces = +2 pkt!
+DOUBLE | [15s] {gracz}, policz głośno od 100 w dół co 7 (100, 93, 86...) minimum 8 razy bez pomyłki! Sukces = +2 pkt!
+DOUBLE | [20s] {gracz}, wymień 10 rzeczy, które niemal każdy Polak trzyma w domu „bo kiedyś się przyda”! Sukces = +2 pkt!
+DOUBLE | [25s] {gracz}, wymień 12 postaci z gier wideo, anime albo znanych seriali Netflixa/HBO! Sukces = +2 pkt!
+DOUBLE | [tajne] [30s] {gracz}, pokaż kalamburami bez dźwięku hasło „Przepychanie się z wózkiem między paletami w Biedronce” — jeśli zgadną = +2 pkt!
+DOUBLE | [tajne] [30s] {gracz}, pokaż kalamburami bez dźwięku hasło „Konferencja przed walką freak fightową i rzut krzesłem” — jeśli zgadną = +2 pkt!
+DOUBLE | [tajne] [30s] {gracz}, pokaż kalamburami bez dźwięku hasło „Ucieczka przed kontrolerem biletów w autobusie” — jeśli zgadną = +2 pkt!
+DOUBLE | [tajne] [30s] {gracz}, pokaż kalamburami bez dźwięku hasło „Niedzielny poranek na gigakacu i szukanie wody” — jeśli zgadną = +2 pkt!
+DOUBLE | [tajne] [30s] {gracz}, pokaż kalamburami bez dźwięku hasło „Rage quit na komputerze i odłączanie kabla od internetu” — jeśli zgadną = +2 pkt!
+DOUBLE | [tajne] [30s] {gracz}, pokaż kalamburami bez dźwięku hasło „Rozbijanie parawanu o 6 rano nad Bałtykiem” — jeśli zgadną = +2 pkt!
+DOUBLE | [tajne] [30s] {gracz}, pokaż kalamburami bez dźwięku hasło „Wchodzenie po cichu do domu o 4 rano po skrzypiącej podłodze” — jeśli zgadną = +2 pkt!
+DOUBLE | [tajne] [30s] {gracz}, pokaż kalamburami bez dźwięku hasło „Przyłapanie przez nauczyciela na ściąganiu z telefonu” — jeśli zgadną = +2 pkt!
+DOUBLE | [tajne] [30s] {gracz}, pokaż kalamburami bez dźwięku hasło „Zacięcie się zamka w publicznej toalecie, gdy ktoś szarpie klamkę” — jeśli zgadną = +2 pkt!
+DOUBLE | [tajne] [30s] {gracz}, pokaż kalamburami bez dźwięku hasło „Próba zdążenia do Żabki o 22:59 przed zamknięciem” — jeśli zgadną = +2 pkt!
+DOUBLE | [tajne] [30s] {gracz}, pokaż kalamburami bez dźwięku hasło „Przypadkowe wysłanie kompromitującej wiadomości na zły czat i panika” — jeśli zgadną = +2 pkt!
+DOUBLE | [tajne] [30s] {gracz}, pokaż kalamburami bez dźwięku hasło „Wujek na weselu proszący do tańca i polewający na siłę” — jeśli zgadną = +2 pkt!
+DOUBLE | [tajne] [30s] {gracz}, pokaż kalamburami bez dźwięku hasło „Oblewanie egzaminu na prawo jazdy na pierwszym zakręcie” — jeśli zgadną = +2 pkt!
+DOUBLE | [tajne] [30s] {gracz}, pokaż kalamburami bez dźwięku hasło „Walka z zacinającą się kasą samoobsługową w markecie” — jeśli zgadną = +2 pkt!
+DOUBLE | [tajne] [30s] {gracz}, pokaż kalamburami bez dźwięku hasło „Próba ukrycia wielkiego bałaganu w pokoju w 5 sekund przed wejściem gościa” — jeśli zgadną = +2 pkt!
+DOUBLE | [45s] {gracz}, utrzymaj idealną deskę (plank) przez pełne 45 sekund bez dotknięcia kolanami podłogi! Sukces = +2 pkt, odrzucenie = -1 pkt!
+DOUBLE | [45s] {gracz}, wytrzymaj 45 sekund w krzesełku przy ścianie (wall sit) z rękami wyciągniętymi przed siebie! Sukces = +2 pkt!
+DOUBLE | [30s] {gracz}, zrób 20 pełnych pompek (albo 30 głębokich przysiadów) przed końcem czasu! Sukces = +2 pkt!
+DOUBLE | [30s] {gracz}, zrób 12 burpees (padnij-powstań z wyskokiem) zanim stoper wybije zero! Sukces = +2 pkt!
+DOUBLE | [30s] {gracz}, trzymaj obie wyprostowane ręce w bok z pełną butelką lub ciężkim przedmiotem w każdej dłoni przez 30 sekund! Sukces = +2 pkt!
+DOUBLE | {gracz}, pokaż całemu stołowi swoje 5 ostatnich obejrzanych filmów w historii YouTube bez żadnego kasowania! Odwaga = +2 pkt!
+DOUBLE | {gracz}, wyślij na główną grupę znajomych wiadomość „Mam wielki news, za tydzień wyprowadzam się na stałe w Bieszczady” i nie prostuj tego przez 5 minut! Odwaga = +2 pkt!
+DOUBLE | {gracz}, daj swój odblokowany telefon {cel} na 20 sekund — może zobaczyć wyłącznie listę Twoich ostatnio wyszukiwanych kont na Instagramie lub TikToku! Odwaga = +2 pkt!
+DOUBLE | {gracz}, zadzwoń na głośnomówiącym do znajomego spoza gry i w 15 sekund przekonaj go śmiertelnie poważnie, że wygrałeś roczny zapas karmy dla gołębi i dzielisz się połową! Odwaga = +2 pkt!
+DOUBLE | {gracz}, przeczytaj na głos ostatnią wysłaną przez siebie wiadomość dłuższą niż jedno zdanie (z dowolnego czatu z dzisiaj lub wczoraj)! Odwaga = +2 pkt!
+DOUBLE | {gracz}, wyznaj bez ściemy jedną tajemnicę ze swojego życia, o której absolutnie nikt przy tym stole jeszcze nie wiedział! Odwaga = +2 pkt!
+DOUBLE | {gracz}, zrób brutalny, ale trafny jednozdaniowy roast każdej osoby siedzącej przy tym stole — bez wyjątku i bez litości! Odwaga = +2 pkt!
+DOUBLE | {gracz}, zjedz plasterek surowej cytryny ze skórką albo pełną łyżeczkę ostrego sosu/musztardy bez jednego grymasu na twarzy! Odwaga = +2 pkt!
+DOUBLE | {gracz}, oddaj swój telefon na 15 sekund {cel} — ma prawo ustawić Ci dowolną bezpieczną, zabawną tapetę z internetu na najbliższe 24 godziny! Odwaga = +2 pkt!
+DOUBLE | {gracz}, pokaż grupie swój całkowity tygodniowy czas przed ekranem oraz 3 najbardziej wstydliwe aplikacje z góry listy! Odwaga = +2 pkt!
+DOUBLE | [30s] {gracz}, zrób 30-sekundowy bezlitosny stand-up albo parodię wybranej polskiej gwiazdy (np. Magda Gessler, Makłowicz, polityk) — stół musi się zaśmiać! Sukces = +2 pkt!
+DOUBLE | [25s] {gracz}, zaimprowizuj 25-sekundowy diss track / rap o swojej największej życiowej porażce — zatrzymanie na ponad 3 sekundy to porażka! Sukces = +2 pkt!
+DOUBLE | [20s] {gracz}, opowiedz z kamienną twarzą najbardziej obrzydliwy albo czarny żart, jaki znasz — jeśli przynajmniej 2 osoby parskną śmiechem, zgarniasz +2 pkt!
+DOUBLE | [30s] {gracz}, przekonaj cały stół jak adwokat diabła, dlaczego {cel} powinien dostać dożywotni zakaz wychodzenia na imprezy! Sukces = +2 pkt!
+DOUBLE | [20s] {gracz}, zaśpiewaj na głos refren wybranej przez {cel} piosenki z maksymalnym zaangażowaniem operowym lub metalowym! Sukces = +2 pkt!
+DOUBLE | [20s] {gracz}, napisz w notatniku telefonu z zamkniętymi oczami i wyłącznie kciukiem słabszej ręki zdanie „Jestem absolutnym mistrzem chaosu” (maks. 2 błędy)! Sukces = +2 pkt!
+DOUBLE | [20s] {gracz}, traf zwiniętą kulką papieru do kubka z odległości 2 metrów w maksymalnie 3 rzutach — na oczach całego stołu! Sukces = +2 pkt!
+DOUBLE | [20s] {gracz}, wymień 10 polskich słów zaczynających się na „Ż” lub „Rz” bez zająknięcia i bez powtórzeń! Sukces = +2 pkt!
+DOUBLE | [20s] {gracz}, wymień 10 rzeczy, za które w Polsce można dostać mandat albo wezwanie na dywanik! Sukces = +2 pkt!
+DOUBLE | [20s] {gracz}, wymień 8 słynnych polskich filmów lub seriali nakręconych po 1990 roku bez żadnej pauzy! Sukces = +2 pkt!
+DOUBLE | [25s] {gracz}, odegraj parodię 3 różnych osób siedzących przy tym stole — reszta musi odgadnąć każdą z nich przed końcem czasu! Sukces = +2 pkt!
+DOUBLE | [20s] {gracz}, wypowiedz 3 razy pod rząd bez żadnego potknięcia „W Szczebrzeszynie chrząszcz brzmi w trzcinie i Szczebrzeszyn z tego słynie”! Sukces = +2 pkt!
+DOUBLE | [20s] {gracz}, zrób z {cel} pojedynek na wiedzę o popkulturze/grach (stół zadaje 3 pytania) — jeśli wygrasz 2:1 lub 3:0, zgarniasz +2 pkt!
+DOUBLE | [20s] {gracz}, wymień 10 rzeczy, które absolutnie zepsują pierwszą randkę w pierwszych pięciu minutach! Sukces = +2 pkt!
+DOUBLE | [25s] {gracz}, odegraj bez przygotowania całą scenę ze słynnego polskiego filmu albo mema, a stół musi rozpoznać, co grasz! Sukces = +2 pkt!
+DOUBLE | [20s] {gracz}, trzymaj pełny łyk wody w ustach przez 20 sekund, podczas gdy cały stół robi wszystko (bez dotykania!), żebyś wybuchnął śmiechem! Sukces = +2 pkt!
+DOUBLE | [20s] {gracz}, wymień 10 popularnych słów ze slangu gamingowego lub TikTokowego i wyjaśnij na koniec ostatnie z nich! Sukces = +2 pkt!
+DOUBLE | [15s] {gracz}, wymień 8 najbardziej typowych kłamstw, jakie uczniowie albo pracownicy wciskają przełożonym! Sukces = +2 pkt!
+DOUBLE | [20s] {gracz}, ułóż w locie i wyrecytuj 4-wersowy rymowany roast całego tego stołu bez zająknięcia! Sukces = +2 pkt!
+DOUBLE | {gracz}, ALL-IN! Pozwól całemu stołowi przegłosować dowolne, bezpieczne, ale mocno zawstydzające wyzwanie do zrobienia tu i teraz — wykonanie = +2 pkt, stchórzenie = -1 pkt!
+BOMB | [18s] Przekazujcie telefon dalej! Każdy podaje rzecz, której ABSOLUTNIE nie powinieneś powiedzieć podczas kontroli policyjnej!
+BOMB | [18s] Przekazujcie telefon dalej! Każdy podaje rzecz, której nie wypada powiedzieć ani zrobić na pogrzebie!
+BOMB | [20s] Przekazujcie telefon dalej! Każdy podaje największy „red flag” na pierwszej randce!
+BOMB | [18s] Przekazujcie telefon dalej! Każdy podaje rzecz, którą możesz kupić w Żabce o 22:55!
+BOMB | [20s] Przekazujcie telefon dalej! Każdy podaje zdanie, które można usłyszeć zarówno w łóżku, jak i na siłowni!
+BOMB | [18s] Przekazujcie telefon dalej! Każdy podaje ksywkę polskiego youtubera, streamera, rapera albo influencera!
+BOMB | [16s] Przekazujcie telefon dalej! Każdy podaje najgorsze możliwe miejsce na pierwszą randkę!
+BOMB | [20s] Przekazujcie telefon dalej! Każdy podaje kłamstwo, które choć raz w życiu wcisnąłeś rodzicom albo nauczycielowi!
+BOMB | [18s] Przekazujcie telefon dalej! Każdy podaje powód, przez który ktoś może wylecieć z klubu lub z pracy pierwszego dnia!
+BOMB | [20s] Przekazujcie telefon dalej! Każdy podaje słowo ze slangu gamingowego albo internetowego (np. lag, bait, ban, sigma)!
+BOMB | [18s] Przekazujcie telefon dalej! Każdy podaje rzecz, za którą w Polsce można dostać mandat!
+BOMB | [16s] Przekazujcie telefon dalej! Każdy podaje najgorszy możliwy prezent na 18. urodziny!
+BOMB | [20s] Przekazujcie telefon dalej! Każdy podaje rzecz, której nie chcesz usłyszeć od dentysty albo lekarza na fotelu!
+BOMB | [18s] Przekazujcie telefon dalej! Każdy podaje rzecz, którą można znaleźć pod kanapą albo w pokoju dzień po grubej domówce!
+BOMB | [20s] Przekazujcie telefon dalej! Każdy podaje nazwę polskiego mema, cytatu filmowego albo kultowej wpadki z internetu!
+BOMB | [18s] Przekazujcie telefon dalej! Każdy podaje rzecz, którą Polacy zawsze zabierają ze sobą na wakacje nad Bałtyk albo w góry!
+BOMB | [16s] Przekazujcie telefon dalej! Każdy podaje nazwę alkoholu, drinka albo popularnej przepitki!
+BOMB | [20s] Przekazujcie telefon dalej! Każdy podaje zdanie, które można usłyszeć zarówno u mechanika, jak i w sypialni!
+BOMB | [18s] Przekazujcie telefon dalej! Każdy podaje rzecz, której absolutnie nie chcesz znaleźć w swojej zupie ani w kebabie!
+BOMB | [16s] Przekazujcie telefon dalej! Każdy podaje najgorsze miejsce, w którym można nagle zasnąć!
+BOMB | [20s] Przekazujcie telefon dalej! Każdy podaje powód, żeby zerwać z kimś kontakt przez jedną wiadomość SMS!
+BOMB | [18s] Przekazujcie telefon dalej! Każdy podaje rzecz, która doprowadza do szału w komunikacji miejskiej lub pociągu PKP!
+BOMB | [20s] Przekazujcie telefon dalej! Każdy podaje typowy tekst polskiego taty, mamy albo wujka na weselu!
+BOMB | [18s] Przekazujcie telefon dalej! Każdy podaje rzecz, na którą ludzie najczęściej przepalają kasę o 2 w nocy!
+BOMB | [16s] Przekazujcie telefon dalej! Każdy podaje tytuł polskiego filmu, serialu albo paradokumentu!
+BOMB | [20s] Przekazujcie telefon dalej! Każdy podaje najgorszą wymówkę, żeby wykręcić się z rodzinnego obiadu albo lekcji!
+BOMB | [18s] Przekazujcie telefon dalej! Każdy podaje rzecz, która jest super w dzień, ale totalnie przerażająca o 3:00 nad ranem!
+BOMB | [20s] Przekazujcie telefon dalej! Każdy podaje nazwę gry, przez którą ktoś kiedyś rozwalił myszkę, pada albo klawiaturę!
+BOMB | [16s] Przekazujcie telefon dalej! Każdy podaje fatalny tekst na podryw!
+BOMB | [18s] Przekazujcie telefon dalej! Każdy podaje rzecz, bez której nie przetrwasz apokalipsy zombie!
+BOMB | [20s] Przekazujcie telefon dalej! Każdy podaje najgorszą rzecz do powiedzenia rodzicom swojej sympatii na pierwszym obiedzie!
+BOMB | [18s] Przekazujcie telefon dalej! Każdy podaje markę albo model broni, auta lub przedmiotu z gier takich jak GTA, CS czy Minecraft!
+BOMB | [16s] Przekazujcie telefon dalej! Każdy podaje coś, co można rozbić, spalić albo zepsuć w mniej niż 3 sekundy!
+BOMB | [20s] Przekazujcie telefon dalej! Każdy podaje rzecz, którą robisz w ukryciu, kiedy masz pewność, że nikt nie patrzy!
+BOMB | [18s] Przekazujcie telefon dalej! Każdy podaje typową rzecz wkurzającą w polskiej szkole albo w pracy!
+BOMB | [16s] Przekazujcie telefon dalej! Każdy podaje nazwę słynnego złoczyńcy z filmu, serialu, gry albo bajki!
+BOMB | [20s] Przekazujcie telefon dalej! Każdy podaje najgłupszy powód, przez który ktoś może się pokłócić ze znajomym!
+BOMB | [18s] Przekazujcie telefon dalej! Każdy podaje rzecz, której nigdy nie powinieneś wrzucać do mikrofalówki ani do pralki!
+BOMB | [16s] Przekazujcie telefon dalej! Każdy podaje nazwę choroby, kontuzji albo wymyślonej dolegliwości ze zwolnienia!
+BOMB | [20s] Przekazujcie telefon dalej! Każdy podaje rzecz, którą słyszy się w kolejce w Biedronce, Lidlu albo przychodni!
+BOMB | [18s] Przekazujcie telefon dalej! Każdy podaje kłamstwo, które niemal każdy mówi na rozmowie o pracę albo na pierwszej randce!
+BOMB | [16s] Przekazujcie telefon dalej! Każdy podaje rzecz, która zawsze ginie w mieszkaniu dokładnie wtedy, gdy jej potrzebujesz!
+BOMB | [20s] Przekazujcie telefon dalej! Każdy podaje sposób na szybkie stracenie wszystkich pieniędzy w jeden weekend!
+BOMB | [18s] Przekazujcie telefon dalej! Każdy podaje rzecz, która kompletnie nie nadaje się jako broń do samoobrony!
+BOMB | [18s] Przekazujcie telefon dalej! Każdy podaje powód, dla którego ta ekipa mogłaby jutro trafić na lokalny portal informacyjny!
