@@ -1111,3 +1111,253 @@ W | {gracz}, wypij pół szklanki bardzo zimnej wody bez używania rąk, schylaj
 W | [30s] {gracz}, zrób 20 szybkich dotknięć barków w pozycji deski (shoulder taps) — lewa dłoń do prawego barku i na zmianę bez kołysania biodrami!
 W | {gracz}, spróbuj przez 20 sekund utrzymać równowagę z zamkniętymi oczami, stojąc stopa idealnie przed stopą jak na linie — upadek to karne 10 pajacyków!
 W | {gracz}, wielki finał rundy: wybierz jedną osobę przy stole i wspólnie zróbcie teraz 20 zsynchronizowanych przysiadów — albo sam zrób 15 burpees!
+P | {gracz}, którego polskiego influencera lub youtubera oglądałeś kiedyś z wielkim zaangażowaniem, a dzisiaj wstydzisz się do tego przyznać?
+P | {gracz}, za jaką minimalną kwotę zgodziłbyś się wejść do klatki na gali freak fightowej przeciwko {cel} i zrobić przed walką całą udawaną dramę?
+P | {gracz}, czy kiedykolwiek kupiłeś produkt reklamowany przez influencera (lody, napój, ciuchy, kurs) i po 5 minutach wiedziałeś, że dałeś się nabić w butelkę?
+P | {gracz}, która głośna drama z polskiego YouTube'a albo TikToka wciągnęła Cię tak mocno, że śledziłeś ją lepiej niż wiadomości ze świata?
+P | {gracz}, gdybyś miał zostać polskim patostreamerem albo kontrowersyjnym tiktokerem za 100 tysięcy miesięcznie — wszedłbyś w to czy godność wygrywa?
+P | {gracz}, kto z polskiego internetu doprowadza Cię do szału samym sposobem mówienia, jeszcze zanim skończy pierwsze zdanie?
+P | {gracz}, czy kiedykolwiek broniłeś w komentarzach albo w kłótni ze znajomymi jakiegoś twórcy, który chwilę później okazał się totalnym oszustem?
+P | {gracz}, jaka jest najbardziej żenująca rzecz, którą nagrałeś lub wrzuciłeś kiedyś do sieci (Musical.ly, TikTok, YouTube, Facebook), mając nadzieję na sławę?
+P | {gracz}, gdybyś mógł jednym przyciskiem skasować z polskiego internetu jeden konkretny trend lub format (np. wywiady uliczne, freak fighty, pranki w galeriach), co znika natychmiast?
+P | {gracz}, kto przy tym stole ma największe szanse sprzedać się na Instagramie za darmowy kod rabatowy na catering albo zegarek?
+P | {gracz}, czy kiedykolwiek wysłałeś komuś donejta na streamie albo wykupiłeś członkostwo, a potem żałowałeś wydanej kasy?
+P | {gracz}, jaka internetowa spina w polskim internecie była według Ciebie najbardziej ustawiona pod wyświetlenia, choć wszyscy się na nią nabrali?
+P | {gracz}, gdybyś musiał wybrać jednego polskiego twórcę internetowego na swojego współlokatora na rok, a jednego za żadne skarby — kto to będzie?
+P | {gracz}, czy zdarzyło Ci się kiedyś cytować na poważnie tekst z polskiego mema albo patostreamu przy rodzicach lub nauczycielu?
+P | {gracz}, jaki jest Twój największy „guilty pleasure” na polskim YouTube albo Twitchu, który oglądasz wyłącznie w słuchawkach po nocy?
+P | {gracz}, kto przy tym stole najszybciej odleciałby z ego w kosmos, gdyby z dnia na dzień wbił pół miliona obserwujących na TikToku?
+P | {gracz}, czy kiedykolwiek próbowałeś założyć własny kanał gamingowy, rapowy albo vlogowy i po dwóch filmach ukryłeś go przed światem?
+P | {gracz}, jaka polska piosenka zrobiona przez influencera okazała się dla Ciebie zaskakująco dobra, choć publicznie mówisz, że to totalny cringe?
+P | {gracz}, gdyby {cel} dostał jutro propozycję walki na wielkiej gali w Polsce, z jakim pseudonimem i do jakiej piosenki powinien wyjść do klatki?
+P | {gracz}, czy zdarzyło Ci się kiedyś hejtować w sieci coś, co tak naprawdę sam po cichu oglądasz albo lubisz?
+P | {gracz}, który polski mem jest według Ciebie tak nieśmiertelny, że będzie bawił nawet w 2040 roku, a który powinien już dawno umrzeć?
+P | {gracz}, czy kiedykolwiek pokłóciłeś się na poważnie ze znajomym o jakiegoś rapera, streamera albo youtubera?
+P | {gracz}, gdybyś mógł poznać całą nieocenzurowaną prawdę o jednej aferze w polskim internecie, którą wybierasz?
+P | {gracz}, kto przy tym stole najlepiej wypadłby na konferencji przed galą freak fightową, bo potrafi zgasić każdego w pięć sekund?
+P | {gracz}, jaka była najbardziej absurdalna rzecz, w jaką uwierzyłeś w internecie, zanim zorientowałeś się, że to zwykły bait?
+P | {gracz}, jaką najdroższą rzecz ze sprzętu (pad, myszka, klawiatura, biurko, monitor) rozwaliłeś albo prawie rozwaliłeś przez rage w grze?
+P | {gracz}, jaki był Twój najbardziej toksyczny moment na czacie głosowym w CS-ie, LoL-u, Valorancie albo innej grze online?
+P | {gracz}, czy kiedykolwiek używałeś cheatów, skryptów albo glitchy w grze multiplayer i udawałeś przed kolegami, że to czysty skill?
+P | {gracz}, jaką najbardziej żałosną wymówkę rzuciłeś na Discordzie (lagi, myszka, mama woła), kiedy po prostu grałeś tragicznie i chciałeś wyjść?
+P | {gracz}, czy zdarzyło Ci się kiedyś siedzieć na Discordzie z wyciszonym mikrofonem i nie zauważyć, że jednak był odmutowany w bardzo złym momencie?
+P | {gracz}, ile najwięcej prawdziwych pieniędzy przepaliłeś w życiu na skiny, skrzynki, V-Dolce albo mikropłatności w grach?
+P | {gracz}, czy kiedykolwiek udawałeś w grze online inną płeć albo wiek, żeby wyciągnąć od innych graczy darmowe itemy lub łatwiejszą grę?
+P | {gracz}, która gra wywołała u Ciebie najdłuższy cichy dzień albo prawdziwą kłótnię z bliskim znajomym?
+P | {gracz}, czy zdarzyło Ci się kiedyś oszukać kogoś (scamnąć) na wymianie przedmiotów w grze w czasach dzieciństwa lub podstawówki?
+P | {gracz}, jaki był Twój absolutny rekord godzin spędzonych przed komputerem albo konsolą bez snu w jeden weekend?
+P | {gracz}, czy kiedykolwiek skłamałeś znajomym z reala, że „nie możesz wyjść, bo masz sprawy rodzinne”, a tak naprawdę całą noc grałeś w gry?
+P | {gracz}, za jaką najbardziej głupią akcję dostałeś kiedyś bana na serwerze Discord, w Minecraftcie, CS-ie albo innej grze?
+P | {gracz}, czy miałeś kiedyś internetową relację albo zauroczenie z osobą poznaną wyłącznie przez gry lub Discorda i jak tragicznie to się skończyło?
+P | {gracz}, kto przy tym stole najbardziej drze się na mikrofonie i obwinia zawsze cały zespół, nawet jak sam ma statystyki 0/12?
+P | {gracz}, czy kiedykolwiek celowo strollowałeś mecz albo zniszczyłeś komuś bazę w grze tylko dlatego, że byłeś na niego wściekły?
+P | {gracz}, jaka jest najbardziej wstydliwa gra w Twojej bibliotece na Steamie lub w telefonie, której nie chcesz nikomu pokazywać?
+P | {gracz}, czy zdarzyło Ci się kiedyś zarwać noc przed ważnym egzaminem lub pracą wyłącznie przez zdanie „jeszcze tylko jeden mecz na wygraną”?
+P | {gracz}, czy kiedykolwiek wyciszyłeś albo zablokowałeś znajomego z tego pokoju na Discordzie, bo jego mikrofon lub gadanie doprowadzały Cię do szału?
+P | {gracz}, jaki był najbardziej żenujący nick gamingowy, jaki wymyśliłeś jako dzieciak i wstydzisz się go do dzisiaj?
+P | {gracz}, czy kiedykolwiek sprzedałeś lub oddałeś komuś konto do gry, a potem po cichu próbowałeś je odzyskać?
+P | {gracz}, w jakiej grze uważasz, że rozwaliłbyś każdego przy tym stole jedną ręką — i czy jesteś gotowy to udowodnić?
+P | {gracz}, czy zdarzyło Ci się kiedyś usunąć grę w furii z dysku, żeby dokładnie następnego dnia zainstalować ją z powrotem?
+P | {gracz}, czy kiedykolwiek kłamałeś co do swojej rangi albo poziomu w grze, żeby zaimponować nowej ekipie?
+P | {gracz}, jaka była najbardziej absurdalna rozmowa, jaką słyszałeś w tle u kogoś z włączonym mikrofonem na Discordzie?
+P | {gracz}, gdyby {cel} był NPC-em w grze GTA, jaką bezsensowną kwestię powtarzałby w kółko po wpadnięciu na niego na chodniku?
+P | {gracz}, jaki był Twój absolutnie najgorszy zgon albo najcięższy kac w życiu, po którym przysięgałeś, że już nigdy nie tkniesz alkoholu?
+P | {gracz}, jaka była najbardziej żenująca rzecz, jaką zrobiłeś lub powiedziałeś po alkoholu, a znajomi do dziś nie pozwalają Ci o tym zapomnieć?
+P | {gracz}, jaki jest najtańszy albo najbardziej obrzydliwy alkohol, jaki kiedykolwiek piłeś wyłącznie dlatego, że nic innego już nie było?
+P | {gracz}, czy kiedykolwiek wyrzucono Cię z baru, klubu albo domówki za zbyt mocny „melanż” — i jak wyglądała Twoja wersja wydarzeń?
+P | {gracz}, czy zdarzyło Ci się kiedyś wyjść na „taktycznego pawia” do łazienki i wrócić do stołu z uśmiechem, udając, że wszystko jest w jak najlepszym porządku?
+P | {gracz}, jaka była najbardziej desperacka akcja o 22:55 pod Żabką albo w nocnym monopolowym, w jakiej brałeś udział?
+P | {gracz}, czy kiedykolwiek piłeś alkohol przed oficjalnym 18. rokiem życia z osobą z rodziny, która powiedziała tylko „tylko nie mów mamie”?
+P | {gracz}, co było najgłupszą rzeczą, którą napisałeś lub do kogo zadzwoniłeś po kilku głębszych i rano bałeś się sprawdzić historię połączeń?
+P | {gracz}, czy zdarzyło Ci się kiedyś urwać film na kilka godzin i układać potem przebieg nocy wyłącznie z fotek i paragonów z kieszeni?
+P | {gracz}, jaki był Twój najbardziej spektakularny powrót do domu po imprezie, kiedy próbowałeś po cichu wejść do pokoju, żeby nikt z domowników nie usłyszał?
+P | {gracz}, jakiego konkretnego alkoholu nie możesz już nawet powąchać bez natychmiastowego odruchu wymiotnego przez jedną pamiętną noc?
+P | {gracz}, czy kiedykolwiek na polskim weselu albo rodzinnej imprezie wujek lub kuzyn próbował Cię „przepić” — i kto poległ pierwszy?
+P | {gracz}, co jest Twoim najbardziej dziwacznym zachowaniem po wypiciu: nagła filozofia o życiu, wyznawanie miłości wszystkim czy totalna ucieczka do domu?
+P | {gracz}, czy zdarzyło Ci się kiedyś pić na smutno samemu albo w dwójkę i skończyć na słuchaniu najbardziej dołujących polskich piosenek?
+P | {gracz}, jaka była najdziwniejsza przepitka, jakiej użyłeś do wódki, bo w domu zabrakło normalnego soku i coli?
+P | {gracz}, czy kiedykolwiek udawałeś przed ekipą, że jesteś dużo bardziej pijany niż w rzeczywistości (albo dużo bardziej trzeźwy), żeby coś ugrać?
+P | {gracz}, w jakim najbardziej absurdalnym miejscu poza własnym łóżkiem obudziłeś się kiedyś po mocnej imprezie?
+P | {gracz}, czy zdarzyło Ci się kiedyś wylać albo rozbić komuś drogą butelkę alkoholu na imprezie i szybko zniknąć z kuchni?
+P | {gracz}, ile najwięcej pieniędzy wydałeś jednej nocy na mieście na barze i jedzeniu, a rano aż zabolała Cię aplikacja bankowa?
+P | {gracz}, czy kiedykolwiek piłeś ze znajomymi na ławce w parku albo w krzakach i musieliście w panice chować wszystko na widok radiowozu?
+P | {gracz}, jaki jest Twój sprawdzony, może lekko dziwny sposób na przetrwanie kaca w niedzielę rano?
+P | {gracz}, kto przy tym stole ma według Ciebie najsłabszą głowę, a kto potrafi siedzieć do piątej rano bez zająknięcia?
+P | {gracz}, czy zdarzyło Ci się kiedyś pomylić na imprezie szklankę z wódką ze szklanką z wodą i wziąć gigantyczny łyk?
+P | {gracz}, czy uważasz, że w Polsce presja na picie („ze mną się nie napijesz?”) jest chora, czy sam czasem namawiasz innych?
+P | {gracz}, gdybyś miał zliczyć wszystkie pieniądze wydane w życiu na alkohol i nocne kebaby, jaki samochód byś za to dzisiaj kupił?
+P | {gracz}, która polska cecha narodowa (narzekanie, kombinowanie, parawany nad Bałtykiem, kłótnie przy stole) siedzi w Tobie najmocniej, nawet jeśli się tego wypierasz?
+P | {gracz}, jaki cytat z polskich klasyków (Chłopaki nie płaczą, Kiler, Dzień Świra, Kapitan Bomba, 1670, Kiepscy) najlepiej opisuje Twoje obecne życie?
+P | {gracz}, czy zdarzyło Ci się kiedyś kłócić w sklepie, na poczcie albo w autobusie jak rasowy „Janusz” lub „Grażyna” — i trochę Ci z tym dobrze?
+P | {gracz}, Biedronka z paletami w alejkach czy Lidl z walką o promocje — i jaka była najbardziej dzika scena, jaką widziałeś w polskim dyskoncie?
+P | {gracz}, co w polskiej szkole albo na studiach uważasz za absolutnie największy absurd, który zmarnował Ci najwięcej nerwów?
+P | {gracz}, jaki polski utwór disco polo albo weselny szlagier znasz na pamięć i po cichu lubisz, choć na trzeźwo nigdy się nie przyznasz?
+P | {gracz}, jaka była Twoja najbardziej traumatyczna albo komiczna przygoda z PKP Intercity, komunikacją miejską albo polskim urzędem?
+P | {gracz}, czy zdarzyło Ci się kiedyś na wakacjach za granicą udawać, że nie rozumiesz po polsku, kiedy zobaczyłeś głośną ekipę rodaków robiącą trzodę?
+P | {gracz}, jaki polski film albo serial wszyscy uważają za kultowe arcydzieło, a Ty szczerze uważasz go za strasznie przereklamowany?
+P | {gracz}, jaka jest najbardziej toksyczna dyskusja, jaka zawsze wybucha w Twojej rodzinie przy świątecznym stole?
+P | {gracz}, czy kiedykolwiek korzystałeś z typowo polskiego „kombinowania” (załatwianie po znajomości, obchodzenie regulaminu, zwrot noszonej rzeczy) i byłeś z tego dumny?
+P | {gracz}, hot-dog z Żabki z sosem tysiąca wysp, zapiekanka z dworca czy kebab od „szefa” — co uratowało Ci życie najwięcej razy?
+P | {gracz}, który polski raper albo piosenkarz jest według Ciebie najbardziej przereklamowany i jego fenomen to dla Ciebie zagadka?
+P | {gracz}, czy zdarzyło Ci się kiedyś oglądać paradokumenty (Trudne Sprawy, Ukryta Prawda, Dlaczego Ja) z pełnym zaangażowaniem, choć udawałeś, że „tylko lecą w tle”?
+P | {gracz}, jaka reklama z polskiej telewizji albo radia (np. Media Expert, Shoppe, środki na ból) doprowadzała Cię do realnej furii?
+P | {gracz}, gdybyś miał opisać mentalność przeciętnego Polaka kosmicie w jednym, brutalnie szczerym zdaniu — jak by brzmiało?
+P | {gracz}, czy wolisz polskie wakacje nad zimnym Bałtykiem z gofrem za 40 złotych czy tani all-inclusive za granicą?
+P | {gracz}, jaka polska potrawa świąteczna albo obiadowa (np. flaki, galareta, śledź, czernina) powinna według Ciebie zniknąć na zawsze z przepisów?
+P | {gracz}, czy zdarzyło Ci się kiedyś patrzeć z czystą, polską satysfakcją, jak komuś nielubianemu albo cwaniakowi w BMW nie powiodło się na drodze lub w życiu?
+P | {gracz}, jaki polski program telewizyjny (Kuchenne Rewolucje, Chłopaki do wzięcia, Rolnik szuka żony, 1 z 10) jest najlepszym odzwierciedleniem tego kraju?
+P | {gracz}, czy wierzysz, że kiedykolwiek wyprowadzisz się z Polski na stałe, czy jednak mimo całego narzekania tu jest Twoje miejsce?
+P | {gracz}, jaka polska gra komputerowa (Wiedźmin, Cyberpunk, Gothic w polskim dubbingu, Dying Light) zasługuje na pomnik narodowy?
+P | {gracz}, czy zdarzyło Ci się kiedyś w polskim sklepie albo na stacji wyjść z czymś za 50 złotych, choć wszedłeś wyłącznie po małą wodę za 3 złote?
+P | {gracz}, która postać z polskich seriali komediowych (np. Ferdek Kiepski, Jan Paweł Adamczewski, Pietrek z Rancza, Spejson) najbardziej przypomina {cel}?
+P | {gracz}, gdybyś miał wybrać jedną rzecz, z której Polska powinna być dumna przed światem, i jedną, którą musimy natychmiast schować pod dywan — co wybierasz?
+P | {gracz}, wolałbyś do końca życia zarabiać świetnie w znienawidzonej korporacji czy robić to, co kochasz, ledwo wiążąc koniec z końcem do pierwszego?
+P | {gracz}, czy za pół miliona złotych zgodziłbyś się wystąpić w najbardziej żenującym odcinku „Trudnych Spraw” pod własnym imieniem i nazwiskiem?
+P | {gracz}, wolałbyś, żeby Twój pracodawca albo nauczyciele przejrzeli Twój serwer Discord z kolegami, czy Twoją historię polubień na TikToku?
+P | {gracz}, kto przy tym stole jako pierwszy kupiłby kurs „Jak zarobić pierwszy milion w 30 dni” od podejrzanego gościa z Dubaju?
+P | {gracz}, wolałbyś stracić na zawsze dostęp do wszystkich gier wideo czy na zawsze stracić możliwość picia alkoholu i kawy?
+P | {gracz}, gdybyś mógł usunąć jedną rzecz z polskiej rzeczywistości: korki i opóźnienia PKP czy kolejki do lekarza na NFZ?
+P | {gracz}, kto przy tym stole najszybciej dałby się wkręcić w piramidę finansową albo krypto-scam polecany przez ulubionego influencera?
+P | {gracz}, wolałbyś przez rok jeździć wyłącznie zatłoczonym nocnym autobusem czy przez rok jeść wyłącznie parówki z Żabki?
+P | {gracz}, za jaką minimalną kwotę zgodziłbyś się, żeby {cel} przez tydzień zarządzał Twoim kontem bankowym z dziennym limitem 300 złotych?
+P | {gracz}, kto przy tym stole ma największą szansę zostać lokalnym politykiem i obiecywać gruszki na wierzbie?
+P | {gracz}, wolałbyś przypadkiem wysłać na czat klasowy/firmowy swój prywatny filmik z domówki czy listę ludzi, których nie znosisz?
+P | {gracz}, gdyby jutro wybuchła wielka afera z udziałem tej ekipy, kto jako pierwszy poszedłby na współpracę ze służbami w zamian za uniewinnienie?
+P | {gracz}, wolałbyś spędzić 48 godzin w jednym pokoju z osobą, której najbardziej nie cierpisz w sieci, czy oddać swój komputer/telefon na miesiąc?
+P | {gracz}, kto przy tym stole najbardziej udaje w towarzystwie bogatszego, bardziej zaradnego albo bardziej dorosłego niż jest naprawdę?
+P | {gracz}, wolałbyś zawsze mówić brutalną prawdę na rodzinnych świętach (i wywoływać awanturę co roku) czy zawsze siedzieć cicho i przytakiwać każdej bzdurze?
+P | {gracz}, czy oddałbyś swoją najlepszą dotychczasową pamiątkę lub pasję za natychmiastową spłatę wszystkich przyszłych rachunków na 5 lat?
+P | {gracz}, kto przy tym stole najprędzej przeszedłby na ciemną stronę mocy i reklamował podejrzane kasyna online za gruby przelew?
+P | {gracz}, wolałbyś na stałe stracić poczucie humoru czy na stałe stracić umiejętność kłamania w jakiejkolwiek sytuacji?
+P | {gracz}, gdyby cały ten stół musiał zamieszkać razem w jednym trzypokojowym mieszkaniu w bloku, kto wyprowadziłby się z krzykiem w pierwszym tygodniu?
+P | {gracz}, wolałbyś, żeby na Twoim pogrzebie puścili z rzutnika Twój najbardziej żenujący czat z Discorda, czy żeby nikt w ogóle nie przyszedł?
+P | {gracz}, kto przy tym stole ma największą szansę wydać ostatnie 100 złotych przed wypłatą na totalnie głupią zachciankę zamiast na jedzenie?
+P | {gracz}, wolałbyś co tydzień dostawać 500 zł za darmo, ale co miesiąc {cel} wybiera Ci jedno upokarzające wyzwanie w miejscu publicznym — wchodzisz w to?
+P | {gracz}, gdybyś mógł podejrzeć jedną jedyną rzecz: ile dokładnie zarabia każda osoba ze stołu za 10 lat czy co naprawdę o Tobie myślą teraz?
+P | {gracz}, kto przy tym stole najprędzej wdałby się w pyskówkę z sąsiadem o miejsce parkingowe pod blokiem?
+P | {gracz}, gdybyś miał teraz bez mrugnięcia okiem wskazać jedną osobę z tego pokoju, która ma w sobie najwięcej z typowego „cwaniaka” — na kogo patrzysz?
+W | [tajne] {gracz}, w ciągu dwóch kolejnych rund wpleć naturalnie w rozmowę słowo „Żabka” albo „hot-dog” tak, żeby nikt się nie zorientował, że masz tajne zadanie!
+W | [tajne] {gracz}, zanim minie następna kolejka, przemyć naturalnie w jakimkolwiek zdaniu słowo „kac” lub „alkomat”.
+W | [tajne] {gracz}, w ciągu dwóch kolejnych tur wpleć naturalnie w rozmowę wyrażenie „na farcie” albo „ez” z poważną miną.
+W | [tajne] {gracz}, przed swoją kolejną turą przemyć dyskretnie w wypowiedzi słowo „Biedronka” albo „paleta”.
+W | [tajne] {gracz}, w ciągu dwóch kolejnych rund wpleć w dowolną wypowiedź hasło „kebab na cienkim” bez zdradzania swojej karty!
+W | [tajne] {gracz}, do końca następnej kolejki przemyć naturalnie w rozmowie słowo „scam” albo „krypto”.
+W | [tajne] {gracz}, w ciągu dwóch najbliższych tur wpleć w rozmowę słowo „ban” albo „lag” w kontekście niezwiązanym z grami!
+W | [tajne] {gracz}, zanim znowu nadejdzie Twoja kolej, przemyć w rozmowie wyrażenie „wujek na weselu”.
+W | [tajne] {gracz}, w ciągu dwóch kolejnych rund wpleć naturalnie w wypowiedź słowo „parawan” albo „Bałtyk”.
+W | [tajne] {gracz}, przed swoją następną turą użyj naturalnie w rozmowie słowa „paczkomat”.
+W | [tajne] {gracz}, przez dwie kolejne rundy za każdym razem, gdy {cel} coś powie, skomentuj to pod nosem (ale słyszalnie) gamingowym „git”, „rel” albo „skill issue” — bez zdradzania misji!
+W | [tajne] {gracz}, w ciągu najbliższej rundy wpleć w normalną rozmowę kultowy cytat z polskiego filmu lub mema (np. „Bunkrów nie ma, ale też jest zajebiście” albo „Panie Areczku”) i sprawdź, kto wyłapie!
+W | [tajne] {gracz}, do swojej kolejnej tury spróbuj dyskretnie sprawić, żeby przynajmniej jedna osoba przy stole zaczęła narzekać na pogodę, ceny albo szkołę/pracę!
+W | [tajne] {gracz}, przez dwie kolejne rundy za każdym razem, gdy ktoś weźmie łyk napoju, spójrz na niego z miną surowego wujka i mruknij „No, zdrówko”.
+W | [tajne] {gracz}, w ciągu następnej rundy rzuć w losowym momencie krótkie, śmiertelnie poważne „Wszystko przez ten nowy patch” i udawaj, że to ma sens!
+W | [tajne] [30s] {gracz}, pokaż kalamburami bez dźwięku hasło „Próba wbiegnięcia do Żabki o 22:59, kiedy kasjer już przekręca klucz” — grupa zgaduje!
+W | [tajne] [30s] {gracz}, odegraj bez słów hasło „Przepychanie się z wózkiem między paletami w Biedronce” — reszta stołu musi zgadnąć!
+W | [tajne] [20s] {gracz}, pokaż bez dźwięku hasło „Rage quit w CS-ie i zrzucenie słuchawek z głowy po przegranej rundzie” — grupa zgaduje!
+W | [tajne] [30s] {gracz}, odegraj kalamburami hasło „Wujek na polskim weselu proszący do tańca i polewający na siłę” — reszta zgaduje!
+W | [tajne] [20s] {gracz}, pokaż bez słów hasło „Face-to-face na konferencji freak fightowej zakończone przewróceniem krzesła” — grupa zgaduje!
+W | [tajne] [30s] {gracz}, odegraj bez dźwięku hasło „Rozstawianie wielkiego parawanu na zatłoczonej plaży nad Bałtykiem o 6 rano” — reszta odgaduje!
+W | [tajne] [20s] {gracz}, pokaż kalamburami hasło „Próba otwarcia paczkomatu, kiedy ekran dotykowy w ogóle nie reaguje na mrozie” — grupa zgaduje!
+W | [tajne] [30s] {gracz}, odegraj bez słów hasło „Picie ciepłej wódki bez przepitki i walka o utrzymanie kamiennej twarzy” — reszta stołu zgaduje!
+W | [tajne] [20s] {gracz}, pokaż bez dźwięku hasło „Zauważenie policji na ławce w parku i błyskawiczne chowanie napoju za plecy” — grupa zgaduje!
+W | [tajne] [30s] {gracz}, odegraj kalamburami hasło „Niedzielny poranek na gigakacu i czołganie się po szklankę wody” — reszta musi odgadnąć!
+W | [20s] {gracz}, wygłoś śmiertelnie poważny, przydługi toast wujka Staszka na polskim weselu na cześć {cel} — obowiązkowo z hasłem „Bo najważniejsze to zdrowie, a resztę się kupi!”.
+W | {gracz}, przejdź test „policyjnego alkomatu”: zamknij oczy, wyciągnij ręce w bok i dotknij naprzemiennie czubka nosa palcem wskazującym 6 razy w idealnym rytmie — pomyłka to karne 10 przysiadów!
+W | [20s] {gracz}, odegraj scenkę o 22:58 pod drzwiami Żabki — próbujesz przekonać zmęczonego kasjera ({cel}), żeby sprzedał Ci jeszcze hot-doga i czteropak!
+W | {gracz}, wypij spory łyk swojego napoju (lub wody) z miną, jakby to był najgorszy bimber świata o mocy 80 procent, i po przełknięciu krzyknij „Uff, ale weszło!”.
+W | [15s] {gracz}, wymień 8 kultowych polskich wymówek na to, żeby odmówić kolejnego kieliszka na imprezie (np. „biorę antybiotyk”, „jestem autem”)!
+W | {gracz}, przez dwie kolejne rundy za każdym razem, gdy ktokolwiek przy stole weźmie szklankę do ręki, musisz głośno powiedzieć „Ze mną się nie napijesz?!”.
+W | [20s] {gracz}, zrób szybki „test trzeźwości”: przejdź od ściany do ściany idealnie po prostej linii (pięta do palca), recytując jednocześnie dni tygodnia od tyłu!
+W | {gracz}, przygotuj dla {cel} wyimaginowany, ekstremalny „drink szefa” z najbardziej absurdalnych polskich składników (np. woda po ogórkach, energetyk, majonez) i opisz jego smak jak barman z Manhattanu!
+W | [15s] {gracz}, wymień 6 klasycznych objawów, po których w niedzielę o 11:00 wiesz, że wczorajsza impreza zdecydowanie wymknęła się spod kontroli!
+W | {gracz}, wstań, unieś szklankę lub kubek i zaśpiewaj ze stołem gromkie „Sto lat” dla najbardziej losowej rzeczy w tym pokoju (np. kaloryfera albo ładowarki)!
+W | [20s] {gracz}, odegraj rozmowę telefoniczną z kierowcą taksówki o 4 rano, któremu nie potrafisz wytłumaczyć nazwy ulicy, więc opisujesz tylko „tam koło tej dużej Biedronki i krzaka”!
+W | {gracz}, zagraj z {cel} w szybki zakład barowy (papier-kamień-nożyce do 2 wygranych) — przegrany stawia wygranemu dolewkę ze stołu (albo robi 10 przysiadów)!
+W | [20s] {gracz}, wciel się w pijanego filozofa w kuchni o 3 nad ranem i wygłoś w stronę {cel} najbardziej absurdalnie głębokie przemyślenie o sensie życia!
+W | {gracz}, weź łyk napoju, trzymając szklankę wyłącznie zębami (albo bez używania kciuków) — kto rozleje choć kroplę, sprząta szklanki po rundzie!
+W | [15s] {gracz}, wymień 7 najgorszych pomysłów, jakie przychodzą Polakom do głowy po przekroczeniu pewnego poziomu promili!
+W | {gracz}, przez jedną rundę każdą wypowiedź kończ głośnym, biesiadnym „…i cyk, dwójeczka!” albo „…no to po maluchu!”.
+W | [20s] {gracz}, odegraj scenę, w której wracasz do domu o 4 rano i próbujesz bezszelestnie zrobić sobie kanapkę w kuchni, ale nagle spada pokrywka od garnka!
+W | {gracz}, wskaż przy stole „Kierowcę na powrót”, „Barmana wieczoru”, „Osobę od kebaba” oraz „Pierwszego do spania” — bez tłumaczenia się!
+W | [20s] {gracz}, zrób instruktaż „jak profesjonalnie udawać trzeźwego przed rodzicami w progu drzwi” — zademonstruj krok po kroku!
+W | {gracz}, weź pusty kubek, postaw go sobie na czubku głowy i przejdź wokół stołu, wygłaszając krótkie przemówienie o tym, dlaczego ta ekipa jest niezniszczalna!
+W | [15s] {gracz}, wymień 6 kultowych polskich piosenek, które na 100% polecą po godzinie 1:00 w nocy na każdej domówce lub weselu!
+W | {gracz}, sprawdź z {cel} poziom synchronizacji biesiadnej: na trzy-cztery powiedzcie jednocześnie ulubioną przekąskę na zagryzkę — brak zgodności to karne 5 przysiadów dla obojga!
+W | [20s] {gracz}, odegraj kelnera w barze mlecznym o 7 rano, który obsługuje skacowaną ekipę ({cel}) po ciężkiej nocy!
+W | {gracz}, przez dwie kolejne kolejki musisz trzymać rękę na sercu za każdym razem, gdy ktokolwiek wspomni słowo „impreza”, „alkohol” albo „kac”!
+W | [20s] {gracz}, wygłoś dramatyczną mowę pożegnalną dla swojej wątroby albo swoich weekendowych oszczędności, patrząc z powagą w sufit!
+W | {gracz}, otwórz swój TikTok, Instagram Reels albo YouTube Shorts i puść na głośnik dokładnie pierwszy filmik, który wyskoczy na głównej — bez szybkiego przewijania!
+W | [20s] {gracz}, skomentuj jak najgłośniejszy komentator e-sportowy (np. finał Majora w CS2!) to, jak {cel} bierze łyk napoju albo odkłada telefon!
+W | {gracz}, pokaż grupie swój ostatni zapisany serwer na Discordzie (nazwę) albo ostatnie 3 gry, w które grałeś na PC/konsoli/telefonie!
+W | [20s] {gracz}, wciel się w bardzo toksycznego streamera, któremu właśnie wywaliło internet podczas najważniejszej rundy w grze — 20 sekund czystej furii!
+W | {gracz}, wejdź w historię YouTube i pokaż całemu stołowi tytuł najdziwniejszego filmu, jaki oglądałeś po godzinie 23:00 w tym tygodniu!
+W | [20s] {gracz}, nagraj na swój dyktafon (do puszczenia przy stole) 15-sekundowe „przeprosiny youtubera po wielkiej dramie” — obowiązkowo zacznij od głębokiego westchnienia i „Cześć, nie chciałem tego nagrywać...”!
+W | {gracz}, wyślij do znajomego z Discorda albo Messengera wiadomość „Szybko, wchodzisz na rankeda? Mam promo” (nawet jeśli w ogóle w nic nie gracie!) i pokaż odpowiedź!
+W | [15s] {gracz}, wymień 8 słów ze slangu gamingowego lub internetowego (np. gank, nerf, bait, delulu) i wytłumacz jedno z nich tak, jakbyś tłumaczył babci!
+W | {gracz}, otwórz na telefonie swoją listę obserwowanych na Instagramie lub TikToku, zjedź na ślepo i wytłumacz się grupie z konta, na którym zatrzymał się palec!
+W | [20s] {gracz}, wciel się w prowadzącego wywiad uliczny na TikToku („Hej, ile kosztuje Twój outfit?”) i przepytałeś {cel} z ceny każdej rzeczy, którą ma na sobie!
+W | {gracz}, pokaż grupie najśmieszniejszego lub najbardziej kontrowersyjnego mema, jakiego zapisałeś w tym miesiącu w galerii!
+W | [20s] {gracz}, zrób 20-sekundowy „speedrun” opowiadania fabuły swojej ulubionej gry wideo tak szybko, jakbyś bił rekord świata!
+W | {gracz}, wyślij na losowy serwer Discord lub grupę znajomych sam tekst „Potwierdzam, to był mój błąd, usuwam kanał” i po minucie napisz, że to gra!
+W | [15s] {gracz}, wydaj wyłącznie swoim głosem 4 kultowe dźwięki z gier lub aplikacji (np. dźwięk powiadomienia Discorda, villager z Minecrafta, flashbang z CS-a, Mario)!
+W | {gracz}, otwórz aplikację muzyczną i pokaż grupie swojego wykonawcę numer jeden z ostatniego miesiąca (albo ostatnią wyszukaną piosenkę) — zero wstydu!
+W | [20s] {gracz}, odegraj parodię polskiego influencera z Dubaju, który próbuje wcisnąć całemu stołowi swój „ekskluzywny kurs na sukces za jedyne 2999 zł”!
+W | {gracz}, pozwól {cel} wybrać jedną bezpieczną frazę z polskiego internetu, którą musisz wpisać w Google Grafika i skomentować pierwszy obrazek jak koneser sztuki!
+W | [20s] {gracz}, udawaj bota (NPC-a) z gry Gothic albo Oblivion — stań sztywno przed {cel}, zrób długą pauzę i rzuć trzy losowe, drętwe kwestie dialogowe!
+W | {gracz}, sprawdź na telefonie, ile dokładnie GB pamięci zajmują w Twoim telefonie zdjęcia albo aplikacje social media — jeśli ponad połowę, robisz 10 przysiadów!
+W | [20s] {gracz}, przeprowadź na żywo „unboxing” wyimaginowanej paczki PR od sponsora, wykorzystując losowy przedmiot spod ręki (np. etui albo paczkę chusteczek)!
+W | {gracz}, wyślij głosówkę znajomemu spoza pokoju z samym tekstem „Ej, słyszałeś co odwalił {cel}? Masakra...” i nie tłumacz się przez 2 minuty!
+W | [15s] {gracz}, wymień 7 polskich youtuberów, streamerów albo tiktokerów, o których zrobiło się głośno w ostatnich latach!
+W | {gracz}, pokaż grupie ostatni link, który komukolwiek wysłałeś w wiadomości prywatnej!
+W | [20s] {gracz}, wciel się w irytującego gracza z CS-a albo LoL-a, który po przegranej rundzie wyzywa (bez przekleństw!) krzesło, internet, myszkę i pogodę za oknem!
+W | {gracz}, ustaw w swoim opisie na Discordzie albo Messengerze na 1 godzinę status „Szukam teamu do kopania ziemniaków, min. 2000 ELO”!
+W | [30s] {gracz} i {cel}, odegrajcie kultowe „face-to-face” na konferencji przed walką freak fightową: obrażacie się najbardziej absurdalnymi, memicznymi tekstami, a na koniec robicie groźne spojrzenie!
+W | [25s] {gracz}, wciel się w wściekłego pasażera PKP Intercity, który właśnie usłyszał, że jego pociąg ma 180 minut opóźnienia z powodu „liści na torach”!
+W | [30s] {gracz}, zagraj Magdę Gessler wpadającą na „Kuchenne Rewolucje” do tego pokoju — oceń stół, napoje i nakrzycz dramatycznie na wyimaginowanego właściciela ({cel})!
+W | [25s] {gracz}, odegraj typowego polskiego „Janusza” na lotnisku przed wylotem do Egiptu, który sprawdza po pięć razy paszporty i kłóci się z {cel} o wagę walizki!
+W | [30s] {gracz}, wciel się w pana Jana Pawła ze słynnego serialu „1670” i wygłoś krótką, pełną dumy mowę szlachecką o tym, jak ciężko być najważniejszą osobą przy tym stole!
+W | [25s] {gracz}, zagraj kasjerkę w Biedronce o 20:55 w sobotę, która bardzo niechętnie obsługuje {cel} i co chwila pyta głośno „Czy ma pan aplikację? A naklejki zbiera?”!
+W | [30s] {gracz}, odegraj typową kłótnię przy świątecznym stole o politykę albo o to, kto zjadł najlepszy kawałek sernika — zagraj jednocześnie dwie skłócone osoby!
+W | [25s] {gracz}, wciel się w Tadeusza Sznuka z „Jednego z dziesięciu” i zadaj {cel} trzy śmiertelnie poważne, ale kompletnie podchwytliwe pytania z wiedzy o życiu!
+W | [30s] {gracz}, odegraj parodię polskiego paradokumentu („Ukryta Prawda”): zrób dramatyczny zwrot do wyimaginowanej kamery i wyznaj mroczną tajemnicę o tym, że {cel} nie wyrzucił śmieci!
+W | [25s] {gracz}, wciel się w szefa małej polskiej firmy („Panie Areczku...”) i wytłumacz {cel}, dlaczego podwyżka w tym roku będzie wypłacona wyłącznie w „owocowych czwartkach” i uścisku dłoni!
+W | [30s] {gracz}, odegraj scenę z polskiego przychodni na NFZ: próbujesz wejść do gabinetu „tylko zapytać o receptę”, a {cel} jako emeryt w kolejce broni drzwi jak twierdzy!
+W | [25s] {gracz}, zagraj kierowcę starego busa na trasie międzymiastowej, który podczas jazdy jednocześnie wydaje resztę, klnie na dziury i słucha disco polo!
+W | [30s] {gracz}, wciel się w „Mistrza Kebaba” w nocnej budce, który z wielką dumą pyta {cel}: „Mięso mieszane? Sos ostry? Dla szefa ekstra mięsko!” i zawija wyimaginowaną tortillę!
+W | [25s] {gracz}, odegraj scenę z programu „Chłopaki do wzięcia”: opowiedz do kamery z pełnym spokojem i powagą o tym, jakiej osoby szukasz i dlaczego lubisz dobre jedzenie!
+W | [30s] {gracz}, wciel się w osiedlowego cwaniaka z lat 2000. z „Blok Ekipy”, który tłumaczy grupie, dlaczego jego stary samochód jest szybszy od nowego Ferrari!
+W | [25s] {gracz}, odegraj panikę polskiego turysty nad Bałtykiem, który o 6:15 rano biegnie z parawanem, młotkiem i trzema kocami, żeby zająć najlepszy metr piasku!
+W | [30s] {gracz}, zagraj kontrolera biletów w autobusie, który złapał {cel} bez biletu i za żadne skarby nie chce uwierzyć, że „aplikacja właśnie się ładuje”!
+W | [25s] {gracz}, wciel się w nerwowego tatę z polskich memów, który uczy {cel} jazdy samochodem na pustym placu i krzyczy „SPRZĘGŁO, BO SPALISZ!”!
+W | [30s] {gracz}, odegraj scenkę na OLX: sprzedajesz {cel} swój używany telefon za 500 zł, a on proponuje Ci w zamian stary rower bez siodełka i worek ziemniaków z dopłatą z Twojej strony!
+W | [25s] {gracz}, zagraj prowadzącego „Familiadę” — opowiedz na start najbardziej suchy żart w historii świata, a potem krzyknij „Sprawdźmy, co powiedzieli ankietowani!”!
+W | [30s] {gracz}, wciel się w sąsiada z bloku, który w sobotę dokładnie o 7:01 rano odpala wyimaginowaną wiertarkę udarową dokładnie nad głową {cel}!
+W | [25s] {gracz}, odegraj polityka na debacie przedwyborczej, który odpowiada na pytanie {cel} „Która jest godzina?” przez 25 sekund tak, żeby nie podać godziny i zwalić winę na poprzedników!
+W | [30s] {gracz}, zagraj niezwykle dramatycznego lektora zwiastuna nowej, polskiej komedii romantycznej o miłości dwóch osób, które poznały się w kolejce w Biedronce!
+W | [25s] {gracz}, wciel się w nauczyciela starej daty na 5 minut przed dzwonkiem, który mówi „Dzwonek jest dla nauczyciela!” i zadaje całemu stołowi zmyślone zadanie domowe!
+W | [30s] {gracz}, odegraj parodię polskiego komentatora meczu reprezentacji w piłce nożnej — od absolutnej euforii „JUŻ PRAWIE MAMY GOLA!” po totalne załamanie w trzy sekundy!
+W | [20s] {gracz}, zrób bezlitosny, ale celny roast w jednym zdaniu na temat gustu muzycznego lub filmowego {cel}, a potem całego stołu!
+W | [15s] {gracz}, wymień 7 polskich miast na Śląsku, Mazowszu albo Małopolsce bez ani jednego zająknięcia — pomyłka to karne 10 przysiadów!
+W | [20s] {gracz}, wymyśl i wygłoś krótką, brutalnie szczerą definicję słowa „polska rzeczywistość” na 4 konkretnych przykładach!
+W | [15s] {gracz}, wymień 6 kultowych polskich memów (np. Nosacz, Papieżowa, Panie Areczku, Pudzian, Makłowicz) i zrób minę z jednego z nich!
+W | [20s] {gracz}, wskaż przy stole 3 osoby i przydziel im role w polskim serialu o bloku mieszkalnym: „Sąsiad z wiertarką”, „Plotkara z parteru” oraz „Wieczny imprezowicz”!
+W | [15s] {gracz}, wymień 7 najpopularniejszych sieci sklepów lub dyskontów w Polsce bez zająknięcia!
+W | [20s] {gracz}, przekonaj cały stół w 20 sekund jak adwokat diabła, dlaczego poniedziałki rano są obiektywnie najlepsze w całym tygodniu!
+W | [15s] {gracz}, wymień 6 kultowych polskich zespołów rockowych, metalowych albo rapowych — nie możesz powtórzyć żadnego z dzisiaj!
+W | [20s] {gracz}, oceń szczerze każdą osobę przy stole pod kątem „szansy przetrwania na polskiej wsi bez internetu przez miesiąc” w skali od 1 do 10!
+W | [15s] {gracz}, wymień 6 rzeczy, które absolutnie musi mieć w bagażniku albo w szafce każdy stereotypowy polski tata (np. trytytki, WD-40, taśma)!
+W | [20s] {gracz}, zrób z {cel} błyskawiczną debatę na noże: Ty bronisz kebaba, {cel} broni pizzy — po 10 sekund na stronę, stół głosuje, kto zaorał!
+W | [15s] {gracz}, wymień 5 kultowych cytatów z polskich filmów, bajek albo YouTube'a, które zna niemal każdy w tym pokoju!
+W | [20s] {gracz}, wskaż osobę przy stole, która najprędzej rozwaliłaby telefon w pierwszym dniu po zdjęciu etui, i osobę, która potrafi używać jednego modelu 6 lat!
+W | [15s] {gracz}, wymień 6 popularnych gier, w które Polacy zagrywali się godzinami (od Gothica po Minecrafta i CS-a)!
+W | [20s] {gracz}, zrób 20-sekundowy szybki freestyle o tym, co najbardziej wkurza Cię w dzisiejszym internecie — pauza powyżej 3 sekund to 5 pompek!
+W | [15s] {gracz}, wymień 6 typowych haseł, które słyszy się w każdej polskiej szkole (np. „Las rąk”, „Wyciągamy karteczki”)!
+W | [20s] {gracz}, ustaw trzy wybrane osoby ze stołu w rankingu „Kto najgorzej wypadłby w programie MasterChef” — bez litości i z krótkim uzasadnieniem!
+W | [15s] {gracz}, wymień 5 polskich raperów lub składów, których nie słuchałeś od dawna, ale nadal kojarzysz ich ksywki!
+W | [20s] {gracz}, wybierz przy stole jedną osobę, która Twoim zdaniem ma najbardziej „memiczną” mimikę twarzy, i odtwórz jej słynną minę na środku!
+W | [15s] {gracz}, wymień 6 typowo polskich potraw, których nazwy albo skład wprawiłyby w szok turystę z zagranicy!
+W | [20s] {gracz}, zrób bezlitosną ocenę w skali 1–10 tego, jak bardzo {cel} pasowałby do programu „Warsaw Shore” albo „Love Island” — i wyjaśnij wynik!
+W | [15s] {gracz}, wymień 5 powodów, dla których Polska jest absolutnie unikalnym „serwerem” na mapie świata!
+W | [20s] {gracz}, wyzwij {cel} na błyskawiczne „Kto szybciej wymieni 5 polskich youtuberów na literę K, M lub P” — przegrany robi 10 przysiadów!
+W | [15s] {gracz}, powiedz na jednym wydechu 5 najbardziej irytujących polskich trendów z TikToka ostatnich lat!
+W | {gracz}, wielki finał rundy: wybierz jedną osobę ze stołu i wspólnie zróbcie teraz 5-sekundowy „staredown” (groźne spojrzenie twarzą w twarz) jak przed walką wieczoru — kto pierwszy się zaśmieje, robi 15 przysiadów!
